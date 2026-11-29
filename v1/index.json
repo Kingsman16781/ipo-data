@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "source": "investorgain.com",
-  "updatedAt": "2026-11-29T13:37:00+05:30",
-  "statusDate": "2026-11-29",
+  "updatedAt": "2026-11-29T23:37:00+05:30",
+  "statusDate": "2026-11-30",
   "counts": {
     "live": 2,
     "upcoming": 6,
@@ -32,13 +32,13 @@
       "category": "SME",
       "exchange": "BSE SME",
       "status": "upcoming",
-      "rating": 2,
+      "rating": 1,
       "price": 90,
-      "gmp": 5,
-      "gmpPct": 5.56,
-      "gmpLow": 5,
+      "gmp": 3,
+      "gmpPct": 3.33,
+      "gmpLow": 3,
       "gmpHigh": 5,
-      "estListing": 95,
+      "estListing": 93,
       "sizeCr": 25.78,
       "lot": 1600,
       "pe": 11.9,
@@ -47,7 +47,7 @@
       "boa": "2026-12-08",
       "listing": "2026-12-10",
       "anchor": true,
-      "gmpUpdatedAt": "2026-11-29T13:37:00+05:30",
+      "gmpUpdatedAt": "2026-11-29T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -58,11 +58,11 @@
       "status": "upcoming",
       "rating": 4,
       "price": 65,
-      "gmp": 18,
-      "gmpPct": 27.69,
-      "gmpLow": 18,
+      "gmp": 19,
+      "gmpPct": 29.23,
+      "gmpLow": 19,
       "gmpHigh": 24,
-      "estListing": 83,
+      "estListing": 84,
       "sizeCr": 175.5,
       "lot": 225,
       "pe": 17.33,
@@ -71,7 +71,7 @@
       "boa": "2026-12-07",
       "listing": "2026-12-09",
       "anchor": true,
-      "gmpUpdatedAt": "2026-11-29T13:37:00+05:30",
+      "gmpUpdatedAt": "2026-11-29T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -95,7 +95,7 @@
       "boa": "2026-12-07",
       "listing": "2026-12-09",
       "anchor": true,
-      "gmpUpdatedAt": "2026-11-29T13:37:00+05:30",
+      "gmpUpdatedAt": "2026-11-29T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -119,7 +119,7 @@
       "boa": "2026-12-04",
       "listing": "2026-12-08",
       "anchor": true,
-      "gmpUpdatedAt": "2026-11-29T13:37:00+05:30",
+      "gmpUpdatedAt": "2026-11-29T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -143,7 +143,7 @@
       "boa": "2026-12-04",
       "listing": "2026-12-08",
       "anchor": true,
-      "gmpUpdatedAt": "2026-11-29T13:37:00+05:30",
+      "gmpUpdatedAt": "2026-11-29T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -154,11 +154,11 @@
       "status": "open",
       "rating": 1,
       "price": 99,
-      "gmp": 3,
-      "gmpPct": 3.03,
-      "gmpLow": 3,
+      "gmp": 1,
+      "gmpPct": 1.01,
+      "gmpLow": 1,
       "gmpHigh": 4,
-      "estListing": 102,
+      "estListing": 100,
       "sub": 0.8,
       "sizeCr": 35.64,
       "lot": 1200,
@@ -168,7 +168,7 @@
       "boa": "2026-12-02",
       "listing": "2026-12-04",
       "anchor": false,
-      "gmpUpdatedAt": "2026-11-29T13:37:00+05:30",
+      "gmpUpdatedAt": "2026-11-29T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -193,7 +193,7 @@
       "boa": "2026-12-01",
       "listing": "2026-12-03",
       "anchor": true,
-      "gmpUpdatedAt": "2026-11-29T13:37:00+05:30",
+      "gmpUpdatedAt": "2026-11-29T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -201,7 +201,7 @@
       "name": "Shree Siddhivinayak Greentech Industries",
       "category": "SME",
       "exchange": "NSE SME",
-      "status": "closed",
+      "status": "allotted",
       "rating": 1,
       "price": 142,
       "gmp": 1,
@@ -218,7 +218,7 @@
       "boa": "2026-11-30",
       "listing": "2026-12-02",
       "anchor": false,
-      "gmpUpdatedAt": "2026-11-29T13:37:00+05:30",
+      "gmpUpdatedAt": "2026-11-29T23:37:00+05:30",
       "hasDetail": true
     },
     {

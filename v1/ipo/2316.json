@@ -61,21 +61,21 @@
     "listing": "2026-12-04"
   },
   "gmp": {
-    "current": 3,
-    "pct": 3.03,
-    "low": 3,
+    "current": 1,
+    "pct": 1.01,
+    "low": 1,
     "high": 4,
-    "estListing": 102,
-    "estProfitPerLot": 3600,
-    "updatedAt": "2026-11-29T13:37:00+05:30",
+    "estListing": 100,
+    "estProfitPerLot": 1200,
+    "updatedAt": "2026-11-29T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 4,
-      "last": 3,
-      "change": -1,
-      "range": 1,
+      "last": 1,
+      "change": -3,
+      "range": 3,
       "upPct": 0,
-      "downPct": 25,
+      "downPct": 50,
       "sessions": 5
     },
     "history": [
@@ -118,12 +118,12 @@
       },
       {
         "date": "2026-11-29",
-        "gmp": 3,
-        "gmpPct": 3.03,
-        "estListing": 102,
-        "estProfitPerLot": 3600,
-        "sauda": "2700",
-        "updatedAt": "2026-11-29T17:02:00+05:30"
+        "gmp": 1,
+        "gmpPct": 1.01,
+        "estListing": 100,
+        "estProfitPerLot": 1200,
+        "sauda": "900",
+        "updatedAt": "2026-11-29T23:37:00+05:30"
       }
     ]
   },
@@ -512,7 +512,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/airpro-technology-ipo/2316/",
-    "updated": "Nov 29th 2026 05:02 PM",
-    "gmpUpdatedAt": "2026-11-29T13:37:00+05:30"
+    "updated": "Nov 29th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-11-29T23:37:00+05:30"
   }
 }

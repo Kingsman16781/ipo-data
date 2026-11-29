@@ -73,16 +73,16 @@
     "high": 5,
     "estListing": 95,
     "estProfitPerLot": 8000,
-    "updatedAt": "2026-11-28T23:37:00+05:30",
+    "updatedAt": "2026-11-29T13:37:00+05:30",
     "trend": {
-      "direction": "Initial",
+      "direction": "Stable",
       "first": 5,
       "last": 5,
       "change": 0,
       "range": 0,
       "upPct": 0,
       "downPct": 0,
-      "sessions": 1
+      "sessions": 2
     },
     "history": [
       {
@@ -93,6 +93,15 @@
         "estProfitPerLot": 8000,
         "sauda": "6100",
         "updatedAt": "2026-11-28T23:37:00+05:30"
+      },
+      {
+        "date": "2026-11-29",
+        "gmp": 5,
+        "gmpPct": 5.56,
+        "estListing": 95,
+        "estProfitPerLot": 8000,
+        "sauda": "6100",
+        "updatedAt": "2026-11-29T17:02:00+05:30"
       }
     ]
   },
@@ -400,7 +409,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
-    "updated": "Nov 28th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-11-28T23:37:00+05:30"
+    "updated": "Nov 29th 2026 05:02 PM",
+    "gmpUpdatedAt": "2026-11-29T13:37:00+05:30"
   }
 }

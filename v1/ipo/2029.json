@@ -14,21 +14,32 @@
     "faceValue": 1,
     "freshCr": 600,
     "ofsCr": 1.08,
-    "eps": 6.52
+    "eps": 26.92
+  },
+  "dates": {
+    "anchorBid": "2026-12-03",
+    "open": "2026-12-04",
+    "close": "2026-12-08",
+    "boa": "2026-12-09",
+    "refund": "2026-12-10",
+    "dematCredit": "2026-12-10",
+    "listing": "2026-12-11",
+    "anchorLockIn50": "2027-01-08",
+    "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
     "low": 0,
     "high": 0,
-    "updatedAt": "2026-11-28T05:55:00+05:30",
+    "updatedAt": "2026-11-29T05:55:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "gmp": 0,
         "gmpPct": 0,
-        "updatedAt": "2026-11-28T05:55:00+05:30"
+        "updatedAt": "2026-11-29T05:55:00+05:30"
       }
     ]
   },
@@ -45,7 +56,7 @@
       },
       {
         "type": "p",
-        "text": "Integris Medtech IPO dates are yet to be announced."
+        "text": "Integris Medtech IPO opens for subscription on Dec 4, 2026 and closes on Dec 8, 2026. The allotment for the Integris Medtech IPO is expected to be finalized on Dec 9, 2026. Integris Medtech IPO will list on NSE and BSE with a tentative listing date fixed as Dec 11, 2026."
       },
       {
         "type": "p",
@@ -57,7 +68,7 @@
       },
       {
         "type": "p",
-        "text": "Refer to Integris Medtech IPO DRHP for detailed Information."
+        "text": "Refer to Integris Medtech IPO RHP for detailed Information."
       }
     ],
     "about": [
@@ -91,7 +102,7 @@
       },
       {
         "type": "p",
-        "text": "As of June 30, 2025, Integris Medtech employed 1,879 personnel, including sales, service, and application specialists, and had supported more than 15,000 patients across 100+ clinical trial sites globally, reinforcing its commitment to clinical evidence and innovation in MedTech solutions."
+        "text": "As of June 30, 2026, Integris Medtech employed 1,188 personnel, including sales, service, and application specialists."
       }
     ],
     "business": [
@@ -128,30 +139,45 @@
         "text": "As of June 30, 2025, Integris Medtech had a workforce of 1,879 employees, comprising sales professionals, service engineers, and application specialists. The company has also contributed to clinical research, supporting more than 15,000 patients through over 100 clinical trial sites worldwide, highlighting its focus on medical innovation, clinical validation, and the advancement of healthcare technology."
       }
     ],
-    "promoters": "Evercure Holdings Pte.Ltd., Medicore Holdings Pte.Ltd., Gurmit Singh Chugh and Punita Sharma",
+    "promoters": "Evercure Holdings Pte.Ltd., Medicore Holdings Pte.Ltd., Gurmit Singh Chugh, Punita Sharma",
     "promoterHoldingPre": 83.24,
-    "address": "1 st Floor, Metro Tower LSC, M.O.R Land, New Rajinder Nagar, North Delhi, New Delhi",
+    "address": "1st Floor, Metro Tower LSC, M.O.R Land, New Rajinder Nagar, Delhi, New Delhi",
     "phone": "+91 120 4531422",
     "email": "investors@integrismedtech.com",
-    "website": "http://www.integrismedtech.com/"
+    "website": "https://www.integrismedtech.com/"
   },
   "kpis": [
     {
-      "asOf": "2025-03-31",
-      "roe": 5.35,
-      "roce": 14.51,
-      "ronw": 1.48,
-      "patMargin": 3.72,
-      "ebitdaMargin": 16.26,
-      "nav": 316.09
+      "asOf": "2026-03-31",
+      "roe": 12.63,
+      "roce": 19.94,
+      "debtEquity": 0.36,
+      "ronw": 7.47,
+      "patMargin": 11.31,
+      "ebitdaMargin": 15.99,
+      "nav": 363.77
+    },
+    {
+      "asOf": "2026-06-30",
+      "roe": 1.88,
+      "roce": 5.94,
+      "debtEquity": 0.36,
+      "ronw": 1.08,
+      "patMargin": 5.98,
+      "ebitdaMargin": 16.9,
+      "nav": 354.1
     }
   ],
   "financials": {
     "unit": "₹ Cr",
     "periods": [
       {
-        "label": "30 Jun 2025",
-        "date": "2025-06-30"
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
       },
       {
         "label": "31 Mar 2025",
@@ -160,74 +186,70 @@
       {
         "label": "31 Mar 2024",
         "date": "2024-03-31"
-      },
-      {
-        "label": "31 Mar 2023",
-        "date": "2023-03-31"
       }
     ],
     "rows": [
       {
         "label": "Assets",
         "values": [
-          4019.62,
+          4182.04,
+          4196.89,
           3641.34,
-          2989.2,
-          2553.87
+          2989.2
         ]
       },
       {
         "label": "Total Income",
         "values": [
-          508.93,
+          744.03,
+          2656.76,
           1959.58,
-          1582.26,
-          1369.66
+          1582.26
         ]
       },
       {
         "label": "Profit After Tax",
         "values": [
-          267.57,
+          43.9,
+          291.65,
           70.68,
-          -4.88,
-          -40.54
+          -4.88
         ]
       },
       {
         "label": "EBITDA",
         "values": [
-          78.73,
+          124.08,
+          412.38,
           309.4,
-          190.45,
-          168.82
+          190.45
         ]
       },
       {
         "label": "NET Worth",
         "values": [
-          3889.99,
+          3836.3,
+          3789.75,
           2752.52,
-          2681.02,
-          2629.52
+          2681.02
         ]
       },
       {
         "label": "Reserves and Surplus",
         "values": [
-          2299.84,
+          2289.44,
+          2262.72,
           1150.74,
-          1135.71,
-          1073.12
+          1135.71
         ]
       },
       {
         "label": "Total Borrowing",
         "values": [
-          793.42,
+          831.14,
+          832.46,
           1729.46,
-          813.1,
-          556.54
+          813.1
         ]
       }
     ]
@@ -258,7 +280,7 @@
       "Company Name",
       "EPS (Basic)",
       "EPS (Diluted)",
-      "NAV (per share) (Rs)",
+      "NAV (₹ per share)",
       "P/E (x)",
       "RoNW (%)",
       "P/BV Ratio",
@@ -266,43 +288,44 @@
     ],
     "rows": [
       [
-        "Our Company",
-        "5.82",
-        "5.73",
-        "316.09",
+        "Integris Medtech Ltd.",
+        "27.16",
+        "27.16",
+        "363.77",
         "",
-        "1.84",
+        "7.47",
         "",
         "Consolidated"
       ],
       [
-        "Poly Medicure",
-        "34.13",
-        "34.11",
-        "278.46",
-        "56.02",
-        "12.26",
-        "6.87",
+        "Poly Medicure Ltd.",
+        "31.79",
+        "31.75",
+        "300.80",
+        "51.55",
+        "10.57",
+        "5.45",
         "Consolidated"
       ],
       [
-        "Laxmi Dental",
-        "6.07",
-        "6.05",
-        "37.71",
-        "53.95",
-        "16.09",
-        "8.81",
+        "Laxmi Dental Ltd.",
+        "5.27",
+        "5.26",
+        "43.95",
+        "36.06",
+        "12.00",
+        "4.40",
         "Consolidated"
       ]
     ]
   },
   "documents": {
-    "drhp": "https://www.sebi.gov.in/filings/public-issues/oct-2025/integris-medtech-limited_97425.html"
+    "drhp": "https://www.sebi.gov.in/filings/public-issues/oct-2025/integris-medtech-limited_97425.html",
+    "rhp": "https://www.chittorgarh.net/reports/ipo_notes/integris-medtech-limited-rhp.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-    "updated": "Nov 28th 2026 05:55 AM",
-    "gmpUpdatedAt": "2026-11-28T05:55:00+05:30"
+    "updated": "Nov 29th 2026 05:55 AM",
+    "gmpUpdatedAt": "2026-11-29T05:55:00+05:30"
   }
 }

@@ -1,0 +1,456 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2365,
+  "name": "Encube Ethicals",
+  "companyName": "Encube Ethicals Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 4,
+  "sector": "Pharmaceuticals",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 625,
+    "priceHigh": 657,
+    "faceValue": 1,
+    "lot": 22,
+    "sizeCr": 2830.79,
+    "ofsCr": 2830.79,
+    "totalShares": 43086594,
+    "marketCapCr": 20033.65,
+    "peIssue": 45.88,
+    "pePostIssue": 35.75,
+    "eps": 14.32,
+    "epsPostIssue": 18.38
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 22,
+      "lots": 1,
+      "amount": 14454
+    },
+    "retailMax": {
+      "shares": 286,
+      "lots": 13,
+      "amount": 187902
+    },
+    "sHniMin": {
+      "shares": 308,
+      "lots": 14,
+      "amount": 202356
+    },
+    "sHniMax": {
+      "shares": 1518,
+      "lots": 69,
+      "amount": 997326
+    },
+    "bHniMin": {
+      "shares": 1540,
+      "lots": 70,
+      "amount": 1011780
+    }
+  },
+  "dates": {
+    "anchorBid": "2026-12-02",
+    "open": "2026-12-03",
+    "close": "2026-12-07",
+    "boa": "2026-12-08",
+    "refund": "2026-12-09",
+    "dematCredit": "2026-12-09",
+    "listing": "2026-12-10",
+    "anchorLockIn50": "2027-01-07",
+    "anchorLockInRest": "2027-03-08"
+  },
+  "gmp": {
+    "current": 170,
+    "pct": 25.88,
+    "low": 170,
+    "high": 170,
+    "estListing": 827,
+    "estProfitPerLot": 3564,
+    "updatedAt": "2026-11-30T16:37:00+05:30",
+    "trend": {
+      "direction": "Initial",
+      "first": 162,
+      "last": 162,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
+    },
+    "history": [
+      {
+        "date": "2026-11-30",
+        "gmp": 162,
+        "gmpPct": 24.66,
+        "estListing": 819,
+        "estProfitPerLot": 3564,
+        "sauda": "2700",
+        "updatedAt": "2026-11-30T19:02:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "encubeethicals.ipo@in.mpms.mufg.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Encube Ethicals IPO is a book-built issue of ₹2,830.79 crores. The issue is entirely an offer for sale of 4.31 crore shares of ₹2,830.79 crore."
+      },
+      {
+        "type": "p",
+        "text": "Encube Ethicals IPO opens for subscription on Dec 3, 2026 and closes on Dec 7, 2026. The allotment for the Encube Ethicals IPO is expected to be finalized on Dec 8, 2026. Encube Ethicals IPO will list on NSE and BSE with a tentative listing date fixed as Dec 10, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Encube Ethicals IPO is set issue price band at ₹625 to ₹657 per share. The lot size for an application is 22 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,454 (22 shares) (based on upper price)."
+      },
+      {
+        "type": "p",
+        "text": "JM Financial Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Encube Ethicals IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated on September 7, 1995 as Encube Ethicals Private Limited, Encube Ethicals Limited is a global pharmaceutical formulations company specialising in technically complex topical and transdermal dosage forms. Global Generics, Global Contract Development and Manufacturing Organisation (“Global CDMO”) and India Branded Formulations. The Company’s product portfolio includes a wide range of non-sterile topical formulations such as creams, lotions, gels, pastes, solutions, non-aerosol sprays, transdermal patches and hormone products. Its Global Generics business develops, manufactures and commercialises generic topical pharmaceutical products, primarily for the US market. Its Global CDMO business provides formulation development and manufacturing services to pharmaceutical companies, while its India Branded Formulations business focuses on branded topical products, including the Soframycin brand."
+      },
+      {
+        "type": "p",
+        "text": "The Company operates an integrated business model supported by research and development, manufacturing, quality management and supply chain capabilities. It has two manufacturing facilities located in Goa and Indore, with an aggregate installed capacity of 21,384 metric tonnes as of September 30, 2026. Its manufacturing facilities have approvals from 11 regulatory authorities, including the USFDA, EU GMP, Japan PMDA, Health Canada, Brazil ANVISA and TGA Australia. The Company also operates the Encube Advanced Research Centre in Palava, Mumbai, which is approved by the USFDA and supports formulation development, analytical research and advanced drug delivery systems."
+      },
+      {
+        "type": "p",
+        "text": "The Company has established a presence in international markets through its Global Generics and Global CDMO businesses, serving over 160 pharmaceutical companies across 50 countries through its CDMO operations. Its India Branded Formulations business is supported by a distribution network comprising over 500,000 retailers and more than 2,500 distributors. The Company has also developed a portfolio of generic topical products for regulated markets, with 54 ANDAs commercialised cumulatively as of September 30, 2026."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, the Company had 1,815 permanent employees, including personnel across production and operations, quality control and assurance, research and development, supply chain, human resources, administration and other functions. In addition, it engaged 1,183 factory workers and 164 third-party field force personnel."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Integrated R&D and Manufacturing Capabilities."
+      },
+      {
+        "type": "li",
+        "text": "Strong Position in the US Topical Generics Market."
+      },
+      {
+        "type": "li",
+        "text": "Strong Quality and Regulatory Compliance Track Record."
+      },
+      {
+        "type": "li",
+        "text": "Established Brand Portfolio and Pan-India Distribution Network."
+      },
+      {
+        "type": "li",
+        "text": "Long-Standing Relationships with Global Pharmaceutical Customers."
+      },
+      {
+        "type": "li",
+        "text": "Large-Scale Manufacturing Infrastructure with Global Regulatory Approvals."
+      },
+      {
+        "type": "li",
+        "text": "Established Global Presence in Complex Topical and Transdermal Formulations."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Business Model Across Global Generics, CDMO and India Branded Formulations."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Encube Ethicals Limited is a pharmaceutical formulations company specialising in topical and transdermal products. Its business operates across three segments: Global Generics, Global CDMO and India Branded Formulations. Its products include creams, lotions, gels, sprays, transdermal patches and hormone products, with generic medicines primarily targeting the US market."
+      },
+      {
+        "type": "p",
+        "text": "The Company operates two manufacturing facilities in Goa and Indore, with a combined installed capacity of 21,384 metric tonnes and approvals from 11 regulatory authorities, including USFDA and EU GMP. It also has an advanced research centre in Mumbai. Its CDMO business serves over 160 pharmaceutical companies across 50 countries, while its India business has a distribution network of over 2,500 distributors and 500,000 retailers. It had commercialised 54 ANDAs as of September 30, 2026."
+      },
+      {
+        "type": "li",
+        "text": "Integrated R&D and manufacturing capabilities."
+      },
+      {
+        "type": "li",
+        "text": "Strong presence in the US topical generics market."
+      },
+      {
+        "type": "li",
+        "text": "International regulatory approvals and quality standards."
+      },
+      {
+        "type": "li",
+        "text": "Established brands and pan-India distribution network."
+      },
+      {
+        "type": "li",
+        "text": "Long-standing global pharmaceutical customer relationships."
+      },
+      {
+        "type": "li",
+        "text": "Expertise in complex topical and transdermal formulations."
+      },
+      {
+        "type": "li",
+        "text": "Diversified business across Generics, CDMO and branded formulations."
+      }
+    ],
+    "promoters": "Mehul Madhusudan Shah",
+    "promoterHoldingPre": 80.63,
+    "promoterHoldingPost": 71.49,
+    "address": "803, B Wing, HDIL Kaledonia, Sahar Road, Andheri East, Mumbai, Maharashtra",
+    "phone": "22 62288000",
+    "email": "compliance.cs@encubeethicals.com",
+    "website": "https://www.encubeethicals.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 25.65,
+      "roce": 32.3,
+      "debtEquity": 0.13,
+      "ronw": 25.21,
+      "patMargin": 23.62,
+      "ebitdaMargin": 35.88,
+      "priceToBook": 10.22,
+      "nav": 64.29
+    },
+    {
+      "asOf": "2026-09-30",
+      "roe": 13.7,
+      "roce": 17.69,
+      "debtEquity": 0.11,
+      "ronw": 13.42,
+      "patMargin": 26.33,
+      "ebitdaMargin": 38.56,
+      "priceToBook": 8.97,
+      "nav": 73.27
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Sep 2026",
+        "date": "2026-09-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          3107.9,
+          2792.1,
+          2300.1,
+          1871.8
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          1091.9,
+          1911.8,
+          1369,
+          1098.2
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          280.3,
+          436.7,
+          249.6,
+          156.1
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          410.5,
+          663.3,
+          452.1,
+          297.6
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          null,
+          1953.6,
+          1512.8,
+          1258.4
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          2151.1,
+          1915.2,
+          1495.2,
+          1243.4
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          213.2,
+          221.7,
+          230.5,
+          228.1
+        ]
+      }
+    ]
+  },
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Encube Ethicals Ltd.",
+        "14.38",
+        "14.36",
+        "64.29",
+        "",
+        "25.21",
+        "",
+        "Consolidated"
+      ],
+      [
+        "Dr. Reddy's Laboratories",
+        "50.41",
+        "50.35",
+        "453.98",
+        "27.57",
+        "11.75",
+        "3.06",
+        "Consolidated"
+      ],
+      [
+        "Lupin",
+        "116.75",
+        "116.44",
+        "489.98",
+        "17.23",
+        "26.90",
+        "4.10",
+        "Consolidated"
+      ],
+      [
+        "Zydus Lifesciences",
+        "50.09",
+        "50.09",
+        "269.43",
+        "23.81",
+        "19.74",
+        "4.43",
+        "Consolidated"
+      ],
+      [
+        "Aurobindo Pharma",
+        "60.34",
+        "60.34",
+        "652.39",
+        "30.03",
+        "9.94",
+        "2.78",
+        "Consolidated"
+      ],
+      [
+        "Glenmark Pharmaceuticals",
+        "48.26",
+        "48.24",
+        "372.33",
+        "56.86",
+        "14.07",
+        "7.37",
+        "Consolidated"
+      ],
+      [
+        "Alembic Pharmaceuticals",
+        "34.33",
+        "34.33",
+        "288.70",
+        "29.69",
+        "12.42",
+        "3.54",
+        "Consolidated"
+      ],
+      [
+        "Rubicon Research",
+        "15.52",
+        "15.31",
+        "77.10",
+        "120.89",
+        "26.97",
+        "24.03",
+        "Consolidated"
+      ],
+      [
+        "Gland Pharma",
+        "62.35",
+        "62.28",
+        "625.62",
+        "54.09",
+        "10.53",
+        "5.39",
+        "Consolidated"
+      ],
+      [
+        "OneSource Specialty Pharma",
+        "-6.44",
+        "-6.44",
+        "508.22",
+        "",
+        "-1.26",
+        "3.04",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/corporate/Registration_02082026155340_EncubeEthicalsLimitedDRHP.pdf",
+    "rhp": "https://www.encubeethicals.com/assets/ipo/Encube%20Ethicals%20Limited%20-%20RHP.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
+    "updated": "Nov 30th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-11-30T16:37:00+05:30"
+  }
+}

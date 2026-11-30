@@ -61,22 +61,22 @@
     "listing": "2026-12-04"
   },
   "gmp": {
-    "current": 1,
-    "pct": 1.01,
+    "current": 3,
+    "pct": 3.03,
     "low": 1,
     "high": 4,
-    "estListing": 100,
-    "estProfitPerLot": 1200,
-    "updatedAt": "2026-11-29T23:37:00+05:30",
+    "estListing": 102,
+    "estProfitPerLot": 3600,
+    "updatedAt": "2026-11-30T16:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 4,
-      "last": 1,
-      "change": -3,
+      "last": 3,
+      "change": -1,
       "range": 3,
-      "upPct": 0,
-      "downPct": 50,
-      "sessions": 5
+      "upPct": 20,
+      "downPct": 40,
+      "sessions": 6
     },
     "history": [
       {
@@ -124,26 +124,36 @@
         "estProfitPerLot": 1200,
         "sauda": "900",
         "updatedAt": "2026-11-29T23:37:00+05:30"
+      },
+      {
+        "date": "2026-11-30",
+        "gmp": 3,
+        "gmpPct": 3.03,
+        "estListing": 102,
+        "estProfitPerLot": 3600,
+        "sauda": "2700",
+        "sub": 1.04,
+        "updatedAt": "2026-11-30T19:02:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.8,
-    "asOf": "2026-11-27T17:56:00+05:30",
+    "total": 1.04,
+    "asOf": "2026-11-30T17:56:00+05:30",
     "categories": [
       {
         "key": "nii",
-        "times": 0.59,
+        "times": 0.6,
         "offered": 1711200,
-        "bid": 1015200,
-        "amountCr": 10.05
+        "bid": 1033200,
+        "amountCr": 10.23
       },
       {
         "key": "retail",
-        "times": 1,
+        "times": 1.47,
         "offered": 1708800,
-        "bid": 1706400,
-        "amountCr": 16.89
+        "bid": 2510400,
+        "amountCr": 24.85
       }
     ],
     "byDay": [
@@ -153,6 +163,13 @@
         "qib": 0,
         "nii": 0.59,
         "retail": 1
+      },
+      {
+        "date": "2026-11-30",
+        "sub": 1.04,
+        "qib": 0,
+        "nii": 0.6,
+        "retail": 1.47
       }
     ],
     "applications": {
@@ -160,14 +177,14 @@
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 711,
+          "applied": 1046,
           "reserved": 712,
-          "times": 1.0
+          "times": 1.47
         }
       ],
       "source": "ipoji.com",
-      "total": 952,
-      "asOf": "2026-11-27T17:55:00+05:30"
+      "total": 1331,
+      "asOf": "2026-11-30T17:55:00+05:30"
     }
   },
   "listing": {
@@ -512,7 +529,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/airpro-technology-ipo/2316/",
-    "updated": "Nov 29th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-11-29T23:37:00+05:30"
+    "updated": "Nov 30th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-11-30T16:37:00+05:30"
   }
 }

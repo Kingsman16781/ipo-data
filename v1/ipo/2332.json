@@ -1,0 +1,367 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2332,
+  "name": "Tmc Transformers (India)",
+  "companyName": "Tmc Transformers (India) Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Heavy Electrical Equipment",
+  "issue": {
+    "type": "Book Build Issue",
+    "faceValue": 10,
+    "sizeCr": 550,
+    "freshCr": 550,
+    "eps": 13.89
+  },
+  "dates": {
+    "anchorBid": "2026-12-03",
+    "open": "2026-12-04",
+    "close": "2026-12-08",
+    "boa": "2026-12-09",
+    "refund": "2026-12-10",
+    "dematCredit": "2026-12-10",
+    "listing": "2026-12-11",
+    "anchorLockIn50": "2027-01-08",
+    "anchorLockInRest": "2027-03-09"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "updatedAt": "2026-11-30T16:10:00+05:30",
+    "history": [
+      {
+        "date": "2026-11-30",
+        "gmp": 0,
+        "updatedAt": "2026-11-30T16:10:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "tmctransformers.ipo@in.mpms.m"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Tmc Transformers (India) IPO is a book-built issue of ₹550.00 crores. The issue is entirely a fresh issue of ₹550.00 crore."
+      },
+      {
+        "type": "p",
+        "text": "Tmc Transformers (India) IPO opens for subscription on Dec 4, 2026 and closes on Dec 8, 2026. The allotment for the Tmc Transformers (India) IPO is expected to be finalized on Dec 9, 2026. Tmc Transformers (India) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 11, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Tmc Transformers (India) IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "Anand Rathi Advisors Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Tmc Transformers (India) IPO DRHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in February 2009, TMC Transformers (India) Limited is an established transformer manufacturer in India, engaged in designing, manufacturing, and supplying a wide range of power and distribution transformers across multiple voltage classes. The company manufactures oil-filled transformers up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact substations up to 3 MVA / 36 kV, catering to industries such as railways, renewable energy, metro, power utilities, industrials, and distribution companies."
+      },
+      {
+        "type": "p",
+        "text": "The company operates an integrated, design-led manufacturing model supported by in-house engineering, testing, and certification capabilities. It is the only transformer manufacturer in India certified by RDSO for all transformer classes required for 2×25 kV traction substations and is among the only two Indian manufacturers approved to manufacture 100 MVA / 220 kV Scott-connected traction transformers for Indian Railways. TMC Transformers has also demonstrated strong financial performance, recording one of the fastest revenue growth rates among its peers while maintaining industry-leading gross profit margins."
+      },
+      {
+        "type": "p",
+        "text": "Led by an experienced management team with deep expertise in transformer manufacturing, the company focuses on technology-driven product development, quality assurance, and serving high-entry-barrier sectors with customized transformer solutions."
+      },
+      {
+        "type": "p",
+        "text": "As of March 31, 2026, the company had 192 full-time employees across manufacturing, design, quality, sourcing, sales, finance, administration, legal, and senior management functions."
+      },
+      {
+        "type": "h",
+        "text": "Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Established transformer manufacturer with expertise across high MVA and high-voltage transformer segments."
+      },
+      {
+        "type": "li",
+        "text": "Strong presence in the railway sector supported by comprehensive RDSO approvals."
+      },
+      {
+        "type": "li",
+        "text": "Integrated in-house design, engineering, testing, and certification capabilities."
+      },
+      {
+        "type": "li",
+        "text": "Strong revenue growth, profitability, and healthy order book providing business visibility."
+      },
+      {
+        "type": "li",
+        "text": "Experienced leadership team with deep domain expertise in transformer manufacturing."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Incorporated in February 2009, TMC Transformers (India) Limited is an established transformer manufacturer in India, engaged in designing, manufacturing, and supplying a wide range of power and distribution transformers across multiple voltage classes. The company manufactures oil-filled transformers up to 160 MVA / 220 kV, dry-type transformers up to 20 MVA / 36 kV, and compact substations up to 3 MVA / 36 kV, catering to industries such as railways, renewable energy, metro, power utilities, industrials, and distribution companies."
+      },
+      {
+        "type": "p",
+        "text": "The company operates an integrated, design-led manufacturing model supported by in-house engineering, testing, and certification capabilities. It is the only transformer manufacturer in India certified by RDSO for all transformer classes required for 2×25 kV traction substations and is among the only two Indian manufacturers approved to manufacture 100 MVA / 220 kV Scott-connected traction transformers for Indian Railways. TMC Transformers has also demonstrated strong financial performance, recording one of the fastest revenue growth rates among its peers while maintaining industry-leading gross profit margins."
+      },
+      {
+        "type": "p",
+        "text": "Led by an experienced management team with deep expertise in transformer manufacturing, the company focuses on technology-driven product development, quality assurance, and serving high-entry-barrier sectors with customized transformer solutions."
+      },
+      {
+        "type": "p",
+        "text": "As of March 31, 2026, the company had 192 full-time employees across manufacturing, design, quality, sourcing, sales, finance, administration, legal, and senior management functions."
+      },
+      {
+        "type": "h",
+        "text": "Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Established transformer manufacturer with expertise across high MVA and high-voltage transformer segments."
+      },
+      {
+        "type": "li",
+        "text": "Strong presence in the railway sector supported by comprehensive RDSO approvals."
+      },
+      {
+        "type": "li",
+        "text": "Integrated in-house design, engineering, testing, and certification capabilities."
+      },
+      {
+        "type": "li",
+        "text": "Strong revenue growth, profitability, and healthy order book providing business visibility."
+      },
+      {
+        "type": "li",
+        "text": "Experienced leadership team with deep domain expertise in transformer manufacturing."
+      }
+    ],
+    "promoters": "Hriday Narayan R Shukla",
+    "promoterHoldingPre": 96.57,
+    "address": "Survey No. 26 1/2 Part B, Village - Khandiwada, Vadodara- Halol Highway, Taluka - Waghodiya, Vadodara, Gujarat",
+    "phone": "74350 00215",
+    "email": "cs@tmc-india.com",
+    "website": "https://www.tmc-india.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 75.21,
+      "roce": 79.31,
+      "debtEquity": 0.13,
+      "ronw": 62.28,
+      "patMargin": 22.94,
+      "ebitdaMargin": 31.89,
+      "nav": 26.27
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          395.2,
+          172.12,
+          94.52
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          419.65,
+          273.16,
+          248
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          95.71,
+          46.65,
+          15.1
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          133.05,
+          66.69,
+          22.39
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          205.33,
+          102.04,
+          55.42
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          205.3,
+          102,
+          55.37
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          117.42,
+          20.7,
+          22.86
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Funding capital expenditure towards setting up the Proposed Facility",
+      "amountCr": 231.78
+    },
+    {
+      "text": "Part funding of the incremental working capital requirements of the Company",
+      "amountCr": 165.95
+    },
+    {
+      "text": "General corporate purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 397.73
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Tmc Transformers (India) Ltd.",
+        "14.11",
+        "14.05",
+        "26.27",
+        "",
+        "62.28",
+        "",
+        "Consolidated"
+      ],
+      [
+        "Transformers & Rectifiers India",
+        "9.07",
+        "9.07",
+        "51.40",
+        "37.56",
+        "19.34",
+        "6.67",
+        "Consolidated"
+      ],
+      [
+        "Voltamp Transformers",
+        "301.85",
+        "301.85",
+        "1,771.06",
+        "34.65",
+        "18.07",
+        "5.91",
+        "Standalone"
+      ],
+      [
+        "Atlanta Electricals",
+        "27.17",
+        "27.17",
+        "120.84",
+        "67.46",
+        "31.52",
+        "15.27",
+        "Consolidated"
+      ],
+      [
+        "Shilchar Technologies",
+        "138.25",
+        "138.25",
+        "429.05",
+        "33.22",
+        "37.91",
+        "10.70",
+        "Standalone"
+      ],
+      [
+        "Marsons",
+        "2.69",
+        "2.69",
+        "12.64",
+        "43.59",
+        "27.23",
+        "9.75",
+        "Consolidated"
+      ],
+      [
+        "Indo Tech Transformers",
+        "87.36",
+        "87.36",
+        "351.89",
+        "33.27",
+        "51.43",
+        "8.28",
+        "Standalone"
+      ],
+      [
+        "Danish Power",
+        "35.03",
+        "35.03",
+        "234.32",
+        "29.31",
+        "17.76",
+        "4.38",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://www.bseindia.com/corporates/download/356318/IPO%20Prior/DRHP_20260630230617.zip"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
+    "updated": "Nov 30th 2026 04:10 PM",
+    "gmpUpdatedAt": "2026-11-30T16:10:00+05:30"
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 1797,
+  "name": "Shreyas Fabtech",
+  "companyName": "Shreyas Fabtech Ltd.",
+  "category": "SME",
+  "exchange": "NSE SME",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Iron & Steel",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 66,
+    "priceHigh": 70,
+    "faceValue": 10,
+    "lot": 2000,
+    "sizeCr": 40.4,
+    "freshCr": 38.37,
+    "totalShares": 5772000,
+    "eps": 8.81,
+    "epsPostIssue": 4.9
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 4000,
+      "lots": 2,
+      "amount": 280000
+    },
+    "retailMax": {
+      "shares": 4000,
+      "lots": 2,
+      "amount": 280000
+    },
+    "sHniMin": {
+      "shares": 6000,
+      "lots": 3,
+      "amount": 420000
+    },
+    "bHniMin": {
+      "shares": 16000,
+      "lots": 8,
+      "amount": 1120000
+    }
+  },
+  "reservation": {
+    "qib": 1092000,
+    "anchor": 1638000,
+    "nii": 828000,
+    "sNii": 276000,
+    "bNii": 552000,
+    "retail": 1924000,
+    "marketMaker": 290000
+  },
+  "dates": {
+    "anchorBid": "2026-12-04",
+    "open": "2026-12-07",
+    "close": "2026-12-09",
+    "boa": "2026-12-10",
+    "refund": "2026-12-11",
+    "dematCredit": "2026-12-11",
+    "listing": "2026-12-14",
+    "anchorLockIn50": "2027-01-09",
+    "anchorLockInRest": "2027-03-10"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-01T05:55:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 70,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-01T11:02:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "shreyasfabtech.smeipo@linkintime.co.in"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Shreyas Fabtech IPO is a book-built issue of ₹40.40 crores. The issue is entirely a fresh issue of 57.72 lakh shares of ₹40.40 crore."
+      },
+      {
+        "type": "p",
+        "text": "Shreyas Fabtech IPO opens for subscription on Dec 7, 2026 and closes on Dec 9, 2026. The allotment for the Shreyas Fabtech IPO is expected to be finalized on Dec 10, 2026. Shreyas Fabtech IPO will list on the NSE SME with a tentative listing date fixed as Dec 14, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Shreyas Fabtech IPO is set issue price band at ₹66 to ₹70 per share. The lot size for an application is 2,000 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,80,000 (4,000 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (6,000 shares), amounting to ₹4,20,000."
+      },
+      {
+        "type": "p",
+        "text": "Gretex Corporate Services Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue. The Market Maker of the company is Rikhav Securities Ltd."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Shreyas Fabtech IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in 2022, Shreyas Fabtech is an engineering company that manufactures precision-engineered metal components across industrial and infrastructure applications. Its product offerings include Hot Dip Galvanized components, Sub-assemblies components, Aluminium Extrusion Parts, Structural Fabrication parts, Deep Draw Components for Pneumatic Actuators and Panel Mounting Bracket. It also supplies fabricated parts and press parts like Telecommunication parts, diesel engine parts, diesel engine brackets, Weighbridges, etc. Its products cater to various industries, such as telecommunications, diesel engines, and infrastructure."
+      },
+      {
+        "type": "p",
+        "text": "The company follows a B2B business model, primarily supplying goods across all the states of India and USA."
+      },
+      {
+        "type": "p",
+        "text": "The company has four manufacturing units in Nashik, Maharasthra."
+      },
+      {
+        "type": "p",
+        "text": "Its customer base includes both domestic and international amrkets. Domestically, it serves OEMs and fabricators while also export components, particularly hot-dip galvanized telecom assemblies to the customers in the USA and European countries."
+      },
+      {
+        "type": "h",
+        "text": "Strengths"
+      },
+      {
+        "type": "li",
+        "text": "In-house Tooling and Fixturing Capability Enabling Flexible Manufacturing."
+      },
+      {
+        "type": "li",
+        "text": "Commitment to Quality and ISO 9001 Certification"
+      },
+      {
+        "type": "li",
+        "text": "Sustained Client Retention and High Entry Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Sectoral Diversification Enabling Business Resilience"
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Shreyas Fabtech is engaged in the manufacturing of a wide range of fabricated and precision-engineered components. Its product portfolio includes hot-dip galvanized components, sub-assemblies, aluminium extrusion parts, structural fabrication components, deep-drawn components for pneumatic actuators, and panel mounting brackets."
+      },
+      {
+        "type": "p",
+        "text": "The company also manufactures and supplies various fabricated and pressed components for applications such as telecommunications, diesel engines, diesel engine brackets, weighbridges, and other industrial requirements. Its products serve multiple sectors, including telecommunications, automotive-related applications, and infrastructure."
+      },
+      {
+        "type": "p",
+        "text": "Operating under a B2B business model, the company supplies its products across various states in India and international markets, including the USA. It operates through two manufacturing facilities located in Nashik, Maharashtra."
+      },
+      {
+        "type": "p",
+        "text": "Shreyas Fabtech caters to a diverse customer base comprising domestic and overseas clients. In India, it primarily supplies products to Original Equipment Manufacturers (OEMs) and fabricators. Its export operations mainly include hot-dip galvanized telecom assemblies supplied to customers in the USA and European countries."
+      },
+      {
+        "type": "h",
+        "text": "Strengths"
+      },
+      {
+        "type": "li",
+        "text": "In-house Tooling and Fixturing Capabilities: Enables flexible production processes and customization to meet varied customer requirements."
+      },
+      {
+        "type": "li",
+        "text": "Quality Assurance and Certification: Follows established quality standards and holds ISO 9001 certification."
+      },
+      {
+        "type": "li",
+        "text": "Strong Customer Relationships: Benefits from long-standing client associations, repeat business, and relatively high entry barriers."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Industry Presence: Serves multiple industry segments, reducing dependence on any single sector and supporting business stability."
+      }
+    ],
+    "promoters": "Shreyas Kantilal Patel",
+    "promoterHoldingPre": 99.96,
+    "promoterHoldingPost": 71.97,
+    "address": "Plot No. H37,, MIDC Ambad, Nashik, Maharashtra",
+    "phone": "0253-2384537",
+    "email": "info@shreyas.biz",
+    "website": "https://www.shreyas.biz/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 40.6,
+      "roce": 37.02,
+      "debtEquity": 0.4,
+      "ronw": 40.6,
+      "patMargin": 20.2,
+      "ebitdaMargin": 28.52,
+      "nav": 26.13
+    },
+    {
+      "asOf": "2026-06-30",
+      "roe": 6.15,
+      "roce": 7.02,
+      "debtEquity": 0.39,
+      "ronw": 44.77,
+      "patMargin": 14.69,
+      "ebitdaMargin": 16.52,
+      "nav": 27.61
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          68.5,
+          67.64,
+          40.6,
+          29.59
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          18.17,
+          67.04,
+          77.44,
+          35.63
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          2.46,
+          13.08,
+          9.2,
+          4.91
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          2.76,
+          18.48,
+          11.59,
+          6.99
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          40.98,
+          38.79,
+          25.69,
+          16.49
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          26.14,
+          23.94,
+          16.35,
+          7.15
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          16.02,
+          15.66,
+          6.36,
+          4.56
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Capital Expenditure towards purchase of Machineries",
+      "amountCr": 3
+    },
+    {
+      "text": "To Meet Working Capital Requirement",
+      "amountCr": 27
+    },
+    {
+      "text": "General Corporate Purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 30
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Shreyas Fabtech Ltd.",
+        "8.82",
+        "26.13",
+        "",
+        "40.60",
+        "",
+        ""
+      ],
+      [
+        "Sambhv Steel Tubes Ltd.",
+        "5.05",
+        "35.76",
+        "24.76",
+        "18.35",
+        "4.60",
+        ""
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_30092025052936_Shreyas_DRHP.pdf",
+    "rhp": "https://www.chittorgarh.net/reports/ipo_notes/rhp-shreyasfabtechlimited.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/",
+    "updated": "Dec 1st 2026 11:02 AM",
+    "gmpUpdatedAt": "2026-12-01T05:55:00+05:30"
+  }
+}

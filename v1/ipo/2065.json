@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2065,
+  "name": "Travelstack Tech",
+  "companyName": "Travelstack Tech Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Tour, Travel Related Services",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 166,
+    "priceHigh": 175,
+    "faceValue": 1,
+    "lot": 85,
+    "sizeCr": 662.65,
+    "freshCr": 200,
+    "ofsCr": 462.65,
+    "totalShares": 37865807,
+    "marketCapCr": 919.99,
+    "peIssue": 16.68,
+    "pePostIssue": 77.43,
+    "eps": 10.49,
+    "epsPostIssue": 2.26
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 85,
+      "lots": 1,
+      "amount": 14875
+    },
+    "retailMax": {
+      "shares": 1105,
+      "lots": 13,
+      "amount": 193375
+    },
+    "sHniMin": {
+      "shares": 1190,
+      "lots": 14,
+      "amount": 208250
+    },
+    "sHniMax": {
+      "shares": 5695,
+      "lots": 67,
+      "amount": 996625
+    },
+    "bHniMin": {
+      "shares": 5780,
+      "lots": 68,
+      "amount": 1011500
+    }
+  },
+  "dates": {
+    "anchorBid": "2026-12-03",
+    "open": "2026-12-04",
+    "close": "2026-12-08",
+    "boa": "2026-12-09",
+    "refund": "2026-12-10",
+    "dematCredit": "2026-12-10",
+    "listing": "2026-12-11",
+    "anchorLockIn50": "2027-01-08",
+    "anchorLockInRest": "2027-03-09"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-01T08:30:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-01",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 175,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-01T10:55:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "travelstacktech.ipo@in.mpms.mufg.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Travelstack Tech IPO is a book-built issue of ₹662.65 crores. The issue is a combination of fresh issue of 1.14 crore shares aggregating to ₹200.00 crores and offer for sale of 2.64 crore shares aggregating to ₹462.65 crores."
+      },
+      {
+        "type": "p",
+        "text": "Travelstack Tech IPO opens for subscription on Dec 4, 2026 and closes on Dec 8, 2026. The allotment for the Travelstack Tech IPO is expected to be finalized on Dec 9, 2026. Travelstack Tech IPO will list on NSE and BSE with a tentative listing date fixed as Dec 11, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Travelstack Tech IPO is set issue price band at ₹166 to ₹175 per share. The lot size for an application is 85 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,875 (85 shares) (based on upper price)."
+      },
+      {
+        "type": "p",
+        "text": "Motilal Oswal Investment Advisors Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Travelstack Tech IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "h",
+        "text": "About Travelstack Tech Ltd"
+      },
+      {
+        "type": "p",
+        "text": "Travelstack Tech Ltd is a technology-driven company focused on developing digital solutions for the travel and tourism industry. The company aims to streamline and modernize travel management operations through innovative, scalable, user-friendly technology platforms that help travel businesses operate more efficiently."
+      },
+      {
+        "type": "p",
+        "text": "The company offers software products and technology-enabled services that facilitate booking management, travel inventory distribution, and customer engagement. Its solutions help travel agencies, tour operators, and corporate travel enterprises optimize operations, improve service delivery, and enhance the overall travel experience."
+      },
+      {
+        "type": "p",
+        "text": "A key offering is the company's TravelPlus mobile application and web portal , which provide a technology-enabled platform for managing corporate travel requirements. As of June 30, 2026, more than 65,000 employees across the company's client organizations had accessed the TravelPlus application and web portal. The platform's growing adoption beyond corporate travel desk teams to individual employees reflects its expanding reach and increasing integration into clients' travel management processes."
+      },
+      {
+        "type": "p",
+        "text": "The company also operates a managed hotel marketplace through TravelPlus, comprising more than 30,000 active hotels across India as of June 30, 2026. The platform caters to corporate travel needs across economy and premium accommodation segments, giving enterprises access to a broad range of hotel options."
+      },
+      {
+        "type": "p",
+        "text": "Travelstack Tech Ltd emphasizes continuous technological innovation, automation, and data-driven insights to improve operational efficiency and business performance. Its technology infrastructure is supported by investments in website development and maintenance, communication systems, and payment processing capabilities. During the three months ended June 30, 2026, and the financial years 2026, 2025, and 2024, the company's technology expenses amounted to ₹23.02 million, ₹84.82 million, ₹74.89 million, and ₹69.02 million, respectively."
+      },
+      {
+        "type": "p",
+        "text": "As of June 30, 2026, the company had 620 permanent employees and 89 contractual employees, supporting its technology development, operational management, and client servicing activities."
+      },
+      {
+        "type": "p",
+        "text": "Through its combination of technology capabilities, hospitality expertise, established enterprise relationships, and an expanding digital platform, Travelstack Tech Ltd seeks to strengthen its position in the corporate travel management ecosystem and deliver seamless, efficient, and scalable travel solutions."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Hotels-Focused Corporate Travel Platform: The company offers a specialized corporate travel platform that combines technology-driven processes with service excellence to meet enterprises' accommodation and travel management requirements."
+      },
+      {
+        "type": "li",
+        "text": "Deep Operational Expertise: Its hospitality-oriented origins provide practical industry knowledge and operational expertise, enabling it to understand the complexities of corporate travel and deliver solutions aligned with client requirements."
+      },
+      {
+        "type": "li",
+        "text": "Strong Client Retention: The company's technology platforms are integrated into clients' day-to-day travel management processes, supported by established relationships and operational integration. This creates long-standing client relationships and strengthens customer retention."
+      },
+      {
+        "type": "li",
+        "text": "Established Brand and Enterprise Trust: The company has built a strong presence in the corporate travel segment, with its brand recognized by enterprises across multiple industries."
+      },
+      {
+        "type": "li",
+        "text": "Comprehensive Technology Platform: Its purpose-built technology platform addresses the complexities of enterprise travel management by integrating booking management, hotel inventory distribution, and customer engagement capabilities, helping corporate clients streamline travel-related processes and improve operational efficiency."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Travelstack Tech Ltd is a technology-driven company focused on providing digital solutions for the travel and tourism industry."
+      },
+      {
+        "type": "p",
+        "text": "It develops platforms and tools that help travel businesses manage operations, bookings, and customer engagement efficiently through scalable, technology-led solutions."
+      },
+      {
+        "type": "p",
+        "text": "Travelstack Tech Ltd is a technology-focused company incorporated to build digital solutions for the travel and tourism ecosystem. The company aims to simplify travel operations through innovative, scalable, and user-friendly technology platforms."
+      },
+      {
+        "type": "p",
+        "text": "The company offers software products and technology services that support booking management, travel inventory distribution, and customer engagement. Its solutions are designed to help travel agencies, tour operators, and travel enterprises improve efficiency."
+      },
+      {
+        "type": "p",
+        "text": "Travelstack Tech Ltd emphasizes continuous innovation, data-driven insights, and automation to enhance business performance. By leveraging modern technologies, the company helps travel businesses adapt to evolving market demands and deliver seamless travel experiences."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2025, the company had 665 permanent employees."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths:"
+      },
+      {
+        "type": "li",
+        "text": "Leading hotels-focused corporate travel platform combining process and service excellence"
+      },
+      {
+        "type": "li",
+        "text": "Deep operational expertise rooted in our hospitality origins"
+      },
+      {
+        "type": "li",
+        "text": "Strong client retention through operational embedding and relationship capital"
+      },
+      {
+        "type": "li",
+        "text": "Established brand trusted by enterprises across sectors"
+      },
+      {
+        "type": "li",
+        "text": "Comprehensive technology platform purpose-built for enterprise complexity"
+      }
+    ],
+    "promoters": "Vaibhav Aggarwal, Adarssh Mnpuria",
+    "promoterHoldingPre": 90.42,
+    "promoterHoldingPost": 54.22,
+    "address": "H-294, Plot 2A, First Floor, Kehar Singh Estate, Saidulajab, Lane no. 2, Saket, Delhi, New Delhi",
+    "phone": "+9111 4117 0189",
+    "email": "compliance@travelplusapp.com",
+    "website": "https://www.travelplusapp.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 26.63,
+      "roce": 6.87,
+      "debtEquity": 0.46,
+      "ronw": 26.63,
+      "patMargin": 4.46,
+      "ebitdaMargin": 3.19,
+      "priceToBook": 13.3,
+      "nav": 13.16
+    },
+    {
+      "asOf": "2026-06-30",
+      "roe": 1.52,
+      "roce": 2.75,
+      "debtEquity": 0.54,
+      "ronw": 1.52,
+      "patMargin": 1.27,
+      "ebitdaMargin": 3.13,
+      "priceToBook": 13.1,
+      "nav": 13.36
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          345.71,
+          322.23,
+          220.79,
+          199.09
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          236.07,
+          975.07,
+          725.22,
+          559.08
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          2.97,
+          43.16,
+          -6.27,
+          -114.07
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          6.31,
+          17.64,
+          3.35,
+          -109.87
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          198.23,
+          193.45,
+          130.74,
+          -572.81
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          187.78,
+          183,
+          123.4,
+          -573.82
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          98.56,
+          80.03,
+          41.46,
+          715.5
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Part-funding the working capital requirements of the Company",
+      "amountCr": 108
+    },
+    {
+      "text": "Repayment and / or prepayment, in full or in part, of certain borrowings availed by the Company",
+      "amountCr": 36
+    },
+    {
+      "text": "General Corporate Purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 144
+    }
+  ],
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/corporate/Registration_18122025070701_TravelstackTechLimitedDRHP.pdf",
+    "rhp": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
+    "updated": "Dec 1st 2026 10:55 AM",
+    "gmpUpdatedAt": "2026-12-01T08:30:00+05:30"
+  }
+}

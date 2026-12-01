@@ -64,22 +64,22 @@
     "anchorLockInRest": "2027-02-03"
   },
   "gmp": {
-    "current": 1.5,
-    "pct": 1.35,
+    "current": 2,
+    "pct": 1.8,
     "low": 1.5,
     "high": 3,
-    "estListing": 112.5,
-    "estProfitPerLot": 202.5,
-    "updatedAt": "2026-11-30T16:37:00+05:30",
+    "estListing": 113,
+    "estProfitPerLot": 303.75,
+    "updatedAt": "2026-12-01T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
-      "last": 1,
-      "change": -2,
+      "last": 2,
+      "change": -1,
       "range": 2,
-      "upPct": 0,
-      "downPct": 33.33,
-      "sessions": 4
+      "upPct": 25,
+      "downPct": 25,
+      "sessions": 5
     },
     "history": [
       {
@@ -111,12 +111,21 @@
       },
       {
         "date": "2026-11-30",
-        "gmp": 1.5,
-        "gmpPct": 1.35,
-        "estListing": 112.5,
-        "estProfitPerLot": 202.5,
+        "gmp": 2,
+        "gmpPct": 1.8,
+        "estListing": 113,
+        "estProfitPerLot": 270,
         "sauda": "200",
-        "updatedAt": "2026-11-30T19:02:00+05:30"
+        "updatedAt": "2026-11-30T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-01",
+        "gmp": 2.25,
+        "gmpPct": 2.03,
+        "estListing": 113.25,
+        "estProfitPerLot": 303.75,
+        "sauda": "200",
+        "updatedAt": "2026-12-01T11:02:00+05:30"
       }
     ]
   },
@@ -383,7 +392,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
-    "updated": "Nov 30th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-11-30T16:37:00+05:30"
+    "updated": "Dec 1st 2026 11:02 AM",
+    "gmpUpdatedAt": "2026-12-01T08:37:00+05:30"
   }
 }

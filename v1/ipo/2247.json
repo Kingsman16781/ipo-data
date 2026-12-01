@@ -6,7 +6,7 @@
   "companyName": "A J Packaging Ltd.",
   "category": "SME",
   "exchange": "NSE SME",
-  "status": "upcoming",
+  "status": "open",
   "rating": 3,
   "sector": "Packaging",
   "issue": {
@@ -51,6 +51,8 @@
     "qib": 566400,
     "anchor": 840000,
     "nii": 432000,
+    "sNii": 144000,
+    "bNii": 288000,
     "retail": 1011200,
     "marketMaker": 150400
   },
@@ -66,22 +68,22 @@
     "anchorLockInRest": "2027-03-04"
   },
   "gmp": {
-    "current": 20,
-    "pct": 11.11,
+    "current": 26,
+    "pct": 14.44,
     "low": 18,
-    "high": 24,
-    "estListing": 200,
+    "high": 26,
+    "estListing": 206,
     "estProfitPerLot": 20800,
-    "updatedAt": "2026-11-30T16:37:00+05:30",
+    "updatedAt": "2026-12-01T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 20,
       "last": 26,
       "change": 6,
       "range": 8,
-      "upPct": 28.57,
-      "downPct": 14.29,
-      "sessions": 8
+      "upPct": 25,
+      "downPct": 12.5,
+      "sessions": 9
     },
     "history": [
       {
@@ -154,9 +156,100 @@
         "estListing": 206,
         "estProfitPerLot": 20800,
         "sauda": "15800",
-        "updatedAt": "2026-11-30T19:02:00+05:30"
+        "updatedAt": "2026-11-30T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-01",
+        "gmp": 26,
+        "gmpPct": 14.44,
+        "estListing": 206,
+        "estProfitPerLot": 20800,
+        "sauda": "15800",
+        "sub": 3.38,
+        "updatedAt": "2026-12-01T11:02:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 3.38,
+    "asOf": "2026-12-01T11:11:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 10.91,
+        "offered": 566400,
+        "bid": 6178400,
+        "amountCr": 111.21
+      },
+      {
+        "key": "nii",
+        "times": 0.32,
+        "offered": 432000,
+        "bid": 137600,
+        "amountCr": 2.48
+      },
+      {
+        "key": "bNii",
+        "times": 0.35,
+        "offered": 288000,
+        "bid": 100800,
+        "amountCr": 1.81
+      },
+      {
+        "key": "sNii",
+        "times": 0.26,
+        "offered": 144000,
+        "bid": 36800,
+        "amountCr": 0.66
+      },
+      {
+        "key": "retail",
+        "times": 0.46,
+        "offered": 1011200,
+        "bid": 468800,
+        "amountCr": 8.44
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-01",
+        "sub": 3.38,
+        "qib": 10.91,
+        "nii": 0.32,
+        "retail": 0.46
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 22,
+          "reserved": 120,
+          "times": 0.18
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 16,
+          "reserved": 60,
+          "times": 0.27
+        },
+        {
+          "key": "retail",
+          "label": "Individual",
+          "applied": 344,
+          "reserved": 632,
+          "times": 0.54
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 386,
+      "asOf": "2026-12-01T11:25:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "AJPACK"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
@@ -171,7 +264,7 @@
       },
       {
         "type": "p",
-        "text": "A J Packaging IPO opens for subscription on Dec 1, 2026 and closes on Dec 3, 2026. The allotment for the A J Packaging IPO is expected to be finalized on Dec 4, 2026. A J Packaging IPO will list on the NSE SME with a tentative listing date fixed as Dec 8, 2026."
+        "text": "A J Packaging IPO bidding opened for subscription on Dec 1, 2026 and will close on Dec 3, 2026. The allotment for the A J Packaging IPO is expected to be finalized on Dec 4, 2026. A J Packaging IPO will list on the NSE SME with a tentative listing date fixed as Dec 8, 2026."
       },
       {
         "type": "p",
@@ -482,12 +575,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_30032026183242_DRHP_AJPackagingLtd_300326.pdf",
-    "rhp": "https://dnafinserv.com/wp-content/uploads/2026/11/Red-Herring-Prospectus.pdf",
+    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_AJPACK.zip",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/ajpackaging-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/a-j-packaging-ipo/2247/",
-    "updated": "Nov 30th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-11-30T16:37:00+05:30"
+    "updated": "Dec 1st 2026 11:02 AM",
+    "gmpUpdatedAt": "2026-12-01T08:37:00+05:30"
   }
 }

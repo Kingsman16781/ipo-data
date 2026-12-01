@@ -6,7 +6,7 @@
   "companyName": "Matangi Rubber Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
+  "status": "open",
   "rating": 3,
   "sector": "Tyres & Rubber Products",
   "issue": {
@@ -52,6 +52,14 @@
       "amount": 1002588
     }
   },
+  "reservation": {
+    "qib": 1455401,
+    "anchor": 2183090,
+    "nii": 1091547,
+    "sNii": 363849,
+    "bNii": 727698,
+    "retail": 2546943
+  },
   "dates": {
     "anchorBid": "2026-11-30",
     "open": "2026-12-01",
@@ -64,22 +72,22 @@
     "anchorLockInRest": "2027-03-04"
   },
   "gmp": {
-    "current": 28,
-    "pct": 16.28,
+    "current": 32,
+    "pct": 18.6,
     "low": 21.5,
-    "high": 31,
-    "estListing": 200,
-    "estProfitPerLot": 2436,
-    "updatedAt": "2026-11-30T16:37:00+05:30",
+    "high": 34,
+    "estListing": 204,
+    "estProfitPerLot": 2958,
+    "updatedAt": "2026-12-01T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 21,
-      "last": 28,
-      "change": 7,
-      "range": 10,
-      "upPct": 28.57,
-      "downPct": 28.57,
-      "sessions": 8
+      "last": 34,
+      "change": 13,
+      "range": 13,
+      "upPct": 37.5,
+      "downPct": 12.5,
+      "sessions": 9
     },
     "history": [
       {
@@ -147,14 +155,105 @@
       },
       {
         "date": "2026-11-30",
-        "gmp": 28,
-        "gmpPct": 16.28,
-        "estListing": 200,
-        "estProfitPerLot": 2436,
-        "sauda": "1900",
-        "updatedAt": "2026-11-30T19:02:00+05:30"
+        "gmp": 34,
+        "gmpPct": 19.77,
+        "estListing": 206,
+        "estProfitPerLot": 2958,
+        "sauda": "2200",
+        "updatedAt": "2026-11-30T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-01",
+        "gmp": 34,
+        "gmpPct": 19.77,
+        "estListing": 206,
+        "estProfitPerLot": 2958,
+        "sauda": "2200",
+        "sub": 4.2,
+        "updatedAt": "2026-12-01T11:02:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 4.2,
+    "asOf": "2026-12-01T11:11:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 10.5,
+        "offered": 1455401,
+        "bid": 15281550,
+        "amountCr": 262.84
+      },
+      {
+        "key": "nii",
+        "times": 1.49,
+        "offered": 1091547,
+        "bid": 1631598,
+        "amountCr": 28.06
+      },
+      {
+        "key": "bNii",
+        "times": 1.28,
+        "offered": 727698,
+        "bid": 931857,
+        "amountCr": 16.03
+      },
+      {
+        "key": "sNii",
+        "times": 1.92,
+        "offered": 363849,
+        "bid": 699741,
+        "amountCr": 12.04
+      },
+      {
+        "key": "retail",
+        "times": 1.76,
+        "offered": 2546943,
+        "bid": 4493202,
+        "amountCr": 77.28
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-01",
+        "sub": 4.2,
+        "qib": 10.5,
+        "nii": 1.49,
+        "retail": 1.76
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 186,
+          "reserved": 597,
+          "times": 0.31
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 652,
+          "reserved": 299,
+          "times": 2.18
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 51264,
+          "reserved": 29275,
+          "times": 1.75
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 52140,
+      "asOf": "2026-12-01T11:25:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "MATANGI"
   },
   "registrar": {
     "name": "Bigshare Services Pvt.Ltd.",
@@ -169,7 +268,7 @@
       },
       {
         "type": "p",
-        "text": "Matangi Rubber IPO opens for subscription on Dec 1, 2026 and closes on Dec 3, 2026. The allotment for the Matangi Rubber IPO is expected to be finalized on Dec 4, 2026. Matangi Rubber IPO will list on NSE and BSE with a tentative listing date fixed as Dec 8, 2026."
+        "text": "Matangi Rubber IPO bidding opened for subscription on Dec 1, 2026 and will close on Dec 3, 2026. The allotment for the Matangi Rubber IPO is expected to be finalized on Dec 4, 2026. Matangi Rubber IPO will list on NSE and BSE with a tentative listing date fixed as Dec 8, 2026."
       },
       {
         "type": "p",
@@ -469,7 +568,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
-    "updated": "Nov 30th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-11-30T16:37:00+05:30"
+    "updated": "Dec 1st 2026 11:02 AM",
+    "gmpUpdatedAt": "2026-12-01T08:37:00+05:30"
   }
 }

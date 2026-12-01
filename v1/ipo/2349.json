@@ -69,16 +69,16 @@
     "high": 25,
     "estListing": 143,
     "estProfitPerLot": 1000,
-    "updatedAt": "2026-11-30T16:37:00+05:30",
+    "updatedAt": "2026-12-01T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
       "last": 1,
       "change": -9,
       "range": 24,
-      "upPct": 28.57,
-      "downPct": 28.57,
-      "sessions": 8
+      "upPct": 25,
+      "downPct": 25,
+      "sessions": 9
     },
     "history": [
       {
@@ -154,7 +154,16 @@
         "estListing": 143,
         "estProfitPerLot": 1000,
         "sauda": "800",
-        "updatedAt": "2026-11-30T19:02:00+05:30"
+        "updatedAt": "2026-11-30T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-01",
+        "gmp": 1,
+        "gmpPct": 0.7,
+        "estListing": 143,
+        "estProfitPerLot": 1000,
+        "sauda": "800",
+        "updatedAt": "2026-12-01T11:02:00+05:30"
       }
     ]
   },
@@ -567,7 +576,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/shree-siddhivinayak-greentech-industries-ipo/2349/",
-    "updated": "Nov 30th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-11-30T16:37:00+05:30"
+    "updated": "Dec 1st 2026 11:02 AM",
+    "gmpUpdatedAt": "2026-12-01T08:37:00+05:30"
   }
 }

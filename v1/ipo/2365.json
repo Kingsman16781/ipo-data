@@ -63,32 +63,41 @@
     "anchorLockInRest": "2027-03-08"
   },
   "gmp": {
-    "current": 170,
-    "pct": 25.88,
-    "low": 170,
-    "high": 170,
-    "estListing": 827,
-    "estProfitPerLot": 3564,
-    "updatedAt": "2026-11-30T16:37:00+05:30",
+    "current": 166,
+    "pct": 25.27,
+    "low": 166,
+    "high": 166,
+    "estListing": 823,
+    "estProfitPerLot": 3520,
+    "updatedAt": "2026-12-01T08:37:00+05:30",
     "trend": {
-      "direction": "Initial",
-      "first": 162,
-      "last": 162,
-      "change": 0,
-      "range": 0,
+      "direction": "Stable",
+      "first": 166,
+      "last": 160,
+      "change": -6,
+      "range": 6,
       "upPct": 0,
-      "downPct": 0,
-      "sessions": 1
+      "downPct": 100,
+      "sessions": 2
     },
     "history": [
       {
         "date": "2026-11-30",
-        "gmp": 162,
-        "gmpPct": 24.66,
-        "estListing": 819,
-        "estProfitPerLot": 3564,
+        "gmp": 166,
+        "gmpPct": 25.27,
+        "estListing": 823,
+        "estProfitPerLot": 3652,
+        "sauda": "2800",
+        "updatedAt": "2026-11-30T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-01",
+        "gmp": 160,
+        "gmpPct": 24.35,
+        "estListing": 817,
+        "estProfitPerLot": 3520,
         "sauda": "2700",
-        "updatedAt": "2026-11-30T19:02:00+05:30"
+        "updatedAt": "2026-12-01T11:02:00+05:30"
       }
     ]
   },
@@ -450,7 +459,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
-    "updated": "Nov 30th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-11-30T16:37:00+05:30"
+    "updated": "Dec 1st 2026 11:02 AM",
+    "gmpUpdatedAt": "2026-12-01T08:37:00+05:30"
   }
 }

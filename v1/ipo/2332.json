@@ -7,14 +7,49 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "upcoming",
-  "rating": 1,
+  "rating": 3,
   "sector": "Heavy Electrical Equipment",
   "issue": {
     "type": "Book Build Issue",
+    "priceLow": 611,
+    "priceHigh": 642,
     "faceValue": 10,
+    "lot": 23,
     "sizeCr": 550,
     "freshCr": 550,
-    "eps": 13.89
+    "totalShares": 8566978,
+    "marketCapCr": 4975.4,
+    "peIssue": 46.22,
+    "pePostIssue": 51.98,
+    "eps": 13.89,
+    "epsPostIssue": 12.35
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 23,
+      "lots": 1,
+      "amount": 14766
+    },
+    "retailMax": {
+      "shares": 299,
+      "lots": 13,
+      "amount": 191958
+    },
+    "sHniMin": {
+      "shares": 322,
+      "lots": 14,
+      "amount": 206724
+    },
+    "sHniMax": {
+      "shares": 1541,
+      "lots": 67,
+      "amount": 989322
+    },
+    "bHniMin": {
+      "shares": 1564,
+      "lots": 68,
+      "amount": 1004088
+    }
   },
   "dates": {
     "anchorBid": "2026-12-03",
@@ -28,14 +63,40 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "low": 0,
-    "high": 0,
-    "updatedAt": "2026-11-30T16:10:00+05:30",
+    "current": 80,
+    "pct": 12.46,
+    "low": 80,
+    "high": 80,
+    "estListing": 722,
+    "estProfitPerLot": 1840,
+    "updatedAt": "2026-12-01T08:37:00+05:30",
+    "trend": {
+      "direction": "Stable",
+      "first": 80,
+      "last": 80,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 2
+    },
     "history": [
       {
         "date": "2026-11-30",
-        "gmp": 0,
-        "updatedAt": "2026-11-30T16:10:00+05:30"
+        "gmp": 80,
+        "gmpPct": 0,
+        "estListing": 80,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-11-30T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-01",
+        "gmp": 80,
+        "gmpPct": 12.46,
+        "estListing": 722,
+        "estProfitPerLot": 1840,
+        "sauda": "1400",
+        "updatedAt": "2026-12-01T11:02:00+05:30"
       }
     ]
   },
@@ -48,7 +109,7 @@
     "summary": [
       {
         "type": "p",
-        "text": "Tmc Transformers (India) IPO is a book-built issue of ₹550.00 crores. The issue is entirely a fresh issue of ₹550.00 crore."
+        "text": "Tmc Transformers (India) IPO is a book-built issue of ₹550.00 crores. The issue is entirely a fresh issue of 85.67 lakh shares of ₹550.00 crore."
       },
       {
         "type": "p",
@@ -56,7 +117,7 @@
       },
       {
         "type": "p",
-        "text": "Tmc Transformers (India) IPO is set issue price band at [.] to [.] per share."
+        "text": "Tmc Transformers (India) IPO is set issue price band at ₹611 to ₹642 per share. The lot size for an application is 23 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,766 (23 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -64,7 +125,7 @@
       },
       {
         "type": "p",
-        "text": "Refer to Tmc Transformers (India) IPO DRHP for detailed Information."
+        "text": "Refer to Tmc Transformers (India) IPO RHP for detailed Information."
       }
     ],
     "about": [
@@ -153,6 +214,7 @@
     ],
     "promoters": "Hriday Narayan R Shukla",
     "promoterHoldingPre": 96.57,
+    "promoterHoldingPost": 85.89,
     "address": "Survey No. 26 1/2 Part B, Village - Khandiwada, Vadodara- Halol Highway, Taluka - Waghodiya, Vadodara, Gujarat",
     "phone": "74350 00215",
     "email": "cs@tmc-india.com",
@@ -167,12 +229,17 @@
       "ronw": 62.28,
       "patMargin": 22.94,
       "ebitdaMargin": 31.89,
+      "priceToBook": 24.44,
       "nav": 26.27
     }
   ],
   "financials": {
     "unit": "₹ Cr",
     "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
       {
         "label": "31 Mar 2026",
         "date": "2026-03-31"
@@ -190,6 +257,7 @@
       {
         "label": "Assets",
         "values": [
+          496.81,
           395.2,
           172.12,
           94.52
@@ -198,6 +266,7 @@
       {
         "label": "Total Income",
         "values": [
+          151.59,
           419.65,
           273.16,
           248
@@ -206,6 +275,7 @@
       {
         "label": "Profit After Tax",
         "values": [
+          -6.36,
           95.71,
           46.65,
           15.1
@@ -214,6 +284,7 @@
       {
         "label": "EBITDA",
         "values": [
+          47.66,
           133.05,
           66.69,
           22.39
@@ -222,6 +293,7 @@
       {
         "label": "NET Worth",
         "values": [
+          289.51,
           205.33,
           102.04,
           55.42
@@ -230,14 +302,16 @@
       {
         "label": "Reserves and Surplus",
         "values": [
-          205.3,
-          102,
-          55.37
+          153.62,
+          178.89,
+          75.59,
+          28.96
         ]
       },
       {
         "label": "Total Borrowing",
         "values": [
+          181.93,
           117.42,
           20.7,
           22.86
@@ -248,7 +322,7 @@
   "objects": [
     {
       "text": "Funding capital expenditure towards setting up the Proposed Facility",
-      "amountCr": 231.78
+      "amountCr": 244.4
     },
     {
       "text": "Part funding of the incremental working capital requirements of the Company",
@@ -259,7 +333,7 @@
     },
     {
       "text": "Total",
-      "amountCr": 397.73
+      "amountCr": 410.35
     }
   ],
   "peers": {
@@ -357,11 +431,12 @@
     ]
   },
   "documents": {
-    "drhp": "https://www.bseindia.com/corporates/download/356318/IPO%20Prior/DRHP_20260630230617.zip"
+    "drhp": "https://www.bseindia.com/corporates/download/356318/IPO%20Prior/DRHP_20260630230617.zip",
+    "rhp": "https://intensivefiscal.com/documents/tmc-transformers-(india)-limited-red-herring-prospectus.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-    "updated": "Nov 30th 2026 04:10 PM",
-    "gmpUpdatedAt": "2026-11-30T16:10:00+05:30"
+    "updated": "Dec 1st 2026 11:02 AM",
+    "gmpUpdatedAt": "2026-12-01T08:37:00+05:30"
   }
 }

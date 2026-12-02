@@ -19,11 +19,11 @@
     "freshCr": 200,
     "ofsCr": 462.65,
     "totalShares": 37865807,
-    "marketCapCr": 919.99,
-    "peIssue": 16.68,
-    "pePostIssue": 77.43,
-    "eps": 10.49,
-    "epsPostIssue": 2.26
+    "marketCapCr": 2755.34,
+    "peIssue": 59.12,
+    "pePostIssue": 233.33,
+    "eps": 2.96,
+    "epsPostIssue": 0.75
   },
   "lotTiers": {
     "retailMin": {
@@ -67,18 +67,18 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-01T08:30:00+05:30",
+    "updatedAt": "2026-12-01T23:31:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 175,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-01T10:55:00+05:30"
+        "updatedAt": "2026-12-02T08:00:00+05:30"
       }
     ]
   },
@@ -171,27 +171,15 @@
     "business": [
       {
         "type": "p",
-        "text": "Travelstack Tech Ltd is a technology-driven company focused on providing digital solutions for the travel and tourism industry."
+        "text": "Travelstack Tech Ltd is a technology-oriented company engaged in developing digital solutions for businesses operating in the travel and tourism sector. It aims to streamline travel-related processes by offering scalable and user-friendly technology platforms that address the evolving needs of the industry."
       },
       {
         "type": "p",
-        "text": "It develops platforms and tools that help travel businesses manage operations, bookings, and customer engagement efficiently through scalable, technology-led solutions."
+        "text": "The company's product and service portfolio includes technology solutions for booking management, travel inventory distribution and customer relationship management. These offerings enable travel agencies, tour operators and other travel enterprises to automate business processes, improve operational efficiency and enhance interactions with customers."
       },
       {
         "type": "p",
-        "text": "Travelstack Tech Ltd is a technology-focused company incorporated to build digital solutions for the travel and tourism ecosystem. The company aims to simplify travel operations through innovative, scalable, and user-friendly technology platforms."
-      },
-      {
-        "type": "p",
-        "text": "The company offers software products and technology services that support booking management, travel inventory distribution, and customer engagement. Its solutions are designed to help travel agencies, tour operators, and travel enterprises improve efficiency."
-      },
-      {
-        "type": "p",
-        "text": "Travelstack Tech Ltd emphasizes continuous innovation, data-driven insights, and automation to enhance business performance. By leveraging modern technologies, the company helps travel businesses adapt to evolving market demands and deliver seamless travel experiences."
-      },
-      {
-        "type": "p",
-        "text": "As of September 30, 2025, the company had 665 permanent employees."
+        "text": "Travelstack Tech Ltd focuses on innovation, automation and the effective use of data to improve business operations. By adopting modern technology, the company seeks to help travel industry participants respond to changing customer expectations, optimize workflows and provide more convenient and seamless travel services."
       },
       {
         "type": "h",
@@ -199,28 +187,28 @@
       },
       {
         "type": "li",
-        "text": "Leading hotels-focused corporate travel platform combining process and service excellence"
+        "text": "Established corporate travel platform with a strong focus on hotel-related services, operational efficiency and service quality."
       },
       {
         "type": "li",
-        "text": "Deep operational expertise rooted in our hospitality origins"
+        "text": "Extensive industry knowledge and operational capabilities developed through its background in the hospitality sector."
       },
       {
         "type": "li",
-        "text": "Strong client retention through operational embedding and relationship capital"
+        "text": "Strong customer relationships and retention supported by integration into clients' day-to-day business operations."
       },
       {
         "type": "li",
-        "text": "Established brand trusted by enterprises across sectors"
+        "text": "Recognized brand presence with established credibility among corporate customers across multiple industries."
       },
       {
         "type": "li",
-        "text": "Comprehensive technology platform purpose-built for enterprise complexity"
+        "text": "End-to-end technology platform designed to address the complex travel management requirements of large enterprises."
       }
     ],
     "promoters": "Vaibhav Aggarwal, Adarssh Mnpuria",
-    "promoterHoldingPre": 90.42,
-    "promoterHoldingPost": 54.22,
+    "promoterHoldingPre": 25.48,
+    "promoterHoldingPost": 18.1,
     "address": "H-294, Plot 2A, First Floor, Kehar Singh Estate, Saidulajab, Lane no. 2, Saket, Delhi, New Delhi",
     "phone": "+9111 4117 0189",
     "email": "compliance@travelplusapp.com",
@@ -355,11 +343,11 @@
   ],
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_18122025070701_TravelstackTechLimitedDRHP.pdf",
-    "rhp": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/travelstack_tech_limited_-_rhp.pdf"
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
-    "updated": "Dec 1st 2026 10:55 AM",
-    "gmpUpdatedAt": "2026-12-01T08:30:00+05:30"
+    "updated": "Dec 2nd 2026 08:00 AM",
+    "gmpUpdatedAt": "2026-12-01T23:31:00+05:30"
   }
 }

@@ -1,0 +1,309 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2237,
+  "name": "Gujarat Victory Forging",
+  "companyName": "Gujarat Victory Forging Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Copper",
+  "issue": {
+    "type": "Book Build Issue",
+    "faceValue": 10,
+    "freshCr": 0.65,
+    "ofsCr": 1.2,
+    "totalShares": 18500000,
+    "eps": 7.4,
+    "epsPostIssue": 8.23
+  },
+  "dates": {
+    "anchorBid": "2026-12-04",
+    "open": "2026-12-07",
+    "close": "2026-12-09",
+    "boa": "2026-12-10",
+    "refund": "2026-12-11",
+    "dematCredit": "2026-12-11",
+    "listing": "2026-12-14",
+    "anchorLockIn50": "2027-01-09",
+    "anchorLockInRest": "2027-03-10"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "updatedAt": "2026-12-01T22:20:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-02",
+        "gmp": 0,
+        "gmpPct": 0,
+        "updatedAt": "2026-12-02T05:55:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Kfin Technologies Ltd.",
+    "code": "KFIN",
+    "email": "gvfl.ipo@kfintech.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Gujarat Victory Forging IPO is a book-built issue of 1.85 crore shares. The issue is a combination of fresh issue of 65.00 lakh shares and offer for sale of 1.20 crore shares."
+      },
+      {
+        "type": "p",
+        "text": "Gujarat Victory Forging IPO opens for subscription on Dec 7, 2026 and closes on Dec 9, 2026. The allotment for the Gujarat Victory Forging IPO is expected to be finalized on Dec 10, 2026. Gujarat Victory Forging IPO will list on NSE and BSE with a tentative listing date fixed as Dec 14, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Gujarat Victory Forging IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "Monarch Networth Capital Ltd. is the book running lead manager and Kfin Technologies Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Gujarat Victory Forging IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in September 1990, Gujarat Victory Forgings Limited manufactures non-ferrous metal products through the processing and recycling of metal scrap."
+      },
+      {
+        "type": "p",
+        "text": "The company's product portfolio includes high-purity copper cathodes (99.96%- 99.99% copper) and copper-related products, such as tubes, pipes, ingots, busbars, rods, and master alloys (copper arsenic, phosphorus, nickel, chromium zirconium, and silicon alloys). These products are used in various industries, including power infrastructure, electric vehicles, construction, renewable energy, and storage."
+      },
+      {
+        "type": "p",
+        "text": "The company has three manufacturing units, out of which one is located in Panchmahals, Gujarat, and the other two are situated in Vadodara, Gujurat."
+      },
+      {
+        "type": "p",
+        "text": "As of August 31, 2026, the company have 48 permanent and 0 contractual employees."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strength:"
+      },
+      {
+        "type": "li",
+        "text": "Proven track record of sustained profitability and consistent financial results in a high-entry-barrier industry."
+      },
+      {
+        "type": "li",
+        "text": "De-risked business model with diverse industry applications/customer base/suppliers/location/product portfolio, and operational flexibility."
+      },
+      {
+        "type": "li",
+        "text": "Strong customer base along with robust raw materials sourcing capabilities."
+      },
+      {
+        "type": "li",
+        "text": "Strong renewable energy infrastructure enabling sustainable and cost-efficient manufacturing."
+      },
+      {
+        "type": "li",
+        "text": "Experienced promoters and management team, having domain knowledge."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Incorporated in September 1990, Gujarat Victory Forgings Limited manufactures non-ferrous metal products through the processing and recycling of metal scrap."
+      },
+      {
+        "type": "p",
+        "text": "The company's product portfolio includes high-purity copper cathodes (99.96%- 99.99% copper) and copper-related products, such as tubes, pipes, ingots, busbars, rods, and master alloys (copper arsenic, phosphorus, nickel, chromium zirconium, and silicon alloys). These products are used in various industries, including power infrastructure, electric vehicles, construction, renewable energy, and storage."
+      },
+      {
+        "type": "p",
+        "text": "The company has three manufacturing units, out of which one is located in Panchmahals, Gujarat, and the other two are situated in Vadodara, Gujurat."
+      }
+    ],
+    "promoters": "Vijendrakumar Bishamber Gupta, Manjuben Vijendrakumar Gupta, Rahul Vijendra Agrawal",
+    "promoterHoldingPre": 99.94,
+    "promoterHoldingPost": 74.93,
+    "address": "Block No. 1147,, Old RS No. 1558, Village Manjusar, Lamdapura, Savli,, Vadodara, Gujarat",
+    "phone": "6358289578",
+    "email": "compliance@gvfpl.com",
+    "website": "https://www.gvfpl.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 36.42,
+      "roce": 37.6,
+      "debtEquity": 0.3,
+      "ronw": 37.19,
+      "patMargin": 6.11,
+      "ebitdaMargin": 6.77,
+      "nav": 19.9
+    },
+    {
+      "asOf": "2026-06-30",
+      "roe": 10.01,
+      "roce": 10.8,
+      "debtEquity": 0.26,
+      "ronw": 10.22,
+      "patMargin": 5.33,
+      "ebitdaMargin": 6.98,
+      "nav": 22.08
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          326.12,
+          322.31,
+          251.36,
+          181.27
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          287.82,
+          834.1,
+          614.11,
+          515.46
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          15.22,
+          49.92,
+          20.38,
+          9.31
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          19.93,
+          55.3,
+          28.38,
+          15.34
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          148.95,
+          134.25,
+          87.01,
+          64.32
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          84.45,
+          69.23,
+          86.68,
+          64.08
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          39.39,
+          40.86,
+          26.73,
+          25.5
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Financing the capital expenditure requirement towards expansion of the existing Unit III at Vadodara by increasing the manufacturing capacity of copper cathodes",
+      "amountCr": 32.92
+    },
+    {
+      "text": "Pre-payment or scheduled re-payment of a portion of certain outstanding borrowings availed by the Company",
+      "amountCr": 40
+    },
+    {
+      "text": "General Corporate Purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 72.92
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Gujarat Victory Forgings",
+        "7.39",
+        "7.39",
+        "19.90",
+        "",
+        "37.19",
+        "",
+        "Consolidated"
+      ],
+      [
+        "Jain Resource Recycling",
+        "10.54",
+        "10.54",
+        "45.24",
+        "27.52",
+        "22.50",
+        "6.44",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/corporate/Registration_30032026184609_GujaratVictoryForgingsDRHP.pdf",
+    "rhp": "https://www.gvfpl.com/wp-content/uploads/2026/12/GVFL-RED-HERRING-PROSPECTUS.pdf",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/sawara-baby-ipo-anchor-book.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
+    "updated": "Dec 2nd 2026 05:55 AM",
+    "gmpUpdatedAt": "2026-12-01T22:20:00+05:30"
+  }
+}

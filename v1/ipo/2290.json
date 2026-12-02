@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-04"
   },
   "gmp": {
-    "current": 32,
-    "pct": 18.6,
+    "current": 34,
+    "pct": 19.77,
     "low": 21.5,
     "high": 34,
-    "estListing": 204,
+    "estListing": 206,
     "estProfitPerLot": 2958,
-    "updatedAt": "2026-12-01T08:37:00+05:30",
+    "updatedAt": "2026-12-01T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 21,
       "last": 34,
       "change": 13,
       "range": 13,
-      "upPct": 37.5,
-      "downPct": 12.5,
-      "sessions": 9
+      "upPct": 33.33,
+      "downPct": 11.11,
+      "sessions": 10
     },
     "history": [
       {
@@ -169,58 +169,67 @@
         "estListing": 206,
         "estProfitPerLot": 2958,
         "sauda": "2200",
-        "sub": 4.2,
-        "updatedAt": "2026-12-01T11:02:00+05:30"
+        "sub": 9.68,
+        "updatedAt": "2026-12-01T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-02",
+        "gmp": 34,
+        "gmpPct": 19.77,
+        "estListing": 206,
+        "estProfitPerLot": 2958,
+        "sauda": "2200",
+        "updatedAt": "2026-12-02T08:02:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 4.2,
-    "asOf": "2026-12-01T11:11:00+05:30",
+    "total": 9.68,
+    "asOf": "2026-12-01T17:56:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 10.5,
+        "times": 10.52,
         "offered": 1455401,
-        "bid": 15281550,
-        "amountCr": 262.84
+        "bid": 15306345,
+        "amountCr": 263.27
       },
       {
         "key": "nii",
-        "times": 1.49,
+        "times": 11.42,
         "offered": 1091547,
-        "bid": 1631598,
-        "amountCr": 28.06
+        "bid": 12461619,
+        "amountCr": 214.34
       },
       {
         "key": "bNii",
-        "times": 1.28,
+        "times": 10.07,
         "offered": 727698,
-        "bid": 931857,
-        "amountCr": 16.03
+        "bid": 7326705,
+        "amountCr": 126.02
       },
       {
         "key": "sNii",
-        "times": 1.92,
+        "times": 14.11,
         "offered": 363849,
-        "bid": 699741,
-        "amountCr": 12.04
+        "bid": 5134914,
+        "amountCr": 88.32
       },
       {
         "key": "retail",
-        "times": 1.76,
+        "times": 8.47,
         "offered": 2546943,
-        "bid": 4493202,
-        "amountCr": 77.28
+        "bid": 21560601,
+        "amountCr": 370.84
       }
     ],
     "byDay": [
       {
         "date": "2026-12-01",
-        "sub": 4.2,
-        "qib": 10.5,
-        "nii": 1.49,
-        "retail": 1.76
+        "sub": 9.68,
+        "qib": 10.52,
+        "nii": 11.42,
+        "retail": 8.47
       }
     ],
     "applications": {
@@ -228,28 +237,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 186,
+          "applied": 1237,
           "reserved": 597,
-          "times": 0.31
+          "times": 2.07
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 652,
+          "applied": 4008,
           "reserved": 299,
-          "times": 2.18
+          "times": 13.4
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 51264,
+          "applied": 201654,
           "reserved": 29275,
-          "times": 1.75
+          "times": 6.89
         }
       ],
       "source": "ipoji.com",
-      "total": 52140,
-      "asOf": "2026-12-01T11:25:00+05:30"
+      "total": 207566,
+      "asOf": "2026-12-01T17:55:00+05:30"
     }
   },
   "listing": {
@@ -563,12 +572,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_25052026235319_Matangi_Draft_Red_Herring_Prospectus.pdf",
-    "rhp": "https://matangirubber.com/wp-content/uploads/2026/11/Matangi_Red-Herring-Prospectus.pdf",
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/matangi-rubber-limited-rhp_105931.html",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/matangi-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
-    "updated": "Dec 1st 2026 11:02 AM",
-    "gmpUpdatedAt": "2026-12-01T08:37:00+05:30"
+    "updated": "Dec 2nd 2026 08:02 AM",
+    "gmpUpdatedAt": "2026-12-01T23:37:00+05:30"
   }
 }

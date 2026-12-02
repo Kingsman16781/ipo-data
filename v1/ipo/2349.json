@@ -6,7 +6,7 @@
   "companyName": "Shree Siddhivinayak Greentech Industries Ltd.",
   "category": "SME",
   "exchange": "NSE SME",
-  "status": "allotted",
+  "status": "listed",
   "rating": 1,
   "sector": "Sugar",
   "issue": {
@@ -69,16 +69,16 @@
     "high": 25,
     "estListing": 143,
     "estProfitPerLot": 1000,
-    "updatedAt": "2026-12-01T08:37:00+05:30",
+    "updatedAt": "2026-12-01T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
       "last": 1,
       "change": -9,
       "range": 24,
-      "upPct": 25,
-      "downPct": 25,
-      "sessions": 9
+      "upPct": 22.22,
+      "downPct": 22.22,
+      "sessions": 10
     },
     "history": [
       {
@@ -163,7 +163,16 @@
         "estListing": 143,
         "estProfitPerLot": 1000,
         "sauda": "800",
-        "updatedAt": "2026-12-01T11:02:00+05:30"
+        "updatedAt": "2026-12-01T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-02",
+        "gmp": 1,
+        "gmpPct": 0.7,
+        "estListing": 143,
+        "estProfitPerLot": 1000,
+        "sauda": "800",
+        "updatedAt": "2026-12-02T08:02:00+05:30"
       }
     ]
   },
@@ -260,7 +269,8 @@
     }
   },
   "listing": {
-    "nseSymbol": "SHREESIDHI"
+    "nseSymbol": "SHREESIDHI",
+    "isin": "INE1NVJ01026"
   },
   "registrar": {
     "name": "MAS Services Ltd.",
@@ -276,7 +286,7 @@
       },
       {
         "type": "p",
-        "text": "Shree Siddhivinayak Greentech Industries IPO opens for subscription on Nov 25, 2026 and closes on Nov 27, 2026. The allotment for the Shree Siddhivinayak Greentech Industries IPO is expected to be finalized on Nov 30, 2026. Shree Siddhivinayak Greentech Industries IPO will list on the NSE SME with a tentative listing date fixed as Dec 2, 2026."
+        "text": "Shree Siddhivinayak Greentech Industries IPO bidding started from Nov 25, 2026 and ended on Nov 27, 2026. The allotment for Shree Siddhivinayak Greentech Industries IPO was finalized on Nov 30, 2026. Shree Siddhivinayak Greentech Industries IPO will list on the NSE SME with a tentative listing date fixed as Dec 2, 2026."
       },
       {
         "type": "p",
@@ -523,11 +533,16 @@
       "amountCr": 48.5
     },
     {
-      "text": "General Corporate Expenses"
+      "text": "General Corporate Expenses",
+      "amountCr": 9.88
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 11.74
     },
     {
       "text": "Total",
-      "amountCr": 72.04
+      "amountCr": 93.66
     }
   ],
   "peers": {
@@ -572,11 +587,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/DRHP_SSGID.zip",
-    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_SHREESIDHI.zip"
+    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_SHREESIDHI.zip",
+    "prospectus": "https://shreesiddhivinayakgreentech.com/wp-content/uploads/2026/11/Prospectuspdf.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/shree-siddhivinayak-greentech-industries-ipo/2349/",
-    "updated": "Dec 1st 2026 11:02 AM",
-    "gmpUpdatedAt": "2026-12-01T08:37:00+05:30"
+    "updated": "Dec 2nd 2026 08:02 AM",
+    "gmpUpdatedAt": "2026-12-01T23:37:00+05:30"
   }
 }

@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "upcoming",
-  "rating": 2,
+  "rating": 1,
   "sector": "Medical Equipment & Supplies",
   "issue": {
     "type": "Book Build Issue",
@@ -64,22 +64,22 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 45,
-    "pct": 9.51,
-    "low": 45,
+    "current": 22,
+    "pct": 4.65,
+    "low": 22,
     "high": 45,
-    "estListing": 518,
-    "estProfitPerLot": 1085,
-    "updatedAt": "2026-12-01T08:37:00+05:30",
+    "estListing": 495,
+    "estProfitPerLot": 682,
+    "updatedAt": "2026-12-01T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 45,
-      "last": 35,
-      "change": -10,
-      "range": 10,
+      "last": 22,
+      "change": -23,
+      "range": 23,
       "upPct": 0,
-      "downPct": 100,
-      "sessions": 2
+      "downPct": 50,
+      "sessions": 3
     },
     "history": [
       {
@@ -93,12 +93,21 @@
       },
       {
         "date": "2026-12-01",
-        "gmp": 35,
-        "gmpPct": 7.4,
-        "estListing": 508,
-        "estProfitPerLot": 1085,
-        "sauda": "800",
-        "updatedAt": "2026-12-01T11:02:00+05:30"
+        "gmp": 22,
+        "gmpPct": 4.65,
+        "estListing": 495,
+        "estProfitPerLot": 682,
+        "sauda": "500",
+        "updatedAt": "2026-12-01T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-02",
+        "gmp": 22,
+        "gmpPct": 4.65,
+        "estListing": 495,
+        "estProfitPerLot": 682,
+        "sauda": "500",
+        "updatedAt": "2026-12-02T08:02:00+05:30"
       }
     ]
   },
@@ -378,11 +387,11 @@
   },
   "documents": {
     "drhp": "https://www.sebi.gov.in/filings/public-issues/oct-2025/integris-medtech-limited_97425.html",
-    "rhp": "https://www.chittorgarh.net/reports/ipo_notes/integris-medtech-limited-rhp.pdf"
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-    "updated": "Dec 1st 2026 11:02 AM",
-    "gmpUpdatedAt": "2026-12-01T08:37:00+05:30"
+    "updated": "Dec 2nd 2026 08:02 AM",
+    "gmpUpdatedAt": "2026-12-01T23:37:00+05:30"
   }
 }

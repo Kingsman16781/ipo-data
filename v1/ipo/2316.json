@@ -6,7 +6,7 @@
   "companyName": "Airpro Technology India Ltd.",
   "category": "SME",
   "exchange": "NSE SME",
-  "status": "open",
+  "status": "allotted",
   "rating": 1,
   "sector": "Industrial Products",
   "issue": {
@@ -61,22 +61,19 @@
     "listing": "2026-12-04"
   },
   "gmp": {
-    "current": 1.5,
-    "pct": 1.52,
-    "low": 1,
+    "low": 0,
     "high": 4,
-    "estListing": 100.5,
-    "estProfitPerLot": 1800,
-    "updatedAt": "2026-12-01T08:37:00+05:30",
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-01T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 4,
-      "last": 1,
-      "change": -3,
-      "range": 3,
-      "upPct": 16.67,
-      "downPct": 50,
-      "sessions": 7
+      "last": 0,
+      "change": -4,
+      "range": 4,
+      "upPct": 14.29,
+      "downPct": 42.86,
+      "sessions": 8
     },
     "history": [
       {
@@ -137,33 +134,40 @@
       },
       {
         "date": "2026-12-01",
-        "gmp": 1.5,
-        "gmpPct": 1.52,
-        "estListing": 100.5,
-        "estProfitPerLot": 1800,
-        "sauda": "1400",
-        "sub": 1.23,
-        "updatedAt": "2026-12-01T11:02:00+05:30"
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 99,
+        "estProfitPerLot": 0,
+        "sub": 1.8,
+        "updatedAt": "2026-12-01T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-02",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 99,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-02T08:02:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 1.23,
-    "asOf": "2026-12-01T11:11:00+05:30",
+    "total": 1.8,
+    "asOf": "2026-12-01T17:57:00+05:30",
     "categories": [
       {
         "key": "nii",
-        "times": 0.7,
+        "times": 1.19,
         "offered": 1711200,
-        "bid": 1197600,
-        "amountCr": 11.86
+        "bid": 2036400,
+        "amountCr": 20.16
       },
       {
         "key": "retail",
-        "times": 1.76,
+        "times": 2.42,
         "offered": 1708800,
-        "bid": 3000000,
-        "amountCr": 29.7
+        "bid": 4135200,
+        "amountCr": 40.94
       }
     ],
     "byDay": [
@@ -183,10 +187,10 @@
       },
       {
         "date": "2026-12-01",
-        "sub": 1.23,
+        "sub": 1.8,
         "qib": 0,
-        "nii": 0.7,
-        "retail": 1.76
+        "nii": 1.19,
+        "retail": 2.42
       }
     ],
     "applications": {
@@ -194,14 +198,14 @@
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 1275,
+          "applied": 1723,
           "reserved": 712,
-          "times": 1.79
+          "times": 2.42
         }
       ],
       "source": "ipoji.com",
-      "total": 1602,
-      "asOf": "2026-12-01T11:27:00+05:30"
+      "total": 2184,
+      "asOf": "2026-12-01T17:57:00+05:30"
     }
   },
   "listing": {
@@ -546,7 +550,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/airpro-technology-ipo/2316/",
-    "updated": "Dec 1st 2026 11:02 AM",
-    "gmpUpdatedAt": "2026-12-01T08:37:00+05:30"
+    "updated": "Dec 2nd 2026 08:02 AM",
+    "gmpUpdatedAt": "2026-12-01T23:37:00+05:30"
   }
 }

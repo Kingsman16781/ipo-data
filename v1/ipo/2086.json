@@ -1,0 +1,379 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2086,
+  "name": "Mehta Hitech",
+  "companyName": "Mehta Hitech Industries Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Industrial Products",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceHigh": 0,
+    "faceValue": 10,
+    "freshCr": 0.64,
+    "totalShares": 6396000,
+    "eps": 6.78,
+    "epsPostIssue": 7.18
+  },
+  "dates": {
+    "anchorBid": "2026-12-07",
+    "open": "2026-12-08",
+    "close": "2026-12-10",
+    "boa": "2026-12-11",
+    "refund": "2026-12-14",
+    "dematCredit": "2026-12-14",
+    "listing": "2026-12-15",
+    "anchorLockIn50": "2027-01-10",
+    "anchorLockInRest": "2027-03-11"
+  },
+  "gmp": {
+    "current": 24,
+    "pct": 0,
+    "low": 24,
+    "high": 24,
+    "estListing": 24,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-03T07:02:00+05:30",
+    "trend": {
+      "direction": "Stable",
+      "first": 24,
+      "last": 24,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 2
+    },
+    "history": [
+      {
+        "date": "2026-12-02",
+        "gmp": 24,
+        "gmpPct": 0,
+        "estListing": 24,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-02T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-03",
+        "gmp": 24,
+        "gmpPct": 0,
+        "estListing": 24,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-03T08:02:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Kfin Technologies Ltd.",
+    "code": "KFIN",
+    "email": "mehta.ipo@kfintech.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Mehta Hitech Industries IPO is a book-built issue of 63.96 lakh shares. The issue is entirely a fresh issue of shares."
+      },
+      {
+        "type": "p",
+        "text": "Mehta Hitech Industries IPO opens for subscription on Dec 8, 2026 and closes on Dec 10, 2026. The allotment for the Mehta Hitech Industries IPO is expected to be finalized on Dec 11, 2026. Mehta Hitech Industries IPO will list on NSE and BSE with a tentative listing date fixed as Dec 15, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Mehta Hitech Industries IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "Beeline Capital Advisors Pvt.ltd. is the book running lead manager and Kfin Technologies Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Mehta Hitech Industries IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated on June 6, 2000, Mehta Hitech Industries Limited is engaged in the manufacturing of computer numerical control (“CNC”) and laser-based machinery and digital printing equipment. The Company offers machinery and equipment for applications across industries such as leather, textiles, pharmaceuticals, rubber, glass, ceramics, stone, marble, woodworking, metalworking, aerospace and automotive. The Company operates through four principal product segments: CO2 laser equipment, fibre laser equipment, CNC routers and digital printers. Its CO2 laser portfolio includes engraving, cutting and marking machines, while its fibre laser range comprises cutting, marking and welding machines. Its CNC router portfolio includes machines for wood, acrylic, stone, granite and non-ferrous metals, along with flatbed cutting plotters. Its digital printing portfolio includes solvent printers, UV roll-to-roll printers, UV flatbed printers, sublimation printers, corrugated sheet printers and UV DTF printers. The Company also supplies accessories, consumables and spare parts for its equipment and provides maintenance and repair services."
+      },
+      {
+        "type": "p",
+        "text": "The Company operates through 16 manufacturing units located in Kathwada GIDC and Sanand GIDC in Ahmedabad district, Gujarat, supported by in-house manufacturing and technological capabilities. It continues to expand its product portfolio through new product variants, with its total number of stock-keeping units (“SKUs”) increasing from 224 in Fiscal 2024 to 462 as of June 30, 2026. Its subsidiary, Mehta Mechatronix Private Limited, is engaged in the business of CNC and digital printers, CO2 and fibre laser equipment, laser cutting machines and CNC routers."
+      },
+      {
+        "type": "p",
+        "text": "The Company markets and supplies its products through 18 sales and service offices and 8 distributors across domestic and international markets. It has supplied over 6,500 machines to more than 4,400 customers across over 29 countries, including the USA, Canada and Saudi Arabia. Its customer base spans multiple industrial segments, supported by its sales, service and distribution network. The Company’s revenue from operations increased from ₹1,950.30 million in Fiscal 2024 to ₹3,291.45 million in Fiscal 2026, registering a CAGR of approximately 30% over the period."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, the Company had 1,704 permanent employees across management, accounts, production, purchase, sales and marketing, customer care, information technology, human resources and administration, and legal and secretarial functions."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Established After-Sales Service and Consumables Business."
+      },
+      {
+        "type": "li",
+        "text": "In-House Design, Engineering and Manufacturing Capabilities."
+      },
+      {
+        "type": "li",
+        "text": "Strong Revenue Growth and Expanding Business Operations."
+      },
+      {
+        "type": "li",
+        "text": "Wide Domestic and International Sales and Distribution Network."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Portfolio of CNC, Laser and Digital Printing Solutions."
+      },
+      {
+        "type": "li",
+        "text": "Over 25 Years of Industry Experience in Machinery and Equipment."
+      },
+      {
+        "type": "li",
+        "text": "Integrated Manufacturing Infrastructure Across 16 Manufacturing Units."
+      },
+      {
+        "type": "li",
+        "text": "Continuous Product Portfolio Expansion Through New SKU Introductions."
+      },
+      {
+        "type": "li",
+        "text": "Established Customer Base Across Multiple Industries and Geographies."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Mehta Hitech Industries Limited is engaged in the manufacturing of Co2 laser equipments, fiber laser equipments, CNC routers and digital printers. Co2 laser equipments contains Co2 laser engraving, cutting machine and marking machines."
+      },
+      {
+        "type": "p",
+        "text": "The company uses CNC technology, laser systems (including fiber and Co2 lasers) and digital printing solutions serving a wide range of industries, including leather, fabrics, pharma, textiles, rubber, glass, ceramics, stone, marble, woodworking, metalworking, aerospace, automotive, musical instrument manufacturing etc."
+      },
+      {
+        "type": "p",
+        "text": "The company products are being sold through their 17 sales and service offices across India, except in the state of Madhya Pradesh and West Bengal where they sell products through their distributors to a diverse range of end customers, including companies in the automotive industry, aerospace industry, electronics and electrical components, medical equipment manufacturing, signage industry, renewable energy sector, kitchenware manufacturing, heavy machinery and equipment, advertising, textile and furniture industry"
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths:"
+      },
+      {
+        "type": "li",
+        "text": "Diversified and comprehensive solutions provider with a diverse range of offerings"
+      },
+      {
+        "type": "li",
+        "text": "Established Track Record and Industry Experience"
+      },
+      {
+        "type": "li",
+        "text": "Diversified customer base"
+      },
+      {
+        "type": "li",
+        "text": "Experienced Promoters and management team with strong domain expertise"
+      },
+      {
+        "type": "li",
+        "text": "Integrated Manufacturing Infrastructure for Scalable, Cost-Efficient Delivery"
+      }
+    ],
+    "promoters": "Shailesh Narayanchand Mehta, Sangita Mehta, Riya Mehta, Raj Shailesh Mehta, Spectron Lasers LLP",
+    "promoterHoldingPre": 95.16,
+    "promoterHoldingPost": 69.85,
+    "address": "Plot No. 3, Road No. 1, GIDC, Kathwada, Ahmedabad, Gujarat",
+    "phone": "7486902560",
+    "email": "cs@mehtaindia.com",
+    "website": "https://www.mehtaindia.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 21.71,
+      "roce": 18.24,
+      "debtEquity": 0.62,
+      "ronw": 17.36,
+      "patMargin": 3.64,
+      "ebitdaMargin": 6.04,
+      "nav": 39.07
+    },
+    {
+      "asOf": "2026-06-30",
+      "roe": 6.08,
+      "roce": 4.68,
+      "debtEquity": 0.73,
+      "ronw": 5.91,
+      "patMargin": 4.97,
+      "ebitdaMargin": 6.98,
+      "nav": 41.34
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          226,
+          199.9,
+          141.95,
+          111.88
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          87.53,
+          330.27,
+          257.52,
+          195.58
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          4.32,
+          11.98,
+          18.53,
+          6.61
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          6.06,
+          19.89,
+          29.56,
+          15.33
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          72.98,
+          68.98,
+          41.35,
+          22.8
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          55.33,
+          51.33,
+          24.55,
+          21.6
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          53.3,
+          43.09,
+          45.4,
+          32.57
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Funding capital expenditure requirements for civil construction work and towards purchase of equipment, plant and machinery for setting up new manufacturing facility at Sanand GIDC, Ahmedabad District, Gujarat",
+      "amountCr": 75
+    },
+    {
+      "text": "Funding long-term working capital requirements of the Company",
+      "amountCr": 30
+    },
+    {
+      "text": "General Corporate Purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 105
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Mehta Hitech Industries Ltd.",
+        "6.91",
+        "6.91",
+        "39.07",
+        "",
+        "17.36",
+        "",
+        "Consolidated"
+      ],
+      [
+        "Macpower Cnc Machines Ltd.",
+        "33.86",
+        "33.86",
+        "175.17",
+        "61.90",
+        "19.33",
+        "11.98",
+        "Standalone"
+      ],
+      [
+        "Jyoti Cnc Automation Ltd.",
+        "14.78",
+        "14.78",
+        "88.01",
+        "70.36",
+        "16.79",
+        "11.81",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/corporate/Registration_30122025233117_DRHP_MEHTA.pdf",
+    "rhp": "https://mehtaindia.com/wp-content/uploads/2026/11/RHP-and-Abridged-Prospectus.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
+    "updated": "Dec 3rd 2026 08:02 AM",
+    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
+  }
+}

@@ -6,7 +6,7 @@
   "companyName": "Vishwas Refoils & Consumer Ltd.",
   "category": "SME",
   "exchange": "BSE SME",
-  "status": "upcoming",
+  "status": "open",
   "rating": 1,
   "sector": "Edible Oil",
   "issue": {
@@ -73,7 +73,7 @@
     "high": 5,
     "estListing": 93,
     "estProfitPerLot": 4800,
-    "updatedAt": "2026-12-01T23:37:00+05:30",
+    "updatedAt": "2026-12-03T07:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 5,
@@ -81,8 +81,8 @@
       "change": -2,
       "range": 2,
       "upPct": 0,
-      "downPct": 25,
-      "sessions": 5
+      "downPct": 20,
+      "sessions": 6
     },
     "history": [
       {
@@ -128,7 +128,16 @@
         "estListing": 93,
         "estProfitPerLot": 4800,
         "sauda": "3600",
-        "updatedAt": "2026-12-02T08:02:00+05:30"
+        "updatedAt": "2026-12-02T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-03",
+        "gmp": 3,
+        "gmpPct": 3.33,
+        "estListing": 93,
+        "estProfitPerLot": 4800,
+        "sauda": "3600",
+        "updatedAt": "2026-12-03T08:02:00+05:30"
       }
     ]
   },
@@ -432,11 +441,12 @@
   },
   "documents": {
     "drhp": "https://www.bsesme.com/download/363563/SME_IPO%20InPrinciple/DRHP_Draft_Abridged_Prospectus_VRCL_20260822070230.zip",
-    "rhp": "https://vishwasrefoils.com/static/media/RHP.20261125.pdf"
+    "rhp": "https://vishwasrefoils.com/static/media/RHP.20261125.pdf",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/vishwas-refoils-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
-    "updated": "Dec 2nd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-01T23:37:00+05:30"
+    "updated": "Dec 3rd 2026 08:02 AM",
+    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
   }
 }

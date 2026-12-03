@@ -52,6 +52,15 @@
       "amount": 1003995
     }
   },
+  "reservation": {
+    "qib": 14391892,
+    "anchor": 21587837,
+    "nii": 10793919,
+    "sNii": 3597973,
+    "bNii": 7195946,
+    "retail": 25185811,
+    "employee": 123762
+  },
   "dates": {
     "anchorBid": "2026-12-01",
     "open": "2026-12-02",
@@ -64,22 +73,22 @@
     "anchorLockInRest": "2027-02-03"
   },
   "gmp": {
-    "current": 1,
-    "pct": 0.9,
-    "low": 1,
+    "current": 0.65,
+    "pct": 0.59,
+    "low": 0.65,
     "high": 3,
-    "estListing": 112,
-    "estProfitPerLot": 135,
-    "updatedAt": "2026-12-01T23:37:00+05:30",
+    "estListing": 111.65,
+    "estProfitPerLot": 87.75,
+    "updatedAt": "2026-12-03T07:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
-      "last": 1,
-      "change": -2,
-      "range": 2,
-      "upPct": 20,
-      "downPct": 40,
-      "sessions": 6
+      "last": 0,
+      "change": -3,
+      "range": 3,
+      "upPct": 16.67,
+      "downPct": 50,
+      "sessions": 7
     },
     "history": [
       {
@@ -129,14 +138,117 @@
       },
       {
         "date": "2026-12-02",
-        "gmp": 1,
-        "gmpPct": 0.9,
-        "estListing": 112,
-        "estProfitPerLot": 135,
+        "gmp": 0.65,
+        "gmpPct": 0.59,
+        "estListing": 111.65,
+        "estProfitPerLot": 87.75,
         "sauda": "100",
-        "updatedAt": "2026-12-02T08:02:00+05:30"
+        "sub": 0.18,
+        "updatedAt": "2026-12-02T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-03",
+        "gmp": 0.65,
+        "gmpPct": 0.59,
+        "estListing": 111.65,
+        "estProfitPerLot": 87.75,
+        "sauda": "100",
+        "updatedAt": "2026-12-03T08:02:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.18,
+    "asOf": "2026-12-02T17:56:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0.44,
+        "offered": 14391892,
+        "bid": 6351615,
+        "amountCr": 70.5
+      },
+      {
+        "key": "nii",
+        "times": 0.03,
+        "offered": 10793919,
+        "bid": 310635,
+        "amountCr": 3.45
+      },
+      {
+        "key": "bNii",
+        "times": 0.02,
+        "offered": 7195946,
+        "bid": 122715,
+        "amountCr": 1.36
+      },
+      {
+        "key": "sNii",
+        "times": 0.05,
+        "offered": 3597973,
+        "bid": 187920,
+        "amountCr": 2.09
+      },
+      {
+        "key": "retail",
+        "times": 0.1,
+        "offered": 25185811,
+        "bid": 2484135,
+        "amountCr": 27.57
+      },
+      {
+        "key": "employee",
+        "times": 0.46,
+        "offered": 123762,
+        "bid": 56565,
+        "amountCr": 0.63
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-02",
+        "sub": 0.18,
+        "qib": 0.44,
+        "nii": 0.03,
+        "retail": 0.1
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 9,
+          "reserved": 3804,
+          "times": 0.0
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 88,
+          "reserved": 1904,
+          "times": 0.05
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 14475,
+          "reserved": 186562,
+          "times": 0.08
+        },
+        {
+          "key": "employee",
+          "label": "Employee",
+          "applied": 265
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 14840,
+      "asOf": "2026-12-02T17:55:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "SWARA"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
@@ -151,11 +263,15 @@
       },
       {
         "type": "p",
-        "text": "Swara Baby Products IPO opens for subscription on Dec 2, 2026 and closes on Dec 4, 2026. The allotment for the Swara Baby Products IPO is expected to be finalized on Dec 7, 2026. Swara Baby Products IPO will list on NSE and BSE with a tentative listing date fixed as Dec 9, 2026."
+        "text": "Swara Baby Products IPO bidding opened for subscription on Dec 2, 2026 and will close on Dec 4, 2026. The allotment for the Swara Baby Products IPO is expected to be finalized on Dec 7, 2026. Swara Baby Products IPO will list on NSE and BSE with a tentative listing date fixed as Dec 9, 2026."
       },
       {
         "type": "p",
         "text": "Swara Baby Products IPO is set issue price band at ₹105 to ₹111 per share. The lot size for an application is 135 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,985 (135 shares) (based on upper price)."
+      },
+      {
+        "type": "p",
+        "text": "The issue includes a reservation of up to 1,23,762 shares for employees offered at a discount of ₹10.00 to the issue price."
       },
       {
         "type": "p",
@@ -402,7 +518,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
-    "updated": "Dec 2nd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-01T23:37:00+05:30"
+    "updated": "Dec 3rd 2026 08:02 AM",
+    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
   }
 }

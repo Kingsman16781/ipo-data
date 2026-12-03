@@ -7,16 +7,47 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "upcoming",
-  "rating": 1,
+  "rating": 2,
   "sector": "Copper",
   "issue": {
     "type": "Book Build Issue",
+    "priceLow": 142,
+    "priceHigh": 152,
     "faceValue": 10,
-    "freshCr": 0.65,
-    "ofsCr": 1.2,
+    "lot": 98,
+    "sizeCr": 281.2,
+    "freshCr": 98.8,
+    "ofsCr": 182.4,
     "totalShares": 18500000,
     "eps": 7.4,
     "epsPostIssue": 8.23
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 98,
+      "lots": 1,
+      "amount": 14896
+    },
+    "retailMax": {
+      "shares": 1274,
+      "lots": 13,
+      "amount": 193648
+    },
+    "sHniMin": {
+      "shares": 1372,
+      "lots": 14,
+      "amount": 208544
+    },
+    "sHniMax": {
+      "shares": 6566,
+      "lots": 67,
+      "amount": 998032
+    },
+    "bHniMin": {
+      "shares": 6664,
+      "lots": 68,
+      "amount": 1012928
+    }
   },
   "dates": {
     "anchorBid": "2026-12-04",
@@ -30,18 +61,41 @@
     "anchorLockInRest": "2027-03-10"
   },
   "gmp": {
-    "low": 0,
-    "high": 0,
-    "updatedAt": "2026-12-01T22:20:00+05:30",
+    "current": 10,
+    "pct": 6.58,
+    "low": 10,
+    "high": 10,
+    "estListing": 162,
+    "estProfitPerLot": 980,
+    "updatedAt": "2026-12-03T07:02:00+05:30",
     "trend": {
-      "direction": "Initial"
+      "direction": "Stable",
+      "first": 10,
+      "last": 10,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 2
     },
     "history": [
       {
         "date": "2026-12-02",
-        "gmp": 0,
-        "gmpPct": 0,
-        "updatedAt": "2026-12-02T05:55:00+05:30"
+        "gmp": 10,
+        "gmpPct": 6.58,
+        "estListing": 162,
+        "estProfitPerLot": 980,
+        "sauda": "700",
+        "updatedAt": "2026-12-02T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-03",
+        "gmp": 10,
+        "gmpPct": 6.58,
+        "estListing": 162,
+        "estProfitPerLot": 980,
+        "sauda": "700",
+        "updatedAt": "2026-12-03T08:02:00+05:30"
       }
     ]
   },
@@ -54,7 +108,7 @@
     "summary": [
       {
         "type": "p",
-        "text": "Gujarat Victory Forging IPO is a book-built issue of 1.85 crore shares. The issue is a combination of fresh issue of 65.00 lakh shares and offer for sale of 1.20 crore shares."
+        "text": "Gujarat Victory Forging IPO is a book-built issue of ₹281.20 crores. The issue is a combination of fresh issue of 65.00 lakh shares aggregating to ₹98.80 crores and offer for sale of 1.20 crore shares aggregating to ₹182.40 crores."
       },
       {
         "type": "p",
@@ -62,7 +116,7 @@
       },
       {
         "type": "p",
-        "text": "Gujarat Victory Forging IPO is set issue price band at [.] to [.] per share."
+        "text": "Gujarat Victory Forging IPO is set issue price band at ₹142 to ₹152 per share. The lot size for an application is 98 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,896 (98 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -298,12 +352,11 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_30032026184609_GujaratVictoryForgingsDRHP.pdf",
-    "rhp": "https://www.gvfpl.com/wp-content/uploads/2026/12/GVFL-RED-HERRING-PROSPECTUS.pdf",
-    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/sawara-baby-ipo-anchor-book.pdf"
+    "rhp": "https://www.gvfpl.com/wp-content/uploads/2026/12/GVFL-RED-HERRING-PROSPECTUS.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-    "updated": "Dec 2nd 2026 05:55 AM",
-    "gmpUpdatedAt": "2026-12-01T22:20:00+05:30"
+    "updated": "Dec 3rd 2026 08:02 AM",
+    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
   }
 }

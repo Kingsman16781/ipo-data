@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "upcoming",
-  "rating": 1,
+  "rating": 2,
   "sector": "Heavy Electrical Equipment",
   "issue": {
     "type": "Book Build Issue",
@@ -63,22 +63,22 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 25,
-    "pct": 3.89,
+    "current": 40,
+    "pct": 6.23,
     "low": 25,
     "high": 80,
-    "estListing": 667,
-    "estProfitPerLot": 575,
-    "updatedAt": "2026-12-01T23:37:00+05:30",
+    "estListing": 682,
+    "estProfitPerLot": 920,
+    "updatedAt": "2026-12-03T07:02:00+05:30",
     "trend": {
       "direction": "Volatile",
       "first": 80,
-      "last": 25,
-      "change": -55,
+      "last": 40,
+      "change": -40,
       "range": 55,
-      "upPct": 0,
-      "downPct": 50,
-      "sessions": 3
+      "upPct": 33.33,
+      "downPct": 33.33,
+      "sessions": 4
     },
     "history": [
       {
@@ -100,12 +100,21 @@
       },
       {
         "date": "2026-12-02",
-        "gmp": 25,
-        "gmpPct": 3.89,
-        "estListing": 667,
-        "estProfitPerLot": 575,
-        "sauda": "400",
-        "updatedAt": "2026-12-02T08:02:00+05:30"
+        "gmp": 40,
+        "gmpPct": 6.23,
+        "estListing": 682,
+        "estProfitPerLot": 920,
+        "sauda": "700",
+        "updatedAt": "2026-12-02T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-03",
+        "gmp": 40,
+        "gmpPct": 6.23,
+        "estListing": 682,
+        "estProfitPerLot": 920,
+        "sauda": "700",
+        "updatedAt": "2026-12-03T08:02:00+05:30"
       }
     ]
   },
@@ -418,7 +427,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-    "updated": "Dec 2nd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-01T23:37:00+05:30"
+    "updated": "Dec 3rd 2026 08:02 AM",
+    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
   }
 }

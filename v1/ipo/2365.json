@@ -6,7 +6,7 @@
   "companyName": "Encube Ethicals Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
+  "status": "open",
   "rating": 4,
   "sector": "Pharmaceuticals",
   "issue": {
@@ -63,22 +63,22 @@
     "anchorLockInRest": "2027-03-08"
   },
   "gmp": {
-    "current": 180,
-    "pct": 27.4,
+    "current": 186,
+    "pct": 28.31,
     "low": 166,
-    "high": 180,
-    "estListing": 837,
-    "estProfitPerLot": 3982,
-    "updatedAt": "2026-12-01T23:37:00+05:30",
+    "high": 186,
+    "estListing": 843,
+    "estProfitPerLot": 4092,
+    "updatedAt": "2026-12-03T07:02:00+05:30",
     "trend": {
-      "direction": "Stable",
+      "direction": "Upward",
       "first": 166,
-      "last": 181,
-      "change": 15,
-      "range": 15,
-      "upPct": 100,
+      "last": 186,
+      "change": 20,
+      "range": 20,
+      "upPct": 66.67,
       "downPct": 0,
-      "sessions": 3
+      "sessions": 4
     },
     "history": [
       {
@@ -101,12 +101,21 @@
       },
       {
         "date": "2026-12-02",
-        "gmp": 181,
-        "gmpPct": 27.55,
-        "estListing": 838,
-        "estProfitPerLot": 3982,
-        "sauda": "3000",
-        "updatedAt": "2026-12-02T08:02:00+05:30"
+        "gmp": 186,
+        "gmpPct": 28.31,
+        "estListing": 843,
+        "estProfitPerLot": 4092,
+        "sauda": "3100",
+        "updatedAt": "2026-12-02T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-03",
+        "gmp": 186,
+        "gmpPct": 28.31,
+        "estListing": 843,
+        "estProfitPerLot": 4092,
+        "sauda": "3100",
+        "updatedAt": "2026-12-03T08:02:00+05:30"
       }
     ]
   },
@@ -464,11 +473,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_02082026155340_EncubeEthicalsLimitedDRHP.pdf",
-    "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html"
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/encube-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
-    "updated": "Dec 2nd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-01T23:37:00+05:30"
+    "updated": "Dec 3rd 2026 08:02 AM",
+    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
   }
 }

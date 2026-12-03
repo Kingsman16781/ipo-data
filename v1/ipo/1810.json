@@ -6,7 +6,7 @@
   "companyName": "Foodlink F&B Holdings (India) Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "allotted",
+  "status": "listed",
   "rating": 1,
   "sector": "Restaurants",
   "issue": {
@@ -53,12 +53,12 @@
     }
   },
   "reservation": {
-    "qib": 5666321,
+    "qib": 5666322,
     "anchor": 8499483,
-    "nii": 2833161,
-    "sNii": 944387,
+    "nii": 2833160,
+    "sNii": 944386,
     "bNii": 1888774,
-    "retail": 1888774
+    "retail": 1888773
   },
   "dates": {
     "anchorBid": "2026-11-25",
@@ -68,26 +68,26 @@
     "refund": "2026-12-02",
     "dematCredit": "2026-12-02",
     "listing": "2026-12-03",
-    "anchorLockIn50": "2026-12-31",
-    "anchorLockInRest": "2027-03-01"
+    "anchorLockIn50": "2026-12-30",
+    "anchorLockInRest": "2027-02-28"
   },
   "gmp": {
-    "current": 1.25,
-    "pct": 0.65,
+    "current": 1,
+    "pct": 0.52,
     "low": 1,
     "high": 21,
-    "estListing": 192.25,
-    "estProfitPerLot": 97.5,
-    "updatedAt": "2026-12-01T23:37:00+05:30",
+    "estListing": 192,
+    "estProfitPerLot": 78,
+    "updatedAt": "2026-12-03T07:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 12,
       "last": 1,
       "change": -11,
       "range": 20,
-      "upPct": 15.38,
-      "downPct": 38.46,
-      "sessions": 14
+      "upPct": 14.29,
+      "downPct": 35.71,
+      "sessions": 15
     },
     "history": [
       {
@@ -208,12 +208,21 @@
       },
       {
         "date": "2026-12-02",
-        "gmp": 1.25,
-        "gmpPct": 0.65,
-        "estListing": 192.25,
-        "estProfitPerLot": 97.5,
+        "gmp": 1,
+        "gmpPct": 0.52,
+        "estListing": 192,
+        "estProfitPerLot": 78,
         "sauda": "100",
-        "updatedAt": "2026-12-02T08:02:00+05:30"
+        "updatedAt": "2026-12-02T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-03",
+        "gmp": 1,
+        "gmpPct": 0.52,
+        "estListing": 192,
+        "estProfitPerLot": 78,
+        "sauda": "100",
+        "updatedAt": "2026-12-03T08:02:00+05:30"
       }
     ]
   },
@@ -310,7 +319,8 @@
     }
   },
   "listing": {
-    "nseSymbol": "FOODLINK"
+    "nseSymbol": "FOODLINK",
+    "isin": "INE0PJD01021"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
@@ -325,7 +335,7 @@
       },
       {
         "type": "p",
-        "text": "Foodlink F&B Holdings (India) IPO bidding opened for subscription on Nov 26, 2026 and will close on Nov 30, 2026. The allotment for the Foodlink F&B Holdings (India) IPO is expected to be finalized on Dec 1, 2026. Foodlink F&B Holdings (India) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 3, 2026."
+        "text": "Foodlink F&B Holdings (India) IPO bidding started from Nov 26, 2026 and ended on Nov 30, 2026. The allotment for Foodlink F&B Holdings (India) IPO was finalized on Dec 1, 2026. Foodlink F&B Holdings (India) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 3, 2026."
       },
       {
         "type": "p",
@@ -571,11 +581,15 @@
   },
   "objects": [
     {
-      "text": "Funding of capital expenditure towards setting up two Proposed Centralized Kitchens by the Company",
+      "text": "Funding of capital expenditure towards setting up one Proposed Centralized Kitchen by the Company",
       "amountCr": 21.4
     },
     {
-      "text": "Investment in FGRCS, the Material Subsidiary, for funding of capital expenditure towards setting up four Proposed Casual Dining Restaurants",
+      "text": "Funding of capital expenditure towards setting up two Proposed Banquets by the Company",
+      "amountCr": 41.5
+    },
+    {
+      "text": "Investment in FGRCS, Material Subsidiary, for funding of capital expenditure towards setting up four Proposed Casual Dining Restaurants",
       "amountCr": 50.81
     },
     {
@@ -583,25 +597,27 @@
       "amountCr": 21
     },
     {
-      "text": "General Corporate Purposes"
+      "text": "General Corporate Purposes",
+      "amountCr": 40.79
     },
     {
-      "text": "Funding of capital expenditure towards setting up two Proposed Banquets by the Company",
-      "amountCr": 41.5
+      "text": "Issue Expenses",
+      "amountCr": 31.01
     },
     {
       "text": "Total",
-      "amountCr": 134.71
+      "amountCr": 206.5
     }
   ],
   "documents": {
     "drhp": "https://www.sebi.gov.in/filings/public-issues/jul-2025/foodlink-fandb-holdings-india-limited_94988.html",
     "rhp": "https://www.bseindia.com/corporates/download/357045/IPO%20Open/RedHerringProspectus_20261123155046.pdf",
+    "prospectus": "https://www.jmfl.com/Common/getFile/6218",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/foodlink-f-b-holdings-ipo-anchor-allocation-letter.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/foodlink-fb-ipo/1810/",
-    "updated": "Dec 2nd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-01T23:37:00+05:30"
+    "updated": "Dec 3rd 2026 08:02 AM",
+    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
   }
 }

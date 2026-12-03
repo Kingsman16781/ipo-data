@@ -1,0 +1,356 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2051,
+  "name": "InCred Holdings",
+  "companyName": "InCred Holdings Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Other Financial Services",
+  "issue": {
+    "type": "Book Build Issue",
+    "faceValue": 10,
+    "freshCr": 1250,
+    "ofsCr": 9.9,
+    "eps": 5.69
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "updatedAt": "2026-12-03T05:55:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-03",
+        "gmp": 0,
+        "gmpPct": 0,
+        "updatedAt": "2026-12-03T05:55:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "incredholdings.ipo@in.mpms.mufg.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "InCred Holdings IPO is a book-built issue . The issue comprises of fresh issue of ₹1,250.00 crores and offer for sale of 9.90 crore shares."
+      },
+      {
+        "type": "p",
+        "text": "InCred Holdings IPO dates are yet to be announced."
+      },
+      {
+        "type": "p",
+        "text": "InCred Holdings IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "IIFL Capital Services Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to InCred Holdings IPO DRHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in January 2011, InCred Holdings Limited is a diversified financial services company engaged in merchant banking, debt syndication, debt advisory, corporate consultancy, fund-raising, and investment management services. The company is registered as a Merchant Banker with SEBI and also acts as an investment manager to a SEBI-registered Alternative Investment Fund."
+      },
+      {
+        "type": "p",
+        "text": "The company derives a significant portion of its business through its material subsidiary, InCred Financial Services Limited (IFSL), a retail-focused, middle-layer NBFC registered with the Reserve Bank of India. InCred offers a diversified lending portfolio across Personal Loans, Student Loans, Secured Business Loans, Specialized MSME Loans, and Lending to Financial Institutions. As of March 31, 2025, the company had Assets Under Management (AUM) of ₹12,585 crore and reported a Profit After Tax (PAT) of ₹373 crore."
+      },
+      {
+        "type": "p",
+        "text": "Founded by Mr. Bhupinder Singh in 2017, InCred focuses on serving underserved borrower segments through a technology-driven platform, robust risk management framework, multi-channel distribution network, and customer-centric lending solutions. The company leverages AI-enabled technology across the customer lifecycle, from loan origination and underwriting to collections and customer service."
+      },
+      {
+        "type": "p",
+        "text": "As of December 31, 2025, the company had a consolidated workforce of 2,980 employees."
+      },
+      {
+        "type": "h",
+        "text": "Key Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Retail-focused lending franchise with a diversified product portfolio."
+      },
+      {
+        "type": "li",
+        "text": "Strong growth in AUM and profitability across lending segments."
+      },
+      {
+        "type": "li",
+        "text": "Risk-first approach resulting in healthy asset quality."
+      },
+      {
+        "type": "li",
+        "text": "Proprietary AI-enabled technology platform across the customer value chain."
+      },
+      {
+        "type": "li",
+        "text": "Extensive multi-channel distribution network and customer reach."
+      },
+      {
+        "type": "li",
+        "text": "Experienced professional management team backed by reputed investors."
+      },
+      {
+        "type": "li",
+        "text": "Robust funding profile and diversified liability management framework."
+      },
+      {
+        "type": "li",
+        "text": "Strong presence in high-growth segments such as personal loans, education loans, MSME financing, and secured lending."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "InCred Holdings Limited is an Indian financial services holding company, formerly known as KKR Capital Markets India Limited, that operates through its subsidiaries to provide a wide range of financial products and services. Its main business verticals include lending (personal, education, SME loans), wealth and asset management, investment banking, and digital investment distribution, using technology and analytics to deliver these services."
+      },
+      {
+        "type": "p",
+        "text": "InCred Holdings Limited is a non-banking financial company (NBFC) that provides personal, education, and SME business loans, leveraging technology and data analytics."
+      },
+      {
+        "type": "p",
+        "text": "The company utilises advanced technology and analytics to streamline finance and enhance customer experiences.It expanded its services by merging with KKR India Financial Services and has recently expanded into areas like retail broking and gold loans."
+      },
+      {
+        "type": "p",
+        "text": "The company offers wealth management, asset management, and investment banking services, as well as institutional equities."
+      }
+    ],
+    "promoters": "Bhupinder Singh and B Singh Holdings Ltd.",
+    "promoterHoldingPre": 20.97,
+    "address": "Unit No 1203, 12th Floor,, B Wing, The Capital, C-70,, G Block Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra",
+    "phone": "+91-22-6844-6100",
+    "email": "ihl.compliance@incred.com",
+    "website": "https://www.incredholdings.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2025-03-31",
+      "roe": 10.38,
+      "roce": 11.01,
+      "ronw": 10.38,
+      "nav": 58.74
+    },
+    {
+      "asOf": "2025-12-31",
+      "roe": 9.66,
+      "roce": 10.77,
+      "ronw": 9.66,
+      "nav": 64.09
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "31 Dec 2025",
+        "date": "2025-12-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      },
+      {
+        "label": "31 Mar 2023",
+        "date": "2023-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          14716.31,
+          12500.53,
+          8767.62,
+          6678.8
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          1870.14,
+          1893.77,
+          1296.13,
+          880.71
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          290.15,
+          373.15,
+          309.04,
+          109.06
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          1103.56,
+          1152.89,
+          871.5,
+          560.25
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          4202.44,
+          3803.27,
+          3386.77,
+          2547.8
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          3556.2,
+          3335.29,
+          2742.02,
+          1953
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          10163.76,
+          8358.51,
+          5017.15,
+          3864.37
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Gross proceeds of the Fresh Issue",
+      "amountCr": 1250
+    },
+    {
+      "text": "Total",
+      "amountCr": 1250
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "InCred Holdings Ltd.",
+        "5.81",
+        "5.58",
+        "58.74",
+        "",
+        "10.38",
+        "",
+        ""
+      ],
+      [
+        "Bajaj Finance Ltd",
+        "26.89",
+        "26.82",
+        "159.37",
+        "35.43",
+        "19.10",
+        "5.97",
+        "Consolidated"
+      ],
+      [
+        "Hdb Financial Services Ltd",
+        "27.40",
+        "27.32",
+        "198.80",
+        "24.35",
+        "14.72",
+        "3.36",
+        "Consolidated"
+      ],
+      [
+        "Aditya Birla Capital Ltd",
+        "12.80",
+        "12.67",
+        "124.08",
+        "27.30",
+        "11.03",
+        "2.78",
+        "Consolidated"
+      ],
+      [
+        "Poonawalla Fincorp Ltd",
+        "-1.27",
+        "-1.27",
+        "105.76",
+        "",
+        "-1.20",
+        "4.16",
+        "Consolidated"
+      ],
+      [
+        "Sbi Cards And Payment Services Ltd",
+        "20.15",
+        "20.14",
+        "144.86",
+        "32.02",
+        "14.63",
+        "4.47",
+        "Consolidated"
+      ],
+      [
+        "Five-star Business Finance Ltd",
+        "36.61",
+        "36.50",
+        "214.13",
+        "13.19",
+        "18.68",
+        "2.25",
+        "Consolidated"
+      ],
+      [
+        "Sbfc Ltd",
+        "3.21",
+        "3.15",
+        "29.40",
+        "29.66",
+        "12.72",
+        "3.21",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/corporate/InCred_Holdings_Limited_UDRHP_I.zip"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
+    "updated": "Dec 3rd 2026 05:55 AM",
+    "gmpUpdatedAt": "2026-12-03T05:55:00+05:30"
+  }
+}

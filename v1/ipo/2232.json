@@ -51,6 +51,14 @@
       "amount": 1009125
     }
   },
+  "reservation": {
+    "qib": 5394600,
+    "anchor": 8090100,
+    "nii": 4060800,
+    "sNii": 1353600,
+    "bNii": 2707200,
+    "retail": 9454500
+  },
   "dates": {
     "anchorBid": "2026-12-01",
     "open": "2026-12-02",
@@ -63,22 +71,22 @@
     "anchorLockInRest": "2027-03-07"
   },
   "gmp": {
-    "current": 15,
-    "pct": 23.08,
+    "current": 18,
+    "pct": 27.69,
     "low": 15,
     "high": 24,
-    "estListing": 80,
-    "estProfitPerLot": 3375,
-    "updatedAt": "2026-12-01T23:37:00+05:30",
+    "estListing": 83,
+    "estProfitPerLot": 4050,
+    "updatedAt": "2026-12-03T07:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 23,
-      "last": 15,
-      "change": -8,
+      "last": 18,
+      "change": -5,
       "range": 9,
-      "upPct": 10,
-      "downPct": 50,
-      "sessions": 11
+      "upPct": 18.18,
+      "downPct": 45.45,
+      "sessions": 12
     },
     "history": [
       {
@@ -170,14 +178,105 @@
       },
       {
         "date": "2026-12-02",
-        "gmp": 15,
-        "gmpPct": 23.08,
-        "estListing": 80,
-        "estProfitPerLot": 3375,
-        "sauda": "2600",
-        "updatedAt": "2026-12-02T08:02:00+05:30"
+        "gmp": 18,
+        "gmpPct": 27.69,
+        "estListing": 83,
+        "estProfitPerLot": 4050,
+        "sauda": "3100",
+        "sub": 8.12,
+        "updatedAt": "2026-12-02T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-03",
+        "gmp": 18,
+        "gmpPct": 27.69,
+        "estListing": 83,
+        "estProfitPerLot": 4050,
+        "sauda": "3100",
+        "updatedAt": "2026-12-03T08:02:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 8.12,
+    "asOf": "2026-12-02T17:56:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0.77,
+        "offered": 5394600,
+        "bid": 4151700,
+        "amountCr": 26.99
+      },
+      {
+        "key": "nii",
+        "times": 13.08,
+        "offered": 4060800,
+        "bid": 53108100,
+        "amountCr": 345.2
+      },
+      {
+        "key": "bNii",
+        "times": 10.9,
+        "offered": 2707200,
+        "bid": 29514600,
+        "amountCr": 191.84
+      },
+      {
+        "key": "sNii",
+        "times": 17.43,
+        "offered": 1353600,
+        "bid": 23593500,
+        "amountCr": 153.36
+      },
+      {
+        "key": "retail",
+        "times": 10.18,
+        "offered": 9454500,
+        "bid": 96261975,
+        "amountCr": 625.7
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-02",
+        "sub": 8.12,
+        "qib": 0.77,
+        "nii": 13.08,
+        "retail": 10.18
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 1873,
+          "reserved": 859,
+          "times": 2.18
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 7162,
+          "reserved": 430,
+          "times": 16.66
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 356123,
+          "reserved": 42020,
+          "times": 8.48
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 365917,
+      "asOf": "2026-12-02T17:55:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "MONOMARK"
   },
   "registrar": {
     "name": "Bigshare Services Pvt.Ltd.",
@@ -192,7 +291,7 @@
       },
       {
         "type": "p",
-        "text": "Monomark Engineering (India) IPO opens for subscription on Dec 2, 2026 and closes on Dec 4, 2026. The allotment for the Monomark Engineering (India) IPO is expected to be finalized on Dec 7, 2026. Monomark Engineering (India) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 9, 2026."
+        "text": "Monomark Engineering (India) IPO bidding opened for subscription on Dec 2, 2026 and will close on Dec 4, 2026. The allotment for the Monomark Engineering (India) IPO is expected to be finalized on Dec 7, 2026. Monomark Engineering (India) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 9, 2026."
       },
       {
         "type": "p",
@@ -457,7 +556,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
-    "updated": "Dec 2nd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-01T23:37:00+05:30"
+    "updated": "Dec 3rd 2026 08:02 AM",
+    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
   }
 }

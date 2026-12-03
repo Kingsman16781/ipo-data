@@ -13,6 +13,7 @@
     "type": "Book Build Issue",
     "priceLow": 130,
     "priceHigh": 142,
+    "finalPrice": 142,
     "faceValue": 10,
     "lot": 1000,
     "sizeCr": 93.66,
@@ -69,7 +70,7 @@
     "high": 25,
     "estListing": 143,
     "estProfitPerLot": 1000,
-    "updatedAt": "2026-12-01T23:37:00+05:30",
+    "updatedAt": "2026-12-02T09:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
@@ -172,7 +173,7 @@
         "estListing": 143,
         "estProfitPerLot": 1000,
         "sauda": "800",
-        "updatedAt": "2026-12-02T08:02:00+05:30"
+        "updatedAt": "2026-12-02T09:37:00+05:30"
       }
     ]
   },
@@ -269,6 +270,8 @@
     }
   },
   "listing": {
+    "price": 141,
+    "gainPct": -0.7,
     "nseSymbol": "SHREESIDHI",
     "isin": "INE1NVJ01026"
   },
@@ -286,11 +289,11 @@
       },
       {
         "type": "p",
-        "text": "Shree Siddhivinayak Greentech Industries IPO bidding started from Nov 25, 2026 and ended on Nov 27, 2026. The allotment for Shree Siddhivinayak Greentech Industries IPO was finalized on Nov 30, 2026. Shree Siddhivinayak Greentech Industries IPO will list on the NSE SME with a tentative listing date fixed as Dec 2, 2026."
+        "text": "Shree Siddhivinayak Greentech Industries IPO bidding started from Nov 25, 2026 and ended on Nov 27, 2026. The allotment for Shree Siddhivinayak Greentech Industries IPO was finalized on Nov 30, 2026. The shares got listed on the NSE SME on Dec 2, 2026."
       },
       {
         "type": "p",
-        "text": "Shree Siddhivinayak Greentech Industries IPO is set issue price band at ₹130 to ₹142 per share. The lot size for an application is 1,000 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,84,000 (2,000 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (3,000 shares), amounting to ₹4,26,000."
+        "text": "Shree Siddhivinayak Greentech Industries IPO is set final issue price at ₹142 per share. The lot size for an application is 1,000 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,84,000 (2,000 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (3,000 shares), amounting to ₹4,26,000."
       },
       {
         "type": "p",
@@ -592,7 +595,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/shree-siddhivinayak-greentech-industries-ipo/2349/",
-    "updated": "Dec 2nd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-01T23:37:00+05:30"
+    "updated": "Dec 2nd 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-02T09:37:00+05:30"
   }
 }

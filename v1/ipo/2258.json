@@ -1,0 +1,418 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2258,
+  "name": "Yogiraj Powertech",
+  "companyName": "Yogiraj Powertech Ltd.",
+  "category": "SME",
+  "exchange": "NSE SME",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Civil Construction",
+  "issue": {
+    "type": "Fixed Price Issue",
+    "priceHigh": 81,
+    "finalPrice": 81,
+    "faceValue": 10,
+    "lot": 1600,
+    "sizeCr": 52.73,
+    "freshCr": 50.03,
+    "totalShares": 6510400,
+    "marketCapCr": 178.77,
+    "peIssue": 11.05,
+    "pePostIssue": 28.72,
+    "eps": 7.33,
+    "epsPostIssue": 2.82
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 3200,
+      "lots": 2,
+      "amount": 259200
+    },
+    "retailMax": {
+      "shares": 3200,
+      "lots": 2,
+      "amount": 259200
+    },
+    "sHniMin": {
+      "shares": 4800,
+      "lots": 3,
+      "amount": 388800
+    },
+    "bHniMin": {
+      "shares": 12800,
+      "lots": 8,
+      "amount": 1036800
+    }
+  },
+  "reservation": {
+    "nii": 3088000,
+    "retail": 3088000,
+    "marketMaker": 334400
+  },
+  "dates": {
+    "open": "2026-12-07",
+    "close": "2026-12-09",
+    "boa": "2026-12-10",
+    "refund": "2026-12-11",
+    "dematCredit": "2026-12-11",
+    "listing": "2026-12-14"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-03T07:02:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-03",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 81,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-03T07:55:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Integrated Registry Management Services Pvt.Ltd.",
+    "code": "INTEGRATED",
+    "email": "smeipo@integratedindia.in"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Yogiraj Powertech IPO is a fixed issue price of ₹52.73 crores. The issue is entirely a fresh issue of 65.10 lakh shares of ₹52.73 crore."
+      },
+      {
+        "type": "p",
+        "text": "Yogiraj Powertech IPO opens for subscription on Dec 7, 2026 and closes on Dec 9, 2026. The allotment for the Yogiraj Powertech IPO is expected to be finalized on Dec 10, 2026. Yogiraj Powertech IPO will list on the NSE SME with a tentative listing date fixed as Dec 14, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Yogiraj Powertech IPO is set final issue price at ₹81 per share. The lot size for an application is 1,600 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,59,200 (3,200 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (4,800 shares), amounting to ₹3,88,800."
+      },
+      {
+        "type": "p",
+        "text": "Finshore Management Services Ltd. is the book running lead manager and Integrated Registry Management Services Pvt.Ltd. is the registrar of the issue. The Market Maker of the company is Giriraj Stock Broking Pvt.Ltd."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Yogiraj Powertech IPO DRHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated on March 29, 2010, Yogiraj Powertech Limited is engaged in the execution of turnkey Engineering, Procurement and Commissioning (“EPC”) projects across electrical, mechanical and automation domains, with a focus on public sector infrastructure. The Company undertakes EPC projects involving the design, supply, installation, testing and commissioning of electrical power distribution systems, substations, pumping stations, water supply networks and Supervisory Control and Data Acquisition (“SCADA”)-based automation systems. Its electrical infrastructure projects include high-tension (“HT”) and low-tension (“LT”) distribution systems, transformer substations, switchgear, ring main units (“RMUs”), control panels, feeder pillars, protection and metering systems, and underground and overhead cabling works."
+      },
+      {
+        "type": "p",
+        "text": "In addition to electrical EPC works, the Company undertakes mechanical and electromechanical projects relating to water supply and irrigation infrastructure. These include installation of pumps, construction and upgradation of pump houses, lift irrigation systems, water distribution networks, valves, motors and diesel generator (“DG”) sets. Its automation services involve the integration of Programmable Logic Controllers (“PLCs”), instrumentation systems, communication modules and SCADA-based control systems for substations and pumping stations. The Company also undertakes separate operations and maintenance (“O&M”) contracts for pumping stations, water supply installations and associated electrical and mechanical systems, covering manpower deployment, routine inspections, corrective maintenance and breakdown support."
+      },
+      {
+        "type": "p",
+        "text": "The Company primarily operates in Maharashtra and Goa and undertakes projects for government departments, public sector undertakings and municipal corporations through a competitive tendering process. It holds registrations with various government authorities, including Class I(A) registration with the Central Public Works Department (“CPWD”), contractor registration with the City and Industrial Development Corporation of Maharashtra (“CIDCO”), registration with Maharashtra Jeevan Pradhikaran (“MJP”), and Class A registration with the Mechanical and Electrical Department of the Municipal Corporation of Greater Mumbai (“MCGM”). It also holds electrical contractor licences in Maharashtra and Goa, including a licence for electrical installation works up to 220 kV in Goa."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, the Company had 81 personnel, including executive directors, key managerial personnel, technical and operating officers, engineers, supervisors, site workers and administrative staff. It had also engaged 76 skilled labourers and 41 unskilled labourers for project-related work."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Ability to Undertake O&M Contracts Alongside EPC Projects."
+      },
+      {
+        "type": "li",
+        "text": "Experience in Competitive Tender-Based Project Procurement."
+      },
+      {
+        "type": "li",
+        "text": "Established Track Record in Electrical Contracting and EPC Projects."
+      },
+      {
+        "type": "li",
+        "text": "Established Vendor and Subcontractor Ecosystem for Project Execution."
+      },
+      {
+        "type": "li",
+        "text": "Multiple Government Registrations and Licences Supporting Tender Eligibility."
+      },
+      {
+        "type": "li",
+        "text": "Experience in Executing Projects for Government and Public Sector Authorities."
+      },
+      {
+        "type": "li",
+        "text": "Multiple Government Registrations and Licences Supporting Tender Eligibility."
+      },
+      {
+        "type": "li",
+        "text": "Multi-Disciplinary EPC Capabilities Across Electrical, Mechanical and Automation Domains."
+      },
+      {
+        "type": "li",
+        "text": "Presence in Critical Infrastructure Segments, Including Power Distribution, Water Supply and Irrigation."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Yogiraj Powertech Limited is an engineering and manufacturing company engaged in the power and infrastructure equipment sector. The company focuses on providing products and solutions used in electrical transmission and distribution systems."
+      },
+      {
+        "type": "p",
+        "text": "It is primarily involved in the manufacturing and supply of electrical components such as conductors, transmission line hardware, and other equipment used in power projects. The company caters to government utilities, power companies, and infrastructure developers."
+      },
+      {
+        "type": "p",
+        "text": "Yogiraj Powertech operates in the power infrastructure value chain, supporting projects related to electricity generation, transmission, and distribution. It aims to deliver quality products that meet industry standards and project requirements."
+      },
+      {
+        "type": "h",
+        "text": "Services:"
+      },
+      {
+        "type": "li",
+        "text": "Engineering, Procurement and Commissioning (EPC) Services"
+      },
+      {
+        "type": "li",
+        "text": "Internal and External Electrification Works"
+      },
+      {
+        "type": "li",
+        "text": "Cable Networking Work"
+      },
+      {
+        "type": "li",
+        "text": "Power Line Work"
+      },
+      {
+        "type": "li",
+        "text": "Operations and Maintenance (O&M) Services"
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths:"
+      },
+      {
+        "type": "li",
+        "text": "Experience in Executing Projects for Public Sector Authorities"
+      },
+      {
+        "type": "li",
+        "text": "Ability to Execute Multi-Disciplinary EPC Works"
+      },
+      {
+        "type": "li",
+        "text": "Established Vendor and Subcontractor Ecosystem"
+      },
+      {
+        "type": "li",
+        "text": "Experience in Working Within Tender-Based Competitive Frameworks"
+      },
+      {
+        "type": "li",
+        "text": "Presence in Critical Infrastructure Segments"
+      },
+      {
+        "type": "li",
+        "text": "Ability to Undertake O&M Projects alongside EPC Works"
+      }
+    ],
+    "promoters": "Ravindra Ganesh Nene, Rohan Ravindra Nene, Yogesh Ganesh Deshmukh, Prasanna Vinayak Date, Madhura Rohan Nene",
+    "promoterHoldingPre": 100,
+    "promoterHoldingPost": 70.5,
+    "address": "Groma House, Office No. B-2/8/9/10, Plot No. 14C, Sec-19, Vashi, Navi Mumbai, Maharashtra",
+    "phone": "022 2780 1213",
+    "email": "cs@yogirajpowertech.com",
+    "website": "https://www.yogirajpowertech.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 27.13,
+      "roce": 48.09,
+      "debtEquity": 1.21,
+      "ronw": 27.13,
+      "patMargin": 11.82,
+      "ebitdaMargin": 22.8,
+      "priceToBook": 3,
+      "nav": 27.02
+    },
+    {
+      "asOf": "2026-09-30",
+      "roe": 6.88,
+      "roce": 13.52,
+      "debtEquity": 1.21,
+      "ronw": 6.88,
+      "patMargin": 9.85,
+      "ebitdaMargin": 23.09,
+      "priceToBook": 2.79,
+      "nav": 29.02
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Sep 2026",
+        "date": "2026-09-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          113.91,
+          132.33,
+          90.39,
+          86.59
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          31.76,
+          96.87,
+          92.37,
+          86.9
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          3.11,
+          11.41,
+          8.07,
+          2.67
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          7.29,
+          22,
+          16.43,
+          10.32
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          45.16,
+          42.05,
+          30.64,
+          22.57
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          29.6,
+          26.49,
+          29.23,
+          21.15
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          54.83,
+          50.84,
+          48.5,
+          44.6
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Working Capital",
+      "amountCr": 40.29
+    },
+    {
+      "text": "General Corporate Purpose",
+      "amountCr": 7
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 5.45
+    },
+    {
+      "text": "Total",
+      "amountCr": 52.73
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Yogiraj Powertech Ltd.",
+        "7.33",
+        "27.02",
+        "11.05",
+        "27.13",
+        "3.00",
+        ""
+      ],
+      [
+        "Parth Electricals & Engineering Ltd.",
+        "11.35",
+        "81.54",
+        "44.02",
+        "12.78",
+        "6.16",
+        ""
+      ],
+      [
+        "Lakshya Powertech Ltd.",
+        "10.06",
+        "101.28",
+        "9.94",
+        "9.93",
+        "0.99",
+        ""
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_01042026051242_DP_Yogiraj_NSE_31032026.pdf",
+    "prospectus": "https://www.yogirajpowertech.com/downloads/Prospectus.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/",
+    "updated": "Dec 3rd 2026 07:55 AM",
+    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
+  }
+}

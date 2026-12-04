@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "open",
-  "rating": 2,
+  "rating": 1,
   "sector": "Medical Equipment & Supplies",
   "issue": {
     "type": "Book Build Issue",
@@ -53,7 +53,12 @@
     }
   },
   "reservation": {
-    "anchor": 10585015
+    "qib": 7056676,
+    "anchor": 10585015,
+    "nii": 3528338,
+    "sNii": 1176112,
+    "bNii": 2352226,
+    "retail": 2352225
   },
   "dates": {
     "anchorBid": "2026-12-03",
@@ -67,21 +72,21 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 26,
-    "pct": 5.5,
-    "low": 20,
+    "current": 15,
+    "pct": 3.17,
+    "low": 15,
     "high": 45,
-    "estListing": 499,
-    "estProfitPerLot": 806,
-    "updatedAt": "2026-12-04T08:37:00+05:30",
+    "estListing": 488,
+    "estProfitPerLot": 465,
+    "updatedAt": "2026-12-04T19:37:00+05:30",
     "trend": {
-      "direction": "Stable",
+      "direction": "Downward",
       "first": 45,
-      "last": 26,
-      "change": -19,
-      "range": 25,
+      "last": 15,
+      "change": -30,
+      "range": 30,
       "upPct": 25,
-      "downPct": 50,
+      "downPct": 75,
       "sessions": 5
     },
     "history": [
@@ -123,14 +128,93 @@
       },
       {
         "date": "2026-12-04",
-        "gmp": 26,
-        "gmpPct": 5.5,
-        "estListing": 499,
-        "estProfitPerLot": 806,
-        "sauda": "600",
-        "updatedAt": "2026-12-04T09:37:00+05:30"
+        "gmp": 15,
+        "gmpPct": 3.17,
+        "estListing": 488,
+        "estProfitPerLot": 465,
+        "sauda": "400",
+        "sub": 0.08,
+        "updatedAt": "2026-12-04T20:02:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.08,
+    "asOf": "2026-12-04T17:09:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0,
+        "offered": 7056676,
+        "bid": 434,
+        "amountCr": 0.02
+      },
+      {
+        "key": "nii",
+        "times": 0.07,
+        "offered": 3528338,
+        "bid": 253704,
+        "amountCr": 12
+      },
+      {
+        "key": "bNii",
+        "times": 0.05,
+        "offered": 2352226,
+        "bid": 119877,
+        "amountCr": 5.67
+      },
+      {
+        "key": "sNii",
+        "times": 0.11,
+        "offered": 1176112,
+        "bid": 133827,
+        "amountCr": 6.33
+      },
+      {
+        "key": "retail",
+        "times": 0.32,
+        "offered": 2352225,
+        "bid": 755594,
+        "amountCr": 35.74
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-04",
+        "sub": 0.08,
+        "qib": 0,
+        "nii": 0.07,
+        "retail": 0.32
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 45,
+          "reserved": 5420,
+          "times": 0.01
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 250,
+          "reserved": 2710,
+          "times": 0.09
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 17397,
+          "reserved": 75878,
+          "times": 0.23
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 17693,
+      "asOf": "2026-12-04T17:05:00+05:30"
+    }
   },
   "listing": {
     "nseSymbol": "INTEGRIS"
@@ -416,37 +500,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-    "updated": "Dec 4th 2026 09:37 AM",
-    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
-  },
-  "subscription": {
-    "applications": {
-      "rows": [
-        {
-          "key": "bNii",
-          "label": "BNIIs",
-          "applied": 5,
-          "reserved": 5420,
-          "times": 0.0
-        },
-        {
-          "key": "sNii",
-          "label": "SNIIs",
-          "applied": 19,
-          "reserved": 2710,
-          "times": 0.01
-        },
-        {
-          "key": "retail",
-          "label": "Retail",
-          "applied": 1466,
-          "reserved": 75878,
-          "times": 0.02
-        }
-      ],
-      "source": "ipoji.com",
-      "total": 1490,
-      "asOf": "2026-12-04T10:05:00+05:30"
-    }
+    "updated": "Dec 4th 2026 08:02 PM",
+    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
   }
 }

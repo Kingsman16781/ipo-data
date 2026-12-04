@@ -63,7 +63,7 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-04T08:28:00+05:30",
+    "updatedAt": "2026-12-04T19:33:00+05:30",
     "trend": {
       "direction": "Initial"
     },
@@ -74,12 +74,56 @@
         "gmpPct": 0,
         "estListing": 114,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-04T09:29:00+05:30"
+        "sub": 0.25,
+        "updatedAt": "2026-12-04T19:54:00+05:30"
       }
     ]
   },
+  "subscription": {
+    "total": 0.25,
+    "asOf": "2026-12-04T17:57:00+05:30",
+    "categories": [
+      {
+        "key": "nii",
+        "times": 0.12,
+        "offered": 686400,
+        "bid": 84000,
+        "amountCr": 0.96
+      },
+      {
+        "key": "retail",
+        "times": 0.39,
+        "offered": 691200,
+        "bid": 266400,
+        "amountCr": 3.04
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-04",
+        "sub": 0.25,
+        "qib": 0,
+        "nii": 0.12,
+        "retail": 0.39
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "retail",
+          "label": "Individual",
+          "applied": 111,
+          "reserved": 288,
+          "times": 0.39
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 115,
+      "asOf": "2026-12-04T17:55:00+05:30"
+    }
+  },
   "listing": {
-    "nseSymbol": "SHREEBALAJEE"
+    "nseSymbol": "SBTAPES"
   },
   "registrar": {
     "name": "MAS Services Ltd.",
@@ -94,7 +138,7 @@
       },
       {
         "type": "p",
-        "text": "Shree Balajee Tapes & Packaging IPO opens for subscription on Dec 4, 2026 and closes on Dec 8, 2026. The allotment for the Shree Balajee Tapes & Packaging IPO is expected to be finalized on Dec 9, 2026. Shree Balajee Tapes & Packaging IPO will list on the NSE SME with a tentative listing date fixed as Dec 11, 2026."
+        "text": "Shree Balajee Tapes & Packaging IPO bidding opened for subscription on Dec 4, 2026 and will close on Dec 8, 2026. The allotment for the Shree Balajee Tapes & Packaging IPO is expected to be finalized on Dec 9, 2026. Shree Balajee Tapes & Packaging IPO will list on the NSE SME with a tentative listing date fixed as Dec 11, 2026."
       },
       {
         "type": "p",
@@ -359,7 +403,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/",
-    "updated": "Dec 4th 2026 09:29 AM",
-    "gmpUpdatedAt": "2026-12-04T08:28:00+05:30"
+    "updated": "Dec 4th 2026 07:54 PM",
+    "gmpUpdatedAt": "2026-12-04T19:33:00+05:30"
   }
 }

@@ -64,21 +64,21 @@
     "anchorLockInRest": "2027-03-11"
   },
   "gmp": {
-    "current": 20,
-    "pct": 9.01,
-    "low": 20,
+    "current": 13,
+    "pct": 5.86,
+    "low": 13,
     "high": 20,
-    "estListing": 242,
-    "estProfitPerLot": 1340,
-    "updatedAt": "2026-12-04T08:37:00+05:30",
+    "estListing": 235,
+    "estProfitPerLot": 871,
+    "updatedAt": "2026-12-04T19:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 20,
-      "last": 20,
-      "change": 0,
-      "range": 0,
+      "last": 13,
+      "change": -7,
+      "range": 7,
       "upPct": 0,
-      "downPct": 0,
+      "downPct": 100,
       "sessions": 2
     },
     "history": [
@@ -93,12 +93,12 @@
       },
       {
         "date": "2026-12-04",
-        "gmp": 20,
-        "gmpPct": 9.01,
-        "estListing": 242,
-        "estProfitPerLot": 1340,
-        "sauda": "1000",
-        "updatedAt": "2026-12-04T09:37:00+05:30"
+        "gmp": 13,
+        "gmpPct": 5.86,
+        "estListing": 235,
+        "estProfitPerLot": 871,
+        "sauda": "700",
+        "updatedAt": "2026-12-04T20:02:00+05:30"
       }
     ]
   },
@@ -469,7 +469,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
-    "updated": "Dec 4th 2026 09:37 AM",
-    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
+    "updated": "Dec 4th 2026 08:02 PM",
+    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
   }
 }

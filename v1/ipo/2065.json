@@ -53,7 +53,12 @@
     }
   },
   "reservation": {
-    "anchor": 17039613
+    "qib": 11359743,
+    "anchor": 17039613,
+    "nii": 5679871,
+    "sNii": 1893290,
+    "bNii": 3786581,
+    "retail": 3786581
   },
   "dates": {
     "anchorBid": "2026-12-03",
@@ -67,13 +72,13 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 2,
-    "pct": 1.14,
+    "current": 2.5,
+    "pct": 1.43,
     "low": 2,
-    "high": 2,
-    "estListing": 177,
-    "estProfitPerLot": 170,
-    "updatedAt": "2026-12-04T08:37:00+05:30",
+    "high": 2.5,
+    "estListing": 177.5,
+    "estProfitPerLot": 212.5,
+    "updatedAt": "2026-12-04T19:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 2,
@@ -105,14 +110,93 @@
       },
       {
         "date": "2026-12-04",
-        "gmp": 2,
-        "gmpPct": 1.14,
-        "estListing": 177,
-        "estProfitPerLot": 170,
-        "sauda": "100",
-        "updatedAt": "2026-12-04T09:37:00+05:30"
+        "gmp": 2.5,
+        "gmpPct": 1.43,
+        "estListing": 177.5,
+        "estProfitPerLot": 212.5,
+        "sauda": "200",
+        "sub": 0.15,
+        "updatedAt": "2026-12-04T20:02:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.15,
+    "asOf": "2026-12-04T17:10:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0.24,
+        "offered": 11359743,
+        "bid": 2771085,
+        "amountCr": 48.49
+      },
+      {
+        "key": "nii",
+        "times": 0.01,
+        "offered": 5679871,
+        "bid": 29835,
+        "amountCr": 0.52
+      },
+      {
+        "key": "bNii",
+        "times": 0,
+        "offered": 3786581,
+        "bid": 17510,
+        "amountCr": 0.31
+      },
+      {
+        "key": "sNii",
+        "times": 0.01,
+        "offered": 1893290,
+        "bid": 12325,
+        "amountCr": 0.22
+      },
+      {
+        "key": "retail",
+        "times": 0.09,
+        "offered": 3786581,
+        "bid": 344930,
+        "amountCr": 6.04
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-04",
+        "sub": 0.15,
+        "qib": 0.24,
+        "nii": 0.01,
+        "retail": 0.09
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 3,
+          "reserved": 3182,
+          "times": 0.0
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 8,
+          "reserved": 1591,
+          "times": 0.01
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 3488,
+          "reserved": 44548,
+          "times": 0.08
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 3499,
+      "asOf": "2026-12-04T17:05:00+05:30"
+    }
   },
   "listing": {
     "nseSymbol": "TRAVELPLUS"
@@ -146,10 +230,6 @@
       }
     ],
     "about": [
-      {
-        "type": "h",
-        "text": "About Travelstack Tech Ltd"
-      },
       {
         "type": "p",
         "text": "Travelstack Tech Ltd is a technology-driven company focused on developing digital solutions for the travel and tourism industry. The company aims to streamline and modernize travel management operations through innovative, scalable, user-friendly technology platforms that help travel businesses operate more efficiently."
@@ -192,7 +272,7 @@
       },
       {
         "type": "li",
-        "text": "Strong Client Retention: The company's technology platforms are integrated into clients' day-to-day travel management processes, supported by established relationships and operational integration. This creates long-standing client relationships and strengthens customer retention."
+        "text": "Strong Client Retention: The company's technology platforms are integrated into clients' day-to-day travel management processes, supported by established relationships and operational integration. This builds long-term client relationships and strengthens retention."
       },
       {
         "type": "li",
@@ -383,7 +463,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
-    "updated": "Dec 4th 2026 09:37 AM",
-    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
+    "updated": "Dec 4th 2026 08:02 PM",
+    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
   }
 }

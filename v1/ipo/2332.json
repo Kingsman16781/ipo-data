@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "open",
-  "rating": 2,
+  "rating": 1,
   "sector": "Heavy Electrical Equipment",
   "issue": {
     "type": "Book Build Issue",
@@ -52,7 +52,13 @@
     }
   },
   "reservation": {
-    "anchor": 3841122
+    "qib": 2560746,
+    "anchor": 3841122,
+    "nii": 1280373,
+    "sNii": 426791,
+    "bNii": 853582,
+    "retail": 853582,
+    "employee": 34423
   },
   "dates": {
     "anchorBid": "2026-12-03",
@@ -66,21 +72,21 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 35,
-    "pct": 5.45,
+    "current": 29,
+    "pct": 4.52,
     "low": 25,
     "high": 80,
-    "estListing": 677,
-    "estProfitPerLot": 805,
-    "updatedAt": "2026-12-04T08:37:00+05:30",
+    "estListing": 671,
+    "estProfitPerLot": 667,
+    "updatedAt": "2026-12-04T19:37:00+05:30",
     "trend": {
-      "direction": "Volatile",
+      "direction": "Sharp Downward",
       "first": 80,
-      "last": 35,
-      "change": -45,
+      "last": 29,
+      "change": -51,
       "range": 55,
       "upPct": 25,
-      "downPct": 50,
+      "downPct": 75,
       "sessions": 5
     },
     "history": [
@@ -121,14 +127,103 @@
       },
       {
         "date": "2026-12-04",
-        "gmp": 35,
-        "gmpPct": 5.45,
-        "estListing": 677,
-        "estProfitPerLot": 805,
-        "sauda": "600",
-        "updatedAt": "2026-12-04T09:37:00+05:30"
+        "gmp": 29,
+        "gmpPct": 4.52,
+        "estListing": 671,
+        "estProfitPerLot": 667,
+        "sauda": "500",
+        "sub": 0.15,
+        "updatedAt": "2026-12-04T20:02:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.15,
+    "asOf": "2026-12-04T17:10:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0,
+        "offered": 2560746
+      },
+      {
+        "key": "nii",
+        "times": 0.11,
+        "offered": 1280373,
+        "bid": 143060,
+        "amountCr": 9.18
+      },
+      {
+        "key": "bNii",
+        "times": 0.09,
+        "offered": 853582,
+        "bid": 77510,
+        "amountCr": 4.98
+      },
+      {
+        "key": "sNii",
+        "times": 0.15,
+        "offered": 426791,
+        "bid": 65550,
+        "amountCr": 4.21
+      },
+      {
+        "key": "retail",
+        "times": 0.62,
+        "offered": 853582,
+        "bid": 526907,
+        "amountCr": 33.83
+      },
+      {
+        "key": "employee",
+        "times": 0.97,
+        "offered": 34423,
+        "bid": 33281,
+        "amountCr": 2.14
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-04",
+        "sub": 0.15,
+        "qib": 0,
+        "nii": 0.11,
+        "retail": 0.62
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 49,
+          "reserved": 2651,
+          "times": 0.02
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 182,
+          "reserved": 1325,
+          "times": 0.14
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 16625,
+          "reserved": 37112,
+          "times": 0.45
+        },
+        {
+          "key": "employee",
+          "label": "Employee",
+          "applied": 134
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 17016,
+      "asOf": "2026-12-04T17:05:00+05:30"
+    }
   },
   "listing": {
     "nseSymbol": "TMCINDIA"
@@ -443,37 +538,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-    "updated": "Dec 4th 2026 09:37 AM",
-    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
-  },
-  "subscription": {
-    "applications": {
-      "rows": [
-        {
-          "key": "bNii",
-          "label": "BNIIs",
-          "applied": 2,
-          "reserved": 2651,
-          "times": 0.0
-        },
-        {
-          "key": "sNii",
-          "label": "SNIIs",
-          "applied": 6,
-          "reserved": 1325,
-          "times": 0.0
-        },
-        {
-          "key": "retail",
-          "label": "Retail",
-          "applied": 865,
-          "reserved": 37112,
-          "times": 0.02
-        }
-      ],
-      "source": "ipoji.com",
-      "total": 873,
-      "asOf": "2026-12-04T10:05:00+05:30"
-    }
+    "updated": "Dec 4th 2026 08:02 PM",
+    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
   }
 }

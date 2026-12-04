@@ -64,21 +64,32 @@
     "anchorLockInRest": "2027-03-14"
   },
   "gmp": {
-    "low": 0,
-    "high": 0,
-    "estProfitPerLot": 0,
-    "updatedAt": "2026-12-04T08:35:00+05:30",
+    "current": 4,
+    "pct": 3.08,
+    "low": 4,
+    "high": 4,
+    "estListing": 134,
+    "estProfitPerLot": 460,
+    "updatedAt": "2026-12-04T19:37:00+05:30",
     "trend": {
-      "direction": "Initial"
+      "direction": "Initial",
+      "first": 4,
+      "last": 4,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
     },
     "history": [
       {
         "date": "2026-12-04",
-        "gmp": 0,
-        "gmpPct": 0,
-        "estListing": 130,
-        "estProfitPerLot": 0,
-        "updatedAt": "2026-12-04T09:35:00+05:30"
+        "gmp": 4,
+        "gmpPct": 3.08,
+        "estListing": 134,
+        "estProfitPerLot": 460,
+        "sauda": "300",
+        "updatedAt": "2026-12-04T20:02:00+05:30"
       }
     ]
   },
@@ -155,19 +166,15 @@
     "business": [
       {
         "type": "p",
-        "text": "InCred Holdings Limited is an India-based financial services company that operates through various subsidiaries to offer a diversified range of financial solutions. Previously known as KKR Capital Markets India Limited, the company has established its presence across multiple segments of the financial services industry, including lending, wealth management, asset management, investment banking and digital investment services."
+        "text": "InCred Holdings Limited is an India-based diversified financial services company operating through multiple subsidiaries across different segments of the financial sector. Formerly known as KKR Capital Markets India Limited, the company offers a broad portfolio of services, including lending, wealth management, asset management, investment banking, institutional equities and digital investment solutions."
       },
       {
         "type": "p",
-        "text": "Its lending business caters to individuals, students and small and medium-sized enterprises (SMEs) through products such as personal loans, education loans and business loans. The company leverages technology, data analytics and digital platforms to simplify lending operations and improve customer accessibility."
+        "text": "Its lending operations focus on individuals, students and small and medium-sized enterprises (SMEs), offering financial products such as personal loans, education loans and business loans. The company uses technology-driven platforms, data analytics and digital processes to streamline loan delivery, enhance operational efficiency and make financial services more accessible to customers."
       },
       {
         "type": "p",
-        "text": "InCred has broadened its business operations through strategic expansion and the integration of KKR India Financial Services. It has also diversified into newer segments, including retail stockbroking and gold loans, strengthening its presence in the retail financial services market."
-      },
-      {
-        "type": "p",
-        "text": "In addition to lending, the company provides wealth management, asset management, investment banking and institutional equities services, catering to both individual and institutional clients."
+        "text": "InCred has expanded its business through strategic initiatives and the integration of KKR India Financial Services, while also entering additional segments such as retail stockbroking and gold loans. Alongside its lending activities, it serves retail and institutional customers through its wealth management, asset management, investment banking and institutional equities businesses, strengthening its position in India's diversified financial services industry."
       }
     ],
     "promoters": "Bhupinder Singh, B Singh Holdings Ltd.",
@@ -392,7 +399,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
-    "updated": "Dec 4th 2026 09:35 AM",
-    "gmpUpdatedAt": "2026-12-04T08:35:00+05:30"
+    "updated": "Dec 4th 2026 08:02 PM",
+    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
   }
 }

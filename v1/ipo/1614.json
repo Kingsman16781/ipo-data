@@ -59,6 +59,7 @@
     "boa": "2026-12-14",
     "refund": "2026-12-15",
     "dematCredit": "2026-12-15",
+    "listing": "2026-12-16",
     "anchorLockIn50": "2027-01-13",
     "anchorLockInRest": "2027-03-14"
   },
@@ -66,7 +67,7 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-04T08:30:00+05:30",
+    "updatedAt": "2026-12-04T19:33:00+05:30",
     "trend": {
       "direction": "Initial"
     },
@@ -77,7 +78,7 @@
         "gmpPct": 0,
         "estListing": 351,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-04T09:35:00+05:30"
+        "updatedAt": "2026-12-04T20:01:00+05:30"
       }
     ]
   },
@@ -112,125 +113,61 @@
     "about": [
       {
         "type": "p",
-        "text": "Incorporated in April 2015, Veritas Finance Limited is a non-deposit taking non-banking financial company (“NBFC”) registered with the Reserve Bank of India (“RBI”) and classified as an ‘NBFC-Middle Layer’ under the RBI’s scale-based regulations. The Company is a diversified, retail-focused NBFC primarily providing credit to underserved and underbanked MSMEs and individuals. Its loan portfolio includes small business loans, home loans, used commercial vehicle loans and working capital loans.The Company focuses on borrowers with limited or no access to formal financing channels and operates across rural, semi-urban and urban markets. Its Rural Business Loans comprise small business loans and home construction loans, while its Affordable Home Loans cater to low-income self-employed and salaried borrowers and non-resident Indians. The Company also provides secured used commercial vehicle loans to drivers-turned-owners, small transportation operators and businesses, along with unsecured working capital loans to MSMEs such as shopkeepers, restaurant owners and other business owners. It has also introduced loans targeted at women entrepreneurs."
+        "text": "Its loan portfolio includes small business loans, home loans, used commercial vehicle loans and working capital loans. The company mainly serves borrowers with limited access to formal financing. It also offers affordable housing loans to low-income borrowers, secured vehicle loans to small transport operators and unsecured working capital loans to small business owners. It has also introduced loan products for women entrepreneurs."
       },
       {
         "type": "p",
-        "text": "As of March 31, 2026, the Company’s Loans (AUM) stood at ₹91,342.93 million, having grown at a CAGR of 26.33% between Financial Years 2024 and 2026. During Financial Year 2026, the Company recorded disbursements of ₹45,795.33 million. Its loan book is supported by a geographically diverse portfolio and a widespread distribution network serving rural and semi-urban markets. The Company follows a data-driven credit assessment process and operates a technology-enabled lending and collection framework. The Company has developed a largely in-house distribution network and a diversified funding base supported by a broad lender base."
+        "text": "As of September 30, 2026, the company had relationships with 33 lenders and 17 debt security holders. Banks accounted for 67.28% of its total borrowings. Its long-term credit rating stood at CARE AA- with a stable outlook."
       },
       {
         "type": "p",
-        "text": "As of March 31, 2026, the Company had 8,329 full-time employees, including 5,157 employees in sales, 1,857 in collections and 697 in credit functions."
+        "text": "The company follows an in-house, technology-enabled approach to sourcing, credit monitoring and collections. As of September 30, 2026, it had a total workforce of 9,112 employees , including 1,803 employees in its dedicated collections team ."
+      },
+      {
+        "type": "p",
+        "text": "Digital collections increased from 89.84% in FY24 to 95.31% in FY26 and further to 96.52% in the six months ended September 30, 2026, reflecting its efforts to reduce cash-based transactions."
       },
       {
         "type": "h",
-        "text": "Competitive Strengths:"
+        "text": "Key Strengths:"
       },
       {
         "type": "li",
-        "text": "Fast-growing, diversified and largely secured loan portfolio."
+        "text": "Fast-growing, diversified loan portfolio largely backed by secured lending."
       },
       {
         "type": "li",
-        "text": "Data-driven credit assessment and robust risk management framework."
+        "text": "Data-driven credit assessment and risk management processes."
       },
       {
         "type": "li",
-        "text": "Experienced professional management team with strong domain expertise."
+        "text": "Experienced management team with strong industry knowledge."
       },
       {
         "type": "li",
-        "text": "Diversified and cost-effective funding base supported by a broad lender network."
+        "text": "Diversified funding sources supported by a broad lender network."
       },
       {
         "type": "li",
-        "text": "Technology-enabled operating model supporting scalability and faster turnaround times."
+        "text": "Technology-enabled operations supporting efficiency and scalability."
       },
       {
         "type": "li",
-        "text": "Widespread, in-house distribution network with strong presence in rural and semi-urban markets."
+        "text": "Extensive in-house distribution network with a strong presence in rural and semi-urban markets."
       }
     ],
     "business": [
       {
         "type": "p",
-        "text": "Incorporated in 2015, Veritas Finance Limited is a Non-banking financial company (NBFC”) registered with the Reserve Bank of India."
+        "text": "Veritas Finance Limited is a Reserve Bank of India (RBI)-registered Non-Banking Financial Company (NBFC) focused on providing lending solutions to underserved MSMEs, small business owners and self-employed individuals. Its product portfolio comprises rural business loans, affordable home loans, used commercial vehicle loans and unsecured working capital loans, catering to business expansion, asset acquisition and housing finance requirements. The company primarily serves borrowers in rural and semi-urban markets who have limited access to conventional financing options."
       },
       {
         "type": "p",
-        "text": "As a diversified, retail-focused NBFC, the company primarily offers small business loans to MSMEs and self-employed individuals and has expanded to include home loans and used commercial vehicle loans."
+        "text": "The company operates through a network of 424 branches across 10 states and one Union Territory, with a significant presence in Tamil Nadu, Andhra Pradesh, Telangana, Karnataka and West Bengal. It follows a combination of in-house sourcing and direct selling agent channels, with 88.67% of its loans sourced internally. As of September 30, 2024, Veritas Finance had relationships with 36 lenders and 11 debt security holders, including banks, mutual funds, NBFCs and alternative investment funds. It also had 7,704 full-time employees on its payroll."
       },
       {
         "type": "p",
-        "text": "The company addresses the financial needs of underserved MSMEs and individuals by offering products like small business loans, housing loans, used commercial vehicle loans, and working capital loans to bridge the credit gap."
-      },
-      {
-        "type": "p",
-        "text": "The company sources lead for Rural Business and Working Capital Loans in-house while using direct selling agents for Affordable Home and Used Commercial Vehicle Loans, with 88.67% of loans sourced in-house."
-      },
-      {
-        "type": "p",
-        "text": "The company has a distribution network of 424 branches across 10 states and one union territory in India, with a strong presence in Tamil Nadu, Andhra Pradesh, Telangana, Karnataka, and West Bengal."
-      },
-      {
-        "type": "p",
-        "text": "As of September 30, 2024, the company maintains relationships with 36 lenders and 11 debt security holders, including banks, mutual funds, NBFCs, and alternate investment funds."
-      },
-      {
-        "type": "p",
-        "text": "Business :"
-      },
-      {
-        "type": "p",
-        "text": "They provide loans to the target borrowers for business purposes, asset creation, and personal requirements through their four businesses:"
-      },
-      {
-        "type": "li",
-        "text": "Rural Business Loans: The company started offering Rural Business Loans in FY 2016, focusing on small business and rural construction loans for self-employed individuals, traders, and micro enterprises in rural areas with limited formal financing access."
-      },
-      {
-        "type": "li",
-        "text": "Affordable Home Loans: The company began offering secured home loans in October 2022, focusing on self-employed individuals, small business owners, and salaried borrowers, leveraging an extensive branch network and in-house marketing for loan sourcing."
-      },
-      {
-        "type": "li",
-        "text": "Used Commercial Vehicle Loans: The company launched its vehicle finance business in March 2024, offering low-ticket loans for small commercial and light vehicles, leveraging its branch network and internal sales team for lead generation."
-      },
-      {
-        "type": "li",
-        "text": "Working Capital Loans (Unsecured) : The company offers unsecured Working Capital Loans to micro and small enterprises, targeting borrowers without formal records, using a proprietary credit model, and promoting gender equity with loans for women entrepreneurs."
-      },
-      {
-        "type": "p",
-        "text": "As of September 30, 2024, the company had 7,704 full-time employees on payroll."
-      },
-      {
-        "type": "h",
-        "text": "Competitive Strengths:"
-      },
-      {
-        "type": "li",
-        "text": "Diversified, granular, and largely secured portfolio with the fastest growth in terms of Loans (AUM) among compared peers"
-      },
-      {
-        "type": "li",
-        "text": "Widespread, deep, and largely in-house distribution network serving borrowers in rural and semi-urban markets with multiple new businesses using the existing distribution footprint"
-      },
-      {
-        "type": "li",
-        "text": "Data-driven credit assessment and robust risk management framework with a multilayered collection ecosystem"
-      },
-      {
-        "type": "li",
-        "text": "Technology-enabled scalable and resilient operating model resulting in short turnaround times and control over operational metrics"
-      },
-      {
-        "type": "li",
-        "text": "Access to diversified and cost-effective sources of funding backed by a broad lender base"
-      },
-      {
-        "type": "li",
-        "text": "Professional and experienced management team with deep domain expertise, backed by marquee investors and guided and supported by a distinguished Board."
+        "text": "Its key strengths include a diversified and largely secured loan portfolio, an extensive distribution network, technology-driven operations and a data-based credit assessment and risk management framework. The company also benefits from multiple funding relationships, an established collection mechanism and an experienced management team supported by reputed investors and a distinguished Board of Directors."
       }
     ],
     "address": "SKCL Central Square 1, South and North Wing, 7th Floor, Unit # C28 - C35, CIPET Road, Thiru Vi ka Industrial Estate, Chennai, Tamil Nadu",
@@ -431,7 +368,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
-    "updated": "Dec 4th 2026 09:35 AM",
-    "gmpUpdatedAt": "2026-12-04T08:30:00+05:30"
+    "updated": "Dec 4th 2026 08:01 PM",
+    "gmpUpdatedAt": "2026-12-04T19:33:00+05:30"
   }
 }

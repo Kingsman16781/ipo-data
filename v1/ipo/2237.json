@@ -61,20 +61,20 @@
     "anchorLockInRest": "2027-03-10"
   },
   "gmp": {
-    "current": 19,
-    "pct": 12.5,
+    "current": 21,
+    "pct": 13.82,
     "low": 10,
-    "high": 19,
-    "estListing": 171,
-    "estProfitPerLot": 1862,
-    "updatedAt": "2026-12-04T08:37:00+05:30",
+    "high": 21,
+    "estListing": 173,
+    "estProfitPerLot": 2058,
+    "updatedAt": "2026-12-04T19:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
-      "last": 19,
-      "change": 9,
-      "range": 9,
-      "upPct": 50,
+      "last": 21,
+      "change": 11,
+      "range": 11,
+      "upPct": 100,
       "downPct": 0,
       "sessions": 3
     },
@@ -99,12 +99,12 @@
       },
       {
         "date": "2026-12-04",
-        "gmp": 19,
-        "gmpPct": 12.5,
-        "estListing": 171,
-        "estProfitPerLot": 1862,
-        "sauda": "1400",
-        "updatedAt": "2026-12-04T09:37:00+05:30"
+        "gmp": 21,
+        "gmpPct": 13.82,
+        "estListing": 173,
+        "estProfitPerLot": 2058,
+        "sauda": "1600",
+        "updatedAt": "2026-12-04T20:02:00+05:30"
       }
     ]
   },
@@ -389,11 +389,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_30032026184609_GujaratVictoryForgingsDRHP.pdf",
-    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html"
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/gujrat-victory-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-    "updated": "Dec 4th 2026 09:37 AM",
-    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
+    "updated": "Dec 4th 2026 08:02 PM",
+    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
   }
 }

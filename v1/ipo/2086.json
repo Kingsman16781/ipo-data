@@ -63,20 +63,20 @@
     "anchorLockInRest": "2027-03-11"
   },
   "gmp": {
-    "current": 28,
-    "pct": 11.67,
+    "current": 30,
+    "pct": 12.5,
     "low": 24,
-    "high": 28,
-    "estListing": 268,
-    "estProfitPerLot": 1680,
-    "updatedAt": "2026-12-04T08:37:00+05:30",
+    "high": 30,
+    "estListing": 270,
+    "estProfitPerLot": 1800,
+    "updatedAt": "2026-12-04T19:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 24,
-      "last": 28,
-      "change": 4,
-      "range": 4,
-      "upPct": 50,
+      "last": 30,
+      "change": 6,
+      "range": 6,
+      "upPct": 100,
       "downPct": 0,
       "sessions": 3
     },
@@ -100,12 +100,12 @@
       },
       {
         "date": "2026-12-04",
-        "gmp": 28,
-        "gmpPct": 11.67,
-        "estListing": 268,
-        "estProfitPerLot": 1680,
-        "sauda": "1300",
-        "updatedAt": "2026-12-04T09:37:00+05:30"
+        "gmp": 30,
+        "gmpPct": 12.5,
+        "estListing": 270,
+        "estProfitPerLot": 1800,
+        "sauda": "1400",
+        "updatedAt": "2026-12-04T20:02:00+05:30"
       }
     ]
   },
@@ -437,7 +437,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
-    "updated": "Dec 4th 2026 09:37 AM",
-    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
+    "updated": "Dec 4th 2026 08:02 PM",
+    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
   }
 }

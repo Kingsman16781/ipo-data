@@ -64,21 +64,21 @@
     "anchorLockInRest": "2027-03-10"
   },
   "gmp": {
-    "current": 3,
-    "pct": 4.29,
-    "low": 3,
+    "current": 2,
+    "pct": 2.86,
+    "low": 2,
     "high": 3,
-    "estListing": 73,
-    "estProfitPerLot": 6000,
-    "updatedAt": "2026-12-04T08:37:00+05:30",
+    "estListing": 72,
+    "estProfitPerLot": 4000,
+    "updatedAt": "2026-12-04T19:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
-      "last": 3,
-      "change": 0,
-      "range": 0,
+      "last": 2,
+      "change": -1,
+      "range": 1,
       "upPct": 0,
-      "downPct": 0,
+      "downPct": 50,
       "sessions": 3
     },
     "history": [
@@ -102,12 +102,12 @@
       },
       {
         "date": "2026-12-04",
-        "gmp": 3,
-        "gmpPct": 4.29,
-        "estListing": 73,
-        "estProfitPerLot": 6000,
-        "sauda": "4600",
-        "updatedAt": "2026-12-04T09:37:00+05:30"
+        "gmp": 2,
+        "gmpPct": 2.86,
+        "estListing": 72,
+        "estProfitPerLot": 4000,
+        "sauda": "3000",
+        "updatedAt": "2026-12-04T20:02:00+05:30"
       }
     ]
   },
@@ -381,11 +381,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_30092025052936_Shreyas_DRHP.pdf",
-    "rhp": "https://www.chittorgarh.net/reports/ipo_notes/rhp-shreyasfabtechlimited.pdf"
+    "rhp": "https://www.chittorgarh.net/reports/ipo_notes/rhp-shreyasfabtechlimited.pdf",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/shreyas-fabtech-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/",
-    "updated": "Dec 4th 2026 09:37 AM",
-    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
+    "updated": "Dec 4th 2026 08:02 PM",
+    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
   }
 }

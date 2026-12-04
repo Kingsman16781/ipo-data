@@ -72,20 +72,20 @@
     "anchorLockInRest": "2027-03-08"
   },
   "gmp": {
-    "current": 204,
-    "pct": 31.05,
+    "current": 230,
+    "pct": 35.01,
     "low": 166,
-    "high": 204,
-    "estListing": 861,
-    "estProfitPerLot": 4488,
-    "updatedAt": "2026-12-04T08:37:00+05:30",
+    "high": 230,
+    "estListing": 887,
+    "estProfitPerLot": 5060,
+    "updatedAt": "2026-12-04T19:37:00+05:30",
     "trend": {
-      "direction": "Upward",
+      "direction": "Strong Upward",
       "first": 166,
-      "last": 204,
-      "change": 38,
-      "range": 38,
-      "upPct": 75,
+      "last": 230,
+      "change": 64,
+      "range": 64,
+      "upPct": 100,
       "downPct": 0,
       "sessions": 5
     },
@@ -129,60 +129,61 @@
       },
       {
         "date": "2026-12-04",
-        "gmp": 204,
-        "gmpPct": 31.05,
-        "estListing": 861,
-        "estProfitPerLot": 4488,
-        "sauda": "3400",
-        "updatedAt": "2026-12-04T09:37:00+05:30"
+        "gmp": 230,
+        "gmpPct": 35.01,
+        "estListing": 887,
+        "estProfitPerLot": 5060,
+        "sauda": "3800",
+        "sub": 2.35,
+        "updatedAt": "2026-12-04T20:02:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.77,
-    "asOf": "2026-12-03T17:09:00+05:30",
+    "total": 2.35,
+    "asOf": "2026-12-04T17:10:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.23,
+        "times": 1.48,
         "offered": 8590565,
-        "bid": 1993244,
-        "amountCr": 130.96
+        "bid": 12682758,
+        "amountCr": 833.26
       },
       {
         "key": "nii",
-        "times": 1.88,
+        "times": 5.68,
         "offered": 6442922,
-        "bid": 12086778,
-        "amountCr": 794.1
+        "bid": 36575924,
+        "amountCr": 2403.04
       },
       {
         "key": "bNii",
-        "times": 1.8,
+        "times": 5.59,
         "offered": 4295281,
-        "bid": 7722198,
-        "amountCr": 507.35
+        "bid": 23998766,
+        "amountCr": 1576.72
       },
       {
         "key": "sNii",
-        "times": 2.03,
+        "times": 5.86,
         "offered": 2147641,
-        "bid": 4364580,
-        "amountCr": 286.75
+        "bid": 12577158,
+        "amountCr": 826.32
       },
       {
         "key": "retail",
-        "times": 0.6,
+        "times": 1.42,
         "offered": 15033485,
-        "bid": 8972238,
-        "amountCr": 589.48
+        "bid": 21402040,
+        "amountCr": 1406.11
       },
       {
         "key": "employee",
-        "times": 0.68,
+        "times": 1.49,
         "offered": 133779,
-        "bid": 91080,
-        "amountCr": 5.98
+        "bid": 199738,
+        "amountCr": 13.12
       }
     ],
     "byDay": [
@@ -192,6 +193,13 @@
         "qib": 0.23,
         "nii": 1.88,
         "retail": 0.6
+      },
+      {
+        "date": "2026-12-04",
+        "sub": 2.35,
+        "qib": 1.48,
+        "nii": 5.68,
+        "retail": 1.42
       }
     ],
     "applications": {
@@ -199,33 +207,33 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 5512,
+          "applied": 15155,
           "reserved": 13496,
-          "times": 0.41
+          "times": 1.12
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 14680,
+          "applied": 38924,
           "reserved": 6973,
-          "times": 2.11
+          "times": 5.58
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 353917,
+          "applied": 802884,
           "reserved": 683340,
-          "times": 0.52
+          "times": 1.17
         },
         {
           "key": "employee",
           "label": "Employee",
-          "applied": 1978
+          "applied": 3743
         }
       ],
       "source": "ipoji.com",
-      "total": 376155,
-      "asOf": "2026-12-04T10:05:00+05:30"
+      "total": 860839,
+      "asOf": "2026-12-04T17:05:00+05:30"
     }
   },
   "listing": {
@@ -590,7 +598,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
-    "updated": "Dec 4th 2026 09:37 AM",
-    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
+    "updated": "Dec 4th 2026 08:02 PM",
+    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
   }
 }

@@ -73,13 +73,10 @@
     "anchorLockInRest": "2027-02-03"
   },
   "gmp": {
-    "current": 0.5,
-    "pct": 0.45,
-    "low": 0.5,
+    "low": 0,
     "high": 3,
-    "estListing": 111.5,
-    "estProfitPerLot": 67.5,
-    "updatedAt": "2026-12-04T08:37:00+05:30",
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-04T19:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
@@ -158,60 +155,60 @@
       },
       {
         "date": "2026-12-04",
-        "gmp": 0.5,
-        "gmpPct": 0.45,
-        "estListing": 111.5,
-        "estProfitPerLot": 67.5,
-        "sauda": "100",
-        "updatedAt": "2026-12-04T09:37:00+05:30"
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 111,
+        "estProfitPerLot": 0,
+        "sub": 0.7,
+        "updatedAt": "2026-12-04T20:02:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.23,
-    "asOf": "2026-12-03T17:09:00+05:30",
+    "total": 0.7,
+    "asOf": "2026-12-04T17:56:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.44,
+        "times": 1.69,
         "offered": 14391892,
-        "bid": 6351615,
-        "amountCr": 70.5
+        "bid": 24343335,
+        "amountCr": 270.21
       },
       {
         "key": "nii",
-        "times": 0.08,
+        "times": 0.33,
         "offered": 10793919,
-        "bid": 840105,
-        "amountCr": 9.33
+        "bid": 3533760,
+        "amountCr": 39.22
       },
       {
         "key": "bNii",
-        "times": 0.05,
+        "times": 0.34,
         "offered": 7195946,
-        "bid": 371520,
-        "amountCr": 4.12
+        "bid": 2427435,
+        "amountCr": 26.94
       },
       {
         "key": "sNii",
-        "times": 0.13,
+        "times": 0.31,
         "offered": 3597973,
-        "bid": 468585,
-        "amountCr": 5.2
+        "bid": 1106325,
+        "amountCr": 12.28
       },
       {
         "key": "retail",
-        "times": 0.17,
+        "times": 0.3,
         "offered": 25185811,
-        "bid": 4367520,
-        "amountCr": 48.48
+        "bid": 7450785,
+        "amountCr": 82.7
       },
       {
         "key": "employee",
-        "times": 1.05,
+        "times": 1.88,
         "offered": 123762,
-        "bid": 130275,
-        "amountCr": 1.45
+        "bid": 232335,
+        "amountCr": 2.58
       }
     ],
     "byDay": [
@@ -228,6 +225,13 @@
         "qib": 0.44,
         "nii": 0.08,
         "retail": 0.17
+      },
+      {
+        "date": "2026-12-04",
+        "sub": 0.7,
+        "qib": 1.69,
+        "nii": 0.33,
+        "retail": 0.3
       }
     ],
     "applications": {
@@ -235,33 +239,33 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 25,
+          "applied": 86,
           "reserved": 3804,
-          "times": 0.01
+          "times": 0.02
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 237,
+          "applied": 515,
           "reserved": 1904,
-          "times": 0.12
+          "times": 0.27
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 27083,
+          "applied": 42674,
           "reserved": 186562,
-          "times": 0.15
+          "times": 0.23
         },
         {
           "key": "employee",
           "label": "Employee",
-          "applied": 564
+          "applied": 953
         }
       ],
       "source": "ipoji.com",
-      "total": 27912,
-      "asOf": "2026-12-04T10:09:00+05:30"
+      "total": 44245,
+      "asOf": "2026-12-04T17:57:00+05:30"
     }
   },
   "listing": {
@@ -535,7 +539,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
-    "updated": "Dec 4th 2026 09:37 AM",
-    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
+    "updated": "Dec 4th 2026 08:02 PM",
+    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
   }
 }

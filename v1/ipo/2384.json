@@ -73,7 +73,7 @@
     "high": 5,
     "estListing": 93,
     "estProfitPerLot": 4800,
-    "updatedAt": "2026-12-04T08:37:00+05:30",
+    "updatedAt": "2026-12-04T19:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 5,
@@ -147,13 +147,14 @@
         "estListing": 93,
         "estProfitPerLot": 4800,
         "sauda": "3600",
-        "updatedAt": "2026-12-04T09:37:00+05:30"
+        "sub": 3.6,
+        "updatedAt": "2026-12-04T20:02:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 2.91,
-    "asOf": "2026-12-03T17:09:00+05:30",
+    "total": 3.6,
+    "asOf": "2026-12-04T17:10:00+05:30",
     "categories": [
       {
         "key": "qib",
@@ -164,31 +165,31 @@
       },
       {
         "key": "nii",
-        "times": 7.9,
+        "times": 9.08,
         "offered": 432000,
-        "bid": 3411200,
-        "amountCr": 30.7
+        "bid": 3923200,
+        "amountCr": 35.31
       },
       {
         "key": "bNii",
-        "times": 10.24,
+        "times": 11.76,
         "offered": 288000,
-        "bid": 2948800,
-        "amountCr": 26.54
+        "bid": 3385600,
+        "amountCr": 30.47
       },
       {
         "key": "sNii",
-        "times": 3.21,
+        "times": 3.73,
         "offered": 144000,
-        "bid": 462400,
-        "amountCr": 4.16
+        "bid": 537600,
+        "amountCr": 4.84
       },
       {
         "key": "retail",
-        "times": 1.7,
+        "times": 2.54,
         "offered": 956800,
-        "bid": 1622400,
-        "amountCr": 14.6
+        "bid": 2432000,
+        "amountCr": 21.89
       }
     ],
     "byDay": [
@@ -198,6 +199,13 @@
         "qib": 1.05,
         "nii": 7.9,
         "retail": 1.7
+      },
+      {
+        "date": "2026-12-04",
+        "sub": 3.6,
+        "qib": 1.05,
+        "nii": 9.08,
+        "retail": 2.54
       }
     ],
     "applications": {
@@ -205,28 +213,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 155,
+          "applied": 187,
           "reserved": 60,
-          "times": 2.58
+          "times": 3.12
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 93,
+          "applied": 106,
           "reserved": 30,
-          "times": 3.1
+          "times": 3.53
         },
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 523,
+          "applied": 760,
           "reserved": 299,
-          "times": 1.75
+          "times": 2.54
         }
       ],
       "source": "ipoji.com",
-      "total": 773,
-      "asOf": "2026-12-04T10:05:00+05:30"
+      "total": 1055,
+      "asOf": "2026-12-04T17:55:00+05:30"
     }
   },
   "listing": {
@@ -537,7 +545,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
-    "updated": "Dec 4th 2026 09:37 AM",
-    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
+    "updated": "Dec 4th 2026 08:02 PM",
+    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
   }
 }

@@ -51,6 +51,15 @@
       "amount": 1011780
     }
   },
+  "reservation": {
+    "qib": 8590565,
+    "anchor": 12885843,
+    "nii": 6442922,
+    "sNii": 2147641,
+    "bNii": 4295281,
+    "retail": 15033485,
+    "employee": 133779
+  },
   "dates": {
     "anchorBid": "2026-12-02",
     "open": "2026-12-03",
@@ -63,22 +72,22 @@
     "anchorLockInRest": "2027-03-08"
   },
   "gmp": {
-    "current": 186,
-    "pct": 28.31,
+    "current": 204,
+    "pct": 31.05,
     "low": 166,
-    "high": 186,
-    "estListing": 843,
-    "estProfitPerLot": 4092,
-    "updatedAt": "2026-12-03T07:02:00+05:30",
+    "high": 204,
+    "estListing": 861,
+    "estProfitPerLot": 4488,
+    "updatedAt": "2026-12-04T08:37:00+05:30",
     "trend": {
       "direction": "Upward",
       "first": 166,
-      "last": 186,
-      "change": 20,
-      "range": 20,
-      "upPct": 66.67,
+      "last": 204,
+      "change": 38,
+      "range": 38,
+      "upPct": 75,
       "downPct": 0,
-      "sessions": 4
+      "sessions": 5
     },
     "history": [
       {
@@ -110,14 +119,117 @@
       },
       {
         "date": "2026-12-03",
-        "gmp": 186,
-        "gmpPct": 28.31,
-        "estListing": 843,
-        "estProfitPerLot": 4092,
-        "sauda": "3100",
-        "updatedAt": "2026-12-03T08:02:00+05:30"
+        "gmp": 204,
+        "gmpPct": 31.05,
+        "estListing": 861,
+        "estProfitPerLot": 4488,
+        "sauda": "3400",
+        "sub": 0.77,
+        "updatedAt": "2026-12-03T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-04",
+        "gmp": 204,
+        "gmpPct": 31.05,
+        "estListing": 861,
+        "estProfitPerLot": 4488,
+        "sauda": "3400",
+        "updatedAt": "2026-12-04T09:37:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.77,
+    "asOf": "2026-12-03T17:09:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0.23,
+        "offered": 8590565,
+        "bid": 1993244,
+        "amountCr": 130.96
+      },
+      {
+        "key": "nii",
+        "times": 1.88,
+        "offered": 6442922,
+        "bid": 12086778,
+        "amountCr": 794.1
+      },
+      {
+        "key": "bNii",
+        "times": 1.8,
+        "offered": 4295281,
+        "bid": 7722198,
+        "amountCr": 507.35
+      },
+      {
+        "key": "sNii",
+        "times": 2.03,
+        "offered": 2147641,
+        "bid": 4364580,
+        "amountCr": 286.75
+      },
+      {
+        "key": "retail",
+        "times": 0.6,
+        "offered": 15033485,
+        "bid": 8972238,
+        "amountCr": 589.48
+      },
+      {
+        "key": "employee",
+        "times": 0.68,
+        "offered": 133779,
+        "bid": 91080,
+        "amountCr": 5.98
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-03",
+        "sub": 0.77,
+        "qib": 0.23,
+        "nii": 1.88,
+        "retail": 0.6
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 5512,
+          "reserved": 13496,
+          "times": 0.41
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 14680,
+          "reserved": 6973,
+          "times": 2.11
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 353917,
+          "reserved": 683340,
+          "times": 0.52
+        },
+        {
+          "key": "employee",
+          "label": "Employee",
+          "applied": 1978
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 376155,
+      "asOf": "2026-12-04T10:05:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "ENCUBE"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
@@ -132,7 +244,7 @@
       },
       {
         "type": "p",
-        "text": "Encube Ethicals IPO opens for subscription on Dec 3, 2026 and closes on Dec 7, 2026. The allotment for the Encube Ethicals IPO is expected to be finalized on Dec 8, 2026. Encube Ethicals IPO will list on NSE and BSE with a tentative listing date fixed as Dec 10, 2026."
+        "text": "Encube Ethicals IPO bidding opened for subscription on Dec 3, 2026 and will close on Dec 7, 2026. The allotment for the Encube Ethicals IPO is expected to be finalized on Dec 8, 2026. Encube Ethicals IPO will list on NSE and BSE with a tentative listing date fixed as Dec 10, 2026."
       },
       {
         "type": "p",
@@ -478,7 +590,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
-    "updated": "Dec 3rd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
+    "updated": "Dec 4th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
   }
 }

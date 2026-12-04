@@ -1,0 +1,452 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2391,
+  "name": "Aditya Creative Ornaments",
+  "companyName": "Aditya Creative Ornaments Ltd.",
+  "category": "SME",
+  "exchange": "NSE SME",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Gems, Jewellery And Watches",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 101,
+    "priceHigh": 106,
+    "faceValue": 10,
+    "lot": 1200,
+    "sizeCr": 55.08,
+    "freshCr": 52.28,
+    "totalShares": 5196000,
+    "marketCapCr": 190.55,
+    "peIssue": 10.7,
+    "pePostIssue": 11.06,
+    "eps": 9.91,
+    "epsPostIssue": 9.58
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 2400,
+      "lots": 2,
+      "amount": 254400
+    },
+    "retailMax": {
+      "shares": 2400,
+      "lots": 2,
+      "amount": 254400
+    },
+    "sHniMin": {
+      "shares": 3600,
+      "lots": 3,
+      "amount": 381600
+    },
+    "bHniMin": {
+      "shares": 9600,
+      "lots": 8,
+      "amount": 1017600
+    }
+  },
+  "reservation": {
+    "nii": 1185600,
+    "retail": 2760000,
+    "marketMaker": 264000
+  },
+  "dates": {
+    "anchorBid": "2026-12-08",
+    "open": "2026-12-09",
+    "close": "2026-12-11",
+    "boa": "2026-12-14",
+    "refund": "2026-12-15",
+    "dematCredit": "2026-12-15",
+    "listing": "2026-12-16",
+    "anchorLockIn50": "2027-01-13",
+    "anchorLockInRest": "2027-03-14"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-04T08:29:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-04",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 106,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-04T09:36:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Integrated Registry Management Services Pvt.Ltd.",
+    "code": "INTEGRATED",
+    "email": "giri@integratedindia.in"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Aditya Creative Ornaments IPO is a book-built issue of ₹55.08 crores. The issue is entirely a fresh issue of 51.96 lakh shares of ₹55.08 crore."
+      },
+      {
+        "type": "p",
+        "text": "Aditya Creative Ornaments IPO opens for subscription on Dec 9, 2026 and closes on Dec 11, 2026. The allotment for the Aditya Creative Ornaments IPO is expected to be finalized on Dec 14, 2026. Aditya Creative Ornaments IPO will list on the NSE SME with a tentative listing date fixed as Dec 16, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Aditya Creative Ornaments IPO is set issue price band at ₹101 to ₹106 per share. The lot size for an application is 1,200 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,54,400 (2,400 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (3,600 shares), amounting to ₹3,81,600."
+      },
+      {
+        "type": "p",
+        "text": "SVK Finvalue Advisors Pvt.Ltd. is the book running lead manager and Integrated Registry Management Services Pvt.Ltd. is the registrar of the issue. The Market Maker of the company is SKSE Securities Ltd."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Aditya Creative Ornaments IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated on October 11, 2024, Aditya Creative Ornaments Limited is engaged in the designing, development and manufacturing of contemporary and lightweight gold jewellery, primarily under a Business-to-Business (“B2B”) model. The Company offers a diversified portfolio of gold jewellery in 14, 18, 20 and 22 carat purity variants, including rings, earrings, pendants, necklaces and bracelets. Its products cater to daily wear, festive and bridal segments and include jewellery studded with cubic zirconia (“CZ”), coloured stones and other decorative embellishments. The Company has progressively expanded its offerings into lightweight and ultra-lightweight jewellery, focusing on contemporary designs across different price points. As of the date of the Red Herring Prospectus, its catalogue comprised over 31,000 designs, which are periodically refreshed in line with changing market trends and seasonal demand."
+      },
+      {
+        "type": "p",
+        "text": "The Company operates an integrated design and manufacturing facility in Rajkot, Gujarat, spread across approximately 10,174.26 square feet. Its manufacturing process involves procuring gold bullion and other raw materials and converting them into finished jewellery. The facility has an annual production capacity of 265 kg of gold jewellery, effective April 2026. Its design capabilities are supported by an exclusive design studio and a team of in-house and contractual designers involved in trend research, design conceptualisation and new collection development. The Company primarily supplies jewellery in bulk to wholesalers, retailers and showrooms."
+      },
+      {
+        "type": "p",
+        "text": "The Company follows a B2B sales model supported by a proprietary mobile application, “Aditya Creative Ornaments”, launched in 2026 on Android and iOS platforms. The application enables selected customers and sales personnel to browse designs, select products and facilitate bulk order placement and management. Its sales team also assists customers who do not have direct application access. The Company holds memberships with industry organisations including the Gem & Jewellery Export Promotion Council (“GJEPC”), All India Gem and Jewellery Domestic Council (“GJC”), Jewellers Association of Ahmedabad (“JAA”) and World Gold Council (“WGC”)."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, the Company, along with its wholly owned subsidiary, had a total workforce of 60 employees, comprising 23 production personnel, 14 designers, 7 sales personnel and employees across administration and HR, finance, information technology, quality control and management functions."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Integrated Design and Manufacturing Capabilities."
+      },
+      {
+        "type": "li",
+        "text": "Established B2B Customer Relationships and Repeat Business."
+      },
+      {
+        "type": "li",
+        "text": "Extensive Design Catalogue Comprising Over 31,000 Designs."
+      },
+      {
+        "type": "li",
+        "text": "Membership in Recognised Gems and Jewellery Industry Associations."
+      },
+      {
+        "type": "li",
+        "text": "Technology-Enabled B2B Ordering Through a Proprietary Mobile Application."
+      },
+      {
+        "type": "li",
+        "text": "Modern Manufacturing Infrastructure with an Annual Capacity of 265 Kg."
+      },
+      {
+        "type": "li",
+        "text": "In-House Design Studio Supported by Skilled Designers and Artisans."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Product Portfolio Across Multiple Jewellery Categories and Gold Purity Variants."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Aditya Creative Ornaments Limited specialises in the conceptualisation, design and production of modern, lightweight gold jewellery, with its business operations primarily focused on the business-to-business (B2B) segment. The company offers jewellery in 14, 18, 20 and 22 carat gold, covering product categories such as rings, earrings, pendants, necklaces and bracelets. Its collections are designed for everyday use, festive occasions and bridal wear, with products featuring cubic zirconia (CZ), coloured gemstones and other decorative elements. The company places particular emphasis on lightweight and ultra-lightweight jewellery, offering contemporary designs across various customer preferences and price segments. As mentioned in its Red Herring Prospectus, its product catalogue featured more than 31,000 designs, with regular additions and modifications to reflect evolving fashion preferences and seasonal buying patterns."
+      },
+      {
+        "type": "p",
+        "text": "The company operates an integrated jewellery design and manufacturing unit in Rajkot, Gujarat, covering approximately 10,174.26 square feet. Its production activities involve sourcing gold bullion and other necessary materials and processing them into finished jewellery products. The facility has an installed annual manufacturing capacity of 265 kg of gold jewellery, effective April 2026. Product development is supported by a dedicated design studio and a team of in-house and contractual designers who undertake market trend analysis, create new designs and develop jewellery collections. The company primarily undertakes bulk sales to wholesalers, retail jewellers and jewellery showrooms."
+      },
+      {
+        "type": "p",
+        "text": "Aditya Creative Ornaments follows a B2B distribution approach and has introduced a dedicated mobile application under the name \"Aditya Creative Ornaments\" for Android and iOS users in 2026. The platform allows authorised customers and sales representatives to explore the available designs, shortlist jewellery products and place and manage bulk orders. For customers who are not directly connected to the application, the company's sales representatives provide assistance throughout the ordering process. The company is also associated with several established industry bodies, including the Gem & Jewellery Export Promotion Council (GJEPC), All India Gem and Jewellery Domestic Council (GJC), Jewellers Association of Ahmedabad (JAA) and World Gold Council (WGC)."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "End-to-end operational capabilities covering jewellery designing, product development and manufacturing."
+      },
+      {
+        "type": "li",
+        "text": "Established B2B distribution network supported by customer relationships and recurring business opportunities."
+      },
+      {
+        "type": "li",
+        "text": "Large and regularly updated jewellery collection featuring more than 31,000 designs."
+      },
+      {
+        "type": "li",
+        "text": "Industry recognition through associations with leading domestic and international jewellery organisations."
+      },
+      {
+        "type": "li",
+        "text": "Digital ordering infrastructure through a dedicated mobile application for B2B customers and sales representatives."
+      },
+      {
+        "type": "li",
+        "text": "Dedicated manufacturing facility with an annual installed production capacity of 265 kg of gold jewellery."
+      },
+      {
+        "type": "li",
+        "text": "In-house design expertise supported by a specialised studio and a team of designers."
+      },
+      {
+        "type": "li",
+        "text": "Broad jewellery offerings across different gold purities, product categories, designs and price segments."
+      }
+    ],
+    "promoters": "Jugalkumar Mukeshbhai Patadiya, Jaswantiben Mukeshbhai Patadia, Deepa Jugalbhai Patadiya",
+    "promoterHoldingPre": 97.41,
+    "promoterHoldingPost": 69.26,
+    "address": "Revenue Survey No. 214, Plot No. 2, Sardar Ind. Estate, Opp Hyundai Car Show Room, 80 feet Main Road, Rajkot, Gujarat",
+    "phone": "92130 16813",
+    "email": "cs@adityaco.in",
+    "website": "https://adityaco.in/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 52.99,
+      "roce": 28.81,
+      "debtEquity": 1.07,
+      "ronw": 41.89,
+      "patMargin": 8.09,
+      "ebitdaMargin": 11.67,
+      "priceToBook": 4.48,
+      "nav": 23.66
+    },
+    {
+      "asOf": "2026-09-30",
+      "roe": 24.92,
+      "roce": 16.57,
+      "debtEquity": 0.96,
+      "ronw": 22.16,
+      "patMargin": 8.47,
+      "ebitdaMargin": 12.99,
+      "priceToBook": 3.49,
+      "nav": 30.39
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Sep 2026",
+        "date": "2026-09-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          83.26,
+          67.87,
+          32.71,
+          12.15
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          101.8,
+          156.61,
+          70.57,
+          58
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          8.61,
+          12.66,
+          8,
+          2.53
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          13.2,
+          18.26,
+          11.47,
+          4.68
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          38.84,
+          30.23,
+          17.57,
+          5.41
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          26.06,
+          17.45,
+          10.47,
+          2.46
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          37.37,
+          32.3,
+          13.07,
+          3.27
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Funding working capital requirements of the Company",
+      "amountCr": 31.15
+    },
+    {
+      "text": "Funding the capital expenditure requirements for- the acquisition of machinery and equipment to support the expansion and strengthening of the operational capabilities",
+      "amountCr": 4.78
+    },
+    {
+      "text": "Funding the capital expenditure requirements for- the establishment of proposed new branches and the improvement & upgradation of existing branches and design studio",
+      "amountCr": 2.1
+    },
+    {
+      "text": "Funding the capital expenditure requirements for- acquisition of advanced jewellery design software",
+      "amountCr": 0.62
+    },
+    {
+      "text": "General Corporate Purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 38.65
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Aditya Creative Ornaments Ltd.",
+        "9.91",
+        "9.91",
+        "23.66",
+        "",
+        "41.89",
+        "",
+        "Consolidated"
+      ],
+      [
+        "Shanti Gold International Ltd.",
+        "21.22",
+        "21.22",
+        "83.00",
+        "10.29",
+        "23.42",
+        "2.63",
+        "Consolidated"
+      ],
+      [
+        "Rbz Jewellers Ltd.",
+        "13.70",
+        "13.70",
+        "74.96",
+        "11.65",
+        "18.28",
+        "2.15",
+        "Consolidated"
+      ],
+      [
+        "Sky Gold & Diamonds Ltd.",
+        "18.07",
+        "18.06",
+        "77.86",
+        "46.43",
+        "23.37",
+        "10.88",
+        "Consolidated"
+      ],
+      [
+        "Utssav Cz Gold Jewels Ltd.",
+        "24.60",
+        "23.95",
+        "81.95",
+        "24.29",
+        "29.84",
+        "7.17",
+        "Consolidated"
+      ],
+      [
+        "Khazanchi Jewellers Ltd.",
+        "36.10",
+        "36.10",
+        "129.14",
+        "19.58",
+        "27.98",
+        "5.47",
+        "Consolidated"
+      ],
+      [
+        "Advit Jewels Ltd.",
+        "10.74",
+        "10.74",
+        "28.93",
+        "29.80",
+        "37.14",
+        "11.43",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_25082026234956_ACOL_DRHP.pdf",
+    "rhp": "https://www.svkfinvalue.com/wp-content/uploads/2026/08/Red_Herring_Prospectus.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/",
+    "updated": "Dec 4th 2026 09:36 AM",
+    "gmpUpdatedAt": "2026-12-04T08:29:00+05:30"
+  }
+}

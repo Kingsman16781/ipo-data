@@ -77,16 +77,16 @@
     "high": 24,
     "estListing": 83,
     "estProfitPerLot": 4050,
-    "updatedAt": "2026-12-03T07:02:00+05:30",
+    "updatedAt": "2026-12-04T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 23,
       "last": 18,
       "change": -5,
       "range": 9,
-      "upPct": 18.18,
-      "downPct": 45.45,
-      "sessions": 12
+      "upPct": 16.67,
+      "downPct": 41.67,
+      "sessions": 13
     },
     "history": [
       {
@@ -193,48 +193,58 @@
         "estListing": 83,
         "estProfitPerLot": 4050,
         "sauda": "3100",
-        "updatedAt": "2026-12-03T08:02:00+05:30"
+        "sub": 31.21,
+        "updatedAt": "2026-12-03T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-04",
+        "gmp": 18,
+        "gmpPct": 27.69,
+        "estListing": 83,
+        "estProfitPerLot": 4050,
+        "sauda": "3100",
+        "updatedAt": "2026-12-04T09:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 8.12,
-    "asOf": "2026-12-02T17:56:00+05:30",
+    "total": 31.21,
+    "asOf": "2026-12-03T17:09:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.77,
+        "times": 0.9,
         "offered": 5394600,
-        "bid": 4151700,
-        "amountCr": 26.99
+        "bid": 4874625,
+        "amountCr": 31.69
       },
       {
         "key": "nii",
-        "times": 13.08,
+        "times": 69.75,
         "offered": 4060800,
-        "bid": 53108100,
-        "amountCr": 345.2
+        "bid": 283235625,
+        "amountCr": 1841.03
       },
       {
         "key": "bNii",
-        "times": 10.9,
+        "times": 65.48,
         "offered": 2707200,
-        "bid": 29514600,
-        "amountCr": 191.84
+        "bid": 177269175,
+        "amountCr": 1152.25
       },
       {
         "key": "sNii",
-        "times": 17.43,
+        "times": 78.28,
         "offered": 1353600,
-        "bid": 23593500,
-        "amountCr": 153.36
+        "bid": 105966450,
+        "amountCr": 688.78
       },
       {
         "key": "retail",
-        "times": 10.18,
+        "times": 31.95,
         "offered": 9454500,
-        "bid": 96261975,
-        "amountCr": 625.7
+        "bid": 302073075,
+        "amountCr": 1963.47
       }
     ],
     "byDay": [
@@ -244,6 +254,13 @@
         "qib": 0.77,
         "nii": 13.08,
         "retail": 10.18
+      },
+      {
+        "date": "2026-12-03",
+        "sub": 31.21,
+        "qib": 0.9,
+        "nii": 69.75,
+        "retail": 31.95
       }
     ],
     "applications": {
@@ -251,28 +268,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 1873,
+          "applied": 13526,
           "reserved": 859,
-          "times": 2.18
+          "times": 15.75
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 7162,
+          "applied": 35741,
           "reserved": 430,
-          "times": 16.66
+          "times": 83.12
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 356123,
+          "applied": 1215340,
           "reserved": 42020,
-          "times": 8.48
+          "times": 28.92
         }
       ],
       "source": "ipoji.com",
-      "total": 365917,
-      "asOf": "2026-12-02T17:55:00+05:30"
+      "total": 1265410,
+      "asOf": "2026-12-04T10:09:00+05:30"
     }
   },
   "listing": {
@@ -556,7 +573,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
-    "updated": "Dec 3rd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
+    "updated": "Dec 4th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
   }
 }

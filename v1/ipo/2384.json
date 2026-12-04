@@ -73,7 +73,7 @@
     "high": 5,
     "estListing": 93,
     "estProfitPerLot": 4800,
-    "updatedAt": "2026-12-03T07:02:00+05:30",
+    "updatedAt": "2026-12-04T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 5,
@@ -81,8 +81,8 @@
       "change": -2,
       "range": 2,
       "upPct": 0,
-      "downPct": 20,
-      "sessions": 6
+      "downPct": 16.67,
+      "sessions": 7
     },
     "history": [
       {
@@ -137,9 +137,100 @@
         "estListing": 93,
         "estProfitPerLot": 4800,
         "sauda": "3600",
-        "updatedAt": "2026-12-03T08:02:00+05:30"
+        "sub": 2.91,
+        "updatedAt": "2026-12-03T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-04",
+        "gmp": 3,
+        "gmpPct": 3.33,
+        "estListing": 93,
+        "estProfitPerLot": 4800,
+        "sauda": "3600",
+        "updatedAt": "2026-12-04T09:37:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 2.91,
+    "asOf": "2026-12-03T17:09:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 1.05,
+        "offered": 532800,
+        "bid": 556800,
+        "amountCr": 5.01
+      },
+      {
+        "key": "nii",
+        "times": 7.9,
+        "offered": 432000,
+        "bid": 3411200,
+        "amountCr": 30.7
+      },
+      {
+        "key": "bNii",
+        "times": 10.24,
+        "offered": 288000,
+        "bid": 2948800,
+        "amountCr": 26.54
+      },
+      {
+        "key": "sNii",
+        "times": 3.21,
+        "offered": 144000,
+        "bid": 462400,
+        "amountCr": 4.16
+      },
+      {
+        "key": "retail",
+        "times": 1.7,
+        "offered": 956800,
+        "bid": 1622400,
+        "amountCr": 14.6
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-03",
+        "sub": 2.91,
+        "qib": 1.05,
+        "nii": 7.9,
+        "retail": 1.7
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 155,
+          "reserved": 60,
+          "times": 2.58
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 93,
+          "reserved": 30,
+          "times": 3.1
+        },
+        {
+          "key": "retail",
+          "label": "Individual",
+          "applied": 523,
+          "reserved": 299,
+          "times": 1.75
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 773,
+      "asOf": "2026-12-04T10:05:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "VRCL"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
@@ -154,7 +245,7 @@
       },
       {
         "type": "p",
-        "text": "Vishwas Refoils & Consumer IPO opens for subscription on Dec 3, 2026 and closes on Dec 7, 2026. The allotment for the Vishwas Refoils & Consumer IPO is expected to be finalized on Dec 8, 2026. Vishwas Refoils & Consumer IPO will list on the BSE SME with a tentative listing date fixed as Dec 10, 2026."
+        "text": "Vishwas Refoils & Consumer IPO bidding opened for subscription on Dec 3, 2026 and will close on Dec 7, 2026. The allotment for the Vishwas Refoils & Consumer IPO is expected to be finalized on Dec 8, 2026. Vishwas Refoils & Consumer IPO will list on the BSE SME with a tentative listing date fixed as Dec 10, 2026."
       },
       {
         "type": "p",
@@ -441,12 +532,12 @@
   },
   "documents": {
     "drhp": "https://www.bsesme.com/download/363563/SME_IPO%20InPrinciple/DRHP_Draft_Abridged_Prospectus_VRCL_20260822070230.zip",
-    "rhp": "https://vishwasrefoils.com/static/media/RHP.20261125.pdf",
+    "rhp": "https://www.bseindia.com/downloads/ipo/RHP_VRCL_25112026_011220261219.zip",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/vishwas-refoils-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
-    "updated": "Dec 3rd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
+    "updated": "Dec 4th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
   }
 }

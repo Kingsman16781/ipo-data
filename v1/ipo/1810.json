@@ -13,6 +13,7 @@
     "type": "Book Build Issue",
     "priceLow": 181,
     "priceHigh": 191,
+    "finalPrice": 191,
     "faceValue": 2,
     "lot": 78,
     "sizeCr": 360.76,
@@ -72,13 +73,13 @@
     "anchorLockInRest": "2027-02-28"
   },
   "gmp": {
-    "current": 1,
-    "pct": 0.52,
+    "current": 1.5,
+    "pct": 0.79,
     "low": 1,
     "high": 21,
-    "estListing": 192,
-    "estProfitPerLot": 78,
-    "updatedAt": "2026-12-03T07:02:00+05:30",
+    "estListing": 192.5,
+    "estProfitPerLot": 117,
+    "updatedAt": "2026-12-03T09:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 12,
@@ -217,12 +218,12 @@
       },
       {
         "date": "2026-12-03",
-        "gmp": 1,
-        "gmpPct": 0.52,
-        "estListing": 192,
-        "estProfitPerLot": 78,
+        "gmp": 1.5,
+        "gmpPct": 0.79,
+        "estListing": 192.5,
+        "estProfitPerLot": 117,
         "sauda": "100",
-        "updatedAt": "2026-12-03T08:02:00+05:30"
+        "updatedAt": "2026-12-03T09:37:00+05:30"
       }
     ]
   },
@@ -319,6 +320,8 @@
     }
   },
   "listing": {
+    "price": 192,
+    "gainPct": 0.52,
     "nseSymbol": "FOODLINK",
     "isin": "INE0PJD01021"
   },
@@ -335,11 +338,11 @@
       },
       {
         "type": "p",
-        "text": "Foodlink F&B Holdings (India) IPO bidding started from Nov 26, 2026 and ended on Nov 30, 2026. The allotment for Foodlink F&B Holdings (India) IPO was finalized on Dec 1, 2026. Foodlink F&B Holdings (India) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 3, 2026."
+        "text": "Foodlink F&B Holdings (India) IPO bidding started from Nov 26, 2026 and ended on Nov 30, 2026. The allotment for Foodlink F&B Holdings (India) IPO was finalized on Dec 1, 2026. The shares got listed on NSE and BSE on Dec 3, 2026."
       },
       {
         "type": "p",
-        "text": "Foodlink F&B Holdings (India) IPO is set issue price band at ₹181 to ₹191 per share. The lot size for an application is 78 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,898 (78 shares) (based on upper price)."
+        "text": "Foodlink F&B Holdings (India) IPO is set final issue price at ₹191 per share. The lot size for an application is 78 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,898 (78 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -617,7 +620,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/foodlink-fb-ipo/1810/",
-    "updated": "Dec 3rd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
+    "updated": "Dec 3rd 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-03T09:37:00+05:30"
   }
 }

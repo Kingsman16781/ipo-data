@@ -6,7 +6,7 @@
   "companyName": "Shree Balajee Tapes & Packaging Ltd.",
   "category": "SME",
   "exchange": "NSE SME",
-  "status": "upcoming",
+  "status": "open",
   "rating": 1,
   "sector": "Other Industrial Products",
   "issue": {
@@ -19,10 +19,10 @@
     "freshCr": 15.7,
     "totalShares": 1450800,
     "marketCapCr": 62.4,
-    "peIssue": 35.51,
-    "pePostIssue": 48.31,
-    "eps": 3.21,
-    "epsPostIssue": 2.36
+    "peIssue": 16.4,
+    "pePostIssue": 15.55,
+    "eps": 6.95,
+    "epsPostIssue": 7.33
   },
   "lotTiers": {
     "retailMin": {
@@ -47,6 +47,8 @@
     }
   },
   "reservation": {
+    "nii": 686400,
+    "retail": 691200,
     "marketMaker": 73200
   },
   "dates": {
@@ -61,20 +63,23 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-03T06:57:00+05:30",
+    "updatedAt": "2026-12-04T08:28:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 114,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-03T07:54:00+05:30"
+        "updatedAt": "2026-12-04T09:29:00+05:30"
       }
     ]
+  },
+  "listing": {
+    "nseSymbol": "SHREEBALAJEE"
   },
   "registrar": {
     "name": "MAS Services Ltd.",
@@ -97,7 +102,7 @@
       },
       {
         "type": "p",
-        "text": "Credora Partners Pvt.Ltd. is the book running lead manager and MAS Services Ltd. is the registrar of the issue."
+        "text": "Credora Partners Pvt.Ltd. is the book running lead manager and MAS Services Ltd. is the registrar of the issue. The Market Maker of the company is Mansi Share & Stock Broking Pvt.Ltd."
       },
       {
         "type": "p",
@@ -107,31 +112,27 @@
     "about": [
       {
         "type": "p",
-        "text": "Incorporated in March 2025, Shree Balajee Tapes and Packaging Limited is engaged in the manufacturing and supply of BOPP tapes, paper tubes, paper cores, paper cones, HM-HDPE bags and sleeves, box strapping products and other allied packaging products. The Company was originally established as a partnership firm under the name “Shree Balajee Enterprises” in 2005 and was subsequently converted into a public limited company."
+        "text": "Incorporated on March 25, 2025, as Shree Balajee Tapes and Packaging Limited, the Company is engaged in the manufacturing and supply of packaging and allied products. The Company manufactures and supplies a diversified range of packaging products, including Biaxially Oriented Polypropylene (“BOPP”) tapes, paper tubes, paper cores, paper cones, High Molecular-High-Density Polyethylene (“HM-HDPE”) bags and sleeves, box strapping products and other allied products. These products are used for packaging, sealing, bundling, winding, storage and transportation across industries such as FMCG, printing and packaging, textiles and garments, pharmaceuticals and manufacturing. The Company also manufactures products based on customer-specific requirements, including dimensions, strength, thickness and other technical specifications."
       },
       {
         "type": "p",
-        "text": "The Company's products are primarily used for packaging, sealing, bundling, winding, storage and transportation applications. Its diversified product portfolio caters to customers across industries including FMCG, printing and packaging, textiles and garments, pharmaceuticals, manufacturing and other industrial sectors. The Company manufactures products according to customer requirements, including specifications relating to dimensions, strength, thickness and other application-specific parameters."
+        "text": "The Company operates through multiple manufacturing facilities located in Assam and Rajasthan. Its facilities at Changsari and Rangia in Assam manufacture BOPP tapes and other packaging products, while its subsidiary, Shree Balajee Tapes Private Limited, operates a manufacturing facility at Niwai, Rajasthan, for BOPP tapes. The Company also has a facility under construction through its subsidiary, Jeripack LLP, at Kamalpur, Assam, which is proposed to manufacture LLDPE shrink films and stretch films. Additionally, the Company proposes to manufacture adhesives and inks at its Changsari facility. Its manufacturing infrastructure is supported by machinery, material-handling equipment and quality inspection procedures at various stages of production."
       },
       {
         "type": "p",
-        "text": "The Company primarily markets its products across the North-Eastern region of India, while its subsidiary operations have enabled a growing presence across various states. It has also entered the international market, receiving its first export order from Bhutan in May 2026. The Company operates with an ISO 9001:2015 certified quality management system and is promoted by Alok Sonthalia and Sinu Sonthalia, who bring experience in the packaging and adhesive industry."
+        "text": "The Company primarily markets and supplies its products across the North-Eastern region of India and, through its subsidiary operations, has expanded its presence across other states. It follows a customer-oriented manufacturing approach, offering products tailored to different industrial packaging requirements. As part of its international expansion initiatives, the Company received its first export order from Bhutan pursuant to a purchase order dated May 28, 2026."
       },
       {
         "type": "p",
-        "text": "As of August 20, 2026, the Company had 40 employees across management, finance, compliance, HR, operations, administration and logistics functions."
+        "text": "As of October 31, 2026, the Company had 40 employees on its payroll across operations, administration and logistics, director and management, accounts and finance, legal and compliance, and human resources."
       },
       {
         "type": "h",
-        "text": "Strengths"
+        "text": "Competitive Strengths"
       },
       {
         "type": "li",
-        "text": "Diversified Product Portfolio Across Packaging Categories."
-      },
-      {
-        "type": "li",
-        "text": "Integrated Manufacturing Operations."
+        "text": "Established Customer and Supplier Relationships."
       },
       {
         "type": "li",
@@ -139,7 +140,23 @@
       },
       {
         "type": "li",
-        "text": "Growing Presence Across Domestic and International Markets."
+        "text": "Expanding Geographic Reach and Initial Entry into Export Markets."
+      },
+      {
+        "type": "li",
+        "text": "Integrated Manufacturing Operations Across Multiple Facilities."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Product Portfolio Across Multiple Packaging Categories."
+      },
+      {
+        "type": "li",
+        "text": "Presence Across Assam and Rajasthan Through Own and Subsidiary Facilities."
+      },
+      {
+        "type": "li",
+        "text": "Customised Packaging Solutions Catering to Diverse Industrial Requirements."
       }
     ],
     "business": [
@@ -178,8 +195,11 @@
     },
     {
       "asOf": "2026-09-30",
+      "roe": 25.66,
       "roce": 18.95,
+      "debtEquity": 0.75,
       "ronw": 25.66,
+      "patMargin": 24.37,
       "ebitdaMargin": 36.21,
       "priceToBook": 5.2,
       "nav": 21.94
@@ -188,6 +208,14 @@
   "financials": {
     "unit": "₹ Cr",
     "periods": [
+      {
+        "label": "30 Sep 2026",
+        "date": "2026-09-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
       {
         "label": "31 Mar 2025",
         "date": "2025-03-31"
@@ -201,6 +229,8 @@
       {
         "label": "Assets",
         "values": [
+          22.97,
+          13.68,
           8.22,
           7.83
         ]
@@ -208,6 +238,8 @@
       {
         "label": "Total Income",
         "values": [
+          8.24,
+          14.17,
           11.62,
           8.29
         ]
@@ -215,6 +247,8 @@
       {
         "label": "Profit After Tax",
         "values": [
+          2.01,
+          2.8,
           1.29,
           0.79
         ]
@@ -222,6 +256,8 @@
       {
         "label": "EBITDA",
         "values": [
+          2.98,
+          3.92,
           2.4,
           1.35
         ]
@@ -229,13 +265,26 @@
       {
         "label": "NET Worth",
         "values": [
+          8.82,
+          6.82,
           4.02,
           3.29
         ]
       },
       {
+        "label": "Reserves and Surplus",
+        "values": [
+          4.81,
+          2.8,
+          null,
+          null
+        ]
+      },
+      {
         "label": "Total Borrowing",
         "values": [
+          6.59,
+          2.62,
           1.47,
           1.98
         ]
@@ -252,11 +301,16 @@
       "amountCr": 3
     },
     {
-      "text": "General corporate purposes"
+      "text": "General corporate purposes",
+      "amountCr": 2.2
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 1.98
     },
     {
       "text": "Total",
-      "amountCr": 12.35
+      "amountCr": 16.54
     }
   ],
   "peers": {
@@ -277,10 +331,10 @@
         "22.85",
         "25.66",
         "5.43",
-        ""
+        "Consolidated"
       ],
       [
-        "Srivasavi Adhesive Tapes Limited",
+        "Srivasavi Adhesive Tapes Ltd.",
         "2.68",
         "35.64",
         "31.34",
@@ -289,7 +343,7 @@
         ""
       ],
       [
-        "Sonal Adhesives Ltd",
+        "Sonal Adhesives Ltd.",
         "0.71",
         "17.80",
         "57.75",
@@ -300,11 +354,12 @@
     ]
   },
   "documents": {
-    "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_24082026122957_DraftProspectus.zip"
+    "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_24082026122957_DraftProspectus.zip",
+    "prospectus": "https://shreebalajeegroup.com/wp-content/uploads/2026/12/Prospectus_Shree-Balajee.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/",
-    "updated": "Dec 3rd 2026 07:54 AM",
-    "gmpUpdatedAt": "2026-12-03T06:57:00+05:30"
+    "updated": "Dec 4th 2026 09:29 AM",
+    "gmpUpdatedAt": "2026-12-04T08:28:00+05:30"
   }
 }

@@ -1,0 +1,437 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 1614,
+  "name": "Veritas Finance",
+  "companyName": "Veritas Finance Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Non Banking Financial Company (NBFC)",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 333,
+    "priceHigh": 351,
+    "faceValue": 10,
+    "lot": 42,
+    "sizeCr": 1183.57,
+    "freshCr": 900,
+    "ofsCr": 283.57,
+    "totalShares": 33719991,
+    "marketCapCr": 5508.08,
+    "peIssue": 13.95,
+    "pePostIssue": 13.17,
+    "eps": 25.17,
+    "epsPostIssue": 26.66
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 42,
+      "lots": 1,
+      "amount": 14742
+    },
+    "retailMax": {
+      "shares": 546,
+      "lots": 13,
+      "amount": 191646
+    },
+    "sHniMin": {
+      "shares": 588,
+      "lots": 14,
+      "amount": 206388
+    },
+    "sHniMax": {
+      "shares": 2814,
+      "lots": 67,
+      "amount": 987714
+    },
+    "bHniMin": {
+      "shares": 2856,
+      "lots": 68,
+      "amount": 1002456
+    }
+  },
+  "dates": {
+    "anchorBid": "2026-12-08",
+    "open": "2026-12-09",
+    "close": "2026-12-11",
+    "boa": "2026-12-14",
+    "refund": "2026-12-15",
+    "dematCredit": "2026-12-15",
+    "anchorLockIn50": "2027-01-13",
+    "anchorLockInRest": "2027-03-14"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-04T08:30:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-04",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 351,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-04T09:35:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Kfin Technologies Ltd.",
+    "code": "KFIN",
+    "email": "veritas.ipo@kfintech.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Veritas Finance IPO is a book-built issue of ₹1,183.57 crores. The issue is a combination of fresh issue of 2.56 crore shares aggregating to ₹900.00 crores and offer for sale of 80.79 lakh shares aggregating to ₹283.57 crores."
+      },
+      {
+        "type": "p",
+        "text": "Veritas Finance IPO opens for subscription on Dec 9, 2026 and closes on Dec 11, 2026. The allotment for the Veritas Finance IPO is expected to be finalized on Dec 14, 2026. Veritas Finance IPO will list on NSE and BSE with a tentative listing date fixed as Dec 16, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Veritas Finance IPO is set issue price band at ₹333 to ₹351 per share. The lot size for an application is 42 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,742 (42 shares) (based on upper price)."
+      },
+      {
+        "type": "p",
+        "text": "ICICI Securities Ltd. is the book running lead manager and Kfin Technologies Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Veritas Finance IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in April 2015, Veritas Finance Limited is a non-deposit taking non-banking financial company (“NBFC”) registered with the Reserve Bank of India (“RBI”) and classified as an ‘NBFC-Middle Layer’ under the RBI’s scale-based regulations. The Company is a diversified, retail-focused NBFC primarily providing credit to underserved and underbanked MSMEs and individuals. Its loan portfolio includes small business loans, home loans, used commercial vehicle loans and working capital loans.The Company focuses on borrowers with limited or no access to formal financing channels and operates across rural, semi-urban and urban markets. Its Rural Business Loans comprise small business loans and home construction loans, while its Affordable Home Loans cater to low-income self-employed and salaried borrowers and non-resident Indians. The Company also provides secured used commercial vehicle loans to drivers-turned-owners, small transportation operators and businesses, along with unsecured working capital loans to MSMEs such as shopkeepers, restaurant owners and other business owners. It has also introduced loans targeted at women entrepreneurs."
+      },
+      {
+        "type": "p",
+        "text": "As of March 31, 2026, the Company’s Loans (AUM) stood at ₹91,342.93 million, having grown at a CAGR of 26.33% between Financial Years 2024 and 2026. During Financial Year 2026, the Company recorded disbursements of ₹45,795.33 million. Its loan book is supported by a geographically diverse portfolio and a widespread distribution network serving rural and semi-urban markets. The Company follows a data-driven credit assessment process and operates a technology-enabled lending and collection framework. The Company has developed a largely in-house distribution network and a diversified funding base supported by a broad lender base."
+      },
+      {
+        "type": "p",
+        "text": "As of March 31, 2026, the Company had 8,329 full-time employees, including 5,157 employees in sales, 1,857 in collections and 697 in credit functions."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths:"
+      },
+      {
+        "type": "li",
+        "text": "Fast-growing, diversified and largely secured loan portfolio."
+      },
+      {
+        "type": "li",
+        "text": "Data-driven credit assessment and robust risk management framework."
+      },
+      {
+        "type": "li",
+        "text": "Experienced professional management team with strong domain expertise."
+      },
+      {
+        "type": "li",
+        "text": "Diversified and cost-effective funding base supported by a broad lender network."
+      },
+      {
+        "type": "li",
+        "text": "Technology-enabled operating model supporting scalability and faster turnaround times."
+      },
+      {
+        "type": "li",
+        "text": "Widespread, in-house distribution network with strong presence in rural and semi-urban markets."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Incorporated in 2015, Veritas Finance Limited is a Non-banking financial company (NBFC”) registered with the Reserve Bank of India."
+      },
+      {
+        "type": "p",
+        "text": "As a diversified, retail-focused NBFC, the company primarily offers small business loans to MSMEs and self-employed individuals and has expanded to include home loans and used commercial vehicle loans."
+      },
+      {
+        "type": "p",
+        "text": "The company addresses the financial needs of underserved MSMEs and individuals by offering products like small business loans, housing loans, used commercial vehicle loans, and working capital loans to bridge the credit gap."
+      },
+      {
+        "type": "p",
+        "text": "The company sources lead for Rural Business and Working Capital Loans in-house while using direct selling agents for Affordable Home and Used Commercial Vehicle Loans, with 88.67% of loans sourced in-house."
+      },
+      {
+        "type": "p",
+        "text": "The company has a distribution network of 424 branches across 10 states and one union territory in India, with a strong presence in Tamil Nadu, Andhra Pradesh, Telangana, Karnataka, and West Bengal."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2024, the company maintains relationships with 36 lenders and 11 debt security holders, including banks, mutual funds, NBFCs, and alternate investment funds."
+      },
+      {
+        "type": "p",
+        "text": "Business :"
+      },
+      {
+        "type": "p",
+        "text": "They provide loans to the target borrowers for business purposes, asset creation, and personal requirements through their four businesses:"
+      },
+      {
+        "type": "li",
+        "text": "Rural Business Loans: The company started offering Rural Business Loans in FY 2016, focusing on small business and rural construction loans for self-employed individuals, traders, and micro enterprises in rural areas with limited formal financing access."
+      },
+      {
+        "type": "li",
+        "text": "Affordable Home Loans: The company began offering secured home loans in October 2022, focusing on self-employed individuals, small business owners, and salaried borrowers, leveraging an extensive branch network and in-house marketing for loan sourcing."
+      },
+      {
+        "type": "li",
+        "text": "Used Commercial Vehicle Loans: The company launched its vehicle finance business in March 2024, offering low-ticket loans for small commercial and light vehicles, leveraging its branch network and internal sales team for lead generation."
+      },
+      {
+        "type": "li",
+        "text": "Working Capital Loans (Unsecured) : The company offers unsecured Working Capital Loans to micro and small enterprises, targeting borrowers without formal records, using a proprietary credit model, and promoting gender equity with loans for women entrepreneurs."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2024, the company had 7,704 full-time employees on payroll."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths:"
+      },
+      {
+        "type": "li",
+        "text": "Diversified, granular, and largely secured portfolio with the fastest growth in terms of Loans (AUM) among compared peers"
+      },
+      {
+        "type": "li",
+        "text": "Widespread, deep, and largely in-house distribution network serving borrowers in rural and semi-urban markets with multiple new businesses using the existing distribution footprint"
+      },
+      {
+        "type": "li",
+        "text": "Data-driven credit assessment and robust risk management framework with a multilayered collection ecosystem"
+      },
+      {
+        "type": "li",
+        "text": "Technology-enabled scalable and resilient operating model resulting in short turnaround times and control over operational metrics"
+      },
+      {
+        "type": "li",
+        "text": "Access to diversified and cost-effective sources of funding backed by a broad lender base"
+      },
+      {
+        "type": "li",
+        "text": "Professional and experienced management team with deep domain expertise, backed by marquee investors and guided and supported by a distinguished Board."
+      }
+    ],
+    "address": "SKCL Central Square 1, South and North Wing, 7th Floor, Unit # C28 - C35, CIPET Road, Thiru Vi ka Industrial Estate, Chennai, Tamil Nadu",
+    "phone": "91 044 4615 0011",
+    "email": "cs@veritasfin.in",
+    "website": "https://www.veritasfin.in/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 11.25,
+      "debtEquity": 2.36,
+      "ronw": 11.25,
+      "priceToBook": 1.47,
+      "nav": 238.24
+    },
+    {
+      "asOf": "2026-09-30",
+      "roe": 6.48,
+      "roce": 6.48,
+      "debtEquity": 2.67,
+      "priceToBook": 1.38,
+      "nav": 254.16
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Sep 2026",
+        "date": "2026-09-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "30 Sep 2024",
+        "date": "2024-09-30"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          12426.33,
+          10633.65,
+          8515.63,
+          6421.59
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          1094.86,
+          1848.6,
+          1557.4,
+          1117.49
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          209.18,
+          330.4,
+          295.11,
+          245.05
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          647.45,
+          1046.45,
+          900.31,
+          660.94
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          3336.71,
+          3127.66,
+          2783.18,
+          2329.55
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          3205.34,
+          2996.3,
+          2651.81,
+          2202.04
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          8908.97,
+          7374.1,
+          5629.24,
+          3995.81
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Augmenting the capital base to meet future business requirements of the Company towards onward lending"
+    },
+    {
+      "text": "Total",
+      "amountCr": 0
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Veritas Finance Ltd.",
+        "25.17",
+        "24.99",
+        "238.24",
+        "",
+        "11.25",
+        "",
+        ""
+      ],
+      [
+        "Five Star Business Finance",
+        "37.31",
+        "37.25",
+        "250.03",
+        "10.59",
+        "16.09",
+        "1.58",
+        "Consolidated"
+      ],
+      [
+        "SBFC Finance",
+        "4.13",
+        "4.10",
+        "33.67",
+        "20.73",
+        "13.09",
+        "2.58",
+        "Consolidated"
+      ],
+      [
+        "Aavas Financiers",
+        "82.72",
+        "82.14",
+        "637.07",
+        "13.44",
+        "13.96",
+        "1.73",
+        "Consolidated"
+      ],
+      [
+        "Aptus Value Housing Finance India",
+        "18.84",
+        "18.84",
+        "101.05",
+        "9.78",
+        "",
+        "1.82",
+        "Consolidated"
+      ],
+      [
+        "Sundaram Finance",
+        "186.81",
+        "186.81",
+        "1,340.51",
+        "23.15",
+        "",
+        "3.23",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://www.bseindia.com/corporates/download/12163/IPO%20Prior/DRHP_20260729212007.zip",
+    "rhp": "https://www.veritasfin.in/rhp/Project%20Phoenix%20-%20RHP%20(Filing%20version)%20(revised%20signed)%20December%203,%202026.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
+    "updated": "Dec 4th 2026 09:35 AM",
+    "gmpUpdatedAt": "2026-12-04T08:30:00+05:30"
+  }
+}

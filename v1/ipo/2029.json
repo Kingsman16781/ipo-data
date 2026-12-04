@@ -6,8 +6,8 @@
   "companyName": "Integris Medtech Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
-  "rating": 1,
+  "status": "open",
+  "rating": 2,
   "sector": "Medical Equipment & Supplies",
   "issue": {
     "type": "Book Build Issue",
@@ -52,6 +52,9 @@
       "amount": 1011747
     }
   },
+  "reservation": {
+    "anchor": 10585015
+  },
   "dates": {
     "anchorBid": "2026-12-03",
     "open": "2026-12-04",
@@ -64,22 +67,22 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 20,
-    "pct": 4.23,
+    "current": 26,
+    "pct": 5.5,
     "low": 20,
     "high": 45,
-    "estListing": 493,
-    "estProfitPerLot": 620,
-    "updatedAt": "2026-12-03T07:02:00+05:30",
+    "estListing": 499,
+    "estProfitPerLot": 806,
+    "updatedAt": "2026-12-04T08:37:00+05:30",
     "trend": {
-      "direction": "Downward",
+      "direction": "Stable",
       "first": 45,
-      "last": 20,
-      "change": -25,
+      "last": 26,
+      "change": -19,
       "range": 25,
-      "upPct": 0,
-      "downPct": 66.67,
-      "sessions": 4
+      "upPct": 25,
+      "downPct": 50,
+      "sessions": 5
     },
     "history": [
       {
@@ -111,14 +114,26 @@
       },
       {
         "date": "2026-12-03",
-        "gmp": 20,
-        "gmpPct": 4.23,
-        "estListing": 493,
-        "estProfitPerLot": 620,
-        "sauda": "500",
-        "updatedAt": "2026-12-03T08:02:00+05:30"
+        "gmp": 26,
+        "gmpPct": 5.5,
+        "estListing": 499,
+        "estProfitPerLot": 806,
+        "sauda": "600",
+        "updatedAt": "2026-12-03T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-04",
+        "gmp": 26,
+        "gmpPct": 5.5,
+        "estListing": 499,
+        "estProfitPerLot": 806,
+        "sauda": "600",
+        "updatedAt": "2026-12-04T09:37:00+05:30"
       }
     ]
+  },
+  "listing": {
+    "nseSymbol": "INTEGRIS"
   },
   "registrar": {
     "name": "Kfin Technologies Ltd.",
@@ -133,7 +148,7 @@
       },
       {
         "type": "p",
-        "text": "Integris Medtech IPO opens for subscription on Dec 4, 2026 and closes on Dec 8, 2026. The allotment for the Integris Medtech IPO is expected to be finalized on Dec 9, 2026. Integris Medtech IPO will list on NSE and BSE with a tentative listing date fixed as Dec 11, 2026."
+        "text": "Integris Medtech IPO bidding opened for subscription on Dec 4, 2026 and will close on Dec 8, 2026. The allotment for the Integris Medtech IPO is expected to be finalized on Dec 9, 2026. Integris Medtech IPO will list on NSE and BSE with a tentative listing date fixed as Dec 11, 2026."
       },
       {
         "type": "p",
@@ -396,11 +411,42 @@
   },
   "documents": {
     "drhp": "https://www.sebi.gov.in/filings/public-issues/oct-2025/integris-medtech-limited_97425.html",
-    "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html"
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/integris-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-    "updated": "Dec 3rd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
+    "updated": "Dec 4th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
+  },
+  "subscription": {
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 5,
+          "reserved": 5420,
+          "times": 0.0
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 19,
+          "reserved": 2710,
+          "times": 0.01
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 1466,
+          "reserved": 75878,
+          "times": 0.02
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 1490,
+      "asOf": "2026-12-04T10:05:00+05:30"
+    }
   }
 }

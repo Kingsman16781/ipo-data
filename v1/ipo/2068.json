@@ -1,0 +1,417 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2068,
+  "name": "Mother Agri Food",
+  "companyName": "Mother Agri Food Ltd.",
+  "category": "SME",
+  "exchange": "BSE SME",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Other Agricultural Products",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 40,
+    "priceHigh": 42,
+    "faceValue": 10,
+    "lot": 3000,
+    "sizeCr": 26.57,
+    "freshCr": 25.24,
+    "totalShares": 6327000,
+    "marketCapCr": 88.43,
+    "peIssue": 8.7,
+    "pePostIssue": 9.91,
+    "eps": 4.83,
+    "epsPostIssue": 4.24
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 6000,
+      "lots": 2,
+      "amount": 252000
+    },
+    "retailMax": {
+      "shares": 6000,
+      "lots": 2,
+      "amount": 252000
+    },
+    "sHniMin": {
+      "shares": 9000,
+      "lots": 3,
+      "amount": 378000
+    },
+    "bHniMin": {
+      "shares": 24000,
+      "lots": 8,
+      "amount": 1008000
+    }
+  },
+  "reservation": {
+    "qib": 1197000,
+    "anchor": 1782000,
+    "nii": 918000,
+    "sNii": 306000,
+    "bNii": 612000,
+    "retail": 2112000,
+    "marketMaker": 318000
+  },
+  "dates": {
+    "anchorBid": "2026-12-07",
+    "open": "2026-12-08",
+    "close": "2026-12-10",
+    "boa": "2026-12-11",
+    "refund": "2026-12-14",
+    "dematCredit": "2026-12-14",
+    "listing": "2026-12-15",
+    "anchorLockIn50": "2027-01-10",
+    "anchorLockInRest": "2027-03-11"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-04T08:31:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-04",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 42,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-04T09:33:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Purva Sharegistry (India) Pvt.Ltd.",
+    "code": "PURVA",
+    "email": "newissue@purvashare.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Mother Agri Food IPO is a book-built issue of ₹26.57 crores. The issue is entirely a fresh issue of 63.27 lakh shares of ₹26.57 crore."
+      },
+      {
+        "type": "p",
+        "text": "Mother Agri Food IPO opens for subscription on Dec 8, 2026 and closes on Dec 10, 2026. The allotment for the Mother Agri Food IPO is expected to be finalized on Dec 11, 2026. Mother Agri Food IPO will list on the BSE SME with a tentative listing date fixed as Dec 15, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Mother Agri Food IPO is set issue price band at ₹40 to ₹42 per share. The lot size for an application is 3,000 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,52,000 (6,000 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (9,000 shares), amounting to ₹3,78,000."
+      },
+      {
+        "type": "p",
+        "text": "Finshore Management Services Ltd. is the book running lead manager and Purva Sharegistry (India) Pvt.Ltd. is the registrar of the issue. The Market Maker of the company is Bullpulse Marketedge Pvt.Ltd."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Mother Agri Food IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated on September 22, 2023, as Mother Agri Food Limited, the Company is engaged in the procurement, processing and supply of agricultural commodities, primarily under a business-to-business (“B2B”) model. The Company deals in a diversified range of agricultural commodities, including wheat, groundnut, groundnut seeds, groundnut husk, cumin seeds, sesame seeds, soyabean, castor seeds, kalonji, chickpeas and coriander seeds. Its product portfolio covers cereals, oilseeds, spices, pulses and agricultural by-products, with procurement aligned to the respective Kharif and Rabi seasons. This seasonal product mix enables the Company to maintain supply continuity throughout the year and serve various domestic market participants."
+      },
+      {
+        "type": "p",
+        "text": "The Company operates an integrated processing facility located at Dhoraji, Rajkot, Gujarat, spread across approximately 4,962.03 square metres. The facility comprises dedicated divisions for processing groundnut and other agricultural commodities, and for cleaning and sorting coriander and cumin seeds. Its processing infrastructure includes machinery for cleaning, de-husking, sorting, grading and packaging, along with separate areas for raw material and finished goods storage. The Company follows a structured process covering inward receipt, quality checking, storage, processing, packaging and outward dispatch, with a focus on product consistency and minimising wastage."
+      },
+      {
+        "type": "p",
+        "text": "The Company primarily operates in Gujarat and follows an integrated procurement and supply model involving sourcing, storage, processing and distribution of agricultural commodities. It maintains relationships with farmers, suppliers, wholesalers and exporters, focusing on consistent product quality, timely delivery and transparent business dealings. Its operations are supported by an experienced promoter-led management team comprising Mr. Atulbhai Nathabhai Thesiya, Mr. Rajesh Vallabhbhai Thesiya and Mr. Rameshbhai Nathabhai Thesiya."
+      },
+      {
+        "type": "p",
+        "text": "As of October 31, 2026, the Company had 19 employees across executive management, finance and accounts, compliance, procurement, processing and other functions. It also engages casual labour for non-core and support activities."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Strategically Located Processing Facility in Gujarat."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Portfolio of Agricultural Commodities."
+      },
+      {
+        "type": "li",
+        "text": "Integrated Agricultural Commodity Processing Infrastructure."
+      },
+      {
+        "type": "li",
+        "text": "In-House Cleaning, De-husking, Sorting and Grading Capabilities."
+      },
+      {
+        "type": "li",
+        "text": "Experienced Promoters and Directors with Industry Knowledge."
+      },
+      {
+        "type": "li",
+        "text": "Seasonally Balanced Product Portfolio Supporting Year-Round Supply."
+      },
+      {
+        "type": "li",
+        "text": "Quality Control Standards Across Procurement and Processing Operations."
+      },
+      {
+        "type": "li",
+        "text": "Established Procurement Capabilities and Strong Client–Supplier Relationships."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Mother Agri Food Limited is involved in the sourcing, handling, processing and distribution of agricultural produce, with its business operations predominantly serving institutional and trade customers through a business-to-business (B2B) model. Its commodity range includes wheat, groundnuts, groundnut seeds, groundnut husk, cumin, sesame, soyabean, castor seeds, kalonji, chickpeas and coriander. The company's offerings span multiple agricultural categories, such as food grains, oilseeds, spices, pulses and value-added agricultural by-products. It procures commodities during their respective Kharif and Rabi harvesting periods, enabling it to cater to different market requirements across the agricultural calendar."
+      },
+      {
+        "type": "p",
+        "text": "The company has an integrated agricultural processing unit at Dhoraji, Rajkot, Gujarat, occupying approximately 4,962.03 square metres. Its infrastructure is divided into two primary operational sections: one dedicated to processing groundnuts and other agricultural produce, and another specialising in the cleaning and segregation of coriander and cumin seeds. The facility is equipped with machinery and equipment for cleaning, de-husking, grading, sorting and packaging operations. It also has designated storage arrangements for incoming raw materials and processed goods. The overall operational workflow covers material receipt, inspection, warehousing, processing, packing and dispatch, helping maintain product standards and improve resource utilisation."
+      },
+      {
+        "type": "p",
+        "text": "Mother Agri Food Limited has its primary business presence in Gujarat and manages its activities through a coordinated network of agricultural sourcing, processing, storage and supply operations. The company works with farmers, raw material suppliers, wholesalers and exporters to fulfil customer requirements. Its business approach emphasises maintaining product quality, ensuring timely order fulfilment and developing reliable commercial relationships. The company's operations are guided by its promoter-led management team, comprising Mr. Atulbhai Nathabhai Thesiya, Mr. Rajesh Vallabhbhai Thesiya and Mr. Rameshbhai Nathabhai Thesiya, who bring experience and knowledge of the agricultural commodities business."
+      },
+      {
+        "type": "p",
+        "text": "As of October 31, 2026, the company employed 19 individuals across various departments, including executive management, accounting and finance, regulatory compliance, procurement and processing. In addition to its permanent workforce, it utilises casual labour for certain auxiliary and non-core operational requirements."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Manufacturing and processing facility situated in Gujarat with access to the regional agricultural commodity ecosystem."
+      },
+      {
+        "type": "li",
+        "text": "Broad sourcing and supply portfolio covering grains, oilseeds, spices, pulses and agricultural derivatives."
+      },
+      {
+        "type": "li",
+        "text": "Consolidated infrastructure supporting multiple stages of agricultural commodity handling and processing."
+      },
+      {
+        "type": "li",
+        "text": "Internal capabilities for cleaning, de-husking, grading, sorting and packaging agricultural produce."
+      },
+      {
+        "type": "li",
+        "text": "Promoter-led management team with practical experience and understanding of the agricultural commodities sector."
+      },
+      {
+        "type": "li",
+        "text": "Balanced procurement cycle across Kharif and Rabi crops, facilitating business activity across different seasons."
+      },
+      {
+        "type": "li",
+        "text": "Systematic quality inspection and processing procedures to maintain consistency in finished products."
+      },
+      {
+        "type": "li",
+        "text": "Established sourcing network and commercial associations with farmers, suppliers and buyers."
+      }
+    ],
+    "promoters": "Atulbhai Nathabhai Thesiya, Rameshbhai Nathabhai Thesiya, Rajesh Vallabhbhai Thesiya, Bhavnaben Sanjaybhai Thesiya, Bharat Nathalal Thesiya, Chetnaben Atulbhai Thesiya, Sanjay Vallabhbhai Thesia",
+    "promoterHoldingPre": 100,
+    "promoterHoldingPost": 69.95,
+    "address": "Old Upleta Road, NR Bhola, Patiya, Dhoraji, Rajkot, Gujarat",
+    "phone": "99741 82767",
+    "email": "cs@motheragrifood.com",
+    "website": "https://motheragrifood.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 30.19,
+      "roce": 46.02,
+      "debtEquity": 0.68,
+      "ronw": 30.19,
+      "patMargin": 4.61,
+      "ebitdaMargin": 7.21,
+      "priceToBook": 2.63,
+      "nav": 15.99
+    },
+    {
+      "asOf": "2026-06-30",
+      "roe": 8.65,
+      "roce": 12.61,
+      "debtEquity": 0.65,
+      "ronw": 8.65,
+      "patMargin": 4.68,
+      "ebitdaMargin": 7.05,
+      "priceToBook": 2.4,
+      "nav": 17.51
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          61.25,
+          42.14,
+          30.37,
+          24.32
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          47.61,
+          154.23,
+          127.68,
+          87.81
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          2.23,
+          7.11,
+          5.87,
+          4.51
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          3.36,
+          11.12,
+          9.23,
+          7.22
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          25.78,
+          23.55,
+          16.43,
+          10.42
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          11.06,
+          8.83,
+          9.07,
+          3.06
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          16.69,
+          16.01,
+          11.89,
+          10.01
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Capital Expenditure",
+      "amountCr": 12.4
+    },
+    {
+      "text": "Working Capital",
+      "amountCr": 8.83
+    },
+    {
+      "text": "General Corporate Purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 21.23
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Kaveri Seed Co.Ltd.",
+        "56.94",
+        "341.06",
+        "12.79",
+        "16.86",
+        "2.13",
+        ""
+      ],
+      [
+        "Bombay Super Hybrid Seeds Ltd.",
+        "2.54",
+        "12.49",
+        "34.93",
+        "20.35",
+        "7.33",
+        ""
+      ],
+      [
+        "Rukmani Devi Garg Agro Impex Ltd.",
+        "10.01",
+        "70.27",
+        "13.54",
+        "14.13",
+        "1.93",
+        ""
+      ],
+      [
+        "Mother Agri Food Ltd.",
+        "4.83",
+        "15.99",
+        "",
+        "30.19",
+        "",
+        "Restated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://www.bsesme.com/download/300703/SME_IPO%20InPrinciple/DRHP_MAFL_BSE_18122025_Final_20251218214528.pdf",
+    "rhp": "https://motheragrifood.com/wp-content/uploads/2026/09/RHP.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/",
+    "updated": "Dec 4th 2026 09:33 AM",
+    "gmpUpdatedAt": "2026-12-04T08:31:00+05:30"
+  }
+}

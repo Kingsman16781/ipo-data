@@ -6,8 +6,8 @@
   "companyName": "Matangi Rubber Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "open",
-  "rating": 4,
+  "status": "allotted",
+  "rating": 3,
   "sector": "Tyres & Rubber Products",
   "issue": {
     "type": "Book Build Issue",
@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-04"
   },
   "gmp": {
-    "current": 38,
-    "pct": 22.09,
+    "current": 30,
+    "pct": 17.44,
     "low": 21.5,
     "high": 38,
-    "estListing": 210,
-    "estProfitPerLot": 3306,
-    "updatedAt": "2026-12-03T07:02:00+05:30",
+    "estListing": 202,
+    "estProfitPerLot": 2610,
+    "updatedAt": "2026-12-04T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 21,
-      "last": 38,
-      "change": 17,
+      "last": 30,
+      "change": 9,
       "range": 17,
-      "upPct": 40,
-      "downPct": 10,
-      "sessions": 11
+      "upPct": 36.36,
+      "downPct": 18.18,
+      "sessions": 12
     },
     "history": [
       {
@@ -184,53 +184,63 @@
       },
       {
         "date": "2026-12-03",
-        "gmp": 38,
-        "gmpPct": 22.09,
-        "estListing": 210,
-        "estProfitPerLot": 3306,
-        "sauda": "2500",
-        "updatedAt": "2026-12-03T08:02:00+05:30"
+        "gmp": 30,
+        "gmpPct": 17.44,
+        "estListing": 202,
+        "estProfitPerLot": 2610,
+        "sauda": "2000",
+        "sub": 218.26,
+        "updatedAt": "2026-12-03T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-04",
+        "gmp": 30,
+        "gmpPct": 17.44,
+        "estListing": 202,
+        "estProfitPerLot": 2610,
+        "sauda": "2000",
+        "updatedAt": "2026-12-04T09:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 31.38,
-    "asOf": "2026-12-02T17:56:00+05:30",
+    "total": 218.26,
+    "asOf": "2026-12-03T17:56:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 10.61,
+        "times": 166.19,
         "offered": 1455401,
-        "bid": 15444414,
-        "amountCr": 265.64
+        "bid": 241869396,
+        "amountCr": 4160.15
       },
       {
         "key": "nii",
-        "times": 60.46,
+        "times": 527.15,
         "offered": 1091547,
-        "bid": 65999766,
-        "amountCr": 1135.2
+        "bid": 575413389,
+        "amountCr": 9897.11
       },
       {
         "key": "bNii",
-        "times": 57.58,
+        "times": 597.39,
         "offered": 727698,
-        "bid": 41902158,
-        "amountCr": 720.72
+        "bid": 434717163,
+        "amountCr": 7477.14
       },
       {
         "key": "sNii",
-        "times": 66.23,
+        "times": 386.69,
         "offered": 363849,
-        "bid": 24097608,
-        "amountCr": 414.48
+        "bid": 140696226,
+        "amountCr": 2419.98
       },
       {
         "key": "retail",
-        "times": 30.78,
+        "times": 115.63,
         "offered": 2546943,
-        "bid": 78401355,
-        "amountCr": 1348.5
+        "bid": 294500481,
+        "amountCr": 5065.41
       }
     ],
     "byDay": [
@@ -247,6 +257,13 @@
         "qib": 10.61,
         "nii": 60.46,
         "retail": 30.78
+      },
+      {
+        "date": "2026-12-03",
+        "sub": 218.26,
+        "qib": 166.19,
+        "nii": 527.15,
+        "retail": 115.63
       }
     ],
     "applications": {
@@ -254,28 +271,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 7082,
+          "applied": 73979,
           "reserved": 597,
-          "times": 11.86
+          "times": 123.92
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 18861,
+          "applied": 111792,
           "reserved": 299,
-          "times": 63.08
+          "times": 373.89
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 748289,
+          "applied": 2862061,
           "reserved": 29275,
-          "times": 25.56
+          "times": 97.76
         }
       ],
       "source": "ipoji.com",
-      "total": 775524,
-      "asOf": "2026-12-02T17:55:00+05:30"
+      "total": 3053136,
+      "asOf": "2026-12-03T17:57:00+05:30"
     }
   },
   "listing": {
@@ -594,7 +611,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
-    "updated": "Dec 3rd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
+    "updated": "Dec 4th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
   }
 }

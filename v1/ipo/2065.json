@@ -6,7 +6,7 @@
   "companyName": "Travelstack Tech Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
+  "status": "open",
   "rating": 1,
   "sector": "Tour, Travel Related Services",
   "issue": {
@@ -52,6 +52,9 @@
       "amount": 1011500
     }
   },
+  "reservation": {
+    "anchor": 17039613
+  },
   "dates": {
     "anchorBid": "2026-12-03",
     "open": "2026-12-04",
@@ -70,7 +73,7 @@
     "high": 2,
     "estListing": 177,
     "estProfitPerLot": 170,
-    "updatedAt": "2026-12-03T07:02:00+05:30",
+    "updatedAt": "2026-12-04T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 2,
@@ -79,7 +82,7 @@
       "range": 0,
       "upPct": 0,
       "downPct": 0,
-      "sessions": 2
+      "sessions": 3
     },
     "history": [
       {
@@ -98,9 +101,21 @@
         "estListing": 177,
         "estProfitPerLot": 170,
         "sauda": "100",
-        "updatedAt": "2026-12-03T08:02:00+05:30"
+        "updatedAt": "2026-12-03T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-04",
+        "gmp": 2,
+        "gmpPct": 1.14,
+        "estListing": 177,
+        "estProfitPerLot": 170,
+        "sauda": "100",
+        "updatedAt": "2026-12-04T09:37:00+05:30"
       }
     ]
+  },
+  "listing": {
+    "nseSymbol": "TRAVELPLUS"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
@@ -115,7 +130,7 @@
       },
       {
         "type": "p",
-        "text": "Travelstack Tech IPO opens for subscription on Dec 4, 2026 and closes on Dec 8, 2026. The allotment for the Travelstack Tech IPO is expected to be finalized on Dec 9, 2026. Travelstack Tech IPO will list on NSE and BSE with a tentative listing date fixed as Dec 11, 2026."
+        "text": "Travelstack Tech IPO bidding opened for subscription on Dec 4, 2026 and will close on Dec 8, 2026. The allotment for the Travelstack Tech IPO is expected to be finalized on Dec 9, 2026. Travelstack Tech IPO will list on NSE and BSE with a tentative listing date fixed as Dec 11, 2026."
       },
       {
         "type": "p",
@@ -363,11 +378,12 @@
   ],
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_18122025070701_TravelstackTechLimitedDRHP.pdf",
-    "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html"
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/travelstack-tech-limited-rhp_103325.html",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/travelstack-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
-    "updated": "Dec 3rd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
+    "updated": "Dec 4th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
   }
 }

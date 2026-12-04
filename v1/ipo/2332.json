@@ -3,10 +3,10 @@
   "parser": 4,
   "id": 2332,
   "name": "Tmc Transformers (India)",
-  "companyName": "Tmc Transformers (India) Ltd.",
+  "companyName": "TMC Transformers (India) Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
+  "status": "open",
   "rating": 2,
   "sector": "Heavy Electrical Equipment",
   "issue": {
@@ -51,6 +51,9 @@
       "amount": 1004088
     }
   },
+  "reservation": {
+    "anchor": 3841122
+  },
   "dates": {
     "anchorBid": "2026-12-03",
     "open": "2026-12-04",
@@ -63,22 +66,22 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 40,
-    "pct": 6.23,
+    "current": 35,
+    "pct": 5.45,
     "low": 25,
     "high": 80,
-    "estListing": 682,
-    "estProfitPerLot": 920,
-    "updatedAt": "2026-12-03T07:02:00+05:30",
+    "estListing": 677,
+    "estProfitPerLot": 805,
+    "updatedAt": "2026-12-04T08:37:00+05:30",
     "trend": {
       "direction": "Volatile",
       "first": 80,
-      "last": 40,
-      "change": -40,
+      "last": 35,
+      "change": -45,
       "range": 55,
-      "upPct": 33.33,
-      "downPct": 33.33,
-      "sessions": 4
+      "upPct": 25,
+      "downPct": 50,
+      "sessions": 5
     },
     "history": [
       {
@@ -109,14 +112,26 @@
       },
       {
         "date": "2026-12-03",
-        "gmp": 40,
-        "gmpPct": 6.23,
-        "estListing": 682,
-        "estProfitPerLot": 920,
-        "sauda": "700",
-        "updatedAt": "2026-12-03T08:02:00+05:30"
+        "gmp": 35,
+        "gmpPct": 5.45,
+        "estListing": 677,
+        "estProfitPerLot": 805,
+        "sauda": "600",
+        "updatedAt": "2026-12-03T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-04",
+        "gmp": 35,
+        "gmpPct": 5.45,
+        "estListing": 677,
+        "estProfitPerLot": 805,
+        "sauda": "600",
+        "updatedAt": "2026-12-04T09:37:00+05:30"
       }
     ]
+  },
+  "listing": {
+    "nseSymbol": "TMCINDIA"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
@@ -127,15 +142,15 @@
     "summary": [
       {
         "type": "p",
-        "text": "Tmc Transformers (India) IPO is a book-built issue of ₹550.00 crores. The issue is entirely a fresh issue of 85.67 lakh shares of ₹550.00 crore."
+        "text": "TMC Transformers (India) IPO is a book-built issue of ₹550.00 crores. The issue is entirely a fresh issue of 85.67 lakh shares of ₹550.00 crore."
       },
       {
         "type": "p",
-        "text": "Tmc Transformers (India) IPO opens for subscription on Dec 4, 2026 and closes on Dec 8, 2026. The allotment for the Tmc Transformers (India) IPO is expected to be finalized on Dec 9, 2026. Tmc Transformers (India) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 11, 2026."
+        "text": "TMC Transformers (India) IPO bidding opened for subscription on Dec 4, 2026 and will close on Dec 8, 2026. The allotment for the TMC Transformers (India) IPO is expected to be finalized on Dec 9, 2026. TMC Transformers (India) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 11, 2026."
       },
       {
         "type": "p",
-        "text": "Tmc Transformers (India) IPO is set issue price band at ₹611 to ₹642 per share. The lot size for an application is 23 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,766 (23 shares) (based on upper price)."
+        "text": "TMC Transformers (India) IPO is set issue price band at ₹611 to ₹642 per share. The lot size for an application is 23 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,766 (23 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -143,7 +158,7 @@
       },
       {
         "type": "p",
-        "text": "Refer to Tmc Transformers (India) IPO RHP for detailed Information."
+        "text": "Refer to TMC Transformers (India) IPO RHP for detailed Information."
       }
     ],
     "business": [
@@ -423,11 +438,42 @@
   },
   "documents": {
     "drhp": "https://www.bseindia.com/corporates/download/356318/IPO%20Prior/DRHP_20260630230617.zip",
-    "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html"
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/tmc-transformers-india-limited-rhp_103902.html",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/tmc-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-    "updated": "Dec 3rd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
+    "updated": "Dec 4th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
+  },
+  "subscription": {
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 2,
+          "reserved": 2651,
+          "times": 0.0
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 6,
+          "reserved": 1325,
+          "times": 0.0
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 865,
+          "reserved": 37112,
+          "times": 0.02
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 873,
+      "asOf": "2026-12-04T10:05:00+05:30"
+    }
   }
 }

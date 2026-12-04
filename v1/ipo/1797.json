@@ -70,7 +70,7 @@
     "high": 3,
     "estListing": 73,
     "estProfitPerLot": 6000,
-    "updatedAt": "2026-12-03T07:02:00+05:30",
+    "updatedAt": "2026-12-04T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
@@ -79,7 +79,7 @@
       "range": 0,
       "upPct": 0,
       "downPct": 0,
-      "sessions": 2
+      "sessions": 3
     },
     "history": [
       {
@@ -98,7 +98,16 @@
         "estListing": 73,
         "estProfitPerLot": 6000,
         "sauda": "4600",
-        "updatedAt": "2026-12-03T08:02:00+05:30"
+        "updatedAt": "2026-12-03T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-04",
+        "gmp": 3,
+        "gmpPct": 4.29,
+        "estListing": 73,
+        "estProfitPerLot": 6000,
+        "sauda": "4600",
+        "updatedAt": "2026-12-04T09:37:00+05:30"
       }
     ]
   },
@@ -376,7 +385,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/",
-    "updated": "Dec 3rd 2026 08:02 AM",
-    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
+    "updated": "Dec 4th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
   }
 }

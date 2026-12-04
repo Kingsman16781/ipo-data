@@ -63,18 +63,18 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-03T07:02:00+05:30",
+    "updatedAt": "2026-12-04T08:28:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 81,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-03T07:55:00+05:30"
+        "updatedAt": "2026-12-04T09:31:00+05:30"
       }
     ]
   },
@@ -167,39 +167,39 @@
     "business": [
       {
         "type": "p",
-        "text": "Yogiraj Powertech Limited is an engineering and manufacturing company engaged in the power and infrastructure equipment sector. The company focuses on providing products and solutions used in electrical transmission and distribution systems."
+        "text": "Yogiraj Powertech Limited operates in the engineering and power infrastructure industry, offering products and services that support electrical transmission and distribution networks. The company is involved in supplying equipment and executing infrastructure-related works required for the development and maintenance of power systems."
       },
       {
         "type": "p",
-        "text": "It is primarily involved in the manufacturing and supply of electrical components such as conductors, transmission line hardware, and other equipment used in power projects. The company caters to government utilities, power companies, and infrastructure developers."
+        "text": "Its business activities include the manufacture and supply of electrical products such as conductors, transmission line accessories, hardware fittings and other components used in power infrastructure projects. The company serves a diverse clientele, including government departments, public sector utilities, electricity distribution companies and infrastructure project developers."
       },
       {
         "type": "p",
-        "text": "Yogiraj Powertech operates in the power infrastructure value chain, supporting projects related to electricity generation, transmission, and distribution. It aims to deliver quality products that meet industry standards and project requirements."
+        "text": "Yogiraj Powertech Limited participates in different segments of the power infrastructure sector, contributing to the development, installation and upkeep of electrical networks. Its operations are focused on delivering engineering solutions and products in accordance with applicable technical specifications, quality requirements and project standards."
       },
       {
         "type": "h",
-        "text": "Services:"
+        "text": "Services Offered:"
       },
       {
         "type": "li",
-        "text": "Engineering, Procurement and Commissioning (EPC) Services"
+        "text": "Engineering, Procurement and Construction (EPC) and project commissioning activities."
       },
       {
         "type": "li",
-        "text": "Internal and External Electrification Works"
+        "text": "Execution of internal and external electrical installation works."
       },
       {
         "type": "li",
-        "text": "Cable Networking Work"
+        "text": "Cable laying, networking and associated electrical infrastructure works."
       },
       {
         "type": "li",
-        "text": "Power Line Work"
+        "text": "Installation and execution of power transmission and distribution line projects."
       },
       {
         "type": "li",
-        "text": "Operations and Maintenance (O&M) Services"
+        "text": "Operation and Maintenance (O&M) services for electrical infrastructure."
       },
       {
         "type": "h",
@@ -207,27 +207,27 @@
       },
       {
         "type": "li",
-        "text": "Experience in Executing Projects for Public Sector Authorities"
+        "text": "Track record of undertaking infrastructure projects for government and public sector organisations."
       },
       {
         "type": "li",
-        "text": "Ability to Execute Multi-Disciplinary EPC Works"
+        "text": "Capability to handle EPC assignments involving multiple engineering and electrical disciplines."
       },
       {
         "type": "li",
-        "text": "Established Vendor and Subcontractor Ecosystem"
+        "text": "Established network of suppliers, contractors and execution partners supporting project delivery."
       },
       {
         "type": "li",
-        "text": "Experience in Working Within Tender-Based Competitive Frameworks"
+        "text": "Experience in participating in tender-driven projects and managing competitive bidding requirements."
       },
       {
         "type": "li",
-        "text": "Presence in Critical Infrastructure Segments"
+        "text": "Business presence in essential power and electrical infrastructure segments."
       },
       {
         "type": "li",
-        "text": "Ability to Undertake O&M Projects alongside EPC Works"
+        "text": "Ability to provide ongoing operation and maintenance services in addition to project execution activities."
       }
     ],
     "promoters": "Ravindra Ganesh Nene, Rohan Ravindra Nene, Yogesh Ganesh Deshmukh, Prasanna Vinayak Date, Madhura Rohan Nene",
@@ -412,7 +412,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/",
-    "updated": "Dec 3rd 2026 07:55 AM",
-    "gmpUpdatedAt": "2026-12-03T07:02:00+05:30"
+    "updated": "Dec 4th 2026 09:31 AM",
+    "gmpUpdatedAt": "2026-12-04T08:28:00+05:30"
   }
 }

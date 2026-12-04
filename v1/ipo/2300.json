@@ -20,10 +20,10 @@
     "ofsCr": 6.6,
     "totalShares": 6520000,
     "marketCapCr": 120.2,
-    "peIssue": 2.54,
-    "pePostIssue": 14.63,
-    "eps": 26.02,
-    "epsPostIssue": 4.51
+    "peIssue": 9.87,
+    "pePostIssue": 13.2,
+    "eps": 6.69,
+    "epsPostIssue": 5
   },
   "lotTiers": {
     "retailMin": {
@@ -50,6 +50,8 @@
   "reservation": {
     "qib": 62000,
     "nii": 1548000,
+    "sNii": 516000,
+    "bNii": 1032000,
     "retail": 4584000,
     "marketMaker": 326000
   },
@@ -62,21 +64,41 @@
     "listing": "2026-12-14"
   },
   "gmp": {
-    "low": 0,
-    "high": 0,
-    "estProfitPerLot": 0,
-    "updatedAt": "2026-12-03T07:01:00+05:30",
+    "current": 3,
+    "pct": 4.55,
+    "low": 3,
+    "high": 3,
+    "estListing": 69,
+    "estProfitPerLot": 6000,
+    "updatedAt": "2026-12-04T08:37:00+05:30",
     "trend": {
-      "direction": "Initial"
+      "direction": "Stable",
+      "first": 3,
+      "last": 3,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 2
     },
     "history": [
       {
         "date": "2026-12-03",
-        "gmp": 0,
-        "gmpPct": 0,
-        "estListing": 66,
-        "estProfitPerLot": 0,
-        "updatedAt": "2026-12-03T07:57:00+05:30"
+        "gmp": 3,
+        "gmpPct": 4.55,
+        "estListing": 69,
+        "estProfitPerLot": 6000,
+        "sauda": "4600",
+        "updatedAt": "2026-12-03T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-04",
+        "gmp": 3,
+        "gmpPct": 4.55,
+        "estListing": 69,
+        "estProfitPerLot": 6000,
+        "sauda": "4600",
+        "updatedAt": "2026-12-04T09:37:00+05:30"
       }
     ]
   },
@@ -101,57 +123,61 @@
       },
       {
         "type": "p",
-        "text": "Axial Capital Pvt.Ltd. is the book running lead manager and Bigshare Services Pvt.Ltd. is the registrar of the issue."
+        "text": "Axial Capital Pvt.Ltd. is the book running lead manager and Bigshare Services Pvt.Ltd. is the registrar of the issue. The Market Maker of the company is Giriraj Stock Broking Pvt.Ltd."
       },
       {
         "type": "p",
-        "text": "Refer to Cloud Interiors IPO DRHP for detailed Information."
+        "text": "Refer to Cloud Interiors IPO RHP for detailed Information."
       }
     ],
     "about": [
       {
         "type": "p",
-        "text": "Incorporated in September 2014, Cloud Interiors Limited is an interior fit-out solutions company specializing in the design, execution, and delivery of corporate and commercial interior spaces across India. The company provides end-to-end interior contracting services for offices, laboratories, hospitals, retail outlets, lounges, and other specialized environments."
+        "text": "Incorporated on September 16, 2014, Cloud Interiors Limited is engaged in providing comprehensive interior fit-out and contracting solutions for corporate and commercial spaces across India. Its services cater to a range of environments, including corporate offices, research and development facilities, laboratories, lounges, flexible workspaces, hospitals and commercial retail outlets. The Company primarily undertakes end-to-end interior contracting projects, covering interior, mechanical, electrical and finishing works. Its interior services include installation of partitions, false ceilings, wall panelling, carpentry, joinery, doors, workstations, cabins, conference rooms and customised furniture. Mechanical works include HVAC installations, ducting, insulation, piping, chillers and air handling units, while electrical works cover panels, distribution boards, cabling, lighting, UPS systems, fire alarm systems, sprinklers and earthing. The Company also undertakes final finishing activities, including flooring, furniture and fixtures, signage, testing, commissioning and project handover."
       },
       {
         "type": "p",
-        "text": "The company offers comprehensive fit-out solutions including interior works, HVAC and mechanical installations, electrical systems, furniture, joinery, upholstery, and final finishing activities. It also operates an in-house manufacturing facility for customized furniture and upholstery, enabling better quality control, faster execution, and tailored client solutions."
+        "text": "The Company operates an in-house manufacturing facility for fabricating customised furniture, joinery and fit-out components. The facility also undertakes cushion and upholstery work for seating and soft-furnishing requirements. These in-house capabilities enable the Company to maintain direct quality control over components, manage production timelines and deliver customised solutions based on project specifications and client requirements."
       },
       {
         "type": "p",
-        "text": "As of February 28, 2026, Cloud Interiors had completed 50+ projects, with 12 ongoing projects worth ₹42.27 crore, and employed 37 permanent employees. The company is ISO 9001:2015 certified and is led by experienced promoters with over a decade of industry expertise."
+        "text": "The Company executes projects against work orders and agreements received from clients, with a focus on quality, timely completion, project specifications and cost efficiency. During the last three financial years, it completed more than 50 projects. As of June 30, 2026, its order book comprised 6 ongoing projects with an aggregate contract value of ₹837.39 lakh. Its workforce includes designers, project management professionals and technical personnel supporting project delivery."
+      },
+      {
+        "type": "p",
+        "text": "As of June 30, 2026, the Company had 49 permanent employees across project management, factory operations, safety, finance and accounts, quantity surveying, purchase and costing functions."
       },
       {
         "type": "h",
-        "text": "Key Strengths:"
+        "text": "Competitive Strengths"
       },
       {
         "type": "li",
-        "text": "Specialized expertise in corporate and commercial interior fit-outs."
+        "text": "Focus on Quality Standards, Timely Execution and Cost Efficiency."
       },
       {
         "type": "li",
-        "text": "End-to-end execution capabilities across interior, mechanical, and electrical works."
+        "text": "Order Book Providing Visibility of Ongoing Project Execution."
       },
       {
         "type": "li",
-        "text": "In-house manufacturing facility ensuring quality and timely delivery."
+        "text": "Proficient Workforce with Specialised Interior Fit-Out Expertise."
       },
       {
         "type": "li",
-        "text": "Strong financial growth and improving profitability."
+        "text": "End-to-End Interior Fit-Out and Contracting Capabilities."
       },
       {
         "type": "li",
-        "text": "ISO 9001:2015 certified quality management system."
+        "text": "Diversified Project Portfolio Across Corporate and Commercial Spaces."
       },
       {
         "type": "li",
-        "text": "Experienced management team with strong industry knowledge."
+        "text": "In-House Manufacturing Capabilities for Customised Furniture and Joinery."
       },
       {
         "type": "li",
-        "text": "Proven track record with 50+ completed projects and a healthy order book."
+        "text": "Integrated Execution Across Interior, Mechanical and Electrical Works."
       }
     ],
     "business": [
@@ -192,43 +218,48 @@
         "text": "Experienced promoters and management team."
       }
     ],
-    "promoters": "Mugundhan Sekar and Ishwarya Packirysamy",
+    "promoters": "Mugundhan Sekar, Ishwarya Packirysamy",
     "promoterHoldingPre": 86.67,
     "promoterHoldingPost": 54.91,
-    "address": "Plot No.13B, Bhagyalakshmi Nagar,, Rayala Nagar, 3rd Main Road,1st Street,, Ramapuram (Kanchipuram), Kanchipuram,Saidapet, Kanchipuram, Tamil Nadu",
-    "phone": "+91 7200775332",
+    "address": "Plot No.13B, Bhagyalakshmi Nagar, Rayala Nagar, 3rd Main Road,1st Street, Ramapuram (Kanchipuram), Kanchipuram,Saidapet, Kanchipuram, Tamil Nadu",
+    "phone": "7200775332",
     "email": "compliance@cloudinteriors.in",
     "website": "https://cloudinteriors.in/"
   },
   "kpis": [
     {
-      "asOf": "2025-03-31",
-      "roe": 52.59,
-      "roce": 36.6,
-      "debtEquity": 1.62,
-      "ronw": 52.59,
-      "patMargin": 10.01,
-      "ebitdaMargin": 18.96,
-      "priceToBook": 11.56,
-      "nav": 5.71
+      "asOf": "2026-03-31",
+      "roe": 39.28,
+      "roce": 32.04,
+      "debtEquity": 0.92,
+      "ronw": 39.28,
+      "patMargin": 16.59,
+      "ebitdaMargin": 26.56,
+      "priceToBook": 0.17,
+      "nav": 399.21
     },
     {
-      "asOf": "2026-02-28",
-      "roe": 36.47,
-      "roce": 32.32,
-      "debtEquity": 0.78,
-      "ronw": 36.47,
-      "patMargin": 17.55,
-      "ebitdaMargin": 28.2,
-      "nav": 16.27
+      "asOf": "2026-06-30",
+      "roe": 9.53,
+      "roce": 7.4,
+      "debtEquity": 1.05,
+      "ronw": 9.53,
+      "patMargin": 17.02,
+      "ebitdaMargin": 27.33,
+      "priceToBook": 0.16,
+      "nav": 414.1
     }
   ],
   "financials": {
     "unit": "₹ Cr",
     "periods": [
       {
-        "label": "28 Feb 2026",
-        "date": "2026-02-28"
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
       },
       {
         "label": "31 Mar 2025",
@@ -237,74 +268,70 @@
       {
         "label": "31 Mar 2024",
         "date": "2024-03-31"
-      },
-      {
-        "label": "31 Mar 2023",
-        "date": "2023-03-31"
       }
     ],
     "rows": [
       {
         "label": "Assets",
         "values": [
-          56.2,
+          68.86,
+          63.62,
           31.38,
-          21.21,
-          11.21
+          21.21
         ]
       },
       {
         "label": "Total Income",
         "values": [
-          42.93,
+          13.37,
+          51.19,
           33,
-          28.28,
-          18.62
+          28.28
         ]
       },
       {
         "label": "Profit After Tax",
         "values": [
-          7.53,
-          33.02,
-          10.88,
-          6.8
+          2.28,
+          8.49,
+          3.3,
+          1.09
         ]
       },
       {
         "label": "EBITDA",
         "values": [
-          12.09,
+          3.61,
+          13.59,
           6.25,
-          2.69,
-          1.17
+          2.69
         ]
       },
       {
         "label": "NET Worth",
         "values": [
-          20.66,
+          23.89,
+          21.61,
           6.28,
-          2.98,
-          1.89
+          2.98
         ]
       },
       {
         "label": "Reserves and Surplus",
         "values": [
-          20.08,
+          17.54,
+          21.04,
           5.78,
-          2.48,
-          1.39
+          2.48
         ]
       },
       {
         "label": "Total Borrowing",
         "values": [
-          16.14,
+          24.99,
+          19.86,
           10.16,
-          9.75,
-          2.41
+          9.75
         ]
       }
     ]
@@ -320,22 +347,23 @@
     },
     {
       "text": "Full or part repayment and/or prepayment of certain outstanding unsecured borrowings availed by the Company",
-      "amountCr": 2.4
+      "amountCr": 3.4
     },
     {
       "text": "General Corporate Purposes"
     },
     {
       "text": "Total",
-      "amountCr": 25
+      "amountCr": 26
     }
   ],
   "documents": {
-    "drhp": "https://www.bsesme.com/download/377422/SME_IPO%20InPrinciple/DRHPandDRAFTABRIDGEDCLOUDINTERIORS11062026_20260611202804.zip"
+    "drhp": "https://www.bsesme.com/download/377422/SME_IPO%20InPrinciple/DRHPandDRAFTABRIDGEDCLOUDINTERIORS11062026_20260611202804.zip",
+    "rhp": "https://cloudinteriors.in/Offer%20Documents/RHP_Cloud_01.12.2026.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/",
-    "updated": "Dec 3rd 2026 07:57 AM",
-    "gmpUpdatedAt": "2026-12-03T07:01:00+05:30"
+    "updated": "Dec 4th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-04T08:37:00+05:30"
   }
 }

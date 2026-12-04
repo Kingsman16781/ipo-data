@@ -63,7 +63,7 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-04T19:33:00+05:30",
+    "updatedAt": "2026-12-04T23:37:00+05:30",
     "trend": {
       "direction": "Initial"
     },
@@ -75,7 +75,7 @@
         "estListing": 114,
         "estProfitPerLot": 0,
         "sub": 0.25,
-        "updatedAt": "2026-12-04T19:54:00+05:30"
+        "updatedAt": "2026-12-04T23:37:00+05:30"
       }
     ]
   },
@@ -403,7 +403,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/",
-    "updated": "Dec 4th 2026 07:54 PM",
-    "gmpUpdatedAt": "2026-12-04T19:33:00+05:30"
+    "updated": "Dec 4th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-04T23:37:00+05:30"
   }
 }

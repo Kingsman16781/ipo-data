@@ -78,7 +78,7 @@
     "high": 2.5,
     "estListing": 177.5,
     "estProfitPerLot": 212.5,
-    "updatedAt": "2026-12-04T19:37:00+05:30",
+    "updatedAt": "2026-12-04T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 2,
@@ -116,7 +116,7 @@
         "estProfitPerLot": 212.5,
         "sauda": "200",
         "sub": 0.15,
-        "updatedAt": "2026-12-04T20:02:00+05:30"
+        "updatedAt": "2026-12-04T23:37:00+05:30"
       }
     ]
   },
@@ -463,7 +463,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
-    "updated": "Dec 4th 2026 08:02 PM",
-    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
+    "updated": "Dec 4th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-04T23:37:00+05:30"
   }
 }

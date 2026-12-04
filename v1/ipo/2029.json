@@ -78,7 +78,7 @@
     "high": 45,
     "estListing": 488,
     "estProfitPerLot": 465,
-    "updatedAt": "2026-12-04T19:37:00+05:30",
+    "updatedAt": "2026-12-04T23:37:00+05:30",
     "trend": {
       "direction": "Downward",
       "first": 45,
@@ -134,7 +134,7 @@
         "estProfitPerLot": 465,
         "sauda": "400",
         "sub": 0.08,
-        "updatedAt": "2026-12-04T20:02:00+05:30"
+        "updatedAt": "2026-12-04T23:37:00+05:30"
       }
     ]
   },
@@ -500,7 +500,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-    "updated": "Dec 4th 2026 08:02 PM",
-    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
+    "updated": "Dec 4th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-04T23:37:00+05:30"
   }
 }

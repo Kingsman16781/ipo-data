@@ -61,21 +61,21 @@
     "anchorLockInRest": "2027-03-10"
   },
   "gmp": {
-    "current": 21,
-    "pct": 13.82,
+    "current": 16,
+    "pct": 10.53,
     "low": 10,
-    "high": 21,
-    "estListing": 173,
-    "estProfitPerLot": 2058,
-    "updatedAt": "2026-12-04T19:37:00+05:30",
+    "high": 19,
+    "estListing": 168,
+    "estProfitPerLot": 1568,
+    "updatedAt": "2026-12-04T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
-      "last": 21,
-      "change": 11,
-      "range": 11,
-      "upPct": 100,
-      "downPct": 0,
+      "last": 16,
+      "change": 6,
+      "range": 9,
+      "upPct": 50,
+      "downPct": 50,
       "sessions": 3
     },
     "history": [
@@ -99,12 +99,12 @@
       },
       {
         "date": "2026-12-04",
-        "gmp": 21,
-        "gmpPct": 13.82,
-        "estListing": 173,
-        "estProfitPerLot": 2058,
-        "sauda": "1600",
-        "updatedAt": "2026-12-04T20:02:00+05:30"
+        "gmp": 16,
+        "gmpPct": 10.53,
+        "estListing": 168,
+        "estProfitPerLot": 1568,
+        "sauda": "1200",
+        "updatedAt": "2026-12-04T23:37:00+05:30"
       }
     ]
   },
@@ -394,7 +394,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-    "updated": "Dec 4th 2026 08:02 PM",
-    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
+    "updated": "Dec 4th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-04T23:37:00+05:30"
   }
 }

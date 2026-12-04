@@ -60,21 +60,32 @@
     "listing": "2026-12-14"
   },
   "gmp": {
-    "low": 0,
-    "high": 0,
-    "estProfitPerLot": 0,
-    "updatedAt": "2026-12-04T19:32:00+05:30",
+    "current": 4,
+    "pct": 4.94,
+    "low": 4,
+    "high": 4,
+    "estListing": 85,
+    "estProfitPerLot": 6400,
+    "updatedAt": "2026-12-04T23:37:00+05:30",
     "trend": {
-      "direction": "Initial"
+      "direction": "Initial",
+      "first": 4,
+      "last": 4,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
     },
     "history": [
       {
         "date": "2026-12-04",
-        "gmp": 0,
-        "gmpPct": 0,
-        "estListing": 81,
-        "estProfitPerLot": 0,
-        "updatedAt": "2026-12-04T19:55:00+05:30"
+        "gmp": 4,
+        "gmpPct": 4.94,
+        "estListing": 85,
+        "estProfitPerLot": 6400,
+        "sauda": "4900",
+        "updatedAt": "2026-12-04T23:37:00+05:30"
       }
     ]
   },
@@ -412,7 +423,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/",
-    "updated": "Dec 4th 2026 07:55 PM",
-    "gmpUpdatedAt": "2026-12-04T19:32:00+05:30"
+    "updated": "Dec 4th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-04T23:37:00+05:30"
   }
 }

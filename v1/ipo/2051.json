@@ -70,7 +70,7 @@
     "high": 4,
     "estListing": 134,
     "estProfitPerLot": 460,
-    "updatedAt": "2026-12-04T19:37:00+05:30",
+    "updatedAt": "2026-12-04T23:37:00+05:30",
     "trend": {
       "direction": "Initial",
       "first": 4,
@@ -89,7 +89,7 @@
         "estListing": 134,
         "estProfitPerLot": 460,
         "sauda": "300",
-        "updatedAt": "2026-12-04T20:02:00+05:30"
+        "updatedAt": "2026-12-04T23:37:00+05:30"
       }
     ]
   },
@@ -399,7 +399,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
-    "updated": "Dec 4th 2026 08:02 PM",
-    "gmpUpdatedAt": "2026-12-04T19:37:00+05:30"
+    "updated": "Dec 4th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-04T23:37:00+05:30"
   }
 }

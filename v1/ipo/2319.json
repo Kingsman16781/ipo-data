@@ -1,0 +1,328 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2319,
+  "name": "Social Worth Technologies",
+  "companyName": "Social Worth Technologies Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Non Banking Financial Company (NBFC)",
+  "issue": {
+    "type": "Book Build Issue",
+    "faceValue": 5,
+    "freshCr": 750,
+    "ofsCr": 3.73,
+    "eps": 54.31,
+    "epsPostIssue": 7.62
+  },
+  "dates": {
+    "anchorBid": "2026-12-09",
+    "open": "2026-12-10",
+    "close": "2026-12-14",
+    "boa": "2026-12-15",
+    "refund": "2026-12-16",
+    "dematCredit": "2026-12-16",
+    "listing": "2026-12-17",
+    "anchorLockIn50": "2027-01-14",
+    "anchorLockInRest": "2027-03-15"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "updatedAt": "2026-12-05T20:40:00+05:30",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "gmp": 0,
+        "updatedAt": "2026-12-05T20:40:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "fibe.ipo@in.mpms.mufg.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Social Worth Technologies IPO is a book-built issue . The issue comprises of fresh issue of ₹750.00 crores and offer for sale of 3.73 crore shares."
+      },
+      {
+        "type": "p",
+        "text": "Social Worth Technologies IPO opens for subscription on Dec 10, 2026 and closes on Dec 14, 2026. The allotment for the Social Worth Technologies IPO is expected to be finalized on Dec 15, 2026. Social Worth Technologies IPO will list on NSE and BSE with a tentative listing date fixed as Dec 17, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Social Worth Technologies IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "Kotak Mahindra Capital Co.Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Social Worth Technologies IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in October 2015, Social Worth Technologies Limited (operating under the Fibe brand) is a technology-driven digital lending platform focused on providing consumer financing solutions to India's aspirational middle-income population. The company offers a diversified portfolio of personal loans (PL) and purpose-driven financing (PDF) solutions across education, healthcare, insurance, travel, rooftop solar, e-commerce, and other consumption categories through a fully digital lending platform."
+      },
+      {
+        "type": "p",
+        "text": "Fibe leverages artificial intelligence (AI), machine learning (ML), and data science across customer onboarding, underwriting, risk management, fraud detection, operations, and collections to deliver fast, paperless credit solutions. The company has built a nationwide merchant network of over 10,387 touchpoints, enabling embedded financing at the point of purchase while maintaining a technology-led, asset-light operating model. As of March 31, 2026, the company had Assets Under Management (AUM) of ₹8,602.74 crore and ranked among India's top five digital consumer lenders by AUM."
+      },
+      {
+        "type": "p",
+        "text": "The company operates through its mobile application with end-to-end digital loan origination and servicing, supported by diversified funding sources and disciplined risk management."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, the company and Subsidiary had 121 and 1,241 permanent employees, respectively, including professionals across technology, analytics, product development, customer service, collections, business development, sales, marketing, finance, legal, treasury, and other support functions."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths:"
+      },
+      {
+        "type": "li",
+        "text": "Diversified lending portfolio across personal loans and purpose-driven financing."
+      },
+      {
+        "type": "li",
+        "text": "Technology-led operating model powered by AI, ML, and data analytics."
+      },
+      {
+        "type": "li",
+        "text": "Extensive merchant network enabling embedded finance across multiple sectors."
+      },
+      {
+        "type": "li",
+        "text": "Strong underwriting, risk management, and collections framework."
+      },
+      {
+        "type": "li",
+        "text": "High customer retention with significant repeat business."
+      },
+      {
+        "type": "li",
+        "text": "Diversified and cost-effective funding sources with an improved credit profile."
+      },
+      {
+        "type": "li",
+        "text": "Scalable digital platform with end-to-end paperless lending capabilities."
+      },
+      {
+        "type": "li",
+        "text": "Experienced management team and consistent track record of profitable growth."
+      }
+    ],
+    "address": "Unit No. 404, The Chambers, Viman Nagar, Pune, Maharashtra",
+    "phone": "206763 9797",
+    "email": "cs.swtl@fibe.in",
+    "website": "https://www.fibe.in/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 13.23,
+      "debtEquity": 1.63,
+      "ronw": 14.95,
+      "nav": 68
+    },
+    {
+      "asOf": "2026-09-30",
+      "roe": 9.54,
+      "debtEquity": 1.69,
+      "ronw": 9.54,
+      "nav": 78.45
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Sep 2026",
+        "date": "2026-09-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          7189.54,
+          6080.74,
+          3769.36,
+          2625.77
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          1116.34,
+          1601.47,
+          1224.86,
+          780.09
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          224.59,
+          257.47,
+          113.73,
+          101.25
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          521.35,
+          647.78,
+          357.09,
+          265.89
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          2523.99,
+          2185.81,
+          1705.96,
+          1038.36
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          1744.47,
+          1422,
+          1156.51,
+          1035.68
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          4258.12,
+          3553.37,
+          1872.75,
+          1434.45
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Investment in the Material Subsidiary, ESPL for augmenting its capital base, to meet its onward lending requirement",
+      "amountCr": 562.6
+    },
+    {
+      "text": "General corporate purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 562.6
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Social Worth Technologies Ltd",
+        "8.60",
+        "8.05",
+        "78.45",
+        "",
+        "14.95",
+        "",
+        ""
+      ],
+      [
+        "Bajaj Finance Ltd.",
+        "30.60",
+        "30.51",
+        "197.85",
+        "35.56",
+        "18.35",
+        "5.50",
+        "Consolidated"
+      ],
+      [
+        "Sbi Cards & Payment Services Ltd.",
+        "22.77",
+        "22.77",
+        "180.45",
+        "24.70",
+        "14.69",
+        "3.12",
+        "Consolidated"
+      ],
+      [
+        "Poonawalla Fincorp Ltd.",
+        "6.84",
+        "6.82",
+        "156.19",
+        "73.16",
+        "5.85",
+        "3.19",
+        "Consolidated"
+      ],
+      [
+        "Onemi Technology Solutions Ltd.",
+        "46.80",
+        "21.39",
+        "133.48",
+        "15.34",
+        "23.97",
+        "2.47",
+        "Consolidated"
+      ],
+      [
+        "Moneyview Ltd.",
+        "1.60",
+        "1.57",
+        "19.03",
+        "34.29",
+        "11.71",
+        "2.79",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://www.bseindia.com/corporates/download/379463/IPO%20Prior/SWTLDRHPandAbridgedProspectus_20260630023006.zip",
+    "rhp": "https://investor-relation-content.fibe.in/Investor-disclosures/Offer%20Related/Social%20Worth%20Technologies%20Limited%20-%20RHP.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/",
+    "updated": "Dec 5th 2026 08:40 PM",
+    "gmpUpdatedAt": "2026-12-05T20:40:00+05:30"
+  }
+}

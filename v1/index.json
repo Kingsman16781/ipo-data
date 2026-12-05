@@ -1,14 +1,31 @@
 {
   "schema": 1,
   "source": "investorgain.com",
-  "updatedAt": "2026-12-05T16:37:00+05:30",
-  "statusDate": "2026-12-05",
+  "updatedAt": "2026-12-05T23:37:00+05:30",
+  "statusDate": "2026-12-06",
   "counts": {
     "live": 6,
-    "upcoming": 11,
-    "closed": 8
+    "upcoming": 12,
+    "closed": 7
   },
   "ipos": [
+    {
+      "id": 2319,
+      "name": "Social Worth Technologies",
+      "category": "MAINBOARD",
+      "exchange": "Mainboard",
+      "status": "upcoming",
+      "rating": 1,
+      "gmpLow": 0,
+      "gmpHigh": 0,
+      "open": "2026-12-10",
+      "close": "2026-12-14",
+      "boa": "2026-12-15",
+      "listing": "2026-12-17",
+      "anchor": true,
+      "gmpUpdatedAt": "2026-12-05T20:40:00+05:30",
+      "hasDetail": true
+    },
     {
       "id": 2391,
       "name": "Aditya Creative Ornaments",
@@ -27,7 +44,7 @@
       "boa": "2026-12-14",
       "listing": "2026-12-16",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:34:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:33:00+05:30",
       "hasDetail": true
     },
     {
@@ -51,7 +68,7 @@
       "boa": "2026-12-14",
       "listing": "2026-12-16",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -72,7 +89,7 @@
       "boa": "2026-12-14",
       "listing": "2026-12-16",
       "anchor": false,
-      "gmpUpdatedAt": "2026-12-05T16:35:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:33:00+05:30",
       "hasDetail": true
     },
     {
@@ -96,7 +113,7 @@
       "boa": "2026-12-14",
       "listing": "2026-12-16",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -120,7 +137,7 @@
       "boa": "2026-12-11",
       "listing": "2026-12-15",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -141,7 +158,7 @@
       "boa": "2026-12-11",
       "listing": "2026-12-15",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:29:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:31:00+05:30",
       "hasDetail": true
     },
     {
@@ -165,7 +182,7 @@
       "boa": "2026-12-11",
       "listing": "2026-12-15",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -189,7 +206,7 @@
       "boa": "2026-12-10",
       "listing": "2026-12-14",
       "anchor": false,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -212,7 +229,7 @@
       "boa": "2026-12-10",
       "listing": "2026-12-14",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -235,7 +252,7 @@
       "boa": "2026-12-10",
       "listing": "2026-12-14",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -256,7 +273,7 @@
       "boa": "2026-12-10",
       "listing": "2026-12-14",
       "anchor": false,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -281,7 +298,7 @@
       "boa": "2026-12-09",
       "listing": "2026-12-11",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -306,7 +323,7 @@
       "boa": "2026-12-09",
       "listing": "2026-12-11",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -328,7 +345,7 @@
       "boa": "2026-12-09",
       "listing": "2026-12-11",
       "anchor": false,
-      "gmpUpdatedAt": "2026-12-05T16:32:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:32:00+05:30",
       "hasDetail": true
     },
     {
@@ -339,11 +356,11 @@
       "status": "open",
       "rating": 1,
       "price": 642,
-      "gmp": 31.5,
-      "gmpPct": 4.91,
+      "gmp": 32,
+      "gmpPct": 4.98,
       "gmpLow": 25,
       "gmpHigh": 80,
-      "estListing": 673.5,
+      "estListing": 674,
       "sub": 0.15,
       "sizeCr": 550,
       "lot": 23,
@@ -353,7 +370,7 @@
       "boa": "2026-12-09",
       "listing": "2026-12-11",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -364,11 +381,11 @@
       "status": "open",
       "rating": 4,
       "price": 657,
-      "gmp": 226,
-      "gmpPct": 34.4,
+      "gmp": 228,
+      "gmpPct": 34.7,
       "gmpLow": 166,
-      "gmpHigh": 226,
-      "estListing": 883,
+      "gmpHigh": 228,
+      "estListing": 885,
       "sub": 2.35,
       "sizeCr": 2830.79,
       "lot": 22,
@@ -378,7 +395,7 @@
       "boa": "2026-12-08",
       "listing": "2026-12-10",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -403,7 +420,7 @@
       "boa": "2026-12-08",
       "listing": "2026-12-10",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -428,7 +445,7 @@
       "boa": "2026-12-07",
       "listing": "2026-12-09",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -439,11 +456,11 @@
       "status": "closed",
       "rating": 1,
       "price": 111,
-      "gmp": 0.9,
-      "gmpPct": 0.81,
+      "gmp": 1,
+      "gmpPct": 0.9,
       "gmpLow": 0.2,
       "gmpHigh": 3,
-      "estListing": 111.9,
+      "estListing": 112,
       "sub": 0.7,
       "sizeCr": 799.88,
       "lot": 135,
@@ -453,7 +470,7 @@
       "boa": "2026-12-07",
       "listing": "2026-12-09",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -464,11 +481,11 @@
       "status": "allotted",
       "rating": 1,
       "price": 180,
-      "gmp": 7,
-      "gmpPct": 3.89,
-      "gmpLow": 7,
+      "gmp": 8,
+      "gmpPct": 4.44,
+      "gmpLow": 8,
       "gmpHigh": 26,
-      "estListing": 187,
+      "estListing": 188,
       "sub": 28.56,
       "sizeCr": 54,
       "lot": 800,
@@ -478,7 +495,7 @@
       "boa": "2026-12-04",
       "listing": "2026-12-08",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -503,7 +520,7 @@
       "boa": "2026-12-04",
       "listing": "2026-12-08",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-05T16:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-05T23:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -582,33 +599,6 @@
       "listingPrice": 141,
       "listingGainPct": -0.7,
       "gmpUpdatedAt": "2026-12-02T09:37:00+05:30",
-      "hasDetail": true
-    },
-    {
-      "id": 1818,
-      "name": "Watrana Rentals",
-      "category": "SME",
-      "exchange": "NSE SME",
-      "status": "listed",
-      "rating": 2,
-      "price": 245,
-      "gmp": 23,
-      "gmpPct": 9.39,
-      "gmpLow": 16,
-      "gmpHigh": 67,
-      "estListing": 268,
-      "sub": 150.48,
-      "sizeCr": 120.1,
-      "lot": 600,
-      "pe": 9.61,
-      "open": "2026-11-19",
-      "close": "2026-11-23",
-      "boa": "2026-11-25",
-      "listing": "2026-11-27",
-      "anchor": true,
-      "listingPrice": 243,
-      "listingGainPct": -0.82,
-      "gmpUpdatedAt": "2026-11-27T09:37:00+05:30",
       "hasDetail": true
     }
   ]

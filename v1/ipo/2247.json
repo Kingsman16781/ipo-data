@@ -68,22 +68,22 @@
     "anchorLockInRest": "2027-03-04"
   },
   "gmp": {
-    "current": 8,
-    "pct": 4.44,
-    "low": 8,
+    "current": 7,
+    "pct": 3.89,
+    "low": 7,
     "high": 26,
-    "estListing": 188,
-    "estProfitPerLot": 6400,
-    "updatedAt": "2026-12-04T23:37:00+05:30",
+    "estListing": 187,
+    "estProfitPerLot": 5600,
+    "updatedAt": "2026-12-05T16:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 20,
-      "last": 8,
-      "change": -12,
-      "range": 18,
-      "upPct": 18.18,
-      "downPct": 36.36,
-      "sessions": 12
+      "last": 7,
+      "change": -13,
+      "range": 19,
+      "upPct": 16.67,
+      "downPct": 41.67,
+      "sessions": 13
     },
     "history": [
       {
@@ -196,6 +196,15 @@
         "estProfitPerLot": 6400,
         "sauda": "4900",
         "updatedAt": "2026-12-04T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-05",
+        "gmp": 7,
+        "gmpPct": 3.89,
+        "estListing": 187,
+        "estProfitPerLot": 5600,
+        "sauda": "4300",
+        "updatedAt": "2026-12-05T17:37:00+05:30"
       }
     ]
   },
@@ -624,7 +633,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/a-j-packaging-ipo/2247/",
-    "updated": "Dec 4th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-04T23:37:00+05:30"
+    "updated": "Dec 5th 2026 05:37 PM",
+    "gmpUpdatedAt": "2026-12-05T16:37:00+05:30"
   }
 }

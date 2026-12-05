@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "allotted",
-  "rating": 3,
+  "rating": 2,
   "sector": "Tyres & Rubber Products",
   "issue": {
     "type": "Book Build Issue",
@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-04"
   },
   "gmp": {
-    "current": 23.5,
-    "pct": 13.66,
-    "low": 21.5,
+    "current": 17,
+    "pct": 9.88,
+    "low": 17,
     "high": 38,
-    "estListing": 195.5,
-    "estProfitPerLot": 2044.5,
-    "updatedAt": "2026-12-04T23:37:00+05:30",
+    "estListing": 189,
+    "estProfitPerLot": 1479,
+    "updatedAt": "2026-12-05T16:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 21,
-      "last": 23,
-      "change": 2,
-      "range": 17,
-      "upPct": 36.36,
-      "downPct": 27.27,
-      "sessions": 12
+      "last": 17,
+      "change": -4,
+      "range": 21,
+      "upPct": 33.33,
+      "downPct": 33.33,
+      "sessions": 13
     },
     "history": [
       {
@@ -200,6 +200,15 @@
         "estProfitPerLot": 2044.5,
         "sauda": "1600",
         "updatedAt": "2026-12-04T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-05",
+        "gmp": 17,
+        "gmpPct": 9.88,
+        "estListing": 189,
+        "estProfitPerLot": 1479,
+        "sauda": "1100",
+        "updatedAt": "2026-12-05T17:37:00+05:30"
       }
     ]
   },
@@ -611,7 +620,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
-    "updated": "Dec 4th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-04T23:37:00+05:30"
+    "updated": "Dec 5th 2026 05:37 PM",
+    "gmpUpdatedAt": "2026-12-05T16:37:00+05:30"
   }
 }

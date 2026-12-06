@@ -6,7 +6,7 @@
   "companyName": "Swara Baby Products Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "closed",
+  "status": "allotted",
   "rating": 1,
   "sector": "Personal Care",
   "issue": {
@@ -79,7 +79,7 @@
     "high": 3,
     "estListing": 112,
     "estProfitPerLot": 135,
-    "updatedAt": "2026-12-06T17:02:00+05:30",
+    "updatedAt": "2026-12-06T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
@@ -181,7 +181,7 @@
         "estListing": 112,
         "estProfitPerLot": 135,
         "sauda": "100",
-        "updatedAt": "2026-12-06T17:02:00+05:30"
+        "updatedAt": "2026-12-06T23:37:00+05:30"
       }
     ]
   },
@@ -560,7 +560,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
-    "updated": "Dec 6th 2026 05:02 PM",
-    "gmpUpdatedAt": "2026-12-06T17:02:00+05:30"
+    "updated": "Dec 6th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-06T23:37:00+05:30"
   }
 }

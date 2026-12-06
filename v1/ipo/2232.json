@@ -77,16 +77,16 @@
     "high": 24,
     "estListing": 83,
     "estProfitPerLot": 4050,
-    "updatedAt": "2026-12-05T23:37:00+05:30",
+    "updatedAt": "2026-12-06T17:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 23,
       "last": 18,
       "change": -5,
       "range": 9,
-      "upPct": 23.08,
-      "downPct": 46.15,
-      "sessions": 14
+      "upPct": 21.43,
+      "downPct": 42.86,
+      "sessions": 15
     },
     "history": [
       {
@@ -214,6 +214,15 @@
         "estProfitPerLot": 4050,
         "sauda": "3100",
         "updatedAt": "2026-12-05T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-06",
+        "gmp": 18,
+        "gmpPct": 27.69,
+        "estListing": 83,
+        "estProfitPerLot": 4050,
+        "sauda": "3100",
+        "updatedAt": "2026-12-06T17:02:00+05:30"
       }
     ]
   },
@@ -590,7 +599,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
-    "updated": "Dec 5th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-05T23:37:00+05:30"
+    "updated": "Dec 6th 2026 05:02 PM",
+    "gmpUpdatedAt": "2026-12-06T17:02:00+05:30"
   }
 }

@@ -15,8 +15,8 @@
     "priceHigh": 642,
     "faceValue": 10,
     "lot": 23,
-    "sizeCr": 550,
-    "freshCr": 550,
+    "sizeCr": 549.79,
+    "freshCr": 549.79,
     "totalShares": 8566978,
     "marketCapCr": 5099.09,
     "peIssue": 47.52,
@@ -78,16 +78,16 @@
     "high": 80,
     "estListing": 674,
     "estProfitPerLot": 736,
-    "updatedAt": "2026-12-05T23:37:00+05:30",
+    "updatedAt": "2026-12-06T17:02:00+05:30",
     "trend": {
       "direction": "Volatile",
       "first": 80,
       "last": 32,
       "change": -48,
       "range": 55,
-      "upPct": 40,
-      "downPct": 60,
-      "sessions": 6
+      "upPct": 33.33,
+      "downPct": 50,
+      "sessions": 7
     },
     "history": [
       {
@@ -143,6 +143,15 @@
         "estProfitPerLot": 736,
         "sauda": "600",
         "updatedAt": "2026-12-05T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-06",
+        "gmp": 32,
+        "gmpPct": 4.98,
+        "estListing": 674,
+        "estProfitPerLot": 736,
+        "sauda": "600",
+        "updatedAt": "2026-12-06T17:02:00+05:30"
       }
     ]
   },
@@ -246,7 +255,7 @@
     "summary": [
       {
         "type": "p",
-        "text": "TMC Transformers (India) IPO is a book-built issue of ₹550.00 crores. The issue is entirely a fresh issue of 85.67 lakh shares of ₹550.00 crore."
+        "text": "TMC Transformers (India) IPO is a book-built issue of ₹549.79 crores. The issue is entirely a fresh issue of 85.67 lakh shares of ₹549.79 crore."
       },
       {
         "type": "p",
@@ -255,6 +264,10 @@
       {
         "type": "p",
         "text": "TMC Transformers (India) IPO is set issue price band at ₹611 to ₹642 per share. The lot size for an application is 23 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,766 (23 shares) (based on upper price)."
+      },
+      {
+        "type": "p",
+        "text": "The issue includes a reservation of up to 34,423 shares for employees offered at a discount of ₹61.00 to the issue price."
       },
       {
         "type": "p",
@@ -547,7 +560,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-    "updated": "Dec 5th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-05T23:37:00+05:30"
+    "updated": "Dec 6th 2026 05:02 PM",
+    "gmpUpdatedAt": "2026-12-06T17:02:00+05:30"
   }
 }

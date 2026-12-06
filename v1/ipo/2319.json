@@ -31,12 +31,16 @@
   "gmp": {
     "low": 0,
     "high": 0,
-    "updatedAt": "2026-12-05T20:40:00+05:30",
+    "updatedAt": "2026-12-06T05:55:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
     "history": [
       {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "gmp": 0,
-        "updatedAt": "2026-12-05T20:40:00+05:30"
+        "gmpPct": 0,
+        "updatedAt": "2026-12-06T05:55:00+05:30"
       }
     ]
   },
@@ -120,6 +124,60 @@
       {
         "type": "li",
         "text": "Experienced management team and consistent track record of profitable growth."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Social Worth Technologies Limited, operating under the brand name Fibe , is a digital lending and financial technology company catering to the credit requirements of India's growing middle-income population. The company provides a wide range of consumer financing products, including personal loans and purpose-specific financing for education, healthcare, insurance, travel, rooftop solar, e-commerce and other lifestyle needs."
+      },
+      {
+        "type": "p",
+        "text": "Fibe operates through a technology-enabled lending platform that integrates artificial intelligence (AI), machine learning (ML) and data analytics into various business functions, including customer acquisition, credit assessment, loan underwriting, fraud prevention, risk monitoring and collections. Its digital-first approach enables customers to access convenient, paperless and quick credit facilities. The company has established a merchant network spanning more than 10,387 touchpoints across India, facilitating financing at the point of purchase through partnerships with merchants across multiple industries."
+      },
+      {
+        "type": "p",
+        "text": "As of March 31, 2026, Fibe reported Assets Under Management (AUM) of ₹8,602.74 crore, placing it among the five largest digital consumer lending platforms in India by AUM. Its operations are supported by an asset-light business structure, an integrated mobile application for loan origination and servicing, diversified funding arrangements and a structured credit risk management framework."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, Social Worth Technologies Limited had 121 permanent employees, while its subsidiary employed 1,241 permanent employees. The workforce comprises specialists in technology, data analytics, product development, customer support, collections, sales, marketing, business development, finance, legal, treasury and other operational functions."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Diversified Lending Products: Offers personal loans and purpose-driven financing across education, healthcare, travel, insurance, solar energy, e-commerce and other consumer segments."
+      },
+      {
+        "type": "li",
+        "text": "Advanced Technology Infrastructure: Utilises AI, ML and data analytics to improve loan processing, customer onboarding, credit evaluation and operational efficiency."
+      },
+      {
+        "type": "li",
+        "text": "Extensive Merchant Ecosystem: Maintains a broad merchant network that supports embedded lending and provides financing solutions at the point of purchase."
+      },
+      {
+        "type": "li",
+        "text": "Robust Credit and Risk Management: Follows structured underwriting, fraud monitoring, risk assessment and collection practices to manage its lending portfolio."
+      },
+      {
+        "type": "li",
+        "text": "Strong Customer Engagement: Benefits from customer loyalty and repeat borrowing, supporting long-term relationships and business growth."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Funding Structure: Accesses multiple funding channels to support lending operations and maintain financial flexibility."
+      },
+      {
+        "type": "li",
+        "text": "Scalable Digital Lending Platform: Provides an end-to-end digital lending experience, covering loan applications, processing, disbursement and servicing."
+      },
+      {
+        "type": "li",
+        "text": "Experienced Leadership: Supported by an established management team with experience in financial services, technology and digital lending, along with a track record of profitable growth."
       }
     ],
     "address": "Unit No. 404, The Chambers, Viman Nagar, Pune, Maharashtra",
@@ -322,7 +380,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/",
-    "updated": "Dec 5th 2026 08:40 PM",
-    "gmpUpdatedAt": "2026-12-05T20:40:00+05:30"
+    "updated": "Dec 6th 2026 05:55 AM",
+    "gmpUpdatedAt": "2026-12-06T05:55:00+05:30"
   }
 }

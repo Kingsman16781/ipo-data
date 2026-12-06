@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-04"
   },
   "gmp": {
-    "current": 17,
-    "pct": 9.88,
-    "low": 17,
+    "current": 16,
+    "pct": 9.3,
+    "low": 16,
     "high": 38,
-    "estListing": 189,
-    "estProfitPerLot": 1479,
-    "updatedAt": "2026-12-05T23:37:00+05:30",
+    "estListing": 188,
+    "estProfitPerLot": 1392,
+    "updatedAt": "2026-12-06T17:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 21,
-      "last": 17,
-      "change": -4,
-      "range": 21,
-      "upPct": 33.33,
-      "downPct": 33.33,
-      "sessions": 13
+      "last": 16,
+      "change": -5,
+      "range": 22,
+      "upPct": 30.77,
+      "downPct": 38.46,
+      "sessions": 14
     },
     "history": [
       {
@@ -209,6 +209,15 @@
         "estProfitPerLot": 1479,
         "sauda": "1100",
         "updatedAt": "2026-12-05T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-06",
+        "gmp": 16,
+        "gmpPct": 9.3,
+        "estListing": 188,
+        "estProfitPerLot": 1392,
+        "sauda": "1100",
+        "updatedAt": "2026-12-06T17:02:00+05:30"
       }
     ]
   },
@@ -620,7 +629,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
-    "updated": "Dec 5th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-05T23:37:00+05:30"
+    "updated": "Dec 6th 2026 05:02 PM",
+    "gmpUpdatedAt": "2026-12-06T17:02:00+05:30"
   }
 }

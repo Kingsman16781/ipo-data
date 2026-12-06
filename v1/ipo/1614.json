@@ -64,22 +64,22 @@
     "anchorLockInRest": "2027-03-14"
   },
   "gmp": {
-    "current": 7,
-    "pct": 1.99,
-    "low": 7,
+    "current": 5,
+    "pct": 1.42,
+    "low": 5,
     "high": 7,
-    "estListing": 358,
-    "estProfitPerLot": 294,
-    "updatedAt": "2026-12-05T23:37:00+05:30",
+    "estListing": 356,
+    "estProfitPerLot": 210,
+    "updatedAt": "2026-12-06T17:02:00+05:30",
     "trend": {
-      "direction": "Initial",
+      "direction": "Stable",
       "first": 7,
-      "last": 7,
-      "change": 0,
-      "range": 0,
+      "last": 5,
+      "change": -2,
+      "range": 2,
       "upPct": 0,
-      "downPct": 0,
-      "sessions": 1
+      "downPct": 100,
+      "sessions": 2
     },
     "history": [
       {
@@ -90,6 +90,15 @@
         "estProfitPerLot": 294,
         "sauda": "200",
         "updatedAt": "2026-12-05T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-06",
+        "gmp": 5,
+        "gmpPct": 1.42,
+        "estListing": 356,
+        "estProfitPerLot": 210,
+        "sauda": "200",
+        "updatedAt": "2026-12-06T17:02:00+05:30"
       }
     ]
   },
@@ -379,7 +388,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
-    "updated": "Dec 5th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-05T23:37:00+05:30"
+    "updated": "Dec 6th 2026 05:02 PM",
+    "gmpUpdatedAt": "2026-12-06T17:02:00+05:30"
   }
 }

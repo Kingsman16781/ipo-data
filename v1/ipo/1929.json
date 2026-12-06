@@ -1,0 +1,458 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 1929,
+  "name": "Lalbaba Engineering",
+  "companyName": "Lalbaba Engineering Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Industrial Products",
+  "issue": {
+    "type": "Book Build Issue",
+    "faceValue": 5,
+    "sizeCr": 967,
+    "freshCr": 680,
+    "ofsCr": 287,
+    "eps": 6.97
+  },
+  "dates": {
+    "anchorBid": "2026-12-09",
+    "open": "2026-12-10",
+    "close": "2026-12-14",
+    "boa": "2026-12-15",
+    "refund": "2026-12-16",
+    "dematCredit": "2026-12-16",
+    "listing": "2026-12-17",
+    "anchorLockIn50": "2027-01-14",
+    "anchorLockInRest": "2027-03-15"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "updatedAt": "2026-12-06T09:30:00+05:30",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "gmp": 0,
+        "updatedAt": "2026-12-06T09:30:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "lalbabaengineering.ipo@in.mpms.mufg.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Lalbaba Engineering IPO is a book-built issue of ₹967.00 crores. The issue is a combination of fresh issue of ₹680.00 crores and offer for sale of ₹287.00 crores.\\"
+      },
+      {
+        "type": "p",
+        "text": "Lalbaba Engineering IPO opens for subscription on Dec 10, 2026 and closes on Dec 14, 2026. The allotment for the Lalbaba Engineering IPO is expected to be finalized on Dec 15, 2026. Lalbaba Engineering IPO will list on NSE and BSE with a tentative listing date fixed as Dec 17, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Lalbaba Engineering IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "IIFL Capital Services Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Lalbaba Engineering IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in 2006, Lalbaba engineering is an engineering solutions company, specializing in high-performance seamless tubes, precision forgings, and integrated rail systems . Its strength lies in combining advanced metallurgy, precision manufacturing, and end-to-end solutions to serve critical industries like railways, automotive, energy, and industrial infrastructure."
+      },
+      {
+        "type": "p",
+        "text": "As of June 30, 2026, it is India’s largest manufacturer of cold-finished seamless tubes and Second-largest overall for cold-finished steel tubes by installed capacity, as per CRISIL report."
+      },
+      {
+        "type": "p",
+        "text": "Business Structure"
+      },
+      {
+        "type": "li",
+        "text": "Tubular Solutions: Design and manufacture cold-finished seamless tubes in carbon, alloy, and stainless steel grades. These products are used in automotive(steering columns, front forks), railways (air brake pipes), energy (boiler tubes), industrial (hydraulic tubes, drill rods)."
+      },
+      {
+        "type": "li",
+        "text": "Forging Solutions: The company make precision-forged components for high-stress, high-performance applications."
+      },
+      {
+        "type": "li",
+        "text": "Railway Systems: Make assemblies for bogies and brake systems and handle turnkey rail projects like coach conversions and wagon rebuilds under our Rail Solutions-as-a-Service (RSaaS) model."
+      },
+      {
+        "type": "p",
+        "text": "Customers: The company works with leading Indian wagon builders (e.g., Jupiter Wagons, Texmaco), automotive Tier-1 suppliers (e.g., Sona Comstar), and public sector undertakings From April 1, 23 to June 30, 2026, the company has also exported products to 21+ countries, including the USA, Germany, Canada, Turkey, UAE, Italy, France, and Spain."
+      },
+      {
+        "type": "p",
+        "text": "Manufacturing and Capacity: The company operates four manufacturing facilities in Haldia, Uluberia, and Ghusuri in West Bengal and Ahilyanagar in Maharashtra. As of June 30, 2026, the company has an installed capacity of 85,000 metric tonnes per annum (MTPA) and forging capacity is 8,400 MTPA."
+      },
+      {
+        "type": "h",
+        "text": "Competitive strengths"
+      },
+      {
+        "type": "li",
+        "text": "Integrated and comprehensive engineering solutions provider with a diverse range of offerings"
+      },
+      {
+        "type": "li",
+        "text": "Long standing relationship with marquee customers"
+      },
+      {
+        "type": "li",
+        "text": "Largest cold finished seamless tube manufacturer with operational fungibility, well-positioned to serve multiple sectors"
+      },
+      {
+        "type": "li",
+        "text": "Engineered process for manufacturing cold drawn seamless tube driving efficiency and scalability"
+      },
+      {
+        "type": "li",
+        "text": "Leveraging R&D to enhance product offering and develop capabilities"
+      },
+      {
+        "type": "li",
+        "text": "Track record of consistently delivering strong financial growth with robust return metrics"
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Lalbaba Engineering Limited is an engineering solutions provider engaged in manufacturing high-performance seamless tubes, precision-forged components and integrated railway systems. The company combines advanced metallurgical expertise, precision manufacturing technologies and engineering capabilities to serve critical industries, including railways, automotive, energy and industrial infrastructure."
+      },
+      {
+        "type": "p",
+        "text": "According to the CRISIL Report, as of June 30, 2026, the company is India's largest manufacturer of cold-finished seamless tubes and the second-largest manufacturer of cold-finished steel tubes overall, in terms of installed capacity."
+      },
+      {
+        "type": "h",
+        "text": "Business Structure"
+      },
+      {
+        "type": "p",
+        "text": "The company's business operations are divided into three major segments:"
+      },
+      {
+        "type": "p",
+        "text": "1. Tubular Solutions: The company manufactures cold-finished seamless tubes in carbon steel, alloy steel and stainless steel grades. These products cater to various applications, including steering columns and front forks in automobiles, air brake pipes in railways, boiler tubes in the energy sector, and hydraulic tubes and drill rods for industrial applications."
+      },
+      {
+        "type": "p",
+        "text": "2. Forging Solutions: This segment focuses on manufacturing precision-forged components for demanding applications that require high strength, durability and performance. These components serve industries where engineering precision and product reliability are essential."
+      },
+      {
+        "type": "p",
+        "text": "3. Railway Systems: The company manufactures integrated railway assemblies, including bogie and braking system components. It also undertakes turnkey railway projects, such as coach conversions and wagon rebuilding, through its Rail Solutions-as-a-Service (RSaaS) business model."
+      },
+      {
+        "type": "h",
+        "text": "Customer Base and Export Presence"
+      },
+      {
+        "type": "p",
+        "text": "Lalbaba Engineering has developed long-standing business relationships with reputed customers across its target industries. Its customer base includes leading Indian wagon manufacturers such as Jupiter Wagons and Texmaco, automotive Tier-1 suppliers such as Sona Comstar, and various public sector undertakings."
+      },
+      {
+        "type": "p",
+        "text": "Between April 1, 2023, and June 30, 2026, the company exported its products to more than 21 countries, including the USA, Germany, Canada, Turkey, the UAE, Italy, France and Spain, reflecting its presence in international markets."
+      },
+      {
+        "type": "h",
+        "text": "Manufacturing Facilities and Installed Capacity"
+      },
+      {
+        "type": "p",
+        "text": "The company operates four manufacturing facilities across West Bengal and Maharashtra. These facilities are located in Haldia, Uluberia and Ghusuri in West Bengal, and Ahilyanagar in Maharashtra."
+      },
+      {
+        "type": "p",
+        "text": "As of June 30, 2026, the company's installed manufacturing capacity was as follows:"
+      },
+      {
+        "type": "li",
+        "text": "Seamless Tubes: 85,000 metric tonnes per annum (MTPA)."
+      },
+      {
+        "type": "li",
+        "text": "Forging Components: 8,400 metric tonnes per annum (MTPA)."
+      },
+      {
+        "type": "p",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Diversified Engineering Portfolio: Provides an integrated range of engineering products and solutions across tubular products, precision forgings and railway systems."
+      },
+      {
+        "type": "li",
+        "text": "Established Customer Relationships: Maintains long-standing associations with reputed customers across the railway, automotive and industrial sectors."
+      },
+      {
+        "type": "li",
+        "text": "Strong Market Position: Holds a leading position in India's cold-finished seamless tube manufacturing industry, supported by operational flexibility to cater to multiple sectors."
+      },
+      {
+        "type": "li",
+        "text": "Efficient Manufacturing Capabilities: Uses specialized manufacturing processes for cold-drawn seamless tubes, supporting production efficiency, consistency and scalability."
+      },
+      {
+        "type": "li",
+        "text": "Focus on Research and Development: Leverages R&D initiatives to improve existing products, strengthen manufacturing capabilities and develop new engineering solutions."
+      },
+      {
+        "type": "li",
+        "text": "Consistent Financial Performance: Has demonstrated a track record of financial growth, supported by its operational capabilities and return metrics."
+      }
+    ],
+    "promoters": "LBIC Engineering Pvt.Ltd., Kishan Dhanuka, Amit Dhanuka, Nikunj Dhanuka, Nishit Dhanuka",
+    "promoterHoldingPre": 100,
+    "address": "Kashberia, Bardhanyaghata Debhog,, East Midnapore,, Haldia, West Bengal",
+    "phone": "+ 91 33 22879256",
+    "email": "investorrelations@lalbabagroup.com",
+    "website": "https://lalbabagroup.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 27.93,
+      "roce": 24.79,
+      "debtEquity": 1.44,
+      "ronw": 28.07,
+      "patMargin": 6.5,
+      "ebitdaMargin": 13.75,
+      "nav": 23.67
+    },
+    {
+      "asOf": "2026-06-30",
+      "roe": 5,
+      "roce": 4.9,
+      "debtEquity": 1.25,
+      "ronw": 5.02,
+      "patMargin": 6.63,
+      "ebitdaMargin": 16.56,
+      "nav": 24.83
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          732.42,
+          771.54,
+          586.96,
+          435.66
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          221.51,
+          1097.95,
+          773.45,
+          600.44
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          14.69,
+          71.36,
+          42.44,
+          26.61
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          36.49,
+          150.34,
+          97.48,
+          71.84
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          253.08,
+          241.15,
+          181.63,
+          140.85
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          203.06,
+          191.13,
+          131.36,
+          65.64
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          342.03,
+          369.22,
+          264.72,
+          197.02
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Funding capital expenditure requirement for expansion of Haldia Facility",
+      "amountCr": 265.03
+    },
+    {
+      "text": "Repayment/ prepayment, in full or in part, of certain outstanding borrowings availed by Company",
+      "amountCr": 250
+    },
+    {
+      "text": "General Corporate Purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 515.03
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Lalbababa Engineering",
+        "5.80",
+        "5.80",
+        "23.67",
+        "",
+        "28.07",
+        "",
+        ""
+      ],
+      [
+        "Titagarh Rail Systems Ltd.",
+        "9.12",
+        "9.11",
+        "179.53",
+        "82.29",
+        "5.18",
+        "4.18",
+        ""
+      ],
+      [
+        "Texmaco Rail & Engineering Ltd.",
+        "4.84",
+        "4.84",
+        "58.35",
+        "25.17",
+        "7.55",
+        "2.09",
+        ""
+      ],
+      [
+        "Jupiter Wagons Ltd.",
+        "4.02",
+        "4.02",
+        "69.69",
+        "52.95",
+        "5.97",
+        "3.07",
+        ""
+      ],
+      [
+        "Frontier Springs Ltd.",
+        "51.07",
+        "51.07",
+        "155.28",
+        "29.66",
+        "39.89",
+        "9.77",
+        ""
+      ],
+      [
+        "Venus Pipes & Tubes Ltd.",
+        "49.51",
+        "49.51",
+        "322.69",
+        "34.96",
+        "16.99",
+        "5.38",
+        ""
+      ],
+      [
+        "Tube Investments Of India Ltd.",
+        "32.91",
+        "32.90",
+        "398.61",
+        "70.21",
+        "9.59",
+        "5.80",
+        ""
+      ],
+      [
+        "Goodluck India Ltd.",
+        "18.15",
+        "18.15",
+        "448.56",
+        "28.64",
+        "12.90",
+        "1.16",
+        ""
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/corporate/Registration_29092025224924_LalbabaEngineeringLimitedDRHP.pdf",
+    "rhp": "https://lalbabagroup.com/?rhp_doc=tmruqwy9idu2opi4qrsilmtw&rhp_t=7129f9ef8eb142eb8e5319829fc4f3daa03e28e6"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/",
+    "updated": "Dec 6th 2026 09:30 AM",
+    "gmpUpdatedAt": "2026-12-06T09:30:00+05:30"
+  }
+}

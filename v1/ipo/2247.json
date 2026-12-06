@@ -7,7 +7,7 @@
   "category": "SME",
   "exchange": "NSE SME",
   "status": "allotted",
-  "rating": 1,
+  "rating": 2,
   "sector": "Packaging",
   "issue": {
     "type": "Book Build Issue",
@@ -68,22 +68,22 @@
     "anchorLockInRest": "2027-03-04"
   },
   "gmp": {
-    "current": 8,
-    "pct": 4.44,
+    "current": 10,
+    "pct": 5.56,
     "low": 8,
     "high": 26,
-    "estListing": 188,
-    "estProfitPerLot": 6400,
-    "updatedAt": "2026-12-05T23:37:00+05:30",
+    "estListing": 190,
+    "estProfitPerLot": 8000,
+    "updatedAt": "2026-12-06T17:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 20,
-      "last": 8,
-      "change": -12,
+      "last": 10,
+      "change": -10,
       "range": 18,
-      "upPct": 16.67,
-      "downPct": 33.33,
-      "sessions": 13
+      "upPct": 23.08,
+      "downPct": 30.77,
+      "sessions": 14
     },
     "history": [
       {
@@ -205,6 +205,15 @@
         "estProfitPerLot": 6400,
         "sauda": "4900",
         "updatedAt": "2026-12-05T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-06",
+        "gmp": 10,
+        "gmpPct": 5.56,
+        "estListing": 190,
+        "estProfitPerLot": 8000,
+        "sauda": "6100",
+        "updatedAt": "2026-12-06T17:02:00+05:30"
       }
     ]
   },
@@ -633,7 +642,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/a-j-packaging-ipo/2247/",
-    "updated": "Dec 5th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-05T23:37:00+05:30"
+    "updated": "Dec 6th 2026 05:02 PM",
+    "gmpUpdatedAt": "2026-12-06T17:02:00+05:30"
   }
 }

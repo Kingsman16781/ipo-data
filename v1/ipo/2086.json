@@ -63,22 +63,22 @@
     "anchorLockInRest": "2027-03-11"
   },
   "gmp": {
-    "current": 29,
-    "pct": 12.08,
+    "current": 28.5,
+    "pct": 11.88,
     "low": 24,
     "high": 30,
-    "estListing": 269,
-    "estProfitPerLot": 1740,
-    "updatedAt": "2026-12-06T23:37:00+05:30",
+    "estListing": 268.5,
+    "estProfitPerLot": 1710,
+    "updatedAt": "2026-12-07T19:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 24,
-      "last": 29,
-      "change": 5,
+      "last": 28,
+      "change": 4,
       "range": 6,
-      "upPct": 50,
-      "downPct": 25,
-      "sessions": 5
+      "upPct": 40,
+      "downPct": 40,
+      "sessions": 6
     },
     "history": [
       {
@@ -124,6 +124,15 @@
         "estProfitPerLot": 1740,
         "sauda": "1300",
         "updatedAt": "2026-12-06T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-07",
+        "gmp": 28.5,
+        "gmpPct": 11.88,
+        "estListing": 268.5,
+        "estProfitPerLot": 1710,
+        "sauda": "1300",
+        "updatedAt": "2026-12-07T19:02:00+05:30"
       }
     ]
   },
@@ -451,11 +460,11 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_30122025233117_DRHP_MEHTA.pdf",
-    "rhp": "https://mehtaindia.com/wp-content/uploads/2026/11/RHP-and-Abridged-Prospectus.pdf"
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
-    "updated": "Dec 6th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-06T23:37:00+05:30"
+    "updated": "Dec 7th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
   }
 }

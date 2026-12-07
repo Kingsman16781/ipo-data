@@ -72,22 +72,19 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 2.5,
-    "pct": 1.43,
-    "low": 2,
+    "low": 0,
     "high": 2.5,
-    "estListing": 177.5,
-    "estProfitPerLot": 212.5,
-    "updatedAt": "2026-12-06T23:37:00+05:30",
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-07T19:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 2,
-      "last": 2,
-      "change": 0,
-      "range": 0,
+      "last": 0,
+      "change": -2,
+      "range": 2,
       "upPct": 0,
-      "downPct": 0,
-      "sessions": 5
+      "downPct": 20,
+      "sessions": 6
     },
     "history": [
       {
@@ -135,47 +132,56 @@
         "estProfitPerLot": 212.5,
         "sauda": "200",
         "updatedAt": "2026-12-06T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-07",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 175,
+        "estProfitPerLot": 0,
+        "sub": 0.26,
+        "updatedAt": "2026-12-07T19:02:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.15,
-    "asOf": "2026-12-04T17:10:00+05:30",
+    "total": 0.26,
+    "asOf": "2026-12-07T17:09:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.24,
+        "times": 0.39,
         "offered": 11359743,
-        "bid": 2771085,
-        "amountCr": 48.49
+        "bid": 4485365,
+        "amountCr": 78.49
       },
       {
         "key": "nii",
-        "times": 0.01,
+        "times": 0.02,
         "offered": 5679871,
-        "bid": 29835,
-        "amountCr": 0.52
+        "bid": 109905,
+        "amountCr": 1.92
       },
       {
         "key": "bNii",
-        "times": 0,
+        "times": 0.01,
         "offered": 3786581,
-        "bid": 17510,
-        "amountCr": 0.31
+        "bid": 29240,
+        "amountCr": 0.51
       },
       {
         "key": "sNii",
-        "times": 0.01,
+        "times": 0.04,
         "offered": 1893290,
-        "bid": 12325,
-        "amountCr": 0.22
+        "bid": 80665,
+        "amountCr": 1.41
       },
       {
         "key": "retail",
-        "times": 0.09,
+        "times": 0.24,
         "offered": 3786581,
-        "bid": 344930,
-        "amountCr": 6.04
+        "bid": 915960,
+        "amountCr": 16.03
       }
     ],
     "byDay": [
@@ -185,6 +191,13 @@
         "qib": 0.24,
         "nii": 0.01,
         "retail": 0.09
+      },
+      {
+        "date": "2026-12-07",
+        "sub": 0.26,
+        "qib": 0.39,
+        "nii": 0.02,
+        "retail": 0.24
       }
     ],
     "applications": {
@@ -192,28 +205,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 3,
+          "applied": 5,
           "reserved": 3182,
           "times": 0.0
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 8,
+          "applied": 59,
           "reserved": 1591,
-          "times": 0.01
+          "times": 0.04
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 3488,
+          "applied": 9125,
           "reserved": 44548,
-          "times": 0.08
+          "times": 0.2
         }
       ],
       "source": "ipoji.com",
-      "total": 3499,
-      "asOf": "2026-12-04T17:05:00+05:30"
+      "total": 9193,
+      "asOf": "2026-12-07T17:05:00+05:30"
     }
   },
   "listing": {
@@ -481,7 +494,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
-    "updated": "Dec 6th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-06T23:37:00+05:30"
+    "updated": "Dec 7th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
   }
 }

@@ -67,7 +67,7 @@
     "low": 0,
     "high": 3,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-06T23:37:00+05:30",
+    "updatedAt": "2026-12-07T19:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
@@ -75,8 +75,8 @@
       "change": -3,
       "range": 3,
       "upPct": 0,
-      "downPct": 33.33,
-      "sessions": 4
+      "downPct": 25,
+      "sessions": 5
     },
     "history": [
       {
@@ -111,8 +111,98 @@
         "estListing": 66,
         "estProfitPerLot": 0,
         "updatedAt": "2026-12-06T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-07",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 66,
+        "estProfitPerLot": 0,
+        "sub": 1.65,
+        "updatedAt": "2026-12-07T19:02:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 1.65,
+    "asOf": "2026-12-07T17:09:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 9.74,
+        "offered": 62000,
+        "bid": 604000,
+        "amountCr": 3.99
+      },
+      {
+        "key": "nii",
+        "times": 6.1,
+        "offered": 1548000,
+        "bid": 9446000,
+        "amountCr": 62.34
+      },
+      {
+        "key": "bNii",
+        "times": 8.1,
+        "offered": 1032000,
+        "bid": 8356000,
+        "amountCr": 55.15
+      },
+      {
+        "key": "sNii",
+        "times": 2.11,
+        "offered": 516000,
+        "bid": 1090000,
+        "amountCr": 7.19
+      },
+      {
+        "key": "retail",
+        "times": 0.04,
+        "offered": 4584000,
+        "bid": 172000,
+        "amountCr": 1.14
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-07",
+        "sub": 1.65,
+        "qib": 9.74,
+        "nii": 6.1,
+        "retail": 0.04
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 492,
+          "reserved": 172,
+          "times": 2.86
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 79,
+          "reserved": 86,
+          "times": 0.92
+        },
+        {
+          "key": "retail",
+          "label": "Individual",
+          "applied": 43,
+          "reserved": 1146,
+          "times": 0.04
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 616,
+      "asOf": "2026-12-07T17:55:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "CLOUD"
   },
   "registrar": {
     "name": "Bigshare Services Pvt.Ltd.",
@@ -127,7 +217,7 @@
       },
       {
         "type": "p",
-        "text": "Cloud Interiors IPO opens for subscription on Dec 7, 2026 and closes on Dec 9, 2026. The allotment for the Cloud Interiors IPO is expected to be finalized on Dec 10, 2026. Cloud Interiors IPO will list on the BSE SME with a tentative listing date fixed as Dec 14, 2026."
+        "text": "Cloud Interiors IPO bidding opened for subscription on Dec 7, 2026 and will close on Dec 9, 2026. The allotment for the Cloud Interiors IPO is expected to be finalized on Dec 10, 2026. Cloud Interiors IPO will list on the BSE SME with a tentative listing date fixed as Dec 14, 2026."
       },
       {
         "type": "p",
@@ -371,11 +461,11 @@
   ],
   "documents": {
     "drhp": "https://www.bsesme.com/download/377422/SME_IPO%20InPrinciple/DRHPandDRAFTABRIDGEDCLOUDINTERIORS11062026_20260611202804.zip",
-    "rhp": "https://cloudinteriors.in/Offer%20Documents/RHP_Cloud_01.12.2026.pdf"
+    "rhp": "https://www.bseindia.com/downloads/ipo/RHP_041220261826.zip"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/",
-    "updated": "Dec 6th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-06T23:37:00+05:30"
+    "updated": "Dec 7th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
   }
 }

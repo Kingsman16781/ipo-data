@@ -13,6 +13,7 @@
     "type": "Book Build Issue",
     "priceLow": 175,
     "priceHigh": 180,
+    "finalPrice": 180,
     "faceValue": 10,
     "lot": 800,
     "sizeCr": 54,
@@ -68,22 +69,22 @@
     "anchorLockInRest": "2027-03-04"
   },
   "gmp": {
-    "current": 10,
-    "pct": 5.56,
+    "current": 9,
+    "pct": 5,
     "low": 8,
     "high": 26,
-    "estListing": 190,
-    "estProfitPerLot": 8000,
-    "updatedAt": "2026-12-06T23:37:00+05:30",
+    "estListing": 189,
+    "estProfitPerLot": 7200,
+    "updatedAt": "2026-12-07T19:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 20,
-      "last": 10,
-      "change": -10,
+      "last": 9,
+      "change": -11,
       "range": 18,
-      "upPct": 23.08,
-      "downPct": 30.77,
-      "sessions": 14
+      "upPct": 21.43,
+      "downPct": 35.71,
+      "sessions": 15
     },
     "history": [
       {
@@ -214,6 +215,15 @@
         "estProfitPerLot": 8000,
         "sauda": "6100",
         "updatedAt": "2026-12-06T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-07",
+        "gmp": 9,
+        "gmpPct": 5,
+        "estListing": 189,
+        "estProfitPerLot": 7200,
+        "sauda": "5500",
+        "updatedAt": "2026-12-07T19:02:00+05:30"
       }
     ]
   },
@@ -326,11 +336,11 @@
       },
       {
         "type": "p",
-        "text": "A J Packaging IPO bidding opened for subscription on Dec 1, 2026 and will close on Dec 3, 2026. The allotment for the A J Packaging IPO is expected to be finalized on Dec 4, 2026. A J Packaging IPO will list on the NSE SME with a tentative listing date fixed as Dec 8, 2026."
+        "text": "A J Packaging IPO bidding started from Dec 1, 2026 and ended on Dec 3, 2026. The allotment for A J Packaging IPO was finalized on Dec 4, 2026. A J Packaging IPO will list on the NSE SME with a tentative listing date fixed as Dec 8, 2026."
       },
       {
         "type": "p",
-        "text": "A J Packaging IPO is set issue price band at ₹175 to ₹180 per share. The lot size for an application is 800 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,88,000 (1,600 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (2,400 shares), amounting to ₹4,32,000."
+        "text": "A J Packaging IPO is set final issue price at ₹180 per share. The lot size for an application is 800 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,88,000 (1,600 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (2,400 shares), amounting to ₹4,32,000."
       },
       {
         "type": "p",
@@ -574,11 +584,12 @@
       "amountCr": 29.3
     },
     {
-      "text": "General Corporate Purpose"
+      "text": "General Corporate Purpose",
+      "amountCr": 7
     },
     {
       "text": "Total",
-      "amountCr": 36.3
+      "amountCr": 43.3
     }
   ],
   "peers": {
@@ -638,11 +649,12 @@
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_30032026183242_DRHP_AJPackagingLtd_300326.pdf",
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_AJPACK.zip",
+    "prospectus": "https://ajpack.net/wp-content/uploads/2026/12/Prospectus_041226.pdf",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/ajpackaging-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/a-j-packaging-ipo/2247/",
-    "updated": "Dec 6th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-06T23:37:00+05:30"
+    "updated": "Dec 7th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
   }
 }

@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 32,
-    "pct": 4.98,
+    "current": 27,
+    "pct": 4.21,
     "low": 25,
     "high": 80,
-    "estListing": 674,
-    "estProfitPerLot": 736,
-    "updatedAt": "2026-12-06T23:37:00+05:30",
+    "estListing": 669,
+    "estProfitPerLot": 621,
+    "updatedAt": "2026-12-07T19:02:00+05:30",
     "trend": {
       "direction": "Volatile",
       "first": 80,
-      "last": 32,
-      "change": -48,
+      "last": 27,
+      "change": -53,
       "range": 55,
-      "upPct": 33.33,
-      "downPct": 50,
-      "sessions": 7
+      "upPct": 28.57,
+      "downPct": 57.14,
+      "sessions": 8
     },
     "history": [
       {
@@ -152,52 +152,64 @@
         "estProfitPerLot": 736,
         "sauda": "600",
         "updatedAt": "2026-12-06T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-07",
+        "gmp": 27,
+        "gmpPct": 4.21,
+        "estListing": 669,
+        "estProfitPerLot": 621,
+        "sauda": "500",
+        "sub": 0.55,
+        "updatedAt": "2026-12-07T19:02:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.15,
-    "asOf": "2026-12-04T17:10:00+05:30",
+    "total": 0.55,
+    "asOf": "2026-12-07T17:09:00+05:30",
     "categories": [
       {
         "key": "qib",
         "times": 0,
-        "offered": 2560746
+        "offered": 2560746,
+        "bid": 1610,
+        "amountCr": 0.1
       },
       {
         "key": "nii",
-        "times": 0.11,
+        "times": 0.69,
         "offered": 1280373,
-        "bid": 143060,
-        "amountCr": 9.18
+        "bid": 888743,
+        "amountCr": 57.06
       },
       {
         "key": "bNii",
-        "times": 0.09,
+        "times": 0.6,
         "offered": 853582,
-        "bid": 77510,
-        "amountCr": 4.98
+        "bid": 511658,
+        "amountCr": 32.85
       },
       {
         "key": "sNii",
-        "times": 0.15,
+        "times": 0.88,
         "offered": 426791,
-        "bid": 65550,
-        "amountCr": 4.21
+        "bid": 377085,
+        "amountCr": 24.21
       },
       {
         "key": "retail",
-        "times": 0.62,
+        "times": 1.94,
         "offered": 853582,
-        "bid": 526907,
-        "amountCr": 33.83
+        "bid": 1657633,
+        "amountCr": 106.42
       },
       {
         "key": "employee",
-        "times": 0.97,
+        "times": 1.68,
         "offered": 34423,
-        "bid": 33281,
-        "amountCr": 2.14
+        "bid": 57707,
+        "amountCr": 3.7
       }
     ],
     "byDay": [
@@ -207,6 +219,13 @@
         "qib": 0,
         "nii": 0.11,
         "retail": 0.62
+      },
+      {
+        "date": "2026-12-07",
+        "sub": 0.55,
+        "qib": 0,
+        "nii": 0.69,
+        "retail": 1.94
       }
     ],
     "applications": {
@@ -214,33 +233,33 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 49,
+          "applied": 287,
           "reserved": 2651,
-          "times": 0.02
+          "times": 0.11
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 182,
+          "applied": 1112,
           "reserved": 1325,
-          "times": 0.14
+          "times": 0.84
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 16625,
+          "applied": 55601,
           "reserved": 37112,
-          "times": 0.45
+          "times": 1.5
         },
         {
           "key": "employee",
           "label": "Employee",
-          "applied": 134
+          "applied": 473
         }
       ],
       "source": "ipoji.com",
-      "total": 17016,
-      "asOf": "2026-12-04T17:05:00+05:30"
+      "total": 57499,
+      "asOf": "2026-12-07T17:05:00+05:30"
     }
   },
   "listing": {
@@ -560,7 +579,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-    "updated": "Dec 6th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-06T23:37:00+05:30"
+    "updated": "Dec 7th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
   }
 }

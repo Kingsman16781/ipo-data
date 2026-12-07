@@ -7,15 +7,46 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "upcoming",
-  "rating": 1,
+  "rating": 2,
   "sector": "Industrial Products",
   "issue": {
     "type": "Book Build Issue",
+    "priceLow": 400,
+    "priceHigh": 422,
     "faceValue": 5,
+    "lot": 35,
     "sizeCr": 967,
     "freshCr": 680,
     "ofsCr": 287,
+    "totalShares": 22914687,
     "eps": 6.97
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 35,
+      "lots": 1,
+      "amount": 14770
+    },
+    "retailMax": {
+      "shares": 455,
+      "lots": 13,
+      "amount": 192010
+    },
+    "sHniMin": {
+      "shares": 490,
+      "lots": 14,
+      "amount": 206780
+    },
+    "sHniMax": {
+      "shares": 2345,
+      "lots": 67,
+      "amount": 989590
+    },
+    "bHniMin": {
+      "shares": 2380,
+      "lots": 68,
+      "amount": 1004360
+    }
   },
   "dates": {
     "anchorBid": "2026-12-09",
@@ -29,14 +60,32 @@
     "anchorLockInRest": "2027-03-15"
   },
   "gmp": {
-    "low": 0,
-    "high": 0,
-    "updatedAt": "2026-12-06T09:30:00+05:30",
+    "current": 22,
+    "pct": 5.21,
+    "low": 22,
+    "high": 22,
+    "estListing": 444,
+    "estProfitPerLot": 770,
+    "updatedAt": "2026-12-07T19:02:00+05:30",
+    "trend": {
+      "direction": "Initial",
+      "first": 22,
+      "last": 22,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
+    },
     "history": [
       {
-        "date": "2026-12-06",
-        "gmp": 0,
-        "updatedAt": "2026-12-06T09:30:00+05:30"
+        "date": "2026-12-07",
+        "gmp": 22,
+        "gmpPct": 5.21,
+        "estListing": 444,
+        "estProfitPerLot": 770,
+        "sauda": "600",
+        "updatedAt": "2026-12-07T19:02:00+05:30"
       }
     ]
   },
@@ -49,7 +98,7 @@
     "summary": [
       {
         "type": "p",
-        "text": "Lalbaba Engineering IPO is a book-built issue of ₹967.00 crores. The issue is a combination of fresh issue of ₹680.00 crores and offer for sale of ₹287.00 crores.\\"
+        "text": "Lalbaba Engineering IPO is a book-built issue of ₹967.00 crores. The issue is a combination of fresh issue of 1.61 crore shares aggregating to ₹680.00 crores and offer for sale of 68.01 lakh shares aggregating to ₹287.00 crores."
       },
       {
         "type": "p",
@@ -57,7 +106,7 @@
       },
       {
         "type": "p",
-        "text": "Lalbaba Engineering IPO is set issue price band at [.] to [.] per share."
+        "text": "Lalbaba Engineering IPO is set issue price band at ₹400 to ₹422 per share. The lot size for an application is 35 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,770 (35 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -222,6 +271,7 @@
     ],
     "promoters": "LBIC Engineering Pvt.Ltd., Kishan Dhanuka, Amit Dhanuka, Nikunj Dhanuka, Nishit Dhanuka",
     "promoterHoldingPre": 100,
+    "promoterHoldingPost": 80.66,
     "address": "Kashberia, Bardhanyaghata Debhog,, East Midnapore,, Haldia, West Bengal",
     "phone": "+ 91 33 22879256",
     "email": "investorrelations@lalbabagroup.com",
@@ -452,7 +502,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/",
-    "updated": "Dec 6th 2026 09:30 AM",
-    "gmpUpdatedAt": "2026-12-06T09:30:00+05:30"
+    "updated": "Dec 7th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
   }
 }

@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 14,
-    "pct": 2.96,
-    "low": 14,
+    "current": 7,
+    "pct": 1.48,
+    "low": 7,
     "high": 45,
-    "estListing": 487,
-    "estProfitPerLot": 434,
-    "updatedAt": "2026-12-06T23:37:00+05:30",
+    "estListing": 480,
+    "estProfitPerLot": 217,
+    "updatedAt": "2026-12-07T19:02:00+05:30",
     "trend": {
       "direction": "Downward",
       "first": 45,
-      "last": 14,
-      "change": -31,
-      "range": 31,
-      "upPct": 16.67,
-      "downPct": 66.67,
-      "sessions": 7
+      "last": 7,
+      "change": -38,
+      "range": 38,
+      "upPct": 14.29,
+      "downPct": 71.43,
+      "sessions": 8
     },
     "history": [
       {
@@ -153,47 +153,57 @@
         "estProfitPerLot": 434,
         "sauda": "300",
         "updatedAt": "2026-12-06T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-07",
+        "gmp": 7,
+        "gmpPct": 1.48,
+        "estListing": 480,
+        "estProfitPerLot": 217,
+        "sauda": "200",
+        "sub": 0.23,
+        "updatedAt": "2026-12-07T19:02:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.08,
-    "asOf": "2026-12-04T17:09:00+05:30",
+    "total": 0.23,
+    "asOf": "2026-12-07T17:09:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0,
+        "times": 0.01,
         "offered": 7056676,
-        "bid": 434,
-        "amountCr": 0.02
+        "bid": 44795,
+        "amountCr": 2.12
       },
       {
         "key": "nii",
-        "times": 0.07,
+        "times": 0.29,
         "offered": 3528338,
-        "bid": 253704,
-        "amountCr": 12
+        "bid": 1040639,
+        "amountCr": 49.22
       },
       {
         "key": "bNii",
-        "times": 0.05,
+        "times": 0.26,
         "offered": 2352226,
-        "bid": 119877,
-        "amountCr": 5.67
+        "bid": 600470,
+        "amountCr": 28.4
       },
       {
         "key": "sNii",
-        "times": 0.11,
+        "times": 0.37,
         "offered": 1176112,
-        "bid": 133827,
-        "amountCr": 6.33
+        "bid": 440169,
+        "amountCr": 20.82
       },
       {
         "key": "retail",
-        "times": 0.32,
+        "times": 0.78,
         "offered": 2352225,
-        "bid": 755594,
-        "amountCr": 35.74
+        "bid": 1839726,
+        "amountCr": 87.02
       }
     ],
     "byDay": [
@@ -203,6 +213,13 @@
         "qib": 0,
         "nii": 0.07,
         "retail": 0.32
+      },
+      {
+        "date": "2026-12-07",
+        "sub": 0.23,
+        "qib": 0.01,
+        "nii": 0.29,
+        "retail": 0.78
       }
     ],
     "applications": {
@@ -210,28 +227,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 45,
+          "applied": 264,
           "reserved": 5420,
-          "times": 0.01
+          "times": 0.05
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 250,
+          "applied": 897,
           "reserved": 2710,
-          "times": 0.09
+          "times": 0.33
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 17397,
+          "applied": 44424,
           "reserved": 75878,
-          "times": 0.23
+          "times": 0.59
         }
       ],
       "source": "ipoji.com",
-      "total": 17693,
-      "asOf": "2026-12-04T17:05:00+05:30"
+      "total": 45588,
+      "asOf": "2026-12-07T17:05:00+05:30"
     }
   },
   "listing": {
@@ -518,7 +535,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-    "updated": "Dec 6th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-06T23:37:00+05:30"
+    "updated": "Dec 7th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
   }
 }

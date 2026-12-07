@@ -66,16 +66,16 @@
     "high": 8,
     "estListing": 89,
     "estProfitPerLot": 12800,
-    "updatedAt": "2026-12-06T23:37:00+05:30",
+    "updatedAt": "2026-12-07T19:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 4,
       "last": 8,
       "change": 4,
       "range": 4,
-      "upPct": 50,
+      "upPct": 33.33,
       "downPct": 0,
-      "sessions": 3
+      "sessions": 4
     },
     "history": [
       {
@@ -104,8 +104,64 @@
         "estProfitPerLot": 12800,
         "sauda": "9700",
         "updatedAt": "2026-12-06T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-07",
+        "gmp": 8,
+        "gmpPct": 9.88,
+        "estListing": 89,
+        "estProfitPerLot": 12800,
+        "sauda": "9700",
+        "sub": 0.05,
+        "updatedAt": "2026-12-07T19:02:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.05,
+    "asOf": "2026-12-07T17:56:00+05:30",
+    "categories": [
+      {
+        "key": "nii",
+        "times": 0.01,
+        "offered": 3088000,
+        "bid": 16000,
+        "amountCr": 0.13
+      },
+      {
+        "key": "retail",
+        "times": 0.09,
+        "offered": 3088000,
+        "bid": 272000,
+        "amountCr": 2.2
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-07",
+        "sub": 0.05,
+        "qib": 0,
+        "nii": 0.01,
+        "retail": 0.09
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "retail",
+          "label": "Individual",
+          "applied": 85,
+          "reserved": 965,
+          "times": 0.09
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 88,
+      "asOf": "2026-12-07T17:55:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "YOGIRAJ"
   },
   "registrar": {
     "name": "Integrated Registry Management Services Pvt.Ltd.",
@@ -441,7 +497,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/",
-    "updated": "Dec 6th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-06T23:37:00+05:30"
+    "updated": "Dec 7th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
   }
 }

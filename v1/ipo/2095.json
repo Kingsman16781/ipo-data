@@ -1,0 +1,390 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2095,
+  "name": "OYO",
+  "companyName": "Oravel Stays Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Hotels & Resorts",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 12,
+    "priceHigh": 13,
+    "faceValue": 1,
+    "lot": 1153,
+    "sizeCr": 3350,
+    "freshCr": 3350,
+    "totalShares": 2576987179,
+    "marketCapCr": 22957.04,
+    "peIssue": 19.7,
+    "pePostIssue": 16.25,
+    "eps": 0.66,
+    "epsPostIssue": 0.8
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 1153,
+      "lots": 1,
+      "amount": 14989
+    },
+    "retailMax": {
+      "shares": 14989,
+      "lots": 13,
+      "amount": 194857
+    },
+    "sHniMin": {
+      "shares": 16142,
+      "lots": 14,
+      "amount": 209846
+    },
+    "sHniMax": {
+      "shares": 76098,
+      "lots": 66,
+      "amount": 989274
+    },
+    "bHniMin": {
+      "shares": 77251,
+      "lots": 67,
+      "amount": 1004263
+    }
+  },
+  "dates": {
+    "anchorBid": "2026-12-10",
+    "open": "2026-12-11",
+    "close": "2026-12-15",
+    "boa": "2026-12-16",
+    "refund": "2026-12-17",
+    "dematCredit": "2026-12-17",
+    "listing": "2026-12-18",
+    "anchorLockIn50": "2027-01-15",
+    "anchorLockInRest": "2027-03-16"
+  },
+  "gmp": {
+    "current": 0.6,
+    "pct": 4.62,
+    "low": 0.6,
+    "high": 0.6,
+    "estListing": 13.6,
+    "estProfitPerLot": 691.8,
+    "updatedAt": "2026-12-07T18:59:00+05:30",
+    "trend": {
+      "direction": "Initial",
+      "first": 1,
+      "last": 1,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
+    },
+    "history": [
+      {
+        "date": "2026-12-07",
+        "gmp": 0.6,
+        "gmpPct": 4.62,
+        "estListing": 13.6,
+        "estProfitPerLot": 691.8,
+        "sauda": "500",
+        "updatedAt": "2026-12-07T18:59:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "oravelstays.ipo@in.mpms.mufg.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Oravel Stays (OYO) IPO is a book-built issue of ₹3,350.00 crores. The issue is entirely a fresh issue of 257.70 crore shares of ₹3,350.00 crore."
+      },
+      {
+        "type": "p",
+        "text": "Oravel Stays (OYO) IPO opens for subscription on Dec 11, 2026 and closes on Dec 15, 2026. The allotment for the Oravel Stays (OYO) IPO is expected to be finalized on Dec 16, 2026. Oravel Stays (OYO) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 18, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Oravel Stays (OYO) IPO is set issue price band at ₹12 to ₹13 per share. The lot size for an application is 1,153 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,989 (1153 shares) (based on upper price)."
+      },
+      {
+        "type": "p",
+        "text": "Axis Capital Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Oravel Stays (OYO) IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in 2012, Oravel Stays Limited , popularly known as OYO , is a multinational hospitality company that operates a technology-driven platform connecting property owners with travelers seeking affordable and quality accommodation."
+      },
+      {
+        "type": "p",
+        "text": "The company partners with hotels, homes, resorts, and other hospitality establishments, enabling them to leverage OYO's technology, brand recognition, and operational expertise to improve occupancy, revenue, and customer experience."
+      },
+      {
+        "type": "p",
+        "text": "OYO provides a comprehensive suite of technology and operational solutions to its partner properties, including dynamic pricing, revenue management, booking distribution, property management, customer support, and performance analytics. Through its digital platform, travelers can easily discover, compare, and book accommodations while benefiting from standardized services, competitive pricing, and a seamless end-to-end booking experience."
+      },
+      {
+        "type": "p",
+        "text": "The company offers a diverse portfolio of accommodation formats under brands such as OYO Rooms, OYO Townhouse, OYO Homes, Capital O, Palette, Collection O, and Sunday Hotels, catering to leisure travelers, business guests, families, and long-stay customers across multiple countries."
+      },
+      {
+        "type": "h",
+        "text": "Business Verticals:"
+      },
+      {
+        "type": "li",
+        "text": "Hotels vertical: Sunday, Townhouse, Townhouse Oak, Palette, OYO, Motel 6, Studio 6, among other brands, spanning India, the United States, the United Kingdom, Southeast Asia, and the Middle East."
+      },
+      {
+        "type": "li",
+        "text": "Homes vertical: Professionally managed vacation homes and short-term rental properties operating under brands such as Belvilla and DanCenter, CheckMyGuest primarily in Europe and Australia."
+      },
+      {
+        "type": "li",
+        "text": "Listings vertical: Storefronts in Europe listed on its platform for a fixed subscription fee."
+      },
+      {
+        "type": "p",
+        "text": "As of June 30, 2026, the company had 4,182 full-time employees worldwide."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths:"
+      },
+      {
+        "type": "li",
+        "text": "Scaled platform providing full-stack, integrated technology, brand and operator solutions for hospitality"
+      },
+      {
+        "type": "li",
+        "text": "Asset-light, scalable business model with low-cost, centralized systems built in “India for the World"
+      },
+      {
+        "type": "li",
+        "text": "Scaled global footprint with leadership across focused markets"
+      },
+      {
+        "type": "li",
+        "text": "Trusted brands with a strong Customer distribution network, generating a significant share of direct demand"
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "OYO (OYO Hotels & Homes) — commonly known as OYO Rooms — is an Indian multinational hospitality company that operates a large network of leased and franchised hotels, vacation homes, and living spaces around the world. It’s one of India’s most well-known startup success stories in the travel and hospitality sector."
+      },
+      {
+        "type": "p",
+        "text": "It is a modern, technology-driven platform that supports and strengthens the highly fragmented global hospitality industry."
+      },
+      {
+        "type": "p",
+        "text": "The company offers various accommodation options, including OYO Rooms, OYO Townhouse, Oyo Homes & Vacation Homes, and SilverKey / Capital O / Palette, etc."
+      }
+    ],
+    "promoters": "Ritesh Agarwal, RA Hospitality Holdings (Cayman), SVF India Holdings (Cayman) Ltd..",
+    "promoterHoldingPre": 70.42,
+    "address": "Ground Floor-001, Mauryansh Elanza,, Shyamal Cross Road,, Nr. Parekh Hospital, Satellite, Ahmedabad, Gujarat",
+    "phone": "+91 70110 99322",
+    "email": "investors@prismlife.com",
+    "website": "https://www.prismlife.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "debtEquity": 1.67,
+      "ronw": 15.17,
+      "priceToBook": 2.88,
+      "nav": 4.51
+    },
+    {
+      "asOf": "2025-06-30",
+      "debtEquity": 1.62,
+      "ronw": 5.07,
+      "priceToBook": 2.8,
+      "nav": 4.65
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          20744.02,
+          20019.9,
+          16695.32,
+          6443.47
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          2884.34,
+          9697.93,
+          6325.89,
+          5541.59
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          353.02,
+          994.18,
+          244.82,
+          229.58
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          760.45,
+          2885.07,
+          953.43,
+          1279.98
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          6913.85,
+          6547.13,
+          4763.9,
+          1856.55
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          484.24,
+          -519.05,
+          -42.14,
+          -92.66
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          7800.73,
+          7809.56,
+          7144.05,
+          3602.97
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Investment in the Subsidiary, Oravel Stays Singapore Pte. Ltd. for repayment/prepayment, in part or full, of certain of its borrowings",
+      "amountCr": 2512.5
+    },
+    {
+      "text": "General corporate purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 2512.5
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Oravel Stays Ltd.",
+        "0.68",
+        "0.63",
+        "4.51",
+        "",
+        "15.17",
+        "",
+        ""
+      ],
+      [
+        "Tbo Tek Ltd.",
+        "22.88",
+        "22.76",
+        "79.60",
+        "65.97",
+        "6.53",
+        "13.38",
+        ""
+      ],
+      [
+        "Lemon Tree Hotels Ltd.",
+        "2.87",
+        "2.87",
+        "26.25",
+        "43.22",
+        "16.31",
+        "3.85",
+        ""
+      ],
+      [
+        "The Indian Hotels Company Limited",
+        "14.64",
+        "14.64",
+        "91.70",
+        "61.88",
+        "17.22",
+        "9.95",
+        ""
+      ],
+      [
+        "Itc Hotels Ltd.",
+        "3.92",
+        "3.92",
+        "57.09",
+        "50.67",
+        "7.40",
+        "2.40",
+        ""
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://www.sebi.gov.in/filings/public-issues/jun-2026/oravel-stays-limited-udrhp-i_102455.html",
+    "rhp": "https://www.axiscapital.co.in/contents/Oravel%20Stays%20Limited%20-%20RHP-1796614020.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
+    "updated": "Dec 7th 2026 06:59 PM",
+    "gmpUpdatedAt": "2026-12-07T18:59:00+05:30"
+  }
+}

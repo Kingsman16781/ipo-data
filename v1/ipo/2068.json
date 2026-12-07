@@ -70,18 +70,18 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-06T23:28:00+05:30",
+    "updatedAt": "2026-12-07T18:57:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 42,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-06T23:28:00+05:30"
+        "updatedAt": "2026-12-07T18:57:00+05:30"
       }
     ]
   },
@@ -407,11 +407,11 @@
   },
   "documents": {
     "drhp": "https://www.bsesme.com/download/300703/SME_IPO%20InPrinciple/DRHP_MAFL_BSE_18122025_Final_20251218214528.pdf",
-    "rhp": "https://motheragrifood.com/wp-content/uploads/2026/09/RHP.pdf"
+    "rhp": "https://www.bsesme.com/download/300703/SME_IPO%20Open/1_RHP_MotherAgri_BSE_01122026_Final_20261202190703.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/",
-    "updated": "Dec 6th 2026 11:28 PM",
-    "gmpUpdatedAt": "2026-12-06T23:28:00+05:30"
+    "updated": "Dec 7th 2026 06:57 PM",
+    "gmpUpdatedAt": "2026-12-07T18:57:00+05:30"
   }
 }

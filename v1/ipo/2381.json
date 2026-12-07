@@ -1,0 +1,304 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2381,
+  "name": "Atomberg Technologies",
+  "companyName": "Atomberg Technologies Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Consumer Electronics",
+  "issue": {
+    "type": "Book Build Issue",
+    "faceValue": 10,
+    "freshCr": 425,
+    "ofsCr": 7.12,
+    "eps": -2.88
+  },
+  "dates": {
+    "anchorBid": "2026-12-10",
+    "open": "2026-12-11",
+    "close": "2026-12-15",
+    "boa": "2026-12-16",
+    "refund": "2026-12-17",
+    "dematCredit": "2026-12-17",
+    "listing": "2026-12-18",
+    "anchorLockIn50": "2027-01-15",
+    "anchorLockInRest": "2027-03-16"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "updatedAt": "2026-12-07T10:10:00+05:30",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "gmp": 0,
+        "updatedAt": "2026-12-07T10:10:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "ipo.team@in.mpms.mufg.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Atomberg Technologies IPO is a book-built issue . The issue comprises of fresh issue of ₹425.00 crores and offer for sale of 7.12 crore shares."
+      },
+      {
+        "type": "p",
+        "text": "Atomberg Technologies IPO opens for subscription on Dec 11, 2026 and closes on Dec 15, 2026. The allotment for the Atomberg Technologies IPO is expected to be finalized on Dec 16, 2026. Atomberg Technologies IPO will list on NSE and BSE with a tentative listing date fixed as Dec 18, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Atomberg Technologies IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "ICICI Securities Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Atomberg Technologies IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in April 2012, Atomberg Technologies Limited develops and manufactures consumer appliances for Indian households under its Atomberg brand. The company also designs, manufactures and supplies proprietary components, including motors and electronic controllers, to business customers across various industries through its subsidiary, Atomberg Innovation Private Limited."
+      },
+      {
+        "type": "p",
+        "text": "The company has developed an in-house technology platform covering motor design, power electronics, control systems, firmware, software, connectivity and product design. This technology enables Atomberg to develop energy-efficient and technologically advanced products across multiple categories. Its consumer appliance portfolio includes home appliances such as ceiling fans, other types of fans and smart locks, as well as kitchen appliances such as mixer grinders, water purifiers and cold-pressed juicers. The company focuses on combining energy efficiency, smart features, modern designs and improved user experience to differentiate its products from conventional appliances."
+      },
+      {
+        "type": "p",
+        "text": "Research and development is a key part of Atomberg's business strategy. As of September 30, 2026, the company had a dedicated R&D team of 415 employees, representing 32.86% of its permanent workforce. During Financial Year 2026, it spent ₹867.89 million on research and development, equivalent to 6.71% of its revenue from operations. Its product innovation and proprietary BLDC motor technology have helped it establish a strong position in India's premium fan market. According to the Redseer Report, Atomberg held approximately 46.08% market share by cumulative sales value in the premium fans segment during Financial Year 2026, making it the market leader among scaled consumer appliance companies in this category."
+      },
+      {
+        "type": "p",
+        "text": "Atomberg operates an integrated manufacturing setup in Pune, Maharashtra. Its Chakan manufacturing facility, spread across more than 283,000 square feet, had an annual installed capacity of 6.24 million home appliance units as of September 30, 2026. The facility manufactures various products, including ceiling, table, pedestal, wall, and exhaust fans, as well as smart locks. The company also operates a dedicated components manufacturing facility at Chakan-Varale, covering approximately 159,000 square feet. These facilities allow Atomberg to manufacture key components in-house, improve quality control, and reduce its dependence on external suppliers."
+      },
+      {
+        "type": "p",
+        "text": "The company follows a digital-first sales strategy supported by an extensive offline distribution and service network. It sells its products through online platforms, distributors, dealers, and retail outlets across India. As of September 30, 2026, its distribution network included 621 distributors and direct dealers, 51,378 retail touchpoints and a service network covering more than 18,000 pin codes."
+      },
+      {
+        "type": "p",
+        "text": "Atomberg has also recorded strong revenue growth in recent years. Its revenue from operations increased from ₹7,969.76 million in Financial Year 2024 to ₹12,937.67 million in Financial Year 2026, registering a CAGR of 27.41%. For the six months ended September 30, 2026, revenue from operations stood at ₹9,636.10 million, compared to ₹6,518.55 million in the corresponding period of the previous year, representing growth of 47.83%."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Strong in-house R&D capabilities and a proprietary technology platform that support product innovation and expansion into new appliance categories."
+      },
+      {
+        "type": "li",
+        "text": "Integrated business model combining consumer appliances and proprietary component manufacturing."
+      },
+      {
+        "type": "li",
+        "text": "Established premium consumer brand with a leading position in India's premium fan segment."
+      },
+      {
+        "type": "li",
+        "text": "In-house manufacturing capabilities for key components, supporting product quality and operational efficiency."
+      },
+      {
+        "type": "li",
+        "text": "Extensive pan-India distribution network supported by a wide retail presence and service coverage."
+      },
+      {
+        "type": "li",
+        "text": "Experienced management team, founder-led business model and strong institutional backing."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Atomberg Technologies Limited is a consumer appliance manufacturer operating under the Atomberg brand. The company also develops and supplies proprietary components, including motors and electronic controllers, to businesses across various industries through its subsidiary, Atomberg Innovation Private Limited."
+      },
+      {
+        "type": "p",
+        "text": "The company has an in-house technology platform covering motor design, power electronics, control systems, firmware, software, connectivity and product design. Its product portfolio includes ceiling fans, other types of fans, smart locks, mixer grinders, water purifiers and cold-pressed juicers. Atomberg focuses on energy efficiency, smart technology, modern designs and enhanced customer experience."
+      },
+      {
+        "type": "p",
+        "text": "Research and development is central to its business strategy. As of September 30, 2026, Atomberg had 415 R&D employees, accounting for 32.86% of its permanent workforce. In Financial Year 2026, it invested ₹867.89 million in R&D, representing 6.71% of revenue from operations. Its proprietary BLDC motor technology has strengthened its position in the premium fan market. According to the Redseer Report, the company held approximately 46.08% market share by cumulative sales value in this segment during Financial Year 2026."
+      },
+      {
+        "type": "p",
+        "text": "Atomberg operates integrated manufacturing facilities in Pune, Maharashtra. Its Chakan facility spans over 283,000 square feet, with an annual installed capacity of 6.24 million home appliance units as of September 30, 2026. It manufactures various fans and smart locks. The company also operates a components manufacturing facility at Chakan-Varale, covering approximately 159,000 square feet, supporting in-house production, quality control and operational efficiency."
+      },
+      {
+        "type": "p",
+        "text": "The company follows a digital-first sales model supported by a wide offline distribution and service network. As of September 30, 2026, its network comprised 621 distributors and direct dealers, 51,378 retail touchpoints and service coverage across more than 18,000 pin codes in India."
+      },
+      {
+        "type": "p",
+        "text": "Atomberg has demonstrated consistent revenue growth. Revenue from operations increased from ₹7,969.76 million in Financial Year 2024 to ₹12,937.67 million in Financial Year 2026, representing a CAGR of 27.41%. For the six months ended September 30, 2026, revenue stood at ₹9,636.10 million, compared with ₹6,518.55 million in the corresponding previous-year period, reflecting growth of 47.83%."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Strong in-house R&D capabilities and proprietary technology supporting continuous product innovation."
+      },
+      {
+        "type": "li",
+        "text": "Integrated business model covering consumer appliances and component manufacturing."
+      },
+      {
+        "type": "li",
+        "text": "Established brand presence and leadership in India's premium fan segment."
+      },
+      {
+        "type": "li",
+        "text": "In-house manufacturing infrastructure enabling better quality control and operational efficiency."
+      },
+      {
+        "type": "li",
+        "text": "Extensive pan-India distribution, retail and after-sales service network."
+      },
+      {
+        "type": "li",
+        "text": "Experienced management, founder-led operations and strong institutional investor backing."
+      }
+    ],
+    "promoters": "Manoj Kumar Meena, Sibabrata Das",
+    "promoterHoldingPre": 27.55,
+    "address": "3rd Floor, Tower B, 247 Embassy Park, LBS Marg, Vikhroli West, Mumbai, Maharashtra",
+    "phone": "+91 022 6590 75",
+    "email": "investors@atomberg.com",
+    "website": "https://atomberg.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "ronw": -67.05,
+      "ebitdaMargin": -2.87,
+      "nav": 5.21
+    },
+    {
+      "asOf": "2026-09-30",
+      "ronw": 5.86,
+      "ebitdaMargin": -0.68,
+      "nav": 6.36
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          1194.64,
+          951.13,
+          844.97
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          1324.03,
+          1000.65,
+          825.93
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          -148.88,
+          -117.41,
+          -199.08
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          -33,
+          -20.79,
+          -132.33
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          222.04,
+          107.91,
+          201.44
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          204.47,
+          90.45,
+          183.97
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          257.53,
+          176.31,
+          159.6
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Repayment / prepayment, in full or in part, of certain borrowings availed by the Company",
+      "amountCr": 90
+    },
+    {
+      "text": "Brand awareness and performance marketing activities",
+      "amountCr": 130
+    },
+    {
+      "text": "Investment in research and development",
+      "amountCr": 100
+    },
+    {
+      "text": "General corporate purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 320
+    }
+  ],
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/corporate/Registration_21082026022516_2DRHP.pdf",
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
+    "updated": "Dec 7th 2026 10:10 AM",
+    "gmpUpdatedAt": "2026-12-07T10:10:00+05:30"
+  }
+}

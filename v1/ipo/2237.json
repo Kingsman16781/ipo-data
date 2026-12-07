@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "open",
-  "rating": 3,
+  "rating": 2,
   "sector": "Copper",
   "issue": {
     "type": "Book Build Issue",
@@ -19,6 +19,9 @@
     "freshCr": 98.8,
     "ofsCr": 182.4,
     "totalShares": 18500000,
+    "marketCapCr": 1124,
+    "peIssue": 20.54,
+    "pePostIssue": 18.47,
     "eps": 7.4,
     "epsPostIssue": 8.23
   },
@@ -49,6 +52,14 @@
       "amount": 1012928
     }
   },
+  "reservation": {
+    "qib": 3700000,
+    "anchor": 5550000,
+    "nii": 2775000,
+    "sNii": 925000,
+    "bNii": 1850000,
+    "retail": 6475000
+  },
   "dates": {
     "anchorBid": "2026-12-04",
     "open": "2026-12-07",
@@ -61,22 +72,22 @@
     "anchorLockInRest": "2027-03-10"
   },
   "gmp": {
-    "current": 17,
-    "pct": 11.18,
-    "low": 10,
+    "current": 8,
+    "pct": 5.26,
+    "low": 8,
     "high": 19,
-    "estListing": 169,
-    "estProfitPerLot": 1666,
-    "updatedAt": "2026-12-06T23:37:00+05:30",
+    "estListing": 160,
+    "estProfitPerLot": 784,
+    "updatedAt": "2026-12-07T19:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
-      "last": 17,
-      "change": 7,
-      "range": 9,
-      "upPct": 50,
-      "downPct": 25,
-      "sessions": 5
+      "last": 8,
+      "change": -2,
+      "range": 11,
+      "upPct": 40,
+      "downPct": 40,
+      "sessions": 6
     },
     "history": [
       {
@@ -123,8 +134,99 @@
         "estProfitPerLot": 1666,
         "sauda": "1300",
         "updatedAt": "2026-12-06T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-07",
+        "gmp": 8,
+        "gmpPct": 5.26,
+        "estListing": 160,
+        "estProfitPerLot": 784,
+        "sauda": "600",
+        "sub": 0.68,
+        "updatedAt": "2026-12-07T19:02:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.68,
+    "asOf": "2026-12-07T17:09:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0.72,
+        "offered": 3700000,
+        "bid": 2672852,
+        "amountCr": 40.63
+      },
+      {
+        "key": "nii",
+        "times": 1.06,
+        "offered": 2775000,
+        "bid": 2954210,
+        "amountCr": 44.9
+      },
+      {
+        "key": "bNii",
+        "times": 1.14,
+        "offered": 1850000,
+        "bid": 2105922,
+        "amountCr": 32.01
+      },
+      {
+        "key": "sNii",
+        "times": 0.92,
+        "offered": 925000,
+        "bid": 848288,
+        "amountCr": 12.89
+      },
+      {
+        "key": "retail",
+        "times": 0.49,
+        "offered": 6475000,
+        "bid": 3181962,
+        "amountCr": 48.37
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-07",
+        "sub": 0.68,
+        "qib": 0.72,
+        "nii": 1.06,
+        "retail": 0.49
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 109,
+          "reserved": 1348,
+          "times": 0.08
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 518,
+          "reserved": 674,
+          "times": 0.77
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 24774,
+          "reserved": 66071,
+          "times": 0.37
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 25405,
+      "asOf": "2026-12-07T17:05:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "GUJVICTORY"
   },
   "registrar": {
     "name": "Kfin Technologies Ltd.",
@@ -139,7 +241,7 @@
       },
       {
         "type": "p",
-        "text": "Gujarat Victory Forging IPO opens for subscription on Dec 7, 2026 and closes on Dec 9, 2026. The allotment for the Gujarat Victory Forging IPO is expected to be finalized on Dec 10, 2026. Gujarat Victory Forging IPO will list on NSE and BSE with a tentative listing date fixed as Dec 14, 2026."
+        "text": "Gujarat Victory Forging IPO bidding opened for subscription on Dec 7, 2026 and will close on Dec 9, 2026. The allotment for the Gujarat Victory Forging IPO is expected to be finalized on Dec 10, 2026. Gujarat Victory Forging IPO will list on NSE and BSE with a tentative listing date fixed as Dec 14, 2026."
       },
       {
         "type": "p",
@@ -255,6 +357,7 @@
       "ronw": 37.19,
       "patMargin": 6.11,
       "ebitdaMargin": 6.77,
+      "priceToBook": 7.64,
       "nav": 19.9
     },
     {
@@ -265,6 +368,7 @@
       "ronw": 10.22,
       "patMargin": 5.33,
       "ebitdaMargin": 6.98,
+      "priceToBook": 6.88,
       "nav": 22.08
     }
   ],
@@ -412,7 +516,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-    "updated": "Dec 6th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-06T23:37:00+05:30"
+    "updated": "Dec 7th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
   }
 }

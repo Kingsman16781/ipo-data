@@ -53,12 +53,12 @@
     }
   },
   "reservation": {
-    "qib": 1455401,
+    "qib": 1455395,
     "anchor": 2183090,
-    "nii": 1091547,
-    "sNii": 363849,
-    "bNii": 727698,
-    "retail": 2546943
+    "nii": 1091550,
+    "sNii": 363850,
+    "bNii": 727700,
+    "retail": 2546946
   },
   "dates": {
     "anchorBid": "2026-11-30",
@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-04"
   },
   "gmp": {
-    "current": 12,
-    "pct": 6.98,
+    "current": 13,
+    "pct": 7.56,
     "low": 12,
     "high": 38,
-    "estListing": 184,
-    "estProfitPerLot": 1044,
-    "updatedAt": "2026-12-06T23:37:00+05:30",
+    "estListing": 185,
+    "estProfitPerLot": 1131,
+    "updatedAt": "2026-12-07T19:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 21,
-      "last": 12,
-      "change": -9,
+      "last": 13,
+      "change": -8,
       "range": 26,
-      "upPct": 30.77,
-      "downPct": 38.46,
-      "sessions": 14
+      "upPct": 35.71,
+      "downPct": 35.71,
+      "sessions": 15
     },
     "history": [
       {
@@ -218,6 +218,15 @@
         "estProfitPerLot": 1044,
         "sauda": "800",
         "updatedAt": "2026-12-06T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-07",
+        "gmp": 13,
+        "gmpPct": 7.56,
+        "estListing": 185,
+        "estProfitPerLot": 1131,
+        "sauda": "900",
+        "updatedAt": "2026-12-07T19:02:00+05:30"
       }
     ]
   },
@@ -329,7 +338,7 @@
       },
       {
         "type": "p",
-        "text": "Matangi Rubber IPO bidding opened for subscription on Dec 1, 2026 and will close on Dec 3, 2026. The allotment for the Matangi Rubber IPO is expected to be finalized on Dec 4, 2026. Matangi Rubber IPO will list on NSE and BSE with a tentative listing date fixed as Dec 8, 2026."
+        "text": "Matangi Rubber IPO bidding started from Dec 1, 2026 and ended on Dec 3, 2026. The allotment for Matangi Rubber IPO was finalized on Dec 4, 2026. Matangi Rubber IPO will list on NSE and BSE with a tentative listing date fixed as Dec 8, 2026."
       },
       {
         "type": "p",
@@ -576,11 +585,16 @@
       "amountCr": 8.44
     },
     {
-      "text": "General Corporate Purposes"
+      "text": "General Corporate Purposes",
+      "amountCr": 10.5
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 20.34
     },
     {
       "text": "Total",
-      "amountCr": 72.49
+      "amountCr": 103.34
     }
   ],
   "peers": {
@@ -625,11 +639,12 @@
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_25052026235319_Matangi_Draft_Red_Herring_Prospectus.pdf",
     "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/matangi-rubber-limited-rhp_105931.html",
+    "prospectus": "https://www.sarthi.in/wp-content/uploads/2026/12/Matangi_Prospectus.pdf",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/matangi-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
-    "updated": "Dec 6th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-06T23:37:00+05:30"
+    "updated": "Dec 7th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
   }
 }

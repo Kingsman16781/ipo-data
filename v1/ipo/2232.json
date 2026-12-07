@@ -71,22 +71,22 @@
     "anchorLockInRest": "2027-03-07"
   },
   "gmp": {
-    "current": 18,
-    "pct": 27.69,
+    "current": 17,
+    "pct": 26.15,
     "low": 15,
     "high": 24,
-    "estListing": 83,
-    "estProfitPerLot": 4050,
-    "updatedAt": "2026-12-06T23:37:00+05:30",
+    "estListing": 82,
+    "estProfitPerLot": 3825,
+    "updatedAt": "2026-12-07T19:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 23,
-      "last": 18,
-      "change": -5,
+      "last": 17,
+      "change": -6,
       "range": 9,
-      "upPct": 21.43,
-      "downPct": 42.86,
-      "sessions": 15
+      "upPct": 20,
+      "downPct": 46.67,
+      "sessions": 16
     },
     "history": [
       {
@@ -223,6 +223,15 @@
         "estProfitPerLot": 4050,
         "sauda": "3100",
         "updatedAt": "2026-12-06T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-07",
+        "gmp": 17,
+        "gmpPct": 26.15,
+        "estListing": 82,
+        "estProfitPerLot": 3825,
+        "sauda": "2900",
+        "updatedAt": "2026-12-07T19:02:00+05:30"
       }
     ]
   },
@@ -334,7 +343,7 @@
       },
       {
         "type": "p",
-        "text": "Monomark Engineering (India) IPO bidding opened for subscription on Dec 2, 2026 and will close on Dec 4, 2026. The allotment for the Monomark Engineering (India) IPO is expected to be finalized on Dec 7, 2026. Monomark Engineering (India) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 9, 2026."
+        "text": "Monomark Engineering (India) IPO bidding started from Dec 2, 2026 and ended on Dec 4, 2026. The allotment for Monomark Engineering (India) IPO was finalized on Dec 7, 2026. Monomark Engineering (India) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 9, 2026."
       },
       {
         "type": "p",
@@ -527,11 +536,16 @@
       "amountCr": 120
     },
     {
-      "text": "General corporate purposes"
+      "text": "General corporate purposes",
+      "amountCr": 33.67
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 21.83
     },
     {
       "text": "Total",
-      "amountCr": 120
+      "amountCr": 175.5
     }
   ],
   "peers": {
@@ -595,11 +609,12 @@
   "documents": {
     "drhp": "https://www.sebi.gov.in/filings/public-issues/apr-2026/monomark-engineering-india-limited_100945.html",
     "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/monomark-engineering-india-limited-rhp_105932.html",
+    "prospectus": "https://www.holaniconsultants.co.in/download/ipo/Monomark%20Engineering%20(India)%20Limited%20Prospectus.pdf",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/monimark-engineering-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
-    "updated": "Dec 6th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-06T23:37:00+05:30"
+    "updated": "Dec 7th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
   }
 }

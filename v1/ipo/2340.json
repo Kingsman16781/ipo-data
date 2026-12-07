@@ -15,10 +15,10 @@
     "priceHigh": 111,
     "faceValue": 2,
     "lot": 135,
-    "sizeCr": 799.88,
-    "freshCr": 499.88,
-    "ofsCr": 300,
-    "totalShares": 72072072,
+    "sizeCr": 631.69,
+    "freshCr": 450,
+    "ofsCr": 181.69,
+    "totalShares": 56920004,
     "marketCapCr": 3211.56,
     "peIssue": 28.39,
     "pePostIssue": 48.26,
@@ -53,12 +53,12 @@
     }
   },
   "reservation": {
-    "qib": 14391892,
+    "qib": 6810283,
     "anchor": 21587837,
-    "nii": 10793919,
-    "sNii": 3597973,
-    "bNii": 7195946,
-    "retail": 25185811,
+    "nii": 8519437,
+    "sNii": 2839812,
+    "bNii": 5679625,
+    "retail": 19878685,
     "employee": 123762
   },
   "dates": {
@@ -79,16 +79,16 @@
     "high": 3,
     "estListing": 112,
     "estProfitPerLot": 135,
-    "updatedAt": "2026-12-06T23:37:00+05:30",
+    "updatedAt": "2026-12-07T19:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
       "last": 1,
       "change": -2,
       "range": 3,
-      "upPct": 22.22,
-      "downPct": 33.33,
-      "sessions": 10
+      "upPct": 20,
+      "downPct": 30,
+      "sessions": 11
     },
     "history": [
       {
@@ -182,6 +182,15 @@
         "estProfitPerLot": 135,
         "sauda": "100",
         "updatedAt": "2026-12-06T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-07",
+        "gmp": 1,
+        "gmpPct": 0.9,
+        "estListing": 112,
+        "estProfitPerLot": 135,
+        "sauda": "100",
+        "updatedAt": "2026-12-07T19:02:00+05:30"
       }
     ]
   },
@@ -301,11 +310,11 @@
     "summary": [
       {
         "type": "p",
-        "text": "Swara Baby Products IPO is a book-built issue of ₹799.88 crores. The issue is a combination of fresh issue of 4.50 crore shares aggregating to ₹499.88 crores and offer for sale of 2.70 crore shares aggregating to ₹300.00 crores."
+        "text": "Swara Baby Products IPO is a book-built issue of ₹631.69 crores. The issue is a combination of fresh issue of 4.06 crore shares aggregating to ₹450.00 crores and offer for sale of 1.64 crore shares aggregating to ₹181.69 crores."
       },
       {
         "type": "p",
-        "text": "Swara Baby Products IPO bidding opened for subscription on Dec 2, 2026 and will close on Dec 4, 2026. The allotment for the Swara Baby Products IPO is expected to be finalized on Dec 7, 2026. Swara Baby Products IPO will list on NSE and BSE with a tentative listing date fixed as Dec 9, 2026."
+        "text": "Swara Baby Products IPO bidding started from Dec 2, 2026 and ended on Dec 4, 2026. The allotment for Swara Baby Products IPO was finalized on Dec 7, 2026. Swara Baby Products IPO will list on NSE and BSE with a tentative listing date fixed as Dec 9, 2026."
       },
       {
         "type": "p",
@@ -418,7 +427,7 @@
     ],
     "promoters": "Alok Birla, Sangita Birla, Udit Alok Birla, Brainbees Solutions Ltd., Anadya Bon Merchari LLP",
     "promoterHoldingPre": 100,
-    "promoterHoldingPost": 75.09,
+    "promoterHoldingPost": 80.02,
     "address": "Plot No. 381 to 388, Sector 3, Industrial Area, Pithampur III, Dhar, Madhya Pradesh",
     "phone": "731 4038927",
     "email": "company.secretary@swarababy.com",
@@ -546,21 +555,27 @@
       "amountCr": 27.5
     },
     {
-      "text": "Funding inorganic growth through unidentified acquisitions and other strategic initiatives and general corporate purposes"
+      "text": "Funding inorganic growth through unidentified acquisitions and other strategic initiatives and general corporate purposes",
+      "amountCr": 85.02
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 55.13
     },
     {
       "text": "Total",
-      "amountCr": 325.71
+      "amountCr": 465.85
     }
   ],
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_02072026083806_DRHP.pdf",
     "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/swara-baby-products-limited-rhp_103317.html",
+    "prospectus": "https://www.sebi.gov.in/filings/public-issues/dec-2026/swara-baby-products-limited-prospectus_91083.html",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/sawara-baby-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
-    "updated": "Dec 6th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-06T23:37:00+05:30"
+    "updated": "Dec 7th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
   }
 }

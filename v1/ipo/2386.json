@@ -63,38 +63,39 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-06T23:32:00+05:30",
+    "updatedAt": "2026-12-07T19:01:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 114,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-06T23:32:00+05:30"
+        "sub": 0.39,
+        "updatedAt": "2026-12-07T19:01:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.25,
-    "asOf": "2026-12-04T17:57:00+05:30",
+    "total": 0.39,
+    "asOf": "2026-12-07T17:56:00+05:30",
     "categories": [
       {
         "key": "nii",
-        "times": 0.12,
+        "times": 0.06,
         "offered": 686400,
-        "bid": 84000,
-        "amountCr": 0.96
+        "bid": 44400,
+        "amountCr": 0.51
       },
       {
         "key": "retail",
-        "times": 0.39,
+        "times": 0.71,
         "offered": 691200,
-        "bid": 266400,
-        "amountCr": 3.04
+        "bid": 489600,
+        "amountCr": 5.58
       }
     ],
     "byDay": [
@@ -104,6 +105,13 @@
         "qib": 0,
         "nii": 0.12,
         "retail": 0.39
+      },
+      {
+        "date": "2026-12-07",
+        "sub": 0.39,
+        "qib": 0,
+        "nii": 0.06,
+        "retail": 0.71
       }
     ],
     "applications": {
@@ -111,14 +119,14 @@
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 111,
+          "applied": 204,
           "reserved": 288,
-          "times": 0.39
+          "times": 0.71
         }
       ],
       "source": "ipoji.com",
-      "total": 115,
-      "asOf": "2026-12-04T17:55:00+05:30"
+      "total": 213,
+      "asOf": "2026-12-07T17:55:00+05:30"
     }
   },
   "listing": {
@@ -402,7 +410,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/",
-    "updated": "Dec 6th 2026 11:32 PM",
-    "gmpUpdatedAt": "2026-12-06T23:32:00+05:30"
+    "updated": "Dec 7th 2026 07:01 PM",
+    "gmpUpdatedAt": "2026-12-07T19:01:00+05:30"
   }
 }

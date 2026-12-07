@@ -11,10 +11,46 @@
   "sector": "Non Banking Financial Company (NBFC)",
   "issue": {
     "type": "Book Build Issue",
+    "priceLow": 170,
+    "priceHigh": 179,
     "faceValue": 5,
-    "freshCr": 750,
-    "ofsCr": 3.73,
-    "eps": 7.62
+    "lot": 83,
+    "sizeCr": 1418.81,
+    "freshCr": 750.42,
+    "ofsCr": 668.39,
+    "totalShares": 79263290,
+    "marketCapCr": 6800.83,
+    "peIssue": 23.49,
+    "pePostIssue": 15.14,
+    "eps": 7.62,
+    "epsPostIssue": 11.82
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 83,
+      "lots": 1,
+      "amount": 14857
+    },
+    "retailMax": {
+      "shares": 1079,
+      "lots": 13,
+      "amount": 193141
+    },
+    "sHniMin": {
+      "shares": 1162,
+      "lots": 14,
+      "amount": 207998
+    },
+    "sHniMax": {
+      "shares": 5561,
+      "lots": 67,
+      "amount": 995419
+    },
+    "bHniMin": {
+      "shares": 5644,
+      "lots": 68,
+      "amount": 1010276
+    }
   },
   "dates": {
     "anchorBid": "2026-12-09",
@@ -28,18 +64,32 @@
     "anchorLockInRest": "2027-03-15"
   },
   "gmp": {
-    "low": 0,
-    "high": 0,
-    "updatedAt": "2026-12-06T05:55:00+05:30",
+    "current": 7.5,
+    "pct": 4.19,
+    "low": 7.5,
+    "high": 7.5,
+    "estListing": 186.5,
+    "estProfitPerLot": 622.5,
+    "updatedAt": "2026-12-07T19:02:00+05:30",
     "trend": {
-      "direction": "Initial"
+      "direction": "Initial",
+      "first": 7,
+      "last": 7,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
     },
     "history": [
       {
-        "date": "2026-12-06",
-        "gmp": 0,
-        "gmpPct": 0,
-        "updatedAt": "2026-12-06T05:55:00+05:30"
+        "date": "2026-12-07",
+        "gmp": 7.5,
+        "gmpPct": 4.19,
+        "estListing": 186.5,
+        "estProfitPerLot": 622.5,
+        "sauda": "500",
+        "updatedAt": "2026-12-07T19:02:00+05:30"
       }
     ]
   },
@@ -52,7 +102,7 @@
     "summary": [
       {
         "type": "p",
-        "text": "Social Worth Technologies IPO is a book-built issue . The issue comprises of fresh issue of ₹750.00 crores and offer for sale of 3.73 crore shares."
+        "text": "Social Worth Technologies IPO is a book-built issue of ₹1,418.81 crores. The issue is a combination of fresh issue of 4.19 crore shares aggregating to ₹750.42 crores and offer for sale of 3.73 crore shares aggregating to ₹668.39 crores."
       },
       {
         "type": "p",
@@ -60,7 +110,7 @@
       },
       {
         "type": "p",
-        "text": "Social Worth Technologies IPO is set issue price band at [.] to [.] per share."
+        "text": "Social Worth Technologies IPO is set issue price band at ₹170 to ₹179 per share. The lot size for an application is 83 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,857 (83 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -190,6 +240,7 @@
       "roe": 13.23,
       "debtEquity": 1.63,
       "ronw": 14.95,
+      "priceToBook": 2.63,
       "nav": 68
     },
     {
@@ -379,7 +430,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/",
-    "updated": "Dec 6th 2026 05:55 AM",
-    "gmpUpdatedAt": "2026-12-06T05:55:00+05:30"
+    "updated": "Dec 7th 2026 07:02 PM",
+    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
   }
 }

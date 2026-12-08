@@ -7,7 +7,7 @@
   "category": "SME",
   "exchange": "NSE SME",
   "status": "open",
-  "rating": 2,
+  "rating": 3,
   "sector": "Civil Construction",
   "issue": {
     "type": "Fixed Price Issue",
@@ -60,22 +60,22 @@
     "listing": "2026-12-14"
   },
   "gmp": {
-    "current": 8,
-    "pct": 9.88,
+    "current": 15,
+    "pct": 18.52,
     "low": 4,
-    "high": 8,
-    "estListing": 89,
-    "estProfitPerLot": 12800,
-    "updatedAt": "2026-12-07T19:02:00+05:30",
+    "high": 15,
+    "estListing": 96,
+    "estProfitPerLot": 24000,
+    "updatedAt": "2026-12-08T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 4,
-      "last": 8,
-      "change": 4,
-      "range": 4,
-      "upPct": 33.33,
+      "last": 15,
+      "change": 11,
+      "range": 11,
+      "upPct": 50,
       "downPct": 0,
-      "sessions": 4
+      "sessions": 5
     },
     "history": [
       {
@@ -107,19 +107,29 @@
       },
       {
         "date": "2026-12-07",
-        "gmp": 8,
-        "gmpPct": 9.88,
-        "estListing": 89,
-        "estProfitPerLot": 12800,
-        "sauda": "9700",
+        "gmp": 15,
+        "gmpPct": 18.52,
+        "estListing": 96,
+        "estProfitPerLot": 24000,
+        "sauda": "18200",
         "sub": 0.05,
-        "updatedAt": "2026-12-07T19:02:00+05:30"
+        "updatedAt": "2026-12-07T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-08",
+        "gmp": 15,
+        "gmpPct": 18.52,
+        "estListing": 96,
+        "estProfitPerLot": 24000,
+        "sauda": "18200",
+        "sub": 0.05,
+        "updatedAt": "2026-12-08T09:48:00+05:30"
       }
     ]
   },
   "subscription": {
     "total": 0.05,
-    "asOf": "2026-12-07T17:56:00+05:30",
+    "asOf": "2026-12-08T09:36:00+05:30",
     "categories": [
       {
         "key": "nii",
@@ -130,10 +140,10 @@
       },
       {
         "key": "retail",
-        "times": 0.09,
+        "times": 0.1,
         "offered": 3088000,
-        "bid": 272000,
-        "amountCr": 2.2
+        "bid": 294400,
+        "amountCr": 2.38
       }
     ],
     "byDay": [
@@ -143,6 +153,13 @@
         "qib": 0,
         "nii": 0.01,
         "retail": 0.09
+      },
+      {
+        "date": "2026-12-08",
+        "sub": 0.05,
+        "qib": 0,
+        "nii": 0.01,
+        "retail": 0.1
       }
     ],
     "applications": {
@@ -150,14 +167,14 @@
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 85,
+          "applied": 93,
           "reserved": 965,
-          "times": 0.09
+          "times": 0.1
         }
       ],
       "source": "ipoji.com",
-      "total": 88,
-      "asOf": "2026-12-07T17:55:00+05:30"
+      "total": 96,
+      "asOf": "2026-12-08T10:01:00+05:30"
     }
   },
   "listing": {
@@ -497,7 +514,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/",
-    "updated": "Dec 7th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
+    "updated": "Dec 8th 2026 09:48 AM",
+    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
   }
 }

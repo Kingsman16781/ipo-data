@@ -67,7 +67,7 @@
     "low": 0,
     "high": 3,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-07T19:02:00+05:30",
+    "updatedAt": "2026-12-08T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
@@ -75,8 +75,8 @@
       "change": -3,
       "range": 3,
       "upPct": 0,
-      "downPct": 25,
-      "sessions": 5
+      "downPct": 20,
+      "sessions": 6
     },
     "history": [
       {
@@ -119,13 +119,22 @@
         "estListing": 66,
         "estProfitPerLot": 0,
         "sub": 1.65,
-        "updatedAt": "2026-12-07T19:02:00+05:30"
+        "updatedAt": "2026-12-07T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-08",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 66,
+        "estProfitPerLot": 0,
+        "sub": 1.6,
+        "updatedAt": "2026-12-08T09:48:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 1.65,
-    "asOf": "2026-12-07T17:09:00+05:30",
+    "total": 1.6,
+    "asOf": "2026-12-08T09:36:00+05:30",
     "categories": [
       {
         "key": "qib",
@@ -136,17 +145,17 @@
       },
       {
         "key": "nii",
-        "times": 6.1,
+        "times": 5.89,
         "offered": 1548000,
-        "bid": 9446000,
-        "amountCr": 62.34
+        "bid": 9120000,
+        "amountCr": 60.19
       },
       {
         "key": "bNii",
-        "times": 8.1,
+        "times": 7.78,
         "offered": 1032000,
-        "bid": 8356000,
-        "amountCr": 55.15
+        "bid": 8030000,
+        "amountCr": 53
       },
       {
         "key": "sNii",
@@ -159,8 +168,8 @@
         "key": "retail",
         "times": 0.04,
         "offered": 4584000,
-        "bid": 172000,
-        "amountCr": 1.14
+        "bid": 180000,
+        "amountCr": 1.19
       }
     ],
     "byDay": [
@@ -169,6 +178,13 @@
         "sub": 1.65,
         "qib": 9.74,
         "nii": 6.1,
+        "retail": 0.04
+      },
+      {
+        "date": "2026-12-08",
+        "sub": 1.6,
+        "qib": 9.74,
+        "nii": 5.89,
         "retail": 0.04
       }
     ],
@@ -191,14 +207,14 @@
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 43,
+          "applied": 45,
           "reserved": 1146,
           "times": 0.04
         }
       ],
       "source": "ipoji.com",
-      "total": 616,
-      "asOf": "2026-12-07T17:55:00+05:30"
+      "total": 618,
+      "asOf": "2026-12-08T10:01:00+05:30"
     }
   },
   "listing": {
@@ -465,7 +481,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/",
-    "updated": "Dec 7th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
+    "updated": "Dec 8th 2026 09:48 AM",
+    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
   }
 }

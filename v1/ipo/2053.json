@@ -6,7 +6,7 @@
   "companyName": "Milestone Gears Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
+  "status": "open",
   "rating": 1,
   "sector": "Auto Components & Equipments",
   "issue": {
@@ -52,6 +52,9 @@
       "amount": 1011432
     }
   },
+  "reservation": {
+    "anchor": 13175673
+  },
   "dates": {
     "anchorBid": "2026-12-07",
     "open": "2026-12-08",
@@ -70,16 +73,16 @@
     "high": 20,
     "estListing": 227,
     "estProfitPerLot": 335,
-    "updatedAt": "2026-12-07T19:02:00+05:30",
+    "updatedAt": "2026-12-08T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 20,
       "last": 5,
       "change": -15,
       "range": 16,
-      "upPct": 25,
-      "downPct": 50,
-      "sessions": 5
+      "upPct": 20,
+      "downPct": 40,
+      "sessions": 6
     },
     "history": [
       {
@@ -125,9 +128,21 @@
         "estListing": 227,
         "estProfitPerLot": 335,
         "sauda": "300",
-        "updatedAt": "2026-12-07T19:02:00+05:30"
+        "updatedAt": "2026-12-07T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-08",
+        "gmp": 5,
+        "gmpPct": 2.25,
+        "estListing": 227,
+        "estProfitPerLot": 335,
+        "sauda": "300",
+        "updatedAt": "2026-12-08T09:48:00+05:30"
       }
     ]
+  },
+  "listing": {
+    "nseSymbol": "MILEGEARS"
   },
   "registrar": {
     "name": "Kfin Technologies Ltd.",
@@ -142,7 +157,7 @@
       },
       {
         "type": "p",
-        "text": "Milestone Gears IPO opens for subscription on Dec 8, 2026 and closes on Dec 10, 2026. The allotment for the Milestone Gears IPO is expected to be finalized on Dec 11, 2026. Milestone Gears IPO will list on NSE and BSE with a tentative listing date fixed as Dec 15, 2026."
+        "text": "Milestone Gears IPO bidding opened for subscription on Dec 8, 2026 and will close on Dec 10, 2026. The allotment for the Milestone Gears IPO is expected to be finalized on Dec 11, 2026. Milestone Gears IPO will list on NSE and BSE with a tentative listing date fixed as Dec 15, 2026."
       },
       {
         "type": "p",
@@ -492,11 +507,12 @@
   },
   "documents": {
     "drhp": "https://www.sebi.gov.in/filings/public-issues/nov-2025/milestone-gears-limited-drhp_97973.html",
-    "rhp": "https://milestonegroup.co.in/wp-content/uploads/2026/12/Aradhna-RHP-Filing-Version-Signed.pdf"
+    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_MILEGEARS.zip",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/milestone-gears-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
-    "updated": "Dec 7th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
+    "updated": "Dec 8th 2026 09:48 AM",
+    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
   }
 }

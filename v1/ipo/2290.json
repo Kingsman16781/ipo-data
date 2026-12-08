@@ -6,13 +6,14 @@
   "companyName": "Matangi Rubber Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "allotted",
+  "status": "listed",
   "rating": 2,
   "sector": "Tyres & Rubber Products",
   "issue": {
     "type": "Book Build Issue",
     "priceLow": 163,
     "priceHigh": 172,
+    "finalPrice": 172,
     "faceValue": 10,
     "lot": 87,
     "sizeCr": 125.16,
@@ -68,8 +69,8 @@
     "refund": "2026-12-07",
     "dematCredit": "2026-12-07",
     "listing": "2026-12-08",
-    "anchorLockIn50": "2027-01-03",
-    "anchorLockInRest": "2027-03-04"
+    "anchorLockIn50": "2027-01-02",
+    "anchorLockInRest": "2027-03-03"
   },
   "gmp": {
     "current": 13,
@@ -78,16 +79,16 @@
     "high": 38,
     "estListing": 185,
     "estProfitPerLot": 1131,
-    "updatedAt": "2026-12-07T19:02:00+05:30",
+    "updatedAt": "2026-12-08T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 21,
       "last": 13,
       "change": -8,
       "range": 26,
-      "upPct": 35.71,
-      "downPct": 35.71,
-      "sessions": 15
+      "upPct": 33.33,
+      "downPct": 33.33,
+      "sessions": 16
     },
     "history": [
       {
@@ -226,7 +227,16 @@
         "estListing": 185,
         "estProfitPerLot": 1131,
         "sauda": "900",
-        "updatedAt": "2026-12-07T19:02:00+05:30"
+        "updatedAt": "2026-12-07T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-08",
+        "gmp": 13,
+        "gmpPct": 7.56,
+        "estListing": 185,
+        "estProfitPerLot": 1131,
+        "sauda": "900",
+        "updatedAt": "2026-12-08T09:41:00+05:30"
       }
     ]
   },
@@ -323,7 +333,10 @@
     }
   },
   "listing": {
-    "nseSymbol": "MATANGI"
+    "price": 172,
+    "gainPct": 0.0,
+    "nseSymbol": "MATANGI",
+    "isin": "INE1DHT01017"
   },
   "registrar": {
     "name": "Bigshare Services Pvt.Ltd.",
@@ -338,11 +351,11 @@
       },
       {
         "type": "p",
-        "text": "Matangi Rubber IPO bidding started from Dec 1, 2026 and ended on Dec 3, 2026. The allotment for Matangi Rubber IPO was finalized on Dec 4, 2026. Matangi Rubber IPO will list on NSE and BSE with a tentative listing date fixed as Dec 8, 2026."
+        "text": "Matangi Rubber IPO bidding started from Dec 1, 2026 and ended on Dec 3, 2026. The allotment for Matangi Rubber IPO was finalized on Dec 4, 2026. The shares got listed on NSE and BSE on Dec 8, 2026."
       },
       {
         "type": "p",
-        "text": "Matangi Rubber IPO is set issue price band at ₹163 to ₹172 per share. The lot size for an application is 87 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,964 (87 shares) (based on upper price)."
+        "text": "Matangi Rubber IPO is set final issue price at ₹172 per share. The lot size for an application is 87 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,964 (87 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -644,7 +657,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
-    "updated": "Dec 7th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
+    "updated": "Dec 8th 2026 09:41 AM",
+    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
   }
 }

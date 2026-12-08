@@ -6,7 +6,7 @@
   "companyName": "Vishwas Refoils & Consumer Ltd.",
   "category": "SME",
   "exchange": "BSE SME",
-  "status": "open",
+  "status": "allotted",
   "rating": 1,
   "sector": "Edible Oil",
   "issue": {
@@ -73,7 +73,7 @@
     "high": 5,
     "estListing": 91,
     "estProfitPerLot": 1600,
-    "updatedAt": "2026-12-07T19:02:00+05:30",
+    "updatedAt": "2026-12-08T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 5,
@@ -81,8 +81,8 @@
       "change": -4,
       "range": 4,
       "upPct": 0,
-      "downPct": 22.22,
-      "sessions": 10
+      "downPct": 20,
+      "sessions": 11
     },
     "history": [
       {
@@ -176,7 +176,16 @@
         "estProfitPerLot": 1600,
         "sauda": "1200",
         "sub": 9.65,
-        "updatedAt": "2026-12-07T19:02:00+05:30"
+        "updatedAt": "2026-12-07T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-08",
+        "gmp": 1,
+        "gmpPct": 1.11,
+        "estListing": 91,
+        "estProfitPerLot": 1600,
+        "sauda": "1200",
+        "updatedAt": "2026-12-08T09:48:00+05:30"
       }
     ]
   },
@@ -580,7 +589,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
-    "updated": "Dec 7th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
+    "updated": "Dec 8th 2026 09:48 AM",
+    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
   }
 }

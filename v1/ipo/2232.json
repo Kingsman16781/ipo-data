@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "allotted",
-  "rating": 4,
+  "rating": 3,
   "sector": "Civil Construction",
   "issue": {
     "type": "Book Build Issue",
@@ -71,22 +71,22 @@
     "anchorLockInRest": "2027-03-07"
   },
   "gmp": {
-    "current": 17,
-    "pct": 26.15,
-    "low": 15,
+    "current": 10,
+    "pct": 15.38,
+    "low": 10,
     "high": 24,
-    "estListing": 82,
-    "estProfitPerLot": 3825,
-    "updatedAt": "2026-12-07T19:02:00+05:30",
+    "estListing": 75,
+    "estProfitPerLot": 2250,
+    "updatedAt": "2026-12-08T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 23,
-      "last": 17,
-      "change": -6,
-      "range": 9,
-      "upPct": 20,
-      "downPct": 46.67,
-      "sessions": 16
+      "last": 10,
+      "change": -13,
+      "range": 14,
+      "upPct": 18.75,
+      "downPct": 43.75,
+      "sessions": 17
     },
     "history": [
       {
@@ -226,12 +226,21 @@
       },
       {
         "date": "2026-12-07",
-        "gmp": 17,
-        "gmpPct": 26.15,
-        "estListing": 82,
-        "estProfitPerLot": 3825,
-        "sauda": "2900",
-        "updatedAt": "2026-12-07T19:02:00+05:30"
+        "gmp": 10,
+        "gmpPct": 15.38,
+        "estListing": 75,
+        "estProfitPerLot": 2250,
+        "sauda": "1700",
+        "updatedAt": "2026-12-07T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-08",
+        "gmp": 10,
+        "gmpPct": 15.38,
+        "estListing": 75,
+        "estProfitPerLot": 2250,
+        "sauda": "1700",
+        "updatedAt": "2026-12-08T09:48:00+05:30"
       }
     ]
   },
@@ -333,6 +342,7 @@
   "registrar": {
     "name": "Bigshare Services Pvt.Ltd.",
     "code": "BIGSHARE",
+    "allotmentUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
     "email": "ipo@bigshareonline.com"
   },
   "company": {
@@ -614,7 +624,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
-    "updated": "Dec 7th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
+    "updated": "Dec 8th 2026 09:48 AM",
+    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
   }
 }

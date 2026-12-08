@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "upcoming",
-  "rating": 1,
+  "rating": 2,
   "sector": "Hotels & Resorts",
   "issue": {
     "type": "Book Build Issue",
@@ -63,32 +63,25 @@
     "anchorLockInRest": "2027-03-16"
   },
   "gmp": {
-    "current": 0.6,
-    "pct": 4.62,
-    "low": 0.6,
-    "high": 0.6,
-    "estListing": 13.6,
-    "estProfitPerLot": 691.8,
-    "updatedAt": "2026-12-07T18:59:00+05:30",
+    "current": 0.65,
+    "pct": 5,
+    "low": 0.65,
+    "high": 0.65,
+    "estListing": 13.65,
+    "estProfitPerLot": 749.45,
+    "updatedAt": "2026-12-08T08:30:00+05:30",
     "trend": {
-      "direction": "Initial",
-      "first": 1,
-      "last": 1,
-      "change": 0,
-      "range": 0,
-      "upPct": 0,
-      "downPct": 0,
-      "sessions": 1
+      "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-07",
-        "gmp": 0.6,
-        "gmpPct": 4.62,
-        "estListing": 13.6,
-        "estProfitPerLot": 691.8,
-        "sauda": "500",
-        "updatedAt": "2026-12-07T18:59:00+05:30"
+        "date": "2026-12-08",
+        "gmp": 0.65,
+        "gmpPct": 5,
+        "estListing": 13.65,
+        "estProfitPerLot": 749.45,
+        "sauda": "600",
+        "updatedAt": "2026-12-08T09:45:00+05:30"
       }
     ]
   },
@@ -384,7 +377,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
-    "updated": "Dec 7th 2026 06:59 PM",
-    "gmpUpdatedAt": "2026-12-07T18:59:00+05:30"
+    "updated": "Dec 8th 2026 09:45 AM",
+    "gmpUpdatedAt": "2026-12-08T08:30:00+05:30"
   }
 }

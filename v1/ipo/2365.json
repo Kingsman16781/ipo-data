@@ -6,7 +6,7 @@
   "companyName": "Encube Ethicals Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "open",
+  "status": "allotted",
   "rating": 4,
   "sector": "Pharmaceuticals",
   "issue": {
@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-08"
   },
   "gmp": {
-    "current": 234,
-    "pct": 35.62,
+    "current": 239,
+    "pct": 36.38,
     "low": 166,
-    "high": 234,
-    "estListing": 891,
-    "estProfitPerLot": 5148,
-    "updatedAt": "2026-12-07T19:02:00+05:30",
+    "high": 239,
+    "estListing": 896,
+    "estProfitPerLot": 5258,
+    "updatedAt": "2026-12-08T08:37:00+05:30",
     "trend": {
       "direction": "Strong Upward",
       "first": 166,
-      "last": 234,
-      "change": 68,
-      "range": 68,
-      "upPct": 85.71,
-      "downPct": 14.29,
-      "sessions": 8
+      "last": 239,
+      "change": 73,
+      "range": 73,
+      "upPct": 75,
+      "downPct": 12.5,
+      "sessions": 9
     },
     "history": [
       {
@@ -157,13 +157,22 @@
       },
       {
         "date": "2026-12-07",
-        "gmp": 234,
-        "gmpPct": 35.62,
-        "estListing": 891,
-        "estProfitPerLot": 5148,
-        "sauda": "3900",
+        "gmp": 239,
+        "gmpPct": 36.38,
+        "estListing": 896,
+        "estProfitPerLot": 5258,
+        "sauda": "4000",
         "sub": 85.96,
-        "updatedAt": "2026-12-07T19:02:00+05:30"
+        "updatedAt": "2026-12-07T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-08",
+        "gmp": 239,
+        "gmpPct": 36.38,
+        "estListing": 896,
+        "estProfitPerLot": 5258,
+        "sauda": "4000",
+        "updatedAt": "2026-12-08T09:48:00+05:30"
       }
     ]
   },
@@ -633,7 +642,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
-    "updated": "Dec 7th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
+    "updated": "Dec 8th 2026 09:48 AM",
+    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
   }
 }

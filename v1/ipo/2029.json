@@ -78,16 +78,16 @@
     "high": 45,
     "estListing": 480,
     "estProfitPerLot": 217,
-    "updatedAt": "2026-12-07T19:02:00+05:30",
+    "updatedAt": "2026-12-08T08:37:00+05:30",
     "trend": {
       "direction": "Downward",
       "first": 45,
       "last": 7,
       "change": -38,
       "range": 38,
-      "upPct": 14.29,
-      "downPct": 71.43,
-      "sessions": 8
+      "upPct": 12.5,
+      "downPct": 62.5,
+      "sessions": 9
     },
     "history": [
       {
@@ -162,13 +162,23 @@
         "estProfitPerLot": 217,
         "sauda": "200",
         "sub": 0.23,
-        "updatedAt": "2026-12-07T19:02:00+05:30"
+        "updatedAt": "2026-12-07T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-08",
+        "gmp": 7,
+        "gmpPct": 1.48,
+        "estListing": 480,
+        "estProfitPerLot": 217,
+        "sauda": "200",
+        "sub": 0.23,
+        "updatedAt": "2026-12-08T09:48:00+05:30"
       }
     ]
   },
   "subscription": {
     "total": 0.23,
-    "asOf": "2026-12-07T17:09:00+05:30",
+    "asOf": "2026-12-08T09:36:00+05:30",
     "categories": [
       {
         "key": "qib",
@@ -179,10 +189,10 @@
       },
       {
         "key": "nii",
-        "times": 0.29,
+        "times": 0.3,
         "offered": 3528338,
-        "bid": 1040639,
-        "amountCr": 49.22
+        "bid": 1045506,
+        "amountCr": 49.45
       },
       {
         "key": "bNii",
@@ -193,17 +203,17 @@
       },
       {
         "key": "sNii",
-        "times": 0.37,
+        "times": 0.38,
         "offered": 1176112,
-        "bid": 440169,
-        "amountCr": 20.82
+        "bid": 445036,
+        "amountCr": 21.05
       },
       {
         "key": "retail",
-        "times": 0.78,
+        "times": 0.81,
         "offered": 2352225,
-        "bid": 1839726,
-        "amountCr": 87.02
+        "bid": 1912111,
+        "amountCr": 90.44
       }
     ],
     "byDay": [
@@ -220,6 +230,13 @@
         "qib": 0.01,
         "nii": 0.29,
         "retail": 0.78
+      },
+      {
+        "date": "2026-12-08",
+        "sub": 0.23,
+        "qib": 0.01,
+        "nii": 0.3,
+        "retail": 0.81
       }
     ],
     "applications": {
@@ -234,21 +251,21 @@
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 897,
+          "applied": 907,
           "reserved": 2710,
           "times": 0.33
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 44424,
+          "applied": 46346,
           "reserved": 75878,
-          "times": 0.59
+          "times": 0.61
         }
       ],
       "source": "ipoji.com",
-      "total": 45588,
-      "asOf": "2026-12-07T17:05:00+05:30"
+      "total": 47520,
+      "asOf": "2026-12-08T10:00:00+05:30"
     }
   },
   "listing": {
@@ -535,7 +552,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-    "updated": "Dec 7th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
+    "updated": "Dec 8th 2026 09:48 AM",
+    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
   }
 }

@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 27,
-    "pct": 4.21,
-    "low": 25,
+    "current": 14,
+    "pct": 2.18,
+    "low": 14,
     "high": 80,
-    "estListing": 669,
-    "estProfitPerLot": 621,
-    "updatedAt": "2026-12-07T19:02:00+05:30",
+    "estListing": 656,
+    "estProfitPerLot": 322,
+    "updatedAt": "2026-12-08T08:37:00+05:30",
     "trend": {
       "direction": "Volatile",
       "first": 80,
-      "last": 27,
-      "change": -53,
-      "range": 55,
-      "upPct": 28.57,
-      "downPct": 57.14,
-      "sessions": 8
+      "last": 14,
+      "change": -66,
+      "range": 66,
+      "upPct": 25,
+      "downPct": 50,
+      "sessions": 9
     },
     "history": [
       {
@@ -155,19 +155,29 @@
       },
       {
         "date": "2026-12-07",
-        "gmp": 27,
-        "gmpPct": 4.21,
-        "estListing": 669,
-        "estProfitPerLot": 621,
-        "sauda": "500",
+        "gmp": 14,
+        "gmpPct": 2.18,
+        "estListing": 656,
+        "estProfitPerLot": 322,
+        "sauda": "200",
         "sub": 0.55,
-        "updatedAt": "2026-12-07T19:02:00+05:30"
+        "updatedAt": "2026-12-07T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-08",
+        "gmp": 14,
+        "gmpPct": 2.18,
+        "estListing": 656,
+        "estProfitPerLot": 322,
+        "sauda": "200",
+        "sub": 0.57,
+        "updatedAt": "2026-12-08T09:48:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.55,
-    "asOf": "2026-12-07T17:09:00+05:30",
+    "total": 0.57,
+    "asOf": "2026-12-08T09:36:00+05:30",
     "categories": [
       {
         "key": "qib",
@@ -178,10 +188,10 @@
       },
       {
         "key": "nii",
-        "times": 0.69,
+        "times": 0.7,
         "offered": 1280373,
-        "bid": 888743,
-        "amountCr": 57.06
+        "bid": 896839,
+        "amountCr": 57.58
       },
       {
         "key": "bNii",
@@ -192,24 +202,24 @@
       },
       {
         "key": "sNii",
-        "times": 0.88,
+        "times": 0.9,
         "offered": 426791,
-        "bid": 377085,
-        "amountCr": 24.21
+        "bid": 385181,
+        "amountCr": 24.73
       },
       {
         "key": "retail",
-        "times": 1.94,
+        "times": 2.03,
         "offered": 853582,
-        "bid": 1657633,
-        "amountCr": 106.42
+        "bid": 1731693,
+        "amountCr": 111.17
       },
       {
         "key": "employee",
-        "times": 1.68,
+        "times": 1.72,
         "offered": 34423,
-        "bid": 57707,
-        "amountCr": 3.7
+        "bid": 59110,
+        "amountCr": 3.79
       }
     ],
     "byDay": [
@@ -226,6 +236,13 @@
         "qib": 0,
         "nii": 0.69,
         "retail": 1.94
+      },
+      {
+        "date": "2026-12-08",
+        "sub": 0.57,
+        "qib": 0,
+        "nii": 0.7,
+        "retail": 2.03
       }
     ],
     "applications": {
@@ -240,26 +257,26 @@
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 1112,
+          "applied": 1133,
           "reserved": 1325,
-          "times": 0.84
+          "times": 0.86
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 55601,
+          "applied": 58542,
           "reserved": 37112,
-          "times": 1.5
+          "times": 1.58
         },
         {
           "key": "employee",
           "label": "Employee",
-          "applied": 473
+          "applied": 517
         }
       ],
       "source": "ipoji.com",
-      "total": 57499,
-      "asOf": "2026-12-07T17:05:00+05:30"
+      "total": 60507,
+      "asOf": "2026-12-08T10:00:00+05:30"
     }
   },
   "listing": {
@@ -579,7 +596,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-    "updated": "Dec 7th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
+    "updated": "Dec 8th 2026 09:48 AM",
+    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
   }
 }

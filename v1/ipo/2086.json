@@ -6,7 +6,7 @@
   "companyName": "Mehta Hitech Industries Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
+  "status": "open",
   "rating": 3,
   "sector": "Industrial Products",
   "issue": {
@@ -51,6 +51,9 @@
       "amount": 1008000
     }
   },
+  "reservation": {
+    "anchor": 1882800
+  },
   "dates": {
     "anchorBid": "2026-12-07",
     "open": "2026-12-08",
@@ -69,16 +72,16 @@
     "high": 30,
     "estListing": 268.5,
     "estProfitPerLot": 1710,
-    "updatedAt": "2026-12-07T19:02:00+05:30",
+    "updatedAt": "2026-12-08T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 24,
       "last": 28,
       "change": 4,
       "range": 6,
-      "upPct": 40,
-      "downPct": 40,
-      "sessions": 6
+      "upPct": 33.33,
+      "downPct": 33.33,
+      "sessions": 7
     },
     "history": [
       {
@@ -132,9 +135,21 @@
         "estListing": 268.5,
         "estProfitPerLot": 1710,
         "sauda": "1300",
-        "updatedAt": "2026-12-07T19:02:00+05:30"
+        "updatedAt": "2026-12-07T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-08",
+        "gmp": 28.5,
+        "gmpPct": 11.88,
+        "estListing": 268.5,
+        "estProfitPerLot": 1710,
+        "sauda": "1300",
+        "updatedAt": "2026-12-08T09:48:00+05:30"
       }
     ]
+  },
+  "listing": {
+    "nseSymbol": "MEHTAHITEC"
   },
   "registrar": {
     "name": "Kfin Technologies Ltd.",
@@ -149,7 +164,7 @@
       },
       {
         "type": "p",
-        "text": "Mehta Hitech Industries IPO opens for subscription on Dec 8, 2026 and closes on Dec 10, 2026. The allotment for the Mehta Hitech Industries IPO is expected to be finalized on Dec 11, 2026. Mehta Hitech Industries IPO will list on NSE and BSE with a tentative listing date fixed as Dec 15, 2026."
+        "text": "Mehta Hitech Industries IPO bidding opened for subscription on Dec 8, 2026 and will close on Dec 10, 2026. The allotment for the Mehta Hitech Industries IPO is expected to be finalized on Dec 11, 2026. Mehta Hitech Industries IPO will list on NSE and BSE with a tentative listing date fixed as Dec 15, 2026."
       },
       {
         "type": "p",
@@ -460,11 +475,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_30122025233117_DRHP_MEHTA.pdf",
-    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html"
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/mehta-hitech-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
-    "updated": "Dec 7th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
+    "updated": "Dec 8th 2026 09:48 AM",
+    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
   }
 }

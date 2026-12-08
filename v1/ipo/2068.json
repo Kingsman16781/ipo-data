@@ -6,7 +6,7 @@
   "companyName": "Mother Agri Food Ltd.",
   "category": "SME",
   "exchange": "BSE SME",
-  "status": "upcoming",
+  "status": "open",
   "rating": 1,
   "sector": "Other Agricultural Products",
   "issue": {
@@ -70,20 +70,23 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-07T18:57:00+05:30",
+    "updatedAt": "2026-12-08T08:30:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 42,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-07T18:57:00+05:30"
+        "updatedAt": "2026-12-08T09:46:00+05:30"
       }
     ]
+  },
+  "listing": {
+    "nseSymbol": "MOTHERAGRI"
   },
   "registrar": {
     "name": "Purva Sharegistry (India) Pvt.Ltd.",
@@ -407,11 +410,12 @@
   },
   "documents": {
     "drhp": "https://www.bsesme.com/download/300703/SME_IPO%20InPrinciple/DRHP_MAFL_BSE_18122025_Final_20251218214528.pdf",
-    "rhp": "https://www.bsesme.com/download/300703/SME_IPO%20Open/1_RHP_MotherAgri_BSE_01122026_Final_20261202190703.pdf"
+    "rhp": "https://www.bsesme.com/download/300703/SME_IPO%20Open/1_RHP_MotherAgri_BSE_01122026_Final_20261202190703.pdf",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/mother-agri-food-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/",
-    "updated": "Dec 7th 2026 06:57 PM",
-    "gmpUpdatedAt": "2026-12-07T18:57:00+05:30"
+    "updated": "Dec 8th 2026 09:46 AM",
+    "gmpUpdatedAt": "2026-12-08T08:30:00+05:30"
   }
 }

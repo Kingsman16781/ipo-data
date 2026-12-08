@@ -6,7 +6,7 @@
   "companyName": "A J Packaging Ltd.",
   "category": "SME",
   "exchange": "NSE SME",
-  "status": "allotted",
+  "status": "listed",
   "rating": 2,
   "sector": "Packaging",
   "issue": {
@@ -65,26 +65,26 @@
     "refund": "2026-12-07",
     "dematCredit": "2026-12-07",
     "listing": "2026-12-08",
-    "anchorLockIn50": "2027-01-03",
-    "anchorLockInRest": "2027-03-04"
+    "anchorLockIn50": "2027-01-02",
+    "anchorLockInRest": "2027-03-03"
   },
   "gmp": {
-    "current": 9,
-    "pct": 5,
+    "current": 13,
+    "pct": 7.22,
     "low": 8,
     "high": 26,
-    "estListing": 189,
-    "estProfitPerLot": 7200,
-    "updatedAt": "2026-12-07T19:02:00+05:30",
+    "estListing": 193,
+    "estProfitPerLot": 10400,
+    "updatedAt": "2026-12-08T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 20,
-      "last": 9,
-      "change": -11,
+      "last": 13,
+      "change": -7,
       "range": 18,
-      "upPct": 21.43,
-      "downPct": 35.71,
-      "sessions": 15
+      "upPct": 26.67,
+      "downPct": 26.67,
+      "sessions": 16
     },
     "history": [
       {
@@ -218,12 +218,21 @@
       },
       {
         "date": "2026-12-07",
-        "gmp": 9,
-        "gmpPct": 5,
-        "estListing": 189,
-        "estProfitPerLot": 7200,
-        "sauda": "5500",
-        "updatedAt": "2026-12-07T19:02:00+05:30"
+        "gmp": 13,
+        "gmpPct": 7.22,
+        "estListing": 193,
+        "estProfitPerLot": 10400,
+        "sauda": "7900",
+        "updatedAt": "2026-12-07T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-08",
+        "gmp": 13,
+        "gmpPct": 7.22,
+        "estListing": 193,
+        "estProfitPerLot": 10400,
+        "sauda": "7900",
+        "updatedAt": "2026-12-08T09:41:00+05:30"
       }
     ]
   },
@@ -320,7 +329,10 @@
     }
   },
   "listing": {
-    "nseSymbol": "AJPACK"
+    "price": 200,
+    "gainPct": 11.11,
+    "nseSymbol": "AJPACK",
+    "isin": "INE0HTK01014"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
@@ -654,7 +666,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/a-j-packaging-ipo/2247/",
-    "updated": "Dec 7th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
+    "updated": "Dec 8th 2026 09:41 AM",
+    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
   }
 }

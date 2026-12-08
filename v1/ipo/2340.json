@@ -78,17 +78,17 @@
     "low": 0.2,
     "high": 3,
     "estListing": 112,
-    "estProfitPerLot": 135,
-    "updatedAt": "2026-12-07T19:02:00+05:30",
+    "estProfitPerLot": 67.5,
+    "updatedAt": "2026-12-08T08:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
-      "last": 1,
-      "change": -2,
+      "last": 0,
+      "change": -3,
       "range": 3,
-      "upPct": 20,
-      "downPct": 30,
-      "sessions": 11
+      "upPct": 18.18,
+      "downPct": 36.36,
+      "sessions": 12
     },
     "history": [
       {
@@ -190,7 +190,16 @@
         "estListing": 112,
         "estProfitPerLot": 135,
         "sauda": "100",
-        "updatedAt": "2026-12-07T19:02:00+05:30"
+        "updatedAt": "2026-12-07T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-08",
+        "gmp": 0.5,
+        "gmpPct": 0.45,
+        "estListing": 111.5,
+        "estProfitPerLot": 67.5,
+        "sauda": "100",
+        "updatedAt": "2026-12-08T09:48:00+05:30"
       }
     ]
   },
@@ -304,6 +313,7 @@
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
     "code": "MUFG_INTIME",
+    "allotmentUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
     "email": "swarababy.ipo@in.mpms.mufg.com"
   },
   "company": {
@@ -575,7 +585,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
-    "updated": "Dec 7th 2026 07:02 PM",
-    "gmpUpdatedAt": "2026-12-07T19:02:00+05:30"
+    "updated": "Dec 8th 2026 09:48 AM",
+    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
   }
 }

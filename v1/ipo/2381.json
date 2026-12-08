@@ -11,10 +11,46 @@
   "sector": "Consumer Electronics",
   "issue": {
     "type": "Book Build Issue",
+    "priceLow": 120,
+    "priceHigh": 127,
     "faceValue": 10,
+    "lot": 118,
+    "sizeCr": 1329.57,
     "freshCr": 425,
-    "ofsCr": 7.12,
-    "eps": -2.88
+    "ofsCr": 904.57,
+    "totalShares": 104690222,
+    "marketCapCr": 6968.69,
+    "peIssue": -43.94,
+    "pePostIssue": -46.86,
+    "eps": -2.89,
+    "epsPostIssue": -2.71
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 118,
+      "lots": 1,
+      "amount": 14986
+    },
+    "retailMax": {
+      "shares": 1534,
+      "lots": 13,
+      "amount": 194818
+    },
+    "sHniMin": {
+      "shares": 1652,
+      "lots": 14,
+      "amount": 209804
+    },
+    "sHniMax": {
+      "shares": 7788,
+      "lots": 66,
+      "amount": 989076
+    },
+    "bHniMin": {
+      "shares": 7906,
+      "lots": 67,
+      "amount": 1004062
+    }
   },
   "dates": {
     "anchorBid": "2026-12-10",
@@ -30,12 +66,27 @@
   "gmp": {
     "low": 0,
     "high": 0,
-    "updatedAt": "2026-12-07T10:10:00+05:30",
+    "estProfitPerLot": 1770,
+    "updatedAt": "2026-12-08T08:30:00+05:30",
+    "trend": {
+      "direction": "Initial",
+      "first": 15,
+      "last": 15,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
+    },
     "history": [
       {
-        "date": "2026-12-07",
-        "gmp": 0,
-        "updatedAt": "2026-12-07T10:10:00+05:30"
+        "date": "2026-12-08",
+        "gmp": 15,
+        "gmpPct": 11.81,
+        "estListing": 142,
+        "estProfitPerLot": 1770,
+        "sauda": "1300",
+        "updatedAt": "2026-12-08T09:48:00+05:30"
       }
     ]
   },
@@ -48,7 +99,7 @@
     "summary": [
       {
         "type": "p",
-        "text": "Atomberg Technologies IPO is a book-built issue . The issue comprises of fresh issue of ₹425.00 crores and offer for sale of 7.12 crore shares."
+        "text": "Atomberg Technologies IPO is a book-built issue of ₹1,329.57 crores. The issue is a combination of fresh issue of 3.35 crore shares aggregating to ₹425.00 crores and offer for sale of 7.12 crore shares aggregating to ₹904.57 crores."
       },
       {
         "type": "p",
@@ -56,7 +107,7 @@
       },
       {
         "type": "p",
-        "text": "Atomberg Technologies IPO is set issue price band at [.] to [.] per share."
+        "text": "Atomberg Technologies IPO is set issue price band at ₹120 to ₹127 per share. The lot size for an application is 118 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,986 (118 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -177,6 +228,7 @@
     ],
     "promoters": "Manoj Kumar Meena, Sibabrata Das",
     "promoterHoldingPre": 27.55,
+    "promoterHoldingPost": 25.93,
     "address": "3rd Floor, Tower B, 247 Embassy Park, LBS Marg, Vikhroli West, Mumbai, Maharashtra",
     "phone": "+91 022 6590 75",
     "email": "investors@atomberg.com",
@@ -187,6 +239,7 @@
       "asOf": "2026-03-31",
       "ronw": -67.05,
       "ebitdaMargin": -2.87,
+      "priceToBook": 24.38,
       "nav": 5.21
     },
     {
@@ -298,7 +351,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
-    "updated": "Dec 7th 2026 10:10 AM",
-    "gmpUpdatedAt": "2026-12-07T10:10:00+05:30"
+    "updated": "Dec 8th 2026 09:48 AM",
+    "gmpUpdatedAt": "2026-12-08T08:30:00+05:30"
   }
 }

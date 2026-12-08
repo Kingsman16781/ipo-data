@@ -6,7 +6,7 @@
   "companyName": "TMC Transformers (India) Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "open",
+  "status": "allotted",
   "rating": 1,
   "sector": "Heavy Electrical Equipment",
   "issue": {
@@ -72,21 +72,21 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 14,
-    "pct": 2.18,
-    "low": 14,
+    "current": 5,
+    "pct": 0.78,
+    "low": 5,
     "high": 80,
-    "estListing": 656,
-    "estProfitPerLot": 322,
-    "updatedAt": "2026-12-08T08:37:00+05:30",
+    "estListing": 647,
+    "estProfitPerLot": 115,
+    "updatedAt": "2026-12-08T23:02:00+05:30",
     "trend": {
       "direction": "Volatile",
       "first": 80,
-      "last": 14,
-      "change": -66,
-      "range": 66,
+      "last": 5,
+      "change": -75,
+      "range": 75,
       "upPct": 25,
-      "downPct": 50,
+      "downPct": 62.5,
       "sessions": 9
     },
     "history": [
@@ -165,61 +165,61 @@
       },
       {
         "date": "2026-12-08",
-        "gmp": 14,
-        "gmpPct": 2.18,
-        "estListing": 656,
-        "estProfitPerLot": 322,
-        "sauda": "200",
-        "sub": 0.57,
-        "updatedAt": "2026-12-08T09:48:00+05:30"
+        "gmp": 5,
+        "gmpPct": 0.78,
+        "estListing": 647,
+        "estProfitPerLot": 115,
+        "sauda": "100",
+        "sub": 3.5,
+        "updatedAt": "2026-12-08T22:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.57,
-    "asOf": "2026-12-08T09:36:00+05:30",
+    "total": 3.5,
+    "asOf": "2026-12-08T17:55:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0,
+        "times": 1.98,
         "offered": 2560746,
-        "bid": 1610,
-        "amountCr": 0.1
+        "bid": 5061587,
+        "amountCr": 324.95
       },
       {
         "key": "nii",
-        "times": 0.7,
+        "times": 5.33,
         "offered": 1280373,
-        "bid": 896839,
-        "amountCr": 57.58
+        "bid": 6825434,
+        "amountCr": 438.19
       },
       {
         "key": "bNii",
-        "times": 0.6,
+        "times": 5.56,
         "offered": 853582,
-        "bid": 511658,
-        "amountCr": 32.85
+        "bid": 4748534,
+        "amountCr": 304.86
       },
       {
         "key": "sNii",
-        "times": 0.9,
+        "times": 4.87,
         "offered": 426791,
-        "bid": 385181,
-        "amountCr": 24.73
+        "bid": 2076900,
+        "amountCr": 133.34
       },
       {
         "key": "retail",
-        "times": 2.03,
+        "times": 5.35,
         "offered": 853582,
-        "bid": 1731693,
-        "amountCr": 111.17
+        "bid": 4564649,
+        "amountCr": 293.05
       },
       {
         "key": "employee",
-        "times": 1.72,
+        "times": 2.5,
         "offered": 34423,
-        "bid": 59110,
-        "amountCr": 3.79
+        "bid": 86158,
+        "amountCr": 5.53
       }
     ],
     "byDay": [
@@ -239,10 +239,10 @@
       },
       {
         "date": "2026-12-08",
-        "sub": 0.57,
-        "qib": 0,
-        "nii": 0.7,
-        "retail": 2.03
+        "sub": 3.5,
+        "qib": 1.98,
+        "nii": 5.33,
+        "retail": 5.35
       }
     ],
     "applications": {
@@ -250,33 +250,33 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 287,
+          "applied": 2972,
           "reserved": 2651,
-          "times": 0.11
+          "times": 1.12
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 1133,
+          "applied": 6237,
           "reserved": 1325,
-          "times": 0.86
+          "times": 4.71
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 58542,
+          "applied": 161717,
           "reserved": 37112,
-          "times": 1.58
+          "times": 4.36
         },
         {
           "key": "employee",
           "label": "Employee",
-          "applied": 517
+          "applied": 1094
         }
       ],
       "source": "ipoji.com",
-      "total": 60507,
-      "asOf": "2026-12-08T10:00:00+05:30"
+      "total": 172041,
+      "asOf": "2026-12-08T17:57:00+05:30"
     }
   },
   "listing": {
@@ -596,7 +596,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-    "updated": "Dec 8th 2026 09:48 AM",
-    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
+    "updated": "Dec 8th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
   }
 }

@@ -6,7 +6,7 @@
   "companyName": "Monomark Engineering (India) Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "allotted",
+  "status": "listed",
   "rating": 3,
   "sector": "Civil Construction",
   "issue": {
@@ -71,20 +71,20 @@
     "anchorLockInRest": "2027-03-07"
   },
   "gmp": {
-    "current": 10,
-    "pct": 15.38,
+    "current": 12,
+    "pct": 18.46,
     "low": 10,
     "high": 24,
-    "estListing": 75,
-    "estProfitPerLot": 2250,
-    "updatedAt": "2026-12-08T08:37:00+05:30",
+    "estListing": 77,
+    "estProfitPerLot": 2700,
+    "updatedAt": "2026-12-08T23:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 23,
-      "last": 10,
-      "change": -13,
+      "last": 12,
+      "change": -11,
       "range": 14,
-      "upPct": 18.75,
+      "upPct": 25,
       "downPct": 43.75,
       "sessions": 17
     },
@@ -235,12 +235,12 @@
       },
       {
         "date": "2026-12-08",
-        "gmp": 10,
-        "gmpPct": 15.38,
-        "estListing": 75,
-        "estProfitPerLot": 2250,
-        "sauda": "1700",
-        "updatedAt": "2026-12-08T09:48:00+05:30"
+        "gmp": 12,
+        "gmpPct": 18.46,
+        "estListing": 77,
+        "estProfitPerLot": 2700,
+        "sauda": "2100",
+        "updatedAt": "2026-12-08T22:37:00+05:30"
       }
     ]
   },
@@ -337,7 +337,8 @@
     }
   },
   "listing": {
-    "nseSymbol": "MONOMARK"
+    "nseSymbol": "MONOMARK",
+    "isin": "INE1WHW01011"
   },
   "registrar": {
     "name": "Bigshare Services Pvt.Ltd.",
@@ -624,7 +625,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
-    "updated": "Dec 8th 2026 09:48 AM",
-    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
+    "updated": "Dec 8th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
   }
 }

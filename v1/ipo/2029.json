@@ -6,7 +6,7 @@
   "companyName": "Integris Medtech Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "open",
+  "status": "allotted",
   "rating": 1,
   "sector": "Medical Equipment & Supplies",
   "issue": {
@@ -72,21 +72,21 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 7,
-    "pct": 1.48,
-    "low": 7,
+    "current": 4,
+    "pct": 0.85,
+    "low": 4,
     "high": 45,
-    "estListing": 480,
-    "estProfitPerLot": 217,
-    "updatedAt": "2026-12-08T08:37:00+05:30",
+    "estListing": 477,
+    "estProfitPerLot": 124,
+    "updatedAt": "2026-12-08T23:02:00+05:30",
     "trend": {
       "direction": "Downward",
       "first": 45,
-      "last": 7,
-      "change": -38,
-      "range": 38,
+      "last": 4,
+      "change": -41,
+      "range": 41,
       "upPct": 12.5,
-      "downPct": 62.5,
+      "downPct": 75,
       "sessions": 9
     },
     "history": [
@@ -166,54 +166,54 @@
       },
       {
         "date": "2026-12-08",
-        "gmp": 7,
-        "gmpPct": 1.48,
-        "estListing": 480,
-        "estProfitPerLot": 217,
-        "sauda": "200",
-        "sub": 0.23,
-        "updatedAt": "2026-12-08T09:48:00+05:30"
+        "gmp": 4,
+        "gmpPct": 0.85,
+        "estListing": 477,
+        "estProfitPerLot": 124,
+        "sauda": "100",
+        "sub": 1.97,
+        "updatedAt": "2026-12-08T22:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.23,
-    "asOf": "2026-12-08T09:36:00+05:30",
+    "total": 1.97,
+    "asOf": "2026-12-08T17:55:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.01,
+        "times": 1.52,
         "offered": 7056676,
-        "bid": 44795,
-        "amountCr": 2.12
+        "bid": 10702068,
+        "amountCr": 506.21
       },
       {
         "key": "nii",
-        "times": 0.3,
+        "times": 2.85,
         "offered": 3528338,
-        "bid": 1045506,
-        "amountCr": 49.45
+        "bid": 10073140,
+        "amountCr": 476.46
       },
       {
         "key": "bNii",
-        "times": 0.26,
+        "times": 2.72,
         "offered": 2352226,
-        "bid": 600470,
-        "amountCr": 28.4
+        "bid": 6398958,
+        "amountCr": 302.67
       },
       {
         "key": "sNii",
-        "times": 0.38,
+        "times": 3.12,
         "offered": 1176112,
-        "bid": 445036,
-        "amountCr": 21.05
+        "bid": 3674182,
+        "amountCr": 173.79
       },
       {
         "key": "retail",
-        "times": 0.81,
+        "times": 2,
         "offered": 2352225,
-        "bid": 1912111,
-        "amountCr": 90.44
+        "bid": 4715162,
+        "amountCr": 223.03
       }
     ],
     "byDay": [
@@ -233,10 +233,10 @@
       },
       {
         "date": "2026-12-08",
-        "sub": 0.23,
-        "qib": 0.01,
-        "nii": 0.3,
-        "retail": 0.81
+        "sub": 1.97,
+        "qib": 1.52,
+        "nii": 2.85,
+        "retail": 2
       }
     ],
     "applications": {
@@ -244,28 +244,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 264,
+          "applied": 2698,
           "reserved": 5420,
-          "times": 0.05
+          "times": 0.5
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 907,
+          "applied": 8149,
           "reserved": 2710,
-          "times": 0.33
+          "times": 3.01
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 46346,
+          "applied": 122424,
           "reserved": 75878,
-          "times": 0.61
+          "times": 1.61
         }
       ],
       "source": "ipoji.com",
-      "total": 47520,
-      "asOf": "2026-12-08T10:00:00+05:30"
+      "total": 133324,
+      "asOf": "2026-12-08T17:57:00+05:30"
     }
   },
   "listing": {
@@ -552,7 +552,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-    "updated": "Dec 8th 2026 09:48 AM",
-    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
+    "updated": "Dec 8th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
   }
 }

@@ -6,7 +6,7 @@
   "companyName": "Veritas Finance Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
+  "status": "open",
   "rating": 1,
   "sector": "Non Banking Financial Company (NBFC)",
   "issue": {
@@ -70,7 +70,7 @@
     "high": 7,
     "estListing": 356,
     "estProfitPerLot": 210,
-    "updatedAt": "2026-12-08T08:37:00+05:30",
+    "updatedAt": "2026-12-08T23:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 7,
@@ -116,7 +116,7 @@
         "estListing": 356,
         "estProfitPerLot": 210,
         "sauda": "200",
-        "updatedAt": "2026-12-08T09:48:00+05:30"
+        "updatedAt": "2026-12-08T22:37:00+05:30"
       }
     ]
   },
@@ -402,11 +402,12 @@
   },
   "documents": {
     "drhp": "https://www.bseindia.com/corporates/download/12163/IPO%20Prior/DRHP_20260729212007.zip",
-    "rhp": "https://www.veritasfin.in/rhp/Project%20Phoenix%20-%20RHP%20(Filing%20version)%20(revised%20signed)%20December%203,%202026.pdf"
+    "rhp": "https://www.veritasfin.in/rhp/Project%20Phoenix%20-%20RHP%20(Filing%20version)%20(revised%20signed)%20December%203,%202026.pdf",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/veritas-finance-ipo-anchor-allocaton-letter.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
-    "updated": "Dec 8th 2026 09:48 AM",
-    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
+    "updated": "Dec 8th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
   }
 }

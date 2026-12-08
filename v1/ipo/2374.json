@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2374,
+  "name": "Svatantra Microfin",
+  "companyName": "Svatantra Microfin Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Microfinance Institutions",
+  "issue": {
+    "type": "Book Build Issue",
+    "faceValue": 10,
+    "sizeCr": 3000,
+    "freshCr": 1500,
+    "ofsCr": 1500,
+    "eps": 8.09
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "updatedAt": "2026-12-08T16:10:00+05:30",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "gmp": 0,
+        "updatedAt": "2026-12-08T16:10:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "svatantra.ipo@in.mpms.mufg.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Svatantra Microfin IPO is a book-built issue of ₹3,000.00 crores. The issue is a combination of fresh issue of ₹1,500.00 crores and offer for sale of ₹1,500.00 crores.\\"
+      },
+      {
+        "type": "p",
+        "text": "Svatantra Microfin IPO dates are yet to be announced."
+      },
+      {
+        "type": "p",
+        "text": "Svatantra Microfin IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "Axis Capital Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Svatantra Microfin IPO DRHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in February 2012, Svatantra Microfin Limited is a non-banking financial company–microfinance institution (NBFC-MFI) focused on providing financial services to economically weaker and financially underserved borrowers across India. The Company primarily offers microfinance loans through the Joint Liability Group (JLG) lending model, with a strong focus on women borrowers in rural and semi-urban areas. It also provides individual loans to select non-JLG borrowers through a dedicated lending and underwriting channel. Through its subsidiary, SMHFCL, the Company also operates a secured housing finance business."
+      },
+      {
+        "type": "p",
+        "text": "The Company has built a geographically diversified microfinance network with pan-India presence, supported by a technology-enabled and phygital operating model covering borrower acquisition, underwriting, disbursement and collections. Its borrower-centric approach, robust risk management framework and established collection mechanisms have supported resilient asset quality and consistent growth across changing macroeconomic conditions. The Company also benefits from strong lender relationships, a high credit rating and a competitive cost of borrowings."
+      },
+      {
+        "type": "p",
+        "text": "As of March 31, 2026, the Company had 26,835 employees, including 24,594 employees of Svatantra Microfin Limited and 2,241 employees of its subsidiary, SMHFCL. The workforce is engaged across business management, collections, audit, credit, quality control, human resources, technology, risk, finance, legal and other functions."
+      },
+      {
+        "type": "h",
+        "text": "Strengths"
+      },
+      {
+        "type": "li",
+        "text": "India’s second-largest and fastest-growing NBFC-MFI with consistent growth."
+      },
+      {
+        "type": "li",
+        "text": "Strong legacy supported by marquee institutional investors and an experienced management team."
+      },
+      {
+        "type": "li",
+        "text": "Geographically diversified microfinance network with pan-India presence."
+      },
+      {
+        "type": "li",
+        "text": "Robust asset quality supported by borrower-centric products and strong risk management."
+      },
+      {
+        "type": "li",
+        "text": "Competitive cost of borrowings backed by strong credit ratings and lender relationships."
+      },
+      {
+        "type": "li",
+        "text": "Technology-enabled and phygital operating model supporting scalable operations."
+      },
+      {
+        "type": "li",
+        "text": "Resilient financial performance across varying economic conditions."
+      }
+    ],
+    "promoters": "Ananyashree Birla, Antimatter Media Pvt.Ltd.",
+    "promoterHoldingPre": 60.23,
+    "address": "Sunshine Tower, Level 20, Senapati Bapat Marg, Elphinstone Road, Mumbai, Maharashtra",
+    "phone": "22 6141 5900",
+    "email": "cs@svatantramicrofin.com",
+    "website": "https://www.svatantramicrofin.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "debtEquity": 3.93,
+      "ronw": 15.63,
+      "nav": 58.82
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          23837.38,
+          15933.83,
+          15681.68
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          4188.84,
+          3494.01,
+          2465.2
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          649.4,
+          445.38,
+          345.14
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          2132.63,
+          1852.65,
+          1436.31
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          4738.01,
+          3569.72,
+          2369.81
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          3932.31,
+          2862.31,
+          846.83
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          18613.26,
+          11988.37,
+          12917.28
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Tier I capital base to meet the future capital requirements including onward lending, arising out of growth of the business and assets"
+    },
+    {
+      "text": "Total",
+      "amountCr": 0
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Svatantra Microfin Ltd.",
+        "9.17",
+        "9.13",
+        "58.82",
+        "",
+        "15.63",
+        "",
+        ""
+      ],
+      [
+        "Creditaccess Grameen Ltd",
+        "48.63",
+        "48.44",
+        "481.79",
+        "31.90",
+        "10.58",
+        "3.21",
+        ""
+      ],
+      [
+        "Muthoot Microfin Ltd",
+        "10.16",
+        "10.15",
+        "167.42",
+        "20.99",
+        "6.21",
+        "1.28",
+        ""
+      ],
+      [
+        "Satin Creditcare Network Limited",
+        "30.20",
+        "30.20",
+        "259.20",
+        "7.40",
+        "12.29",
+        "0.86",
+        ""
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/corporate/Registration_13082026231409_DRHP.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
+    "updated": "Dec 8th 2026 04:10 PM",
+    "gmpUpdatedAt": "2026-12-08T16:10:00+05:30"
+  }
+}

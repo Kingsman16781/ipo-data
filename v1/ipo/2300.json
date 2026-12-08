@@ -7,7 +7,7 @@
   "category": "SME",
   "exchange": "BSE SME",
   "status": "open",
-  "rating": 1,
+  "rating": 2,
   "sector": "Other Consumer Services",
   "issue": {
     "type": "Book Build Issue",
@@ -64,17 +64,20 @@
     "listing": "2026-12-14"
   },
   "gmp": {
-    "low": 0,
-    "high": 3,
-    "estProfitPerLot": 0,
-    "updatedAt": "2026-12-08T08:37:00+05:30",
+    "current": 5,
+    "pct": 7.58,
+    "low": 3,
+    "high": 5,
+    "estListing": 71,
+    "estProfitPerLot": 10000,
+    "updatedAt": "2026-12-08T23:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
-      "last": 0,
-      "change": -3,
-      "range": 3,
-      "upPct": 0,
+      "last": 5,
+      "change": 2,
+      "range": 5,
+      "upPct": 20,
       "downPct": 20,
       "sessions": 6
     },
@@ -123,18 +126,19 @@
       },
       {
         "date": "2026-12-08",
-        "gmp": 0,
-        "gmpPct": 0,
-        "estListing": 66,
-        "estProfitPerLot": 0,
-        "sub": 1.6,
-        "updatedAt": "2026-12-08T09:48:00+05:30"
+        "gmp": 5,
+        "gmpPct": 7.58,
+        "estListing": 71,
+        "estProfitPerLot": 10000,
+        "sauda": "7600",
+        "sub": 2.42,
+        "updatedAt": "2026-12-08T22:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 1.6,
-    "asOf": "2026-12-08T09:36:00+05:30",
+    "total": 2.42,
+    "asOf": "2026-12-08T17:05:00+05:30",
     "categories": [
       {
         "key": "qib",
@@ -145,31 +149,31 @@
       },
       {
         "key": "nii",
-        "times": 5.89,
+        "times": 9.01,
         "offered": 1548000,
-        "bid": 9120000,
-        "amountCr": 60.19
+        "bid": 13952000,
+        "amountCr": 92.08
       },
       {
         "key": "bNii",
-        "times": 7.78,
+        "times": 12.32,
         "offered": 1032000,
-        "bid": 8030000,
-        "amountCr": 53
+        "bid": 12718000,
+        "amountCr": 83.94
       },
       {
         "key": "sNii",
-        "times": 2.11,
+        "times": 2.39,
         "offered": 516000,
-        "bid": 1090000,
-        "amountCr": 7.19
+        "bid": 1234000,
+        "amountCr": 8.14
       },
       {
         "key": "retail",
-        "times": 0.04,
+        "times": 0.1,
         "offered": 4584000,
-        "bid": 180000,
-        "amountCr": 1.19
+        "bid": 444000,
+        "amountCr": 2.93
       }
     ],
     "byDay": [
@@ -182,10 +186,10 @@
       },
       {
         "date": "2026-12-08",
-        "sub": 1.6,
+        "sub": 2.42,
         "qib": 9.74,
-        "nii": 5.89,
-        "retail": 0.04
+        "nii": 9.01,
+        "retail": 0.1
       }
     ],
     "applications": {
@@ -193,28 +197,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 492,
+          "applied": 785,
           "reserved": 172,
-          "times": 2.86
+          "times": 4.56
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 79,
+          "applied": 91,
           "reserved": 86,
-          "times": 0.92
+          "times": 1.06
         },
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 45,
+          "applied": 111,
           "reserved": 1146,
-          "times": 0.04
+          "times": 0.1
         }
       ],
       "source": "ipoji.com",
-      "total": 618,
-      "asOf": "2026-12-08T10:01:00+05:30"
+      "total": 989,
+      "asOf": "2026-12-08T17:55:00+05:30"
     }
   },
   "listing": {
@@ -481,7 +485,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/",
-    "updated": "Dec 8th 2026 09:48 AM",
-    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
+    "updated": "Dec 8th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
   }
 }

@@ -73,7 +73,7 @@
     "high": 5,
     "estListing": 91,
     "estProfitPerLot": 1600,
-    "updatedAt": "2026-12-08T08:37:00+05:30",
+    "updatedAt": "2026-12-08T23:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 5,
@@ -185,7 +185,7 @@
         "estListing": 91,
         "estProfitPerLot": 1600,
         "sauda": "1200",
-        "updatedAt": "2026-12-08T09:48:00+05:30"
+        "updatedAt": "2026-12-08T22:02:00+05:30"
       }
     ]
   },
@@ -297,7 +297,7 @@
       },
       {
         "type": "p",
-        "text": "Vishwas Refoils & Consumer IPO bidding opened for subscription on Dec 3, 2026 and will close on Dec 7, 2026. The allotment for the Vishwas Refoils & Consumer IPO is expected to be finalized on Dec 8, 2026. Vishwas Refoils & Consumer IPO will list on the BSE SME with a tentative listing date fixed as Dec 10, 2026."
+        "text": "Vishwas Refoils & Consumer IPO bidding started from Dec 3, 2026 and ended on Dec 7, 2026. The allotment for Vishwas Refoils & Consumer IPO was finalized on Dec 8, 2026. Vishwas Refoils & Consumer IPO will list on the BSE SME with a tentative listing date fixed as Dec 10, 2026."
       },
       {
         "type": "p",
@@ -414,6 +414,7 @@
     ],
     "promoters": "Mandhiyani Deepak Daulatram, Honey Deepakkumar Mandhiyani",
     "promoterHoldingPre": 84.34,
+    "promoterHoldingPost": 59.05,
     "address": "Plot No. 12 & 13, Survey No. 112/1, Ruda Transportnagar, Anandpar, Navagam, Behind Saat Hanuman Temple, Ahmedabad Highway, Rajkot, Gujarat",
     "phone": "+919081063330",
     "email": "cs@vishwasrefoils.com",
@@ -535,11 +536,16 @@
       "amountCr": 19.3
     },
     {
-      "text": "General corporate purposes"
+      "text": "General corporate purposes",
+      "amountCr": 3.83
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 2.65
     },
     {
       "text": "Total",
-      "amountCr": 19.3
+      "amountCr": 25.78
     }
   ],
   "peers": {
@@ -585,11 +591,12 @@
   "documents": {
     "drhp": "https://www.bsesme.com/download/363563/SME_IPO%20InPrinciple/DRHP_Draft_Abridged_Prospectus_VRCL_20260822070230.zip",
     "rhp": "https://www.bseindia.com/downloads/ipo/RHP_VRCL_25112026_011220261219.zip",
+    "prospectus": "https://vishwasrefoils.com/static/media/Prospectus.pdf",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/vishwas-refoils-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
-    "updated": "Dec 8th 2026 09:48 AM",
-    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
+    "updated": "Dec 8th 2026 10:02 PM",
+    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
   }
 }

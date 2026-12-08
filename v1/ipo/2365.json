@@ -72,21 +72,21 @@
     "anchorLockInRest": "2027-03-08"
   },
   "gmp": {
-    "current": 239,
-    "pct": 36.38,
+    "current": 233,
+    "pct": 35.46,
     "low": 166,
     "high": 239,
-    "estListing": 896,
-    "estProfitPerLot": 5258,
-    "updatedAt": "2026-12-08T08:37:00+05:30",
+    "estListing": 890,
+    "estProfitPerLot": 5126,
+    "updatedAt": "2026-12-08T23:02:00+05:30",
     "trend": {
       "direction": "Strong Upward",
       "first": 166,
-      "last": 239,
-      "change": 73,
+      "last": 233,
+      "change": 67,
       "range": 73,
       "upPct": 75,
-      "downPct": 12.5,
+      "downPct": 25,
       "sessions": 9
     },
     "history": [
@@ -167,12 +167,12 @@
       },
       {
         "date": "2026-12-08",
-        "gmp": 239,
-        "gmpPct": 36.38,
-        "estListing": 896,
-        "estProfitPerLot": 5258,
-        "sauda": "4000",
-        "updatedAt": "2026-12-08T09:48:00+05:30"
+        "gmp": 233,
+        "gmpPct": 35.46,
+        "estListing": 890,
+        "estProfitPerLot": 5126,
+        "sauda": "3900",
+        "updatedAt": "2026-12-08T22:37:00+05:30"
       }
     ]
   },
@@ -296,11 +296,15 @@
       },
       {
         "type": "p",
-        "text": "Encube Ethicals IPO bidding opened for subscription on Dec 3, 2026 and will close on Dec 7, 2026. The allotment for the Encube Ethicals IPO is expected to be finalized on Dec 8, 2026. Encube Ethicals IPO will list on NSE and BSE with a tentative listing date fixed as Dec 10, 2026."
+        "text": "Encube Ethicals IPO bidding started from Dec 3, 2026 and ended on Dec 7, 2026. The allotment for Encube Ethicals IPO was finalized on Dec 8, 2026. Encube Ethicals IPO will list on NSE and BSE with a tentative listing date fixed as Dec 10, 2026."
       },
       {
         "type": "p",
         "text": "Encube Ethicals IPO is set issue price band at ₹625 to ₹657 per share. The lot size for an application is 22 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,454 (22 shares) (based on upper price)."
+      },
+      {
+        "type": "p",
+        "text": "The issue includes a reservation of up to 1,33,779 shares for employees offered at a discount of ₹59.00 to the issue price."
       },
       {
         "type": "p",
@@ -638,11 +642,12 @@
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_02082026155340_EncubeEthicalsLimitedDRHP.pdf",
     "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/encube-ethicals-limited-rhp_103861.html",
+    "prospectus": "https://www.sebi.gov.in/filings/public-issues/dec-2026/encube-ethicals-limited-prospectus_106128.html",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/encube-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
-    "updated": "Dec 8th 2026 09:48 AM",
-    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
+    "updated": "Dec 8th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
   }
 }

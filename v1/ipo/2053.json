@@ -53,7 +53,12 @@
     }
   },
   "reservation": {
-    "anchor": 13175673
+    "qib": 8783787,
+    "anchor": 13175673,
+    "nii": 6587837,
+    "sNii": 2195945,
+    "bNii": 4391892,
+    "retail": 15371621
   },
   "dates": {
     "anchorBid": "2026-12-07",
@@ -73,7 +78,7 @@
     "high": 20,
     "estListing": 227,
     "estProfitPerLot": 335,
-    "updatedAt": "2026-12-08T08:37:00+05:30",
+    "updatedAt": "2026-12-08T23:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 20,
@@ -137,9 +142,79 @@
         "estListing": 227,
         "estProfitPerLot": 335,
         "sauda": "300",
-        "updatedAt": "2026-12-08T09:48:00+05:30"
+        "sub": 0.17,
+        "updatedAt": "2026-12-08T22:37:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.17,
+    "asOf": "2026-12-08T17:07:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0.54,
+        "offered": 8783787,
+        "bid": 4708425,
+        "amountCr": 104.53
+      },
+      {
+        "key": "nii",
+        "times": 0,
+        "offered": 6587837,
+        "bid": 30887,
+        "amountCr": 0.69
+      },
+      {
+        "key": "bNii",
+        "times": 0,
+        "offered": 4391892
+      },
+      {
+        "key": "sNii",
+        "times": 0.01,
+        "offered": 2195945,
+        "bid": 30887,
+        "amountCr": 0.69
+      },
+      {
+        "key": "retail",
+        "times": 0.04,
+        "offered": 15371621,
+        "bid": 584508,
+        "amountCr": 12.98
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-08",
+        "sub": 0.17,
+        "qib": 0.54,
+        "nii": 0,
+        "retail": 0.04
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 30,
+          "reserved": 2341,
+          "times": 0.01
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 6878,
+          "reserved": 229427,
+          "times": 0.03
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 6908,
+      "asOf": "2026-12-08T17:05:00+05:30"
+    }
   },
   "listing": {
     "nseSymbol": "MILEGEARS"
@@ -512,7 +587,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
-    "updated": "Dec 8th 2026 09:48 AM",
-    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
+    "updated": "Dec 8th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
   }
 }

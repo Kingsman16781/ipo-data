@@ -6,7 +6,7 @@
   "companyName": "Sobo Films Holdings Ltd.",
   "category": "SME",
   "exchange": "BSE SME",
-  "status": "upcoming",
+  "status": "open",
   "rating": 1,
   "sector": "Film Production, Distribution & Exhibition",
   "issue": {
@@ -63,7 +63,7 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-08T08:31:00+05:30",
+    "updatedAt": "2026-12-08T22:57:00+05:30",
     "trend": {
       "direction": "Initial"
     },
@@ -74,7 +74,7 @@
         "gmpPct": 0,
         "estListing": 81,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-08T09:43:00+05:30"
+        "updatedAt": "2026-12-08T22:57:00+05:30"
       }
     ]
   },
@@ -103,7 +103,7 @@
       },
       {
         "type": "p",
-        "text": "Refer to Sobo Films Holdings IPO RHP for detailed Information."
+        "text": "Refer to Sobo Films Holdings IPO DRHP for detailed Information."
       }
     ],
     "about": [
@@ -409,11 +409,11 @@
   },
   "documents": {
     "drhp": "https://www.bsesme.com/download/364960/SME_IPO%20InPrinciple/DP_SHFL_20250930175629.pdf",
-    "rhp": "https://sobofilms.com/wp-content/uploads/2026/12/Prospectus.pdf"
+    "prospectus": "https://sobofilms.com/wp-content/uploads/2026/12/Prospectus.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
-    "updated": "Dec 8th 2026 09:43 AM",
-    "gmpUpdatedAt": "2026-12-08T08:31:00+05:30"
+    "updated": "Dec 8th 2026 10:57 PM",
+    "gmpUpdatedAt": "2026-12-08T22:57:00+05:30"
   }
 }

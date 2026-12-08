@@ -60,21 +60,21 @@
     "listing": "2026-12-14"
   },
   "gmp": {
-    "current": 15,
-    "pct": 18.52,
+    "current": 14,
+    "pct": 17.28,
     "low": 4,
     "high": 15,
-    "estListing": 96,
-    "estProfitPerLot": 24000,
-    "updatedAt": "2026-12-08T08:37:00+05:30",
+    "estListing": 95,
+    "estProfitPerLot": 22400,
+    "updatedAt": "2026-12-08T23:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 4,
-      "last": 15,
-      "change": 11,
+      "last": 14,
+      "change": 10,
       "range": 11,
       "upPct": 50,
-      "downPct": 0,
+      "downPct": 25,
       "sessions": 5
     },
     "history": [
@@ -117,33 +117,33 @@
       },
       {
         "date": "2026-12-08",
-        "gmp": 15,
-        "gmpPct": 18.52,
-        "estListing": 96,
-        "estProfitPerLot": 24000,
-        "sauda": "18200",
-        "sub": 0.05,
-        "updatedAt": "2026-12-08T09:48:00+05:30"
+        "gmp": 14,
+        "gmpPct": 17.28,
+        "estListing": 95,
+        "estProfitPerLot": 22400,
+        "sauda": "17000",
+        "sub": 0.41,
+        "updatedAt": "2026-12-08T22:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.05,
-    "asOf": "2026-12-08T09:36:00+05:30",
+    "total": 0.41,
+    "asOf": "2026-12-08T17:56:00+05:30",
     "categories": [
       {
         "key": "nii",
-        "times": 0.01,
+        "times": 0.1,
         "offered": 3088000,
-        "bid": 16000,
-        "amountCr": 0.13
+        "bid": 299200,
+        "amountCr": 2.42
       },
       {
         "key": "retail",
-        "times": 0.1,
+        "times": 0.72,
         "offered": 3088000,
-        "bid": 294400,
-        "amountCr": 2.38
+        "bid": 2224000,
+        "amountCr": 18.01
       }
     ],
     "byDay": [
@@ -156,10 +156,10 @@
       },
       {
         "date": "2026-12-08",
-        "sub": 0.05,
+        "sub": 0.41,
         "qib": 0,
-        "nii": 0.01,
-        "retail": 0.1
+        "nii": 0.1,
+        "retail": 0.72
       }
     ],
     "applications": {
@@ -167,14 +167,14 @@
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 93,
+          "applied": 695,
           "reserved": 965,
-          "times": 0.1
+          "times": 0.72
         }
       ],
       "source": "ipoji.com",
-      "total": 96,
-      "asOf": "2026-12-08T10:01:00+05:30"
+      "total": 741,
+      "asOf": "2026-12-08T17:55:00+05:30"
     }
   },
   "listing": {
@@ -514,7 +514,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/",
-    "updated": "Dec 8th 2026 09:48 AM",
-    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
+    "updated": "Dec 8th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
   }
 }

@@ -6,7 +6,7 @@
   "companyName": "InCred Holdings Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
+  "status": "open",
   "rating": 1,
   "sector": "Other Financial Services",
   "issue": {
@@ -64,13 +64,13 @@
     "anchorLockInRest": "2027-03-14"
   },
   "gmp": {
-    "current": 2.5,
-    "pct": 1.92,
-    "low": 2.5,
+    "current": 2,
+    "pct": 1.54,
+    "low": 2,
     "high": 4,
-    "estListing": 132.5,
-    "estProfitPerLot": 287.5,
-    "updatedAt": "2026-12-08T08:37:00+05:30",
+    "estListing": 132,
+    "estProfitPerLot": 230,
+    "updatedAt": "2026-12-08T23:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 4,
@@ -120,12 +120,12 @@
       },
       {
         "date": "2026-12-08",
-        "gmp": 2.5,
-        "gmpPct": 1.92,
-        "estListing": 132.5,
-        "estProfitPerLot": 287.5,
+        "gmp": 2,
+        "gmpPct": 1.54,
+        "estListing": 132,
+        "estProfitPerLot": 230,
         "sauda": "200",
-        "updatedAt": "2026-12-08T09:48:00+05:30"
+        "updatedAt": "2026-12-08T22:37:00+05:30"
       }
     ]
   },
@@ -431,11 +431,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/InCred_Holdings_Limited_UDRHP_I.zip",
-    "rhp": "https://www.incredholdings.com/doc/Investor%20Relation/Others/InCred%20Holdings%20Limited%20-%20Red%20Herring%20Prospectus.pdf"
+    "rhp": "https://www.incredholdings.com/doc/Investor%20Relation/Others/InCred%20Holdings%20Limited%20-%20Red%20Herring%20Prospectus.pdf",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/incred-holdings-ipo-anchor-allocation-letter.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
-    "updated": "Dec 8th 2026 09:48 AM",
-    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
+    "updated": "Dec 8th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
   }
 }

@@ -1,0 +1,416 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2002,
+  "name": "Govindah Nutrition",
+  "companyName": "Govindah Nutrition Ltd.",
+  "category": "SME",
+  "exchange": "BSE SME",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Other Food Products",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 169,
+    "priceHigh": 178,
+    "faceValue": 10,
+    "lot": 800,
+    "sizeCr": 72.08,
+    "freshCr": 68.45,
+    "totalShares": 4049600,
+    "marketCapCr": 272.17,
+    "peIssue": 16.39,
+    "pePostIssue": 15.98,
+    "eps": 10.86,
+    "epsPostIssue": 11.14
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 1600,
+      "lots": 2,
+      "amount": 284800
+    },
+    "retailMax": {
+      "shares": 1600,
+      "lots": 2,
+      "amount": 284800
+    },
+    "sHniMin": {
+      "shares": 2400,
+      "lots": 3,
+      "amount": 427200
+    },
+    "bHniMin": {
+      "shares": 6400,
+      "lots": 8,
+      "amount": 1139200
+    }
+  },
+  "reservation": {
+    "qib": 40800,
+    "nii": 964800,
+    "sNii": 321600,
+    "bNii": 643200,
+    "retail": 2840000,
+    "marketMaker": 204000
+  },
+  "dates": {
+    "open": "2026-12-11",
+    "close": "2026-12-15",
+    "boa": "2026-12-16",
+    "refund": "2026-12-17",
+    "dematCredit": "2026-12-17",
+    "listing": "2026-12-18"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-08T22:59:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-08",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 178,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-08T22:30:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Bigshare Services Pvt.Ltd.",
+    "code": "BIGSHARE",
+    "email": "ipo@bigshareonline.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Govindah Nutrition IPO is a book-built issue of ₹72.08 crores. The issue is entirely a fresh issue of 40.50 lakh shares of ₹72.08 crore."
+      },
+      {
+        "type": "p",
+        "text": "Govindah Nutrition IPO opens for subscription on Dec 11, 2026 and closes on Dec 15, 2026. The allotment for the Govindah Nutrition IPO is expected to be finalized on Dec 16, 2026. Govindah Nutrition IPO will list on the BSE SME with a tentative listing date fixed as Dec 18, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Govindah Nutrition IPO is set issue price band at ₹169 to ₹178 per share. The lot size for an application is 800 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,84,800 (1,600 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (2,400 shares), amounting to ₹4,27,200."
+      },
+      {
+        "type": "p",
+        "text": "Corpwis Advisors Pvt.ltd. is the book running lead manager and Bigshare Services Pvt.Ltd. is the registrar of the issue. The Market Maker of the company is Giriraj Stock Broking Pvt.Ltd."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Govindah Nutrition IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated on November 7, 2017, Govindah Nutrition Limited is engaged in the collection, processing and distribution of packaged milk and milk-based products under the brand name “Govin”. The Company offers a portfolio of packaged dairy products comprising six variants of milk and value-added dairy products, including curd (dahi), chaach, paneer and ghee. Its milk portfolio includes full cream milk, cow milk, enriched standard milk, daily fresh toned milk and double-toned milk. The Company caters to retail consumers, institutional buyers and commercial customers through packaged dairy products as well as bulk milk supplies."
+      },
+      {
+        "type": "p",
+        "text": "The Company operates an automated, SCADA-controlled milk processing facility spread across approximately 8 acres at Village Chayani, Kalapipal Tehsil, Shajapur district, Madhya Pradesh. The facility has an installed milk processing capacity of 1 lakh litres per day, with provision to expand to 2 lakh litres per day within the existing building. It also has production capacities of 8,000 kg per day for ghee, 2,000 kg per day for dahi, 1,500 kg per day for paneer and 3,000 litres per day for chaach. The plant uses automated processing and cleaning systems, including equipment from GEA and Alfa Laval, with a focus on minimising human intervention during production."
+      },
+      {
+        "type": "p",
+        "text": "The Company follows an integrated business model covering milk procurement, processing, sales and distribution. It sources milk directly from farmers through more than 150 Village Level Collection Centres, with access to over 4,000 farmers, and also procures milk from third-party suppliers. Its procurement network is supported by seven chilling centres, automated milk testing and collection units, and technology-enabled monitoring systems. The Company has established a distribution network of more than 90 distributors and agents across Madhya Pradesh, covering major cities and towns. It also operates a direct-to-consumer subscription model through the Govin Milk application in Indore and Bhopal, serving over 3,000 households through seven delivery hubs and 45 delivery agents."
+      },
+      {
+        "type": "p",
+        "text": "The Company emphasises quality assurance through automated testing, documented quality systems and standard operating procedures. Its raw milk, finished products and process water are periodically tested through NABL-approved food testing laboratories. The Company has also obtained ISO 22000:2018 certification for its Food Safety Management System."
+      },
+      {
+        "type": "p",
+        "text": "As of June 30, 2026, the Company had 51 employees across administration, finance, human resources, production, purchase and procurement, quality, and sales and marketing. It also engaged 48 NAPS apprentices through a third-party empanelled vendor."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Integrated Farm-to-Plant Milk Procurement and Supply Chain."
+      },
+      {
+        "type": "li",
+        "text": "Automated Milk Collection, Testing and Chilling Infrastructure."
+      },
+      {
+        "type": "li",
+        "text": "Strategically Located, SCADA-Controlled Dairy Processing Facility."
+      },
+      {
+        "type": "li",
+        "text": "Scalable Milk Processing Capacity with Scope for Expansion."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Dairy Product Portfolio Across Milk and Value-Added Products."
+      },
+      {
+        "type": "li",
+        "text": "Multi-Channel Distribution Network Across Madhya Pradesh."
+      },
+      {
+        "type": "li",
+        "text": "Technology-Enabled Quality Monitoring and Traceability."
+      },
+      {
+        "type": "li",
+        "text": "Direct-to-Consumer Subscription Model with Established Household Reach."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Incorporated on November 07, 2017, Govindah Nutrition Ltd. is a milk & milk products company. The company operates under the brand name of “Govin”."
+      },
+      {
+        "type": "p",
+        "text": "The company is in the business of collection, processing & distribution of packaged milk & milk-based products under the brand name of having distribution presence across the state of Madhya Pradesh."
+      },
+      {
+        "type": "p",
+        "text": "The company’s fully automated, SCADA-controlled processing facility at Village Chayani, Kalapipal Tehsil (Shajapur, MP) spans 8 acres and handles 1 lakh litres of milk daily, expandable to 2 lakh litres. It also produces 8,000 kg ghee, 2,000 kg dahi, 1,500 kg paneer, and 3,000 litres chaach per day."
+      },
+      {
+        "type": "p",
+        "text": "Products: Fresh Milk, Chaach, Curd, Ghee, Paneer."
+      },
+      {
+        "type": "p",
+        "text": "As of March 31, 2025, the company had 54 employees."
+      },
+      {
+        "type": "h",
+        "text": "Competitve Strengths:"
+      },
+      {
+        "type": "li",
+        "text": "Quality Milk Sourcing"
+      },
+      {
+        "type": "li",
+        "text": "Natural Farm-Fresh Milk Offering"
+      },
+      {
+        "type": "li",
+        "text": "Direct-to-Consumer (D2C) Subscription-Based Platform"
+      },
+      {
+        "type": "li",
+        "text": "Milk Procurement and Chilling Process"
+      },
+      {
+        "type": "li",
+        "text": "Experienced Promoters and Management Team"
+      }
+    ],
+    "promoters": "Vishal Jaiswal",
+    "promoterHoldingPre": 88.21,
+    "promoterHoldingPost": 64.85,
+    "address": "EB 258 Scheme No. 94,, Near Bombay Hospital, Indore, Madhya Pradesh",
+    "phone": "9243062625",
+    "email": "cs@govinvent.com",
+    "website": "https://www.govindahnutrition.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 37.58,
+      "roce": 21.02,
+      "debtEquity": 1.37,
+      "ronw": 37.58,
+      "patMargin": 5.44,
+      "ebitdaMargin": 9.29,
+      "priceToBook": 5.2,
+      "nav": 34.2
+    },
+    {
+      "asOf": "2026-06-30",
+      "roe": 10.5,
+      "roce": 7.02,
+      "debtEquity": 1.17,
+      "ronw": 10.5,
+      "patMargin": 6.62,
+      "ebitdaMargin": 10.82,
+      "priceToBook": 4.69,
+      "nav": 37.94
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          114.28,
+          109.51,
+          88.29,
+          64.63
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          64.54,
+          225.37,
+          177.2,
+          139.57
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          4.26,
+          12.21,
+          8.01,
+          3.27
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          6.96,
+          20.87,
+          16.07,
+          9.64
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          42.65,
+          38.44,
+          26.61,
+          8.91
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          31.41,
+          27.2,
+          20.99,
+          3.95
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          49.96,
+          52.68,
+          47.01,
+          43.7
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Capital Expenditure",
+      "amountCr": 4.62
+    },
+    {
+      "text": "Working Capital Requirement",
+      "amountCr": 33.3
+    },
+    {
+      "text": "Repayment of Borrowings",
+      "amountCr": 14.6
+    },
+    {
+      "text": "General Corporate Purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 52.52
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Govindah Nutrition Ltd.",
+        "10.87",
+        "34.20",
+        "",
+        "37.58",
+        "Restated"
+      ],
+      [
+        "Dodla Dairy Ltd.",
+        "44.26",
+        "277.50",
+        "21.91",
+        "17.34",
+        "Consolidated"
+      ],
+      [
+        "Hatsun Agro Product Ltd.",
+        "15.99",
+        "87.28",
+        "67.14",
+        "19.45",
+        "Consolidated"
+      ],
+      [
+        "Heritage Foods Ltd.",
+        "16.22",
+        "118.90",
+        "22.69",
+        "14.47",
+        "Consolidated"
+      ],
+      [
+        "Parag Milk Foods Ltd.",
+        "11.06",
+        "100.68",
+        "28.52",
+        "11.84",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://www.chittorgarh.net/reports/ipo_notes/govindah-nutrition-drhp.pdf",
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/govindah-nutrition-limited_106135.html"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/",
+    "updated": "Dec 8th 2026 10:30 PM",
+    "gmpUpdatedAt": "2026-12-08T22:59:00+05:30"
+  }
+}

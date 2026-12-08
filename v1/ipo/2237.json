@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "open",
-  "rating": 2,
+  "rating": 1,
   "sector": "Copper",
   "issue": {
     "type": "Book Build Issue",
@@ -72,19 +72,19 @@
     "anchorLockInRest": "2027-03-10"
   },
   "gmp": {
-    "current": 8,
-    "pct": 5.26,
-    "low": 8,
+    "current": 5.5,
+    "pct": 3.62,
+    "low": 5.5,
     "high": 19,
-    "estListing": 160,
-    "estProfitPerLot": 686,
-    "updatedAt": "2026-12-08T08:37:00+05:30",
+    "estListing": 157.5,
+    "estProfitPerLot": 539,
+    "updatedAt": "2026-12-08T23:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
-      "last": 7,
-      "change": -3,
-      "range": 12,
+      "last": 5,
+      "change": -5,
+      "range": 14,
       "upPct": 33.33,
       "downPct": 50,
       "sessions": 7
@@ -147,54 +147,54 @@
       },
       {
         "date": "2026-12-08",
-        "gmp": 7,
-        "gmpPct": 4.61,
-        "estListing": 159,
-        "estProfitPerLot": 686,
-        "sauda": "500",
-        "sub": 0.7,
-        "updatedAt": "2026-12-08T09:48:00+05:30"
+        "gmp": 5.5,
+        "gmpPct": 3.62,
+        "estListing": 157.5,
+        "estProfitPerLot": 539,
+        "sauda": "400",
+        "sub": 1.25,
+        "updatedAt": "2026-12-08T22:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.7,
-    "asOf": "2026-12-08T09:36:00+05:30",
+    "total": 1.25,
+    "asOf": "2026-12-08T17:06:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.72,
+        "times": 0.74,
         "offered": 3700000,
-        "bid": 2672852,
-        "amountCr": 40.63
+        "bid": 2755172,
+        "amountCr": 41.88
       },
       {
         "key": "nii",
-        "times": 1.07,
+        "times": 2.41,
         "offered": 2775000,
-        "bid": 2982238,
-        "amountCr": 45.33
+        "bid": 6694380,
+        "amountCr": 101.75
       },
       {
         "key": "bNii",
-        "times": 1.14,
+        "times": 2.78,
         "offered": 1850000,
-        "bid": 2105922,
-        "amountCr": 32.01
+        "bid": 5135788,
+        "amountCr": 78.06
       },
       {
         "key": "sNii",
-        "times": 0.95,
+        "times": 1.68,
         "offered": 925000,
-        "bid": 876316,
-        "amountCr": 13.32
+        "bid": 1558592,
+        "amountCr": 23.69
       },
       {
         "key": "retail",
-        "times": 0.53,
+        "times": 1.04,
         "offered": 6475000,
-        "bid": 3443328,
-        "amountCr": 52.34
+        "bid": 6750534,
+        "amountCr": 102.61
       }
     ],
     "byDay": [
@@ -207,10 +207,10 @@
       },
       {
         "date": "2026-12-08",
-        "sub": 0.7,
-        "qib": 0.72,
-        "nii": 1.07,
-        "retail": 0.53
+        "sub": 1.25,
+        "qib": 0.74,
+        "nii": 2.41,
+        "retail": 1.04
       }
     ],
     "applications": {
@@ -218,28 +218,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 109,
+          "applied": 375,
           "reserved": 1348,
-          "times": 0.08
+          "times": 0.28
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 540,
+          "applied": 915,
           "reserved": 674,
-          "times": 0.8
+          "times": 1.36
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 27087,
+          "applied": 53666,
           "reserved": 66071,
-          "times": 0.41
+          "times": 0.81
         }
       ],
       "source": "ipoji.com",
-      "total": 27740,
-      "asOf": "2026-12-08T10:00:00+05:30"
+      "total": 55168,
+      "asOf": "2026-12-08T17:05:00+05:30"
     }
   },
   "listing": {
@@ -533,7 +533,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-    "updated": "Dec 8th 2026 09:48 AM",
-    "gmpUpdatedAt": "2026-12-08T08:37:00+05:30"
+    "updated": "Dec 8th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
   }
 }

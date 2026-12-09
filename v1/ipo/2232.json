@@ -13,6 +13,7 @@
     "type": "Book Build Issue",
     "priceLow": 60,
     "priceHigh": 65,
+    "finalPrice": 65,
     "faceValue": 10,
     "lot": 225,
     "sizeCr": 175.5,
@@ -67,26 +68,26 @@
     "refund": "2026-12-08",
     "dematCredit": "2026-12-08",
     "listing": "2026-12-09",
-    "anchorLockIn50": "2027-01-06",
-    "anchorLockInRest": "2027-03-07"
+    "anchorLockIn50": "2027-01-05",
+    "anchorLockInRest": "2027-03-06"
   },
   "gmp": {
-    "current": 12,
-    "pct": 18.46,
+    "current": 12.75,
+    "pct": 19.62,
     "low": 10,
     "high": 24,
-    "estListing": 77,
-    "estProfitPerLot": 2700,
-    "updatedAt": "2026-12-08T23:02:00+05:30",
+    "estListing": 77.75,
+    "estProfitPerLot": 2868.75,
+    "updatedAt": "2026-12-09T09:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 23,
       "last": 12,
       "change": -11,
       "range": 14,
-      "upPct": 25,
-      "downPct": 43.75,
-      "sessions": 17
+      "upPct": 23.53,
+      "downPct": 41.18,
+      "sessions": 18
     },
     "history": [
       {
@@ -240,7 +241,16 @@
         "estListing": 77,
         "estProfitPerLot": 2700,
         "sauda": "2100",
-        "updatedAt": "2026-12-08T22:37:00+05:30"
+        "updatedAt": "2026-12-08T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-09",
+        "gmp": 12.75,
+        "gmpPct": 19.62,
+        "estListing": 77.75,
+        "estProfitPerLot": 2868.75,
+        "sauda": "2200",
+        "updatedAt": "2026-12-09T09:37:00+05:30"
       }
     ]
   },
@@ -337,6 +347,8 @@
     }
   },
   "listing": {
+    "price": 77,
+    "gainPct": 18.46,
     "nseSymbol": "MONOMARK",
     "isin": "INE1WHW01011"
   },
@@ -354,11 +366,11 @@
       },
       {
         "type": "p",
-        "text": "Monomark Engineering (India) IPO bidding started from Dec 2, 2026 and ended on Dec 4, 2026. The allotment for Monomark Engineering (India) IPO was finalized on Dec 7, 2026. Monomark Engineering (India) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 9, 2026."
+        "text": "Monomark Engineering (India) IPO bidding started from Dec 2, 2026 and ended on Dec 4, 2026. The allotment for Monomark Engineering (India) IPO was finalized on Dec 7, 2026. The shares got listed on NSE and BSE on Dec 9, 2026."
       },
       {
         "type": "p",
-        "text": "Monomark Engineering (India) IPO is set issue price band at ₹60 to ₹65 per share. The lot size for an application is 225 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,625 (225 shares) (based on upper price)."
+        "text": "Monomark Engineering (India) IPO is set final issue price at ₹65 per share. The lot size for an application is 225 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,625 (225 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -625,7 +637,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
-    "updated": "Dec 8th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
+    "updated": "Dec 9th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-09T09:37:00+05:30"
   }
 }

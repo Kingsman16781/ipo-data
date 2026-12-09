@@ -60,22 +60,22 @@
     "anchorLockInRest": "2027-03-15"
   },
   "gmp": {
-    "current": 50.5,
-    "pct": 11.97,
+    "current": 75,
+    "pct": 17.77,
     "low": 29,
-    "high": 50.5,
-    "estListing": 472.5,
-    "estProfitPerLot": 1767.5,
-    "updatedAt": "2026-12-08T23:02:00+05:30",
+    "high": 75,
+    "estListing": 497,
+    "estProfitPerLot": 2275,
+    "updatedAt": "2026-12-09T21:02:00+05:30",
     "trend": {
-      "direction": "Stable",
+      "direction": "Upward",
       "first": 29,
-      "last": 50,
-      "change": 21,
-      "range": 21,
+      "last": 65,
+      "change": 36,
+      "range": 36,
       "upPct": 100,
       "downPct": 0,
-      "sessions": 2
+      "sessions": 3
     },
     "history": [
       {
@@ -94,7 +94,16 @@
         "estListing": 472.5,
         "estProfitPerLot": 1767.5,
         "sauda": "1300",
-        "updatedAt": "2026-12-08T22:37:00+05:30"
+        "updatedAt": "2026-12-08T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-09",
+        "gmp": 65,
+        "gmpPct": 15.4,
+        "estListing": 487,
+        "estProfitPerLot": 2275,
+        "sauda": "1700",
+        "updatedAt": "2026-12-09T21:37:00+05:30"
       }
     ]
   },
@@ -507,11 +516,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_29092025224924_LalbabaEngineeringLimitedDRHP.pdf",
-    "rhp": "https://lalbabagroup.com/?rhp_doc=tmruqwy9idu2opi4qrsilmtw&rhp_t=7129f9ef8eb142eb8e5319829fc4f3daa03e28e6"
+    "rhp": "https://lalbabagroup.com/?rhp_doc=tmruqwy9idu2opi4qrsilmtw&rhp_t=7129f9ef8eb142eb8e5319829fc4f3daa03e28e6",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/lalbaba-engineering-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/",
-    "updated": "Dec 8th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
+    "updated": "Dec 9th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
   }
 }

@@ -52,6 +52,15 @@
       "amount": 1001650
     }
   },
+  "reservation": {
+    "qib": 22502257,
+    "anchor": 34247291,
+    "nii": 17123646,
+    "sNii": 5707882,
+    "bNii": 11415764,
+    "retail": 39955174,
+    "employee": 847458
+  },
   "dates": {
     "anchorBid": "2026-12-08",
     "open": "2026-12-09",
@@ -70,7 +79,7 @@
     "high": 4,
     "estListing": 132,
     "estProfitPerLot": 230,
-    "updatedAt": "2026-12-08T23:02:00+05:30",
+    "updatedAt": "2026-12-09T21:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 4,
@@ -78,8 +87,8 @@
       "change": -2,
       "range": 2,
       "upPct": 0,
-      "downPct": 50,
-      "sessions": 5
+      "downPct": 40,
+      "sessions": 6
     },
     "history": [
       {
@@ -125,9 +134,112 @@
         "estListing": 132,
         "estProfitPerLot": 230,
         "sauda": "200",
-        "updatedAt": "2026-12-08T22:37:00+05:30"
+        "updatedAt": "2026-12-08T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-09",
+        "gmp": 2,
+        "gmpPct": 1.54,
+        "estListing": 132,
+        "estProfitPerLot": 230,
+        "sauda": "200",
+        "sub": 0.36,
+        "updatedAt": "2026-12-09T21:37:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.36,
+    "asOf": "2026-12-09T17:07:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0.67,
+        "offered": 57078820,
+        "bid": 38461520,
+        "amountCr": 500
+      },
+      {
+        "key": "nii",
+        "times": 0.05,
+        "offered": 17123646,
+        "bid": 770845,
+        "amountCr": 10.02
+      },
+      {
+        "key": "bNii",
+        "times": 0.04,
+        "offered": 11415764,
+        "bid": 492775,
+        "amountCr": 6.41
+      },
+      {
+        "key": "sNii",
+        "times": 0.05,
+        "offered": 5707882,
+        "bid": 278070,
+        "amountCr": 3.61
+      },
+      {
+        "key": "retail",
+        "times": 0.05,
+        "offered": 39955174,
+        "bid": 2055855,
+        "amountCr": 26.73
+      },
+      {
+        "key": "employee",
+        "times": 0.14,
+        "offered": 847458,
+        "bid": 115345,
+        "amountCr": 1.5
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-09",
+        "sub": 0.36,
+        "qib": 0.67,
+        "nii": 0.05,
+        "retail": 0.05
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 40,
+          "reserved": 7091,
+          "times": 0.01
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 123,
+          "reserved": 3545,
+          "times": 0.03
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 11655,
+          "reserved": 347436,
+          "times": 0.03
+        },
+        {
+          "key": "employee",
+          "label": "Employee",
+          "applied": 241
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 12060,
+      "asOf": "2026-12-09T17:05:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "INCRDFIN"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
@@ -142,7 +254,7 @@
       },
       {
         "type": "p",
-        "text": "InCred Holdings IPO opens for subscription on Dec 9, 2026 and closes on Dec 11, 2026. The allotment for the InCred Holdings IPO is expected to be finalized on Dec 14, 2026. InCred Holdings IPO will list on NSE and BSE with a tentative listing date fixed as Dec 16, 2026."
+        "text": "InCred Holdings IPO bidding opened for subscription on Dec 9, 2026 and will close on Dec 11, 2026. The allotment for the InCred Holdings IPO is expected to be finalized on Dec 14, 2026. InCred Holdings IPO will list on NSE and BSE with a tentative listing date fixed as Dec 16, 2026."
       },
       {
         "type": "p",
@@ -431,12 +543,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/InCred_Holdings_Limited_UDRHP_I.zip",
-    "rhp": "https://www.incredholdings.com/doc/Investor%20Relation/Others/InCred%20Holdings%20Limited%20-%20Red%20Herring%20Prospectus.pdf",
+    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_INCRDFIN.zip",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/incred-holdings-ipo-anchor-allocation-letter.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
-    "updated": "Dec 8th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
+    "updated": "Dec 9th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
   }
 }

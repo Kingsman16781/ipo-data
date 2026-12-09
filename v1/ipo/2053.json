@@ -78,16 +78,16 @@
     "high": 20,
     "estListing": 227,
     "estProfitPerLot": 335,
-    "updatedAt": "2026-12-08T23:02:00+05:30",
+    "updatedAt": "2026-12-09T21:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 20,
       "last": 5,
       "change": -15,
       "range": 16,
-      "upPct": 20,
-      "downPct": 40,
-      "sessions": 6
+      "upPct": 16.67,
+      "downPct": 33.33,
+      "sessions": 7
     },
     "history": [
       {
@@ -143,13 +143,23 @@
         "estProfitPerLot": 335,
         "sauda": "300",
         "sub": 0.17,
-        "updatedAt": "2026-12-08T22:37:00+05:30"
+        "updatedAt": "2026-12-08T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-09",
+        "gmp": 5,
+        "gmpPct": 2.25,
+        "estListing": 227,
+        "estProfitPerLot": 335,
+        "sauda": "300",
+        "sub": 0.21,
+        "updatedAt": "2026-12-09T21:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.17,
-    "asOf": "2026-12-08T17:07:00+05:30",
+    "total": 0.21,
+    "asOf": "2026-12-09T17:07:00+05:30",
     "categories": [
       {
         "key": "qib",
@@ -160,29 +170,31 @@
       },
       {
         "key": "nii",
-        "times": 0,
+        "times": 0.03,
         "offered": 6587837,
-        "bid": 30887,
-        "amountCr": 0.69
+        "bid": 214802,
+        "amountCr": 4.77
       },
       {
         "key": "bNii",
-        "times": 0,
-        "offered": 4391892
+        "times": 0.02,
+        "offered": 4391892,
+        "bid": 91254,
+        "amountCr": 2.03
       },
       {
         "key": "sNii",
-        "times": 0.01,
+        "times": 0.06,
         "offered": 2195945,
-        "bid": 30887,
-        "amountCr": 0.69
+        "bid": 123548,
+        "amountCr": 2.74
       },
       {
         "key": "retail",
-        "times": 0.04,
+        "times": 0.1,
         "offered": 15371621,
-        "bid": 584508,
-        "amountCr": 12.98
+        "bid": 1600295,
+        "amountCr": 35.53
       }
     ],
     "byDay": [
@@ -192,28 +204,42 @@
         "qib": 0.54,
         "nii": 0,
         "retail": 0.04
+      },
+      {
+        "date": "2026-12-09",
+        "sub": 0.21,
+        "qib": 0.54,
+        "nii": 0.03,
+        "retail": 0.1
       }
     ],
     "applications": {
       "rows": [
         {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 20,
+          "reserved": 4682,
+          "times": 0.0
+        },
+        {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 30,
+          "applied": 117,
           "reserved": 2341,
-          "times": 0.01
+          "times": 0.05
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 6878,
+          "applied": 18825,
           "reserved": 229427,
-          "times": 0.03
+          "times": 0.08
         }
       ],
       "source": "ipoji.com",
-      "total": 6908,
-      "asOf": "2026-12-08T17:05:00+05:30"
+      "total": 18971,
+      "asOf": "2026-12-09T17:05:00+05:30"
     }
   },
   "listing": {
@@ -248,10 +274,6 @@
       }
     ],
     "about": [
-      {
-        "type": "h",
-        "text": "About Milestone Gears Limited"
-      },
       {
         "type": "p",
         "text": "Incorporated in April 1984, Milestone Gears Limited is an Indian manufacturer of high-precision transmission components used in tractors, construction equipment, electric vehicles (EVs), locomotives, windmills and other heavy industries. With over 40 years of experience, the company has established itself as a recognised supplier of complex engineered components to leading domestic and international original equipment manufacturers (OEMs)."
@@ -587,7 +609,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
-    "updated": "Dec 8th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
+    "updated": "Dec 9th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
   }
 }

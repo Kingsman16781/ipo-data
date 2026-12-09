@@ -13,9 +13,10 @@
     "type": "Book Build Issue",
     "priceLow": 105,
     "priceHigh": 111,
+    "finalPrice": 111,
     "faceValue": 2,
     "lot": 135,
-    "sizeCr": 631.69,
+    "sizeCr": 631.71,
     "freshCr": 450,
     "ofsCr": 181.69,
     "totalShares": 56920004,
@@ -69,8 +70,8 @@
     "refund": "2026-12-08",
     "dematCredit": "2026-12-08",
     "listing": "2026-12-09",
-    "anchorLockIn50": "2026-12-05",
-    "anchorLockInRest": "2027-02-03"
+    "anchorLockIn50": "2027-01-05",
+    "anchorLockInRest": "2027-03-06"
   },
   "gmp": {
     "current": 1.3,
@@ -79,16 +80,16 @@
     "high": 3,
     "estListing": 112.3,
     "estProfitPerLot": 175.5,
-    "updatedAt": "2026-12-08T23:02:00+05:30",
+    "updatedAt": "2026-12-09T09:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
       "last": 1,
       "change": -2,
       "range": 3,
-      "upPct": 18.18,
-      "downPct": 27.27,
-      "sessions": 12
+      "upPct": 16.67,
+      "downPct": 25,
+      "sessions": 13
     },
     "history": [
       {
@@ -199,7 +200,16 @@
         "estListing": 112.3,
         "estProfitPerLot": 175.5,
         "sauda": "100",
-        "updatedAt": "2026-12-08T22:37:00+05:30"
+        "updatedAt": "2026-12-08T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-09",
+        "gmp": 1.3,
+        "gmpPct": 1.17,
+        "estListing": 112.3,
+        "estProfitPerLot": 175.5,
+        "sauda": "100",
+        "updatedAt": "2026-12-09T09:37:00+05:30"
       }
     ]
   },
@@ -308,6 +318,8 @@
     }
   },
   "listing": {
+    "price": 112.1,
+    "gainPct": 0.99,
     "nseSymbol": "SWARA",
     "isin": "INE1CDT01026"
   },
@@ -321,15 +333,15 @@
     "summary": [
       {
         "type": "p",
-        "text": "Swara Baby Products IPO is a book-built issue of ₹631.69 crores. The issue is a combination of fresh issue of 4.06 crore shares aggregating to ₹450.00 crores and offer for sale of 1.64 crore shares aggregating to ₹181.69 crores."
+        "text": "Swara Baby Products IPO is a book-built issue of ₹631.71 crores. The issue is a combination of fresh issue of 4.06 crore shares aggregating to ₹450.05 crores and offer for sale of 1.64 crore shares aggregating to ₹181.66 crores."
       },
       {
         "type": "p",
-        "text": "Swara Baby Products IPO bidding started from Dec 2, 2026 and ended on Dec 4, 2026. The allotment for Swara Baby Products IPO was finalized on Dec 7, 2026. Swara Baby Products IPO will list on NSE and BSE with a tentative listing date fixed as Dec 9, 2026."
+        "text": "Swara Baby Products IPO bidding started from Dec 2, 2026 and ended on Dec 4, 2026. The allotment for Swara Baby Products IPO was finalized on Dec 7, 2026. The shares got listed on NSE and BSE on Dec 9, 2026."
       },
       {
         "type": "p",
-        "text": "Swara Baby Products IPO is set issue price band at ₹105 to ₹111 per share. The lot size for an application is 135 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,985 (135 shares) (based on upper price)."
+        "text": "Swara Baby Products IPO is set final issue price at ₹111 per share. The lot size for an application is 135 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,985 (135 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -586,7 +598,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
-    "updated": "Dec 8th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
+    "updated": "Dec 9th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-09T09:37:00+05:30"
   }
 }

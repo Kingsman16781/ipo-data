@@ -70,16 +70,16 @@
     "high": 3,
     "estListing": 73,
     "estProfitPerLot": 6000,
-    "updatedAt": "2026-12-08T23:02:00+05:30",
+    "updatedAt": "2026-12-09T21:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
       "last": 3,
       "change": 0,
       "range": 1,
-      "upPct": 16.67,
-      "downPct": 16.67,
-      "sessions": 7
+      "upPct": 14.29,
+      "downPct": 14.29,
+      "sessions": 8
     },
     "history": [
       {
@@ -145,13 +145,23 @@
         "estProfitPerLot": 6000,
         "sauda": "4600",
         "sub": 2.4,
-        "updatedAt": "2026-12-08T22:02:00+05:30"
+        "updatedAt": "2026-12-08T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-09",
+        "gmp": 3,
+        "gmpPct": 4.29,
+        "estListing": 73,
+        "estProfitPerLot": 6000,
+        "sauda": "4600",
+        "sub": 7.69,
+        "updatedAt": "2026-12-09T21:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 2.4,
-    "asOf": "2026-12-08T17:57:00+05:30",
+    "total": 7.69,
+    "asOf": "2026-12-09T17:57:00+05:30",
     "categories": [
       {
         "key": "qib",
@@ -162,31 +172,31 @@
       },
       {
         "key": "nii",
-        "times": 5.34,
+        "times": 17.84,
         "offered": 828000,
-        "bid": 4418000,
-        "amountCr": 30.93
+        "bid": 14772000,
+        "amountCr": 103.4
       },
       {
         "key": "bNii",
-        "times": 7.39,
+        "times": 17.88,
         "offered": 552000,
-        "bid": 4080000,
-        "amountCr": 28.56
+        "bid": 9872000,
+        "amountCr": 69.1
       },
       {
         "key": "sNii",
-        "times": 1.22,
+        "times": 17.75,
         "offered": 276000,
-        "bid": 338000,
-        "amountCr": 2.37
+        "bid": 4900000,
+        "amountCr": 34.3
       },
       {
         "key": "retail",
-        "times": 0.5,
+        "times": 5.68,
         "offered": 1924000,
-        "bid": 956000,
-        "amountCr": 6.69
+        "bid": 10936000,
+        "amountCr": 76.55
       }
     ],
     "byDay": [
@@ -203,6 +213,13 @@
         "qib": 3.52,
         "nii": 5.34,
         "retail": 0.5
+      },
+      {
+        "date": "2026-12-09",
+        "sub": 7.69,
+        "qib": 3.52,
+        "nii": 17.84,
+        "retail": 5.68
       }
     ],
     "applications": {
@@ -210,28 +227,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 256,
+          "applied": 618,
           "reserved": 92,
-          "times": 2.78
+          "times": 6.72
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 55,
+          "applied": 807,
           "reserved": 46,
-          "times": 1.2
+          "times": 17.54
         },
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 239,
+          "applied": 2734,
           "reserved": 481,
-          "times": 0.5
+          "times": 5.68
         }
       ],
       "source": "ipoji.com",
-      "total": 551,
-      "asOf": "2026-12-08T17:55:00+05:30"
+      "total": 4160,
+      "asOf": "2026-12-09T17:57:00+05:30"
     }
   },
   "listing": {
@@ -512,7 +529,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/",
-    "updated": "Dec 8th 2026 10:02 PM",
-    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
+    "updated": "Dec 9th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
   }
 }

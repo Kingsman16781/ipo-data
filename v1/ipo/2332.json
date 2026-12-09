@@ -78,16 +78,16 @@
     "high": 80,
     "estListing": 647,
     "estProfitPerLot": 115,
-    "updatedAt": "2026-12-08T23:02:00+05:30",
+    "updatedAt": "2026-12-09T21:02:00+05:30",
     "trend": {
       "direction": "Volatile",
       "first": 80,
       "last": 5,
       "change": -75,
       "range": 75,
-      "upPct": 25,
-      "downPct": 62.5,
-      "sessions": 9
+      "upPct": 22.22,
+      "downPct": 55.56,
+      "sessions": 10
     },
     "history": [
       {
@@ -171,7 +171,16 @@
         "estProfitPerLot": 115,
         "sauda": "100",
         "sub": 3.5,
-        "updatedAt": "2026-12-08T22:37:00+05:30"
+        "updatedAt": "2026-12-08T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-09",
+        "gmp": 5,
+        "gmpPct": 0.78,
+        "estListing": 647,
+        "estProfitPerLot": 115,
+        "sauda": "100",
+        "updatedAt": "2026-12-09T21:37:00+05:30"
       }
     ]
   },
@@ -596,7 +605,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-    "updated": "Dec 8th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
+    "updated": "Dec 9th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
   }
 }

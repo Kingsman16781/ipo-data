@@ -70,25 +70,25 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-08T23:02:00+05:30",
+    "updatedAt": "2026-12-09T20:58:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 42,
         "estProfitPerLot": 0,
-        "sub": 0.09,
-        "updatedAt": "2026-12-08T22:32:00+05:30"
+        "sub": 0.63,
+        "updatedAt": "2026-12-09T21:33:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.09,
-    "asOf": "2026-12-08T17:07:00+05:30",
+    "total": 0.63,
+    "asOf": "2026-12-09T17:07:00+05:30",
     "categories": [
       {
         "key": "qib",
@@ -97,31 +97,31 @@
       },
       {
         "key": "nii",
-        "times": 0.16,
+        "times": 2.21,
         "offered": 918000,
-        "bid": 150000,
-        "amountCr": 0.63
+        "bid": 2025000,
+        "amountCr": 8.51
       },
       {
         "key": "bNii",
-        "times": 0.18,
+        "times": 3.02,
         "offered": 612000,
-        "bid": 108000,
-        "amountCr": 0.45
+        "bid": 1848000,
+        "amountCr": 7.76
       },
       {
         "key": "sNii",
-        "times": 0.14,
+        "times": 0.58,
         "offered": 306000,
-        "bid": 42000,
-        "amountCr": 0.18
+        "bid": 177000,
+        "amountCr": 0.74
       },
       {
         "key": "retail",
-        "times": 0.12,
+        "times": 0.3,
         "offered": 2112000,
-        "bid": 246000,
-        "amountCr": 1.03
+        "bid": 642000,
+        "amountCr": 2.7
       }
     ],
     "byDay": [
@@ -131,6 +131,13 @@
         "qib": 0,
         "nii": 0.16,
         "retail": 0.12
+      },
+      {
+        "date": "2026-12-09",
+        "sub": 0.63,
+        "qib": 0,
+        "nii": 2.21,
+        "retail": 0.3
       }
     ],
     "applications": {
@@ -138,28 +145,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 4,
+          "applied": 29,
           "reserved": 68,
-          "times": 0.06
+          "times": 0.43
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 4,
+          "applied": 17,
           "reserved": 34,
-          "times": 0.12
+          "times": 0.5
         },
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 41,
+          "applied": 107,
           "reserved": 352,
-          "times": 0.12
+          "times": 0.3
         }
       ],
       "source": "ipoji.com",
-      "total": 49,
-      "asOf": "2026-12-08T17:55:00+05:30"
+      "total": 153,
+      "asOf": "2026-12-09T17:55:00+05:30"
     }
   },
   "listing": {
@@ -492,7 +499,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/",
-    "updated": "Dec 8th 2026 10:32 PM",
-    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
+    "updated": "Dec 9th 2026 09:33 PM",
+    "gmpUpdatedAt": "2026-12-09T20:58:00+05:30"
   }
 }

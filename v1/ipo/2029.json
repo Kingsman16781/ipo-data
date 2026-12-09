@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 4,
-    "pct": 0.85,
-    "low": 4,
+    "current": 3.5,
+    "pct": 0.74,
+    "low": 3.5,
     "high": 45,
-    "estListing": 477,
-    "estProfitPerLot": 124,
-    "updatedAt": "2026-12-08T23:02:00+05:30",
+    "estListing": 476.5,
+    "estProfitPerLot": 108.5,
+    "updatedAt": "2026-12-09T21:02:00+05:30",
     "trend": {
       "direction": "Downward",
       "first": 45,
-      "last": 4,
-      "change": -41,
-      "range": 41,
-      "upPct": 12.5,
-      "downPct": 75,
-      "sessions": 9
+      "last": 3,
+      "change": -42,
+      "range": 42,
+      "upPct": 11.11,
+      "downPct": 77.78,
+      "sessions": 10
     },
     "history": [
       {
@@ -172,7 +172,16 @@
         "estProfitPerLot": 124,
         "sauda": "100",
         "sub": 1.97,
-        "updatedAt": "2026-12-08T22:37:00+05:30"
+        "updatedAt": "2026-12-08T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-09",
+        "gmp": 3.5,
+        "gmpPct": 0.74,
+        "estListing": 476.5,
+        "estProfitPerLot": 108.5,
+        "sauda": "100",
+        "updatedAt": "2026-12-09T21:37:00+05:30"
       }
     ]
   },
@@ -552,7 +561,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-    "updated": "Dec 8th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
+    "updated": "Dec 9th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
   }
 }

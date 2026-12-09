@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "open",
-  "rating": 2,
+  "rating": 3,
   "sector": "Industrial Products",
   "issue": {
     "type": "Book Build Issue",
@@ -15,8 +15,8 @@
     "priceHigh": 240,
     "faceValue": 10,
     "lot": 60,
-    "sizeCr": 153.5,
-    "freshCr": 153.5,
+    "sizeCr": 153.24,
+    "freshCr": 153.24,
     "totalShares": 6396000,
     "marketCapCr": 577.24,
     "peIssue": 35.4,
@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-11"
   },
   "gmp": {
-    "current": 23,
-    "pct": 9.58,
+    "current": 24,
+    "pct": 10,
     "low": 23,
     "high": 30,
-    "estListing": 263,
-    "estProfitPerLot": 1380,
-    "updatedAt": "2026-12-08T23:02:00+05:30",
+    "estListing": 264,
+    "estProfitPerLot": 1440,
+    "updatedAt": "2026-12-09T21:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 24,
-      "last": 23,
-      "change": -1,
+      "last": 24,
+      "change": 0,
       "range": 7,
-      "upPct": 33.33,
-      "downPct": 50,
-      "sessions": 7
+      "upPct": 42.86,
+      "downPct": 42.86,
+      "sessions": 8
     },
     "history": [
       {
@@ -151,55 +151,65 @@
         "estProfitPerLot": 1380,
         "sauda": "1000",
         "sub": 1.31,
-        "updatedAt": "2026-12-08T22:37:00+05:30"
+        "updatedAt": "2026-12-08T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-09",
+        "gmp": 24,
+        "gmpPct": 10,
+        "estListing": 264,
+        "estProfitPerLot": 1440,
+        "sauda": "1100",
+        "sub": 5.81,
+        "updatedAt": "2026-12-09T21:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 1.31,
-    "asOf": "2026-12-08T17:07:00+05:30",
+    "total": 5.81,
+    "asOf": "2026-12-09T17:07:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 1.52,
+        "times": 1.58,
         "offered": 1255200,
-        "bid": 1908960,
-        "amountCr": 45.82
+        "bid": 1983540,
+        "amountCr": 47.6
       },
       {
         "key": "nii",
-        "times": 1.53,
+        "times": 13.67,
         "offered": 941400,
-        "bid": 1439340,
-        "amountCr": 34.54
+        "bid": 12872520,
+        "amountCr": 308.94
       },
       {
         "key": "bNii",
-        "times": 1.44,
+        "times": 13.72,
         "offered": 627600,
-        "bid": 901860,
-        "amountCr": 21.64
+        "bid": 8608080,
+        "amountCr": 206.59
       },
       {
         "key": "sNii",
-        "times": 1.71,
+        "times": 13.59,
         "offered": 313800,
-        "bid": 537480,
-        "amountCr": 12.9
+        "bid": 4264440,
+        "amountCr": 102.35
       },
       {
         "key": "retail",
-        "times": 1.09,
+        "times": 5.04,
         "offered": 2196600,
-        "bid": 2399220,
-        "amountCr": 57.58
+        "bid": 11081460,
+        "amountCr": 265.96
       },
       {
         "key": "employee",
-        "times": 1.21,
+        "times": 2.29,
         "offered": 120000,
-        "bid": 145440,
-        "amountCr": 3.49
+        "bid": 275040,
+        "amountCr": 6.6
       }
     ],
     "byDay": [
@@ -209,6 +219,13 @@
         "qib": 1.52,
         "nii": 1.53,
         "retail": 1.09
+      },
+      {
+        "date": "2026-12-09",
+        "sub": 5.81,
+        "qib": 1.58,
+        "nii": 13.67,
+        "retail": 5.04
       }
     ],
     "applications": {
@@ -216,33 +233,33 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 214,
+          "applied": 2019,
           "reserved": 747,
-          "times": 0.29
+          "times": 2.7
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 606,
+          "applied": 4859,
           "reserved": 374,
-          "times": 1.62
+          "times": 12.99
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 30956,
+          "applied": 149514,
           "reserved": 36610,
-          "times": 0.85
+          "times": 4.08
         },
         {
           "key": "employee",
           "label": "Employee",
-          "applied": 549
+          "applied": 1834
         }
       ],
       "source": "ipoji.com",
-      "total": 32328,
-      "asOf": "2026-12-08T17:05:00+05:30"
+      "total": 158254,
+      "asOf": "2026-12-09T17:05:00+05:30"
     }
   },
   "listing": {
@@ -257,7 +274,7 @@
     "summary": [
       {
         "type": "p",
-        "text": "Mehta Hitech Industries IPO is a book-built issue of ₹153.50 crores. The issue is entirely a fresh issue of 63.96 lakh shares of ₹153.50 crore."
+        "text": "Mehta Hitech Industries IPO is a book-built issue of ₹153.24 crores. The issue is entirely a fresh issue of 63.96 lakh shares of ₹153.24 crore."
       },
       {
         "type": "p",
@@ -266,6 +283,10 @@
       {
         "type": "p",
         "text": "Mehta Hitech Industries IPO is set issue price band at ₹225 to ₹240 per share. The lot size for an application is 60 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,400 (60 shares) (based on upper price)."
+      },
+      {
+        "type": "p",
+        "text": "The issue includes a reservation of up to 1,20,000 shares for employees offered at a discount of ₹22.00 to the issue price."
       },
       {
         "type": "p",
@@ -337,59 +358,59 @@
     "business": [
       {
         "type": "p",
-        "text": "Mehta Hitech Industries Limited manufactures computer numerical control (CNC) machines, laser processing systems and digital printing equipment for a variety of industrial applications. Its products cater to several sectors, including leather, textiles, pharmaceuticals, rubber, glass, ceramics, stone processing, marble, woodworking, metal fabrication, aerospace and automotive. The company's operations are organised into four major product categories: CO2 laser machines, fibre laser machines, CNC routers and digital printers. Its CO2 laser range comprises engraving, cutting and marking equipment, while its fibre laser offerings include cutting, marking and welding machines. The CNC router portfolio covers applications involving wood, acrylic, stone, granite and non-ferrous metals, along with flatbed cutting plotters. Its digital printing solutions include solvent-based, UV roll-to-roll, UV flatbed, sublimation, corrugated sheet and UV DTF printers. In addition to machinery, the company offers related accessories, consumables and replacement parts, along with equipment servicing, maintenance and repair facilities.\\"
+        "text": "Mehta Hitech Industries Limited manufactures computer numerical control (CNC) machines, laser processing systems and digital printing equipment for a variety of industrial applications. Its products cater to several sectors, including leather, textiles, pharmaceuticals, rubber, glass, ceramics, stone processing, marble, woodworking, metal fabrication, aerospace and automotive. The company's operations are organised into four major product categories: CO2 laser machines, fibre laser machines, CNC routers and digital printers. Its CO2 laser range comprises engraving, cutting and marking equipment, while its fibre laser offerings include cutting, marking and welding machines. The CNC router portfolio covers applications involving wood, acrylic, stone, granite and non-ferrous metals, along with flatbed cutting plotters. Its digital printing solutions include solvent-based, UV roll-to-roll, UV flatbed, sublimation, corrugated sheet and UV DTF printers. In addition to machinery, the company offers related accessories, consumables and replacement parts, along with equipment servicing, maintenance and repair facilities."
       },
       {
         "type": "p",
-        "text": "The company has an established manufacturing presence through 16 production facilities situated in Kathwada GIDC and Sanand GIDC, in Ahmedabad district, Gujarat. These facilities are supported by its internal engineering, manufacturing and technology capabilities. Mehta Hitech Industries continues to introduce new models and product variations to strengthen its offerings. Its product range expanded from 224 stock-keeping units (SKUs) in Fiscal 2024 to 462 SKUs as of June 30, 2026. Its subsidiary, Mehta Mechatronix Private Limited, also operates in the machinery segment, manufacturing and dealing in CNC machines, digital printers, CO2 and fibre laser equipment, laser cutting systems and CNC routers.\\"
+        "text": "The company has an established manufacturing presence through 16 production facilities situated in Kathwada GIDC and Sanand GIDC, in Ahmedabad district, Gujarat. These facilities are supported by its internal engineering, manufacturing and technology capabilities. Mehta Hitech Industries continues to introduce new models and product variations to strengthen its offerings. Its product range expanded from 224 stock-keeping units (SKUs) in Fiscal 2024 to 462 SKUs as of June 30, 2026. Its subsidiary, Mehta Mechatronix Private Limited, also operates in the machinery segment, manufacturing and dealing in CNC machines, digital printers, CO2 and fibre laser equipment, laser cutting systems and CNC routers."
       },
       {
         "type": "p",
-        "text": "Mehta Hitech Industries has developed a distribution and service network comprising 18 sales and service offices and 8 distributors, serving customers in India and overseas markets. The company has delivered more than 6,500 machines to over 4,400 customers in more than 29 countries, including the United States, Canada and Saudi Arabia. Its clientele represents a broad spectrum of industrial sectors and is supported by its domestic and international sales and service infrastructure. The company's revenue from operations grew from ₹1,950.30 million in Fiscal 2024 to ₹3,291.45 million in Fiscal 2026, reflecting an approximate compound annual growth rate (CAGR) of 30%.\\"
+        "text": "Mehta Hitech Industries has developed a distribution and service network comprising 18 sales and service offices and 8 distributors, serving customers in India and overseas markets. The company has delivered more than 6,500 machines to over 4,400 customers in more than 29 countries, including the United States, Canada and Saudi Arabia. Its clientele represents a broad spectrum of industrial sectors and is supported by its domestic and international sales and service infrastructure. The company's revenue from operations grew from ₹1,950.30 million in Fiscal 2024 to ₹3,291.45 million in Fiscal 2026, reflecting an approximate compound annual growth rate (CAGR) of 30%."
       },
       {
         "type": "p",
-        "text": "As of September 30, 2026, the company employed 1,704 permanent employees across various business functions. These included management, finance and accounts, manufacturing, procurement, sales and marketing, customer support, information technology, human resources, administration, legal and secretarial departments.\\"
+        "text": "As of September 30, 2026, the company employed 1,704 permanent employees across various business functions. These included management, finance and accounts, manufacturing, procurement, sales and marketing, customer support, information technology, human resources, administration, legal and secretarial departments."
       },
       {
-        "type": "p",
-        "text": "\\ Competitive Strengths\\ \\"
-      },
-      {
-        "type": "li",
-        "text": "Established service and support operations complemented by recurring revenue opportunities from consumables and accessories.\\"
+        "type": "h",
+        "text": "Competitive Strengths"
       },
       {
         "type": "li",
-        "text": "Strong internal capabilities in product design, engineering, technology development and manufacturing.\\"
+        "text": "Established service and support operations complemented by recurring revenue opportunities from consumables and accessories."
       },
       {
         "type": "li",
-        "text": "Consistent business expansion supported by healthy growth in operating revenue.\\"
+        "text": "Strong internal capabilities in product design, engineering, technology development and manufacturing."
       },
       {
         "type": "li",
-        "text": "Broad distribution reach through an extensive network of domestic and overseas sales and service locations.\\"
+        "text": "Consistent business expansion supported by healthy growth in operating revenue."
       },
       {
         "type": "li",
-        "text": "Comprehensive range of CNC machinery, laser processing equipment and digital printing solutions.\\"
+        "text": "Broad distribution reach through an extensive network of domestic and overseas sales and service locations."
       },
       {
         "type": "li",
-        "text": "More than 25 years of experience in the machinery and industrial equipment sector.\\"
+        "text": "Comprehensive range of CNC machinery, laser processing equipment and digital printing solutions."
       },
       {
         "type": "li",
-        "text": "Manufacturing capabilities supported by 16 production facilities and integrated infrastructure.\\"
+        "text": "More than 25 years of experience in the machinery and industrial equipment sector."
       },
       {
         "type": "li",
-        "text": "Ongoing addition of new products and variants to expand the overall product portfolio.\\"
+        "text": "Manufacturing capabilities supported by 16 production facilities and integrated infrastructure."
       },
       {
         "type": "li",
-        "text": "Diversified customer relationships across industries and international markets.\\"
+        "text": "Ongoing addition of new products and variants to expand the overall product portfolio."
+      },
+      {
+        "type": "li",
+        "text": "Diversified customer relationships across industries and international markets."
       }
     ],
     "promoters": "Shailesh Narayanchand Mehta, Sangita Mehta, Riya Mehta, Raj Shailesh Mehta, Spectron Lasers LLP",
@@ -577,7 +598,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
-    "updated": "Dec 8th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
+    "updated": "Dec 9th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
   }
 }

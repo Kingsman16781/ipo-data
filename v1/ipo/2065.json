@@ -75,7 +75,7 @@
     "low": 0,
     "high": 2.5,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-08T23:02:00+05:30",
+    "updatedAt": "2026-12-09T21:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 2,
@@ -83,8 +83,8 @@
       "change": -2,
       "range": 2,
       "upPct": 0,
-      "downPct": 16.67,
-      "sessions": 7
+      "downPct": 14.29,
+      "sessions": 8
     },
     "history": [
       {
@@ -149,7 +149,15 @@
         "estListing": 175,
         "estProfitPerLot": 0,
         "sub": 0.96,
-        "updatedAt": "2026-12-08T22:37:00+05:30"
+        "updatedAt": "2026-12-08T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-09",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 175,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-09T21:37:00+05:30"
       }
     ]
   },
@@ -510,7 +518,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
-    "updated": "Dec 8th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
+    "updated": "Dec 9th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
   }
 }

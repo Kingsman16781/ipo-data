@@ -20,12 +20,16 @@
   "gmp": {
     "low": 0,
     "high": 0,
-    "updatedAt": "2026-12-08T16:10:00+05:30",
+    "updatedAt": "2026-12-09T05:55:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
     "history": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "gmp": 0,
-        "updatedAt": "2026-12-08T16:10:00+05:30"
+        "gmpPct": 0,
+        "updatedAt": "2026-12-09T05:55:00+05:30"
       }
     ]
   },
@@ -101,6 +105,52 @@
       {
         "type": "li",
         "text": "Resilient financial performance across varying economic conditions."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Svatantra Microfin Limited is a non-banking financial company–microfinance institution (NBFC-MFI) engaged in extending financial services to underserved and low-income communities across India. Its core business revolves around providing microfinance loans through the Joint Liability Group (JLG) model, primarily catering to women borrowers in rural and semi-urban regions. The Company also offers individual lending products to selected borrowers outside the JLG framework through a separate credit assessment and underwriting process. In addition, its subsidiary, SMHFCL, operates in the secured housing finance segment."
+      },
+      {
+        "type": "p",
+        "text": "The Company has established a widespread and diversified business network across India, supported by a technology-driven phygital operating framework. Its integrated platform facilitates various stages of lending, including customer sourcing, credit evaluation, loan disbursement and repayment collections. A customer-focused lending strategy, structured risk management practices and established collection infrastructure enable the Company to maintain operational efficiency and manage asset quality across different economic cycles. Its established relationships with financial institutions, favourable credit ratings and access to competitively priced funding further strengthen its business operations."
+      },
+      {
+        "type": "p",
+        "text": "As of March 31, 2026, the Company employed a total workforce of 26,835 people, comprising 24,594 employees at Svatantra Microfin Limited and 2,241 employees at its subsidiary, SMHFCL. The employees support multiple operational and corporate functions, including business operations, collections, internal audit, credit assessment, quality assurance, human resources, information technology, risk management, finance and legal services."
+      },
+      {
+        "type": "h",
+        "text": "Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Positioned as India's second-largest NBFC-MFI, with a strong track record of business expansion and growth."
+      },
+      {
+        "type": "li",
+        "text": "Established institutional backing from reputed investors, supported by an experienced leadership and management team."
+      },
+      {
+        "type": "li",
+        "text": "Extensive geographical reach through a diversified microfinance distribution network across India."
+      },
+      {
+        "type": "li",
+        "text": "Sound asset quality supported by customised borrower-focused lending solutions and disciplined credit and risk management practices."
+      },
+      {
+        "type": "li",
+        "text": "Access to competitive funding costs, supported by strong credit ratings and long-standing relationships with lending institutions."
+      },
+      {
+        "type": "li",
+        "text": "Technology-driven phygital infrastructure that enhances operational productivity, customer reach and business scalability."
+      },
+      {
+        "type": "li",
+        "text": "Demonstrated business and financial resilience through different economic and operating environments."
       }
     ],
     "promoters": "Ananyashree Birla, Antimatter Media Pvt.Ltd.",
@@ -261,7 +311,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
-    "updated": "Dec 8th 2026 04:10 PM",
-    "gmpUpdatedAt": "2026-12-08T16:10:00+05:30"
+    "updated": "Dec 9th 2026 05:55 AM",
+    "gmpUpdatedAt": "2026-12-09T05:55:00+05:30"
   }
 }

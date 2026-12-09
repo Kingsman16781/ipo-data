@@ -52,6 +52,14 @@
       "amount": 1002456
     }
   },
+  "reservation": {
+    "qib": 6743998,
+    "anchor": 10115997,
+    "nii": 5057998,
+    "sNii": 1685999,
+    "bNii": 3371999,
+    "retail": 11801996
+  },
   "dates": {
     "anchorBid": "2026-12-08",
     "open": "2026-12-09",
@@ -64,22 +72,22 @@
     "anchorLockInRest": "2027-03-14"
   },
   "gmp": {
-    "current": 5,
-    "pct": 1.42,
-    "low": 5,
+    "current": 3,
+    "pct": 0.85,
+    "low": 3,
     "high": 7,
-    "estListing": 356,
-    "estProfitPerLot": 210,
-    "updatedAt": "2026-12-08T23:02:00+05:30",
+    "estListing": 354,
+    "estProfitPerLot": 126,
+    "updatedAt": "2026-12-09T21:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 7,
-      "last": 5,
-      "change": -2,
-      "range": 2,
+      "last": 3,
+      "change": -4,
+      "range": 4,
       "upPct": 0,
-      "downPct": 33.33,
-      "sessions": 4
+      "downPct": 50,
+      "sessions": 5
     },
     "history": [
       {
@@ -116,9 +124,100 @@
         "estListing": 356,
         "estProfitPerLot": 210,
         "sauda": "200",
-        "updatedAt": "2026-12-08T22:37:00+05:30"
+        "updatedAt": "2026-12-08T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-09",
+        "gmp": 3,
+        "gmpPct": 0.85,
+        "estListing": 354,
+        "estProfitPerLot": 126,
+        "sauda": "100",
+        "sub": 0.05,
+        "updatedAt": "2026-12-09T21:37:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.05,
+    "asOf": "2026-12-09T17:07:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0.13,
+        "offered": 6743998,
+        "bid": 858984,
+        "amountCr": 30.15
+      },
+      {
+        "key": "nii",
+        "times": 0.01,
+        "offered": 5057998,
+        "bid": 56910,
+        "amountCr": 2
+      },
+      {
+        "key": "bNii",
+        "times": 0.01,
+        "offered": 3371999,
+        "bid": 22932,
+        "amountCr": 0.8
+      },
+      {
+        "key": "sNii",
+        "times": 0.02,
+        "offered": 1685999,
+        "bid": 33978,
+        "amountCr": 1.19
+      },
+      {
+        "key": "retail",
+        "times": 0.03,
+        "offered": 11801996,
+        "bid": 339066,
+        "amountCr": 11.9
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-09",
+        "sub": 0.05,
+        "qib": 0.13,
+        "nii": 0.01,
+        "retail": 0.03
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 8,
+          "reserved": 5735,
+          "times": 0.0
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 32,
+          "reserved": 2867,
+          "times": 0.01
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 6108,
+          "reserved": 281000,
+          "times": 0.02
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 6148,
+      "asOf": "2026-12-09T17:05:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "VERITASFIN"
   },
   "registrar": {
     "name": "Kfin Technologies Ltd.",
@@ -133,7 +232,7 @@
       },
       {
         "type": "p",
-        "text": "Veritas Finance IPO opens for subscription on Dec 9, 2026 and closes on Dec 11, 2026. The allotment for the Veritas Finance IPO is expected to be finalized on Dec 14, 2026. Veritas Finance IPO will list on NSE and BSE with a tentative listing date fixed as Dec 16, 2026."
+        "text": "Veritas Finance IPO bidding opened for subscription on Dec 9, 2026 and will close on Dec 11, 2026. The allotment for the Veritas Finance IPO is expected to be finalized on Dec 14, 2026. Veritas Finance IPO will list on NSE and BSE with a tentative listing date fixed as Dec 16, 2026."
       },
       {
         "type": "p",
@@ -402,12 +501,12 @@
   },
   "documents": {
     "drhp": "https://www.bseindia.com/corporates/download/12163/IPO%20Prior/DRHP_20260729212007.zip",
-    "rhp": "https://www.veritasfin.in/rhp/Project%20Phoenix%20-%20RHP%20(Filing%20version)%20(revised%20signed)%20December%203,%202026.pdf",
+    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_VERITASFIN.zip",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/veritas-finance-ipo-anchor-allocaton-letter.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
-    "updated": "Dec 8th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
+    "updated": "Dec 9th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
   }
 }

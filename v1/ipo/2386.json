@@ -63,19 +63,18 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-08T22:58:00+05:30",
+    "updatedAt": "2026-12-09T21:01:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 114,
         "estProfitPerLot": 0,
-        "sub": 2.61,
-        "updatedAt": "2026-12-08T22:33:00+05:30"
+        "updatedAt": "2026-12-09T21:35:00+05:30"
       }
     ]
   },
@@ -142,6 +141,7 @@
   "registrar": {
     "name": "MAS Services Ltd.",
     "code": "OTHER",
+    "allotmentUrl": "https://www.masserv.com/opt.asp",
     "email": "info@masserv.com"
   },
   "company": {
@@ -417,7 +417,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/",
-    "updated": "Dec 8th 2026 10:33 PM",
-    "gmpUpdatedAt": "2026-12-08T22:58:00+05:30"
+    "updated": "Dec 9th 2026 09:35 PM",
+    "gmpUpdatedAt": "2026-12-09T21:01:00+05:30"
   }
 }

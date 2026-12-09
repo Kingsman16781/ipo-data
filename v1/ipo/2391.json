@@ -47,7 +47,11 @@
     }
   },
   "reservation": {
+    "qib": 394800,
+    "anchor": 591600,
     "nii": 1185600,
+    "sNii": 395200,
+    "bNii": 790400,
     "retail": 2760000,
     "marketMaker": 264000
   },
@@ -63,23 +67,116 @@
     "anchorLockInRest": "2027-03-14"
   },
   "gmp": {
-    "low": 0,
-    "high": 0,
-    "estProfitPerLot": 0,
-    "updatedAt": "2026-12-08T22:59:00+05:30",
+    "current": 2,
+    "pct": 1.89,
+    "low": 2,
+    "high": 2,
+    "estListing": 108,
+    "estProfitPerLot": 2400,
+    "updatedAt": "2026-12-09T21:02:00+05:30",
     "trend": {
-      "direction": "Initial"
+      "direction": "Initial",
+      "first": 2,
+      "last": 2,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
     },
     "history": [
       {
-        "date": "2026-12-08",
-        "gmp": 0,
-        "gmpPct": 0,
-        "estListing": 106,
-        "estProfitPerLot": 0,
-        "updatedAt": "2026-12-08T22:35:00+05:30"
+        "date": "2026-12-09",
+        "gmp": 2,
+        "gmpPct": 1.89,
+        "estListing": 108,
+        "estProfitPerLot": 2400,
+        "sauda": "1800",
+        "sub": 0.49,
+        "updatedAt": "2026-12-09T21:37:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.49,
+    "asOf": "2026-12-09T17:56:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0.83,
+        "offered": 394800,
+        "bid": 328800,
+        "amountCr": 3.49
+      },
+      {
+        "key": "nii",
+        "times": 0.81,
+        "offered": 1185600,
+        "bid": 955200,
+        "amountCr": 10.13
+      },
+      {
+        "key": "bNii",
+        "times": 1.16,
+        "offered": 790400,
+        "bid": 913200,
+        "amountCr": 9.68
+      },
+      {
+        "key": "sNii",
+        "times": 0.11,
+        "offered": 395200,
+        "bid": 42000,
+        "amountCr": 0.45
+      },
+      {
+        "key": "retail",
+        "times": 0.31,
+        "offered": 2760000,
+        "bid": 849600,
+        "amountCr": 9.01
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-09",
+        "sub": 0.49,
+        "qib": 0.83,
+        "nii": 0.81,
+        "retail": 0.31
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 32,
+          "reserved": 220,
+          "times": 0.15
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 9,
+          "reserved": 110,
+          "times": 0.08
+        },
+        {
+          "key": "retail",
+          "label": "Individual",
+          "applied": 354,
+          "reserved": 1150,
+          "times": 0.31
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 397,
+      "asOf": "2026-12-09T17:55:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "ACOL"
   },
   "registrar": {
     "name": "Integrated Registry Management Services Pvt.Ltd.",
@@ -94,7 +191,7 @@
       },
       {
         "type": "p",
-        "text": "Aditya Creative Ornaments IPO opens for subscription on Dec 9, 2026 and closes on Dec 11, 2026. The allotment for the Aditya Creative Ornaments IPO is expected to be finalized on Dec 14, 2026. Aditya Creative Ornaments IPO will list on the NSE SME with a tentative listing date fixed as Dec 16, 2026."
+        "text": "Aditya Creative Ornaments IPO bidding opened for subscription on Dec 9, 2026 and will close on Dec 11, 2026. The allotment for the Aditya Creative Ornaments IPO is expected to be finalized on Dec 14, 2026. Aditya Creative Ornaments IPO will list on the NSE SME with a tentative listing date fixed as Dec 16, 2026."
       },
       {
         "type": "p",
@@ -447,7 +544,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/",
-    "updated": "Dec 8th 2026 10:35 PM",
-    "gmpUpdatedAt": "2026-12-08T22:59:00+05:30"
+    "updated": "Dec 9th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
   }
 }

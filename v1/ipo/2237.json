@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-10"
   },
   "gmp": {
-    "current": 5.5,
-    "pct": 3.62,
-    "low": 5.5,
+    "current": 0.5,
+    "pct": 0.33,
+    "low": 0.5,
     "high": 19,
-    "estListing": 157.5,
-    "estProfitPerLot": 539,
-    "updatedAt": "2026-12-08T23:02:00+05:30",
+    "estListing": 152.5,
+    "estProfitPerLot": 49,
+    "updatedAt": "2026-12-09T21:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
-      "last": 5,
-      "change": -5,
-      "range": 14,
-      "upPct": 33.33,
-      "downPct": 50,
-      "sessions": 7
+      "last": 0,
+      "change": -10,
+      "range": 19,
+      "upPct": 28.57,
+      "downPct": 57.14,
+      "sessions": 8
     },
     "history": [
       {
@@ -153,48 +153,57 @@
         "estProfitPerLot": 539,
         "sauda": "400",
         "sub": 1.25,
-        "updatedAt": "2026-12-08T22:37:00+05:30"
+        "updatedAt": "2026-12-08T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-09",
+        "gmp": 0.5,
+        "gmpPct": 0.33,
+        "estListing": 152.5,
+        "estProfitPerLot": 49,
+        "sub": 2.98,
+        "updatedAt": "2026-12-09T21:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 1.25,
-    "asOf": "2026-12-08T17:06:00+05:30",
+    "total": 2.98,
+    "asOf": "2026-12-09T17:56:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.74,
+        "times": 1.45,
         "offered": 3700000,
-        "bid": 2755172,
-        "amountCr": 41.88
+        "bid": 5347370,
+        "amountCr": 81.28
       },
       {
         "key": "nii",
-        "times": 2.41,
+        "times": 5.9,
         "offered": 2775000,
-        "bid": 6694380,
-        "amountCr": 101.75
+        "bid": 16382954,
+        "amountCr": 249.02
       },
       {
         "key": "bNii",
-        "times": 2.78,
+        "times": 6.41,
         "offered": 1850000,
-        "bid": 5135788,
-        "amountCr": 78.06
+        "bid": 11860450,
+        "amountCr": 180.28
       },
       {
         "key": "sNii",
-        "times": 1.68,
+        "times": 4.89,
         "offered": 925000,
-        "bid": 1558592,
-        "amountCr": 23.69
+        "bid": 4522504,
+        "amountCr": 68.74
       },
       {
         "key": "retail",
-        "times": 1.04,
+        "times": 2.61,
         "offered": 6475000,
-        "bid": 6750534,
-        "amountCr": 102.61
+        "bid": 16905686,
+        "amountCr": 256.97
       }
     ],
     "byDay": [
@@ -211,6 +220,13 @@
         "qib": 0.74,
         "nii": 2.41,
         "retail": 1.04
+      },
+      {
+        "date": "2026-12-09",
+        "sub": 2.98,
+        "qib": 1.45,
+        "nii": 5.9,
+        "retail": 2.61
       }
     ],
     "applications": {
@@ -218,28 +234,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 375,
+          "applied": 1320,
           "reserved": 1348,
-          "times": 0.28
+          "times": 0.98
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 915,
+          "applied": 2982,
           "reserved": 674,
-          "times": 1.36
+          "times": 4.42
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 53666,
+          "applied": 140551,
           "reserved": 66071,
-          "times": 0.81
+          "times": 2.13
         }
       ],
       "source": "ipoji.com",
-      "total": 55168,
-      "asOf": "2026-12-08T17:05:00+05:30"
+      "total": 145009,
+      "asOf": "2026-12-09T17:57:00+05:30"
     }
   },
   "listing": {
@@ -533,7 +549,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-    "updated": "Dec 8th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-08T23:02:00+05:30"
+    "updated": "Dec 9th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
   }
 }

@@ -6,7 +6,7 @@
   "companyName": "Cloud Interiors Ltd.",
   "category": "SME",
   "exchange": "BSE SME",
-  "status": "open",
+  "status": "allotted",
   "rating": 1,
   "sector": "Other Consumer Services",
   "issue": {
@@ -67,16 +67,16 @@
     "low": 0,
     "high": 5,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-09T21:02:00+05:30",
+    "updatedAt": "2026-12-10T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
       "last": 0,
       "change": -3,
       "range": 5,
-      "upPct": 16.67,
-      "downPct": 33.33,
-      "sessions": 7
+      "upPct": 14.29,
+      "downPct": 28.57,
+      "sessions": 8
     },
     "history": [
       {
@@ -138,7 +138,15 @@
         "estListing": 66,
         "estProfitPerLot": 0,
         "sub": 21.14,
-        "updatedAt": "2026-12-09T21:37:00+05:30"
+        "updatedAt": "2026-12-09T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-10",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 66,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-10T22:37:00+05:30"
       }
     ]
   },
@@ -498,7 +506,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/",
-    "updated": "Dec 9th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
+    "updated": "Dec 10th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
   }
 }

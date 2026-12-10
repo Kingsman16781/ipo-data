@@ -6,7 +6,7 @@
   "companyName": "Mother Agri Food Ltd.",
   "category": "SME",
   "exchange": "BSE SME",
-  "status": "open",
+  "status": "allotted",
   "rating": 1,
   "sector": "Other Agricultural Products",
   "issue": {
@@ -70,58 +70,60 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-09T20:58:00+05:30",
+    "updatedAt": "2026-12-10T23:31:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 42,
         "estProfitPerLot": 0,
-        "sub": 0.63,
-        "updatedAt": "2026-12-09T21:33:00+05:30"
+        "sub": 3.79,
+        "updatedAt": "2026-12-10T22:33:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.63,
-    "asOf": "2026-12-09T17:07:00+05:30",
+    "total": 3.79,
+    "asOf": "2026-12-10T17:55:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0,
-        "offered": 1197000
+        "times": 1.8,
+        "offered": 1197000,
+        "bid": 2160000,
+        "amountCr": 9.07
       },
       {
         "key": "nii",
-        "times": 2.21,
+        "times": 7.16,
         "offered": 918000,
-        "bid": 2025000,
-        "amountCr": 8.51
+        "bid": 6576000,
+        "amountCr": 27.62
       },
       {
         "key": "bNii",
-        "times": 3.02,
+        "times": 8.48,
         "offered": 612000,
-        "bid": 1848000,
-        "amountCr": 7.76
+        "bid": 5190000,
+        "amountCr": 21.8
       },
       {
         "key": "sNii",
-        "times": 0.58,
+        "times": 4.53,
         "offered": 306000,
-        "bid": 177000,
-        "amountCr": 0.74
+        "bid": 1386000,
+        "amountCr": 5.82
       },
       {
         "key": "retail",
-        "times": 0.3,
+        "times": 3.45,
         "offered": 2112000,
-        "bid": 642000,
-        "amountCr": 2.7
+        "bid": 7284000,
+        "amountCr": 30.59
       }
     ],
     "byDay": [
@@ -138,6 +140,13 @@
         "qib": 0,
         "nii": 2.21,
         "retail": 0.3
+      },
+      {
+        "date": "2026-12-10",
+        "sub": 3.79,
+        "qib": 1.8,
+        "nii": 7.16,
+        "retail": 3.45
       }
     ],
     "applications": {
@@ -145,28 +154,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 29,
+          "applied": 161,
           "reserved": 68,
-          "times": 0.43
+          "times": 2.37
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 17,
+          "applied": 144,
           "reserved": 34,
-          "times": 0.5
+          "times": 4.24
         },
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 107,
+          "applied": 1214,
           "reserved": 352,
-          "times": 0.3
+          "times": 3.45
         }
       ],
       "source": "ipoji.com",
-      "total": 153,
-      "asOf": "2026-12-09T17:55:00+05:30"
+      "total": 1524,
+      "asOf": "2026-12-10T17:57:00+05:30"
     }
   },
   "listing": {
@@ -499,7 +508,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/",
-    "updated": "Dec 9th 2026 09:33 PM",
-    "gmpUpdatedAt": "2026-12-09T20:58:00+05:30"
+    "updated": "Dec 10th 2026 10:33 PM",
+    "gmpUpdatedAt": "2026-12-10T23:31:00+05:30"
   }
 }

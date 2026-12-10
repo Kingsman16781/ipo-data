@@ -6,16 +6,17 @@
   "companyName": "Encube Ethicals Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "allotted",
+  "status": "listed",
   "rating": 4,
   "sector": "Pharmaceuticals",
   "issue": {
     "type": "Book Build Issue",
     "priceLow": 625,
     "priceHigh": 657,
+    "finalPrice": 657,
     "faceValue": 1,
     "lot": 22,
-    "sizeCr": 2830.79,
+    "sizeCr": 2830,
     "ofsCr": 2830.79,
     "totalShares": 43086594,
     "marketCapCr": 20033.65,
@@ -52,12 +53,12 @@
     }
   },
   "reservation": {
-    "qib": 8590565,
+    "qib": 8590563,
     "anchor": 12885843,
-    "nii": 6442922,
+    "nii": 6442923,
     "sNii": 2147641,
-    "bNii": 4295281,
-    "retail": 15033485,
+    "bNii": 4295282,
+    "retail": 15033486,
     "employee": 133779
   },
   "dates": {
@@ -68,26 +69,26 @@
     "refund": "2026-12-09",
     "dematCredit": "2026-12-09",
     "listing": "2026-12-10",
-    "anchorLockIn50": "2027-01-07",
-    "anchorLockInRest": "2027-03-08"
+    "anchorLockIn50": "2027-01-06",
+    "anchorLockInRest": "2027-03-07"
   },
   "gmp": {
-    "current": 222,
-    "pct": 33.79,
+    "current": 213,
+    "pct": 32.42,
     "low": 166,
     "high": 239,
-    "estListing": 879,
-    "estProfitPerLot": 4906,
-    "updatedAt": "2026-12-09T21:02:00+05:30",
+    "estListing": 870,
+    "estProfitPerLot": 4686,
+    "updatedAt": "2026-12-10T09:37:00+05:30",
     "trend": {
-      "direction": "Strong Upward",
+      "direction": "Volatile",
       "first": 166,
-      "last": 223,
-      "change": 57,
+      "last": 213,
+      "change": 47,
       "range": 73,
-      "upPct": 66.67,
-      "downPct": 33.33,
-      "sessions": 10
+      "upPct": 60,
+      "downPct": 30,
+      "sessions": 11
     },
     "history": [
       {
@@ -176,12 +177,21 @@
       },
       {
         "date": "2026-12-09",
-        "gmp": 223,
-        "gmpPct": 33.94,
-        "estListing": 880,
-        "estProfitPerLot": 4906,
-        "sauda": "3700",
-        "updatedAt": "2026-12-09T21:37:00+05:30"
+        "gmp": 213,
+        "gmpPct": 32.42,
+        "estListing": 870,
+        "estProfitPerLot": 4686,
+        "sauda": "3600",
+        "updatedAt": "2026-12-09T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-10",
+        "gmp": 213,
+        "gmpPct": 32.42,
+        "estListing": 870,
+        "estProfitPerLot": 4686,
+        "sauda": "3600",
+        "updatedAt": "2026-12-10T09:37:00+05:30"
       }
     ]
   },
@@ -290,6 +300,8 @@
     }
   },
   "listing": {
+    "price": 945,
+    "gainPct": 43.84,
     "nseSymbol": "ENCUBE",
     "isin": "INE302V01026"
   },
@@ -303,15 +315,15 @@
     "summary": [
       {
         "type": "p",
-        "text": "Encube Ethicals IPO is a book-built issue of ₹2,830.79 crores. The issue is entirely an offer for sale of 4.31 crore shares of ₹2,830.79 crore."
+        "text": "Encube Ethicals IPO is a book-built issue of ₹2,830.00 crores. The issue is entirely an offer for sale of 4.31 crore shares of ₹2,830.00 crore."
       },
       {
         "type": "p",
-        "text": "Encube Ethicals IPO bidding started from Dec 3, 2026 and ended on Dec 7, 2026. The allotment for Encube Ethicals IPO was finalized on Dec 8, 2026. Encube Ethicals IPO will list on NSE and BSE with a tentative listing date fixed as Dec 10, 2026."
+        "text": "Encube Ethicals IPO bidding started from Dec 3, 2026 and ended on Dec 7, 2026. The allotment for Encube Ethicals IPO was finalized on Dec 8, 2026. The shares got listed on NSE and BSE on Dec 10, 2026."
       },
       {
         "type": "p",
-        "text": "Encube Ethicals IPO is set issue price band at ₹625 to ₹657 per share. The lot size for an application is 22 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,454 (22 shares) (based on upper price)."
+        "text": "Encube Ethicals IPO is set final issue price at ₹657 per share. The lot size for an application is 22 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,454 (22 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -658,7 +670,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
-    "updated": "Dec 9th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
+    "updated": "Dec 10th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-10T09:37:00+05:30"
   }
 }

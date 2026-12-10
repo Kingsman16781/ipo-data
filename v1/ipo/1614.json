@@ -78,7 +78,7 @@
     "high": 7,
     "estListing": 354,
     "estProfitPerLot": 126,
-    "updatedAt": "2026-12-09T21:02:00+05:30",
+    "updatedAt": "2026-12-10T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 7,
@@ -86,8 +86,8 @@
       "change": -4,
       "range": 4,
       "upPct": 0,
-      "downPct": 50,
-      "sessions": 5
+      "downPct": 40,
+      "sessions": 6
     },
     "history": [
       {
@@ -134,48 +134,58 @@
         "estProfitPerLot": 126,
         "sauda": "100",
         "sub": 0.05,
-        "updatedAt": "2026-12-09T21:37:00+05:30"
+        "updatedAt": "2026-12-09T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-10",
+        "gmp": 3,
+        "gmpPct": 0.85,
+        "estListing": 354,
+        "estProfitPerLot": 126,
+        "sauda": "100",
+        "sub": 0.32,
+        "updatedAt": "2026-12-10T22:02:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.05,
-    "asOf": "2026-12-09T17:07:00+05:30",
+    "total": 0.32,
+    "asOf": "2026-12-10T17:07:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.13,
+        "times": 1,
         "offered": 6743998,
-        "bid": 858984,
-        "amountCr": 30.15
+        "bid": 6728568,
+        "amountCr": 236.17
       },
       {
         "key": "nii",
-        "times": 0.01,
+        "times": 0.04,
         "offered": 5057998,
-        "bid": 56910,
-        "amountCr": 2
+        "bid": 216132,
+        "amountCr": 7.59
       },
       {
         "key": "bNii",
-        "times": 0.01,
+        "times": 0.04,
         "offered": 3371999,
-        "bid": 22932,
-        "amountCr": 0.8
+        "bid": 143388,
+        "amountCr": 5.03
       },
       {
         "key": "sNii",
-        "times": 0.02,
+        "times": 0.04,
         "offered": 1685999,
-        "bid": 33978,
-        "amountCr": 1.19
+        "bid": 72744,
+        "amountCr": 2.55
       },
       {
         "key": "retail",
-        "times": 0.03,
+        "times": 0.06,
         "offered": 11801996,
-        "bid": 339066,
-        "amountCr": 11.9
+        "bid": 662928,
+        "amountCr": 23.27
       }
     ],
     "byDay": [
@@ -185,6 +195,13 @@
         "qib": 0.13,
         "nii": 0.01,
         "retail": 0.03
+      },
+      {
+        "date": "2026-12-10",
+        "sub": 0.32,
+        "qib": 1,
+        "nii": 0.04,
+        "retail": 0.06
       }
     ],
     "applications": {
@@ -192,28 +209,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 8,
+          "applied": 21,
           "reserved": 5735,
           "times": 0.0
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 32,
+          "applied": 93,
           "reserved": 2867,
-          "times": 0.01
+          "times": 0.03
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 6108,
+          "applied": 11890,
           "reserved": 281000,
-          "times": 0.02
+          "times": 0.04
         }
       ],
       "source": "ipoji.com",
-      "total": 6148,
-      "asOf": "2026-12-09T17:05:00+05:30"
+      "total": 12016,
+      "asOf": "2026-12-10T17:05:00+05:30"
     }
   },
   "listing": {
@@ -506,7 +523,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
-    "updated": "Dec 9th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
+    "updated": "Dec 10th 2026 10:02 PM",
+    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
   }
 }

@@ -7,7 +7,7 @@
   "category": "SME",
   "exchange": "BSE SME",
   "status": "open",
-  "rating": 2,
+  "rating": 3,
   "sector": "Film Production, Distribution & Exhibition",
   "issue": {
     "type": "Fixed Price Issue",
@@ -60,22 +60,22 @@
     "listing": "2026-12-16"
   },
   "gmp": {
-    "current": 7,
-    "pct": 8.64,
+    "current": 11,
+    "pct": 13.58,
     "low": 7,
-    "high": 7,
-    "estListing": 88,
-    "estProfitPerLot": 11200,
-    "updatedAt": "2026-12-09T21:02:00+05:30",
+    "high": 11,
+    "estListing": 92,
+    "estProfitPerLot": 17600,
+    "updatedAt": "2026-12-10T23:37:00+05:30",
     "trend": {
-      "direction": "Initial",
+      "direction": "Stable",
       "first": 7,
-      "last": 7,
-      "change": 0,
-      "range": 0,
-      "upPct": 0,
+      "last": 11,
+      "change": 4,
+      "range": 4,
+      "upPct": 100,
       "downPct": 0,
-      "sessions": 1
+      "sessions": 2
     },
     "history": [
       {
@@ -86,25 +86,37 @@
         "estProfitPerLot": 11200,
         "sauda": "8500",
         "sub": 0,
-        "updatedAt": "2026-12-09T21:37:00+05:30"
+        "updatedAt": "2026-12-09T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-10",
+        "gmp": 11,
+        "gmpPct": 13.58,
+        "estListing": 92,
+        "estProfitPerLot": 17600,
+        "sauda": "13400",
+        "sub": 0.24,
+        "updatedAt": "2026-12-10T22:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0,
-    "asOf": "2026-12-09T17:07:00+05:30",
+    "total": 0.24,
+    "asOf": "2026-12-10T17:07:00+05:30",
     "categories": [
       {
         "key": "nii",
-        "times": 0,
-        "offered": 1625600
+        "times": 0.06,
+        "offered": 1625600,
+        "bid": 91200,
+        "amountCr": 0.74
       },
       {
         "key": "retail",
-        "times": 0.01,
+        "times": 0.42,
         "offered": 1632000,
-        "bid": 16000,
-        "amountCr": 0.13
+        "bid": 681600,
+        "amountCr": 5.52
       }
     ],
     "byDay": [
@@ -114,8 +126,29 @@
         "qib": 0,
         "nii": 0,
         "retail": 0.01
+      },
+      {
+        "date": "2026-12-10",
+        "sub": 0.24,
+        "qib": 0,
+        "nii": 0.06,
+        "retail": 0.42
       }
-    ]
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "retail",
+          "label": "Individual",
+          "applied": 213,
+          "reserved": 510,
+          "times": 0.42
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 228,
+      "asOf": "2026-12-10T17:55:00+05:30"
+    }
   },
   "listing": {
     "nseSymbol": "SOBO"
@@ -455,7 +488,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
-    "updated": "Dec 9th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
+    "updated": "Dec 10th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
   }
 }

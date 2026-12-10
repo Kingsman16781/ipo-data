@@ -6,7 +6,7 @@
   "companyName": "Milestone Gears Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "open",
+  "status": "allotted",
   "rating": 1,
   "sector": "Auto Components & Equipments",
   "issue": {
@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-11"
   },
   "gmp": {
-    "current": 5,
-    "pct": 2.25,
-    "low": 4,
+    "current": 1,
+    "pct": 0.45,
+    "low": 1,
     "high": 20,
-    "estListing": 227,
-    "estProfitPerLot": 335,
-    "updatedAt": "2026-12-09T21:02:00+05:30",
+    "estListing": 223,
+    "estProfitPerLot": 67,
+    "updatedAt": "2026-12-10T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 20,
-      "last": 5,
-      "change": -15,
-      "range": 16,
-      "upPct": 16.67,
-      "downPct": 33.33,
-      "sessions": 7
+      "last": 1,
+      "change": -19,
+      "range": 19,
+      "upPct": 14.29,
+      "downPct": 42.86,
+      "sessions": 8
     },
     "history": [
       {
@@ -153,48 +153,58 @@
         "estProfitPerLot": 335,
         "sauda": "300",
         "sub": 0.21,
-        "updatedAt": "2026-12-09T21:37:00+05:30"
+        "updatedAt": "2026-12-09T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-10",
+        "gmp": 1,
+        "gmpPct": 0.45,
+        "estListing": 223,
+        "estProfitPerLot": 67,
+        "sauda": "100",
+        "sub": 1.06,
+        "updatedAt": "2026-12-10T22:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.21,
-    "asOf": "2026-12-09T17:07:00+05:30",
+    "total": 1.06,
+    "asOf": "2026-12-10T17:55:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.54,
+        "times": 2.87,
         "offered": 8783787,
-        "bid": 4708425,
-        "amountCr": 104.53
+        "bid": 25169555,
+        "amountCr": 558.76
       },
       {
         "key": "nii",
-        "times": 0.03,
+        "times": 0.31,
         "offered": 6587837,
-        "bid": 214802,
-        "amountCr": 4.77
+        "bid": 2021859,
+        "amountCr": 44.89
       },
       {
         "key": "bNii",
-        "times": 0.02,
+        "times": 0.22,
         "offered": 4391892,
-        "bid": 91254,
-        "amountCr": 2.03
+        "bid": 982555,
+        "amountCr": 21.81
       },
       {
         "key": "sNii",
-        "times": 0.06,
+        "times": 0.47,
         "offered": 2195945,
-        "bid": 123548,
-        "amountCr": 2.74
+        "bid": 1039304,
+        "amountCr": 23.07
       },
       {
         "key": "retail",
-        "times": 0.1,
+        "times": 0.34,
         "offered": 15371621,
-        "bid": 1600295,
-        "amountCr": 35.53
+        "bid": 5287104,
+        "amountCr": 117.37
       }
     ],
     "byDay": [
@@ -211,6 +221,13 @@
         "qib": 0.54,
         "nii": 0.03,
         "retail": 0.1
+      },
+      {
+        "date": "2026-12-10",
+        "sub": 1.06,
+        "qib": 2.87,
+        "nii": 0.31,
+        "retail": 0.34
       }
     ],
     "applications": {
@@ -218,28 +235,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 20,
+          "applied": 209,
           "reserved": 4682,
-          "times": 0.0
+          "times": 0.04
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 117,
+          "applied": 1012,
           "reserved": 2341,
-          "times": 0.05
+          "times": 0.43
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 18825,
+          "applied": 55165,
           "reserved": 229427,
-          "times": 0.08
+          "times": 0.24
         }
       ],
       "source": "ipoji.com",
-      "total": 18971,
-      "asOf": "2026-12-09T17:05:00+05:30"
+      "total": 56425,
+      "asOf": "2026-12-10T17:57:00+05:30"
     }
   },
   "listing": {
@@ -609,7 +626,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
-    "updated": "Dec 9th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
+    "updated": "Dec 10th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
   }
 }

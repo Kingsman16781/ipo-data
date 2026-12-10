@@ -73,16 +73,16 @@
     "high": 2,
     "estListing": 108,
     "estProfitPerLot": 2400,
-    "updatedAt": "2026-12-09T21:02:00+05:30",
+    "updatedAt": "2026-12-10T23:37:00+05:30",
     "trend": {
-      "direction": "Initial",
+      "direction": "Stable",
       "first": 2,
       "last": 2,
       "change": 0,
       "range": 0,
       "upPct": 0,
       "downPct": 0,
-      "sessions": 1
+      "sessions": 2
     },
     "history": [
       {
@@ -93,48 +93,58 @@
         "estProfitPerLot": 2400,
         "sauda": "1800",
         "sub": 0.49,
-        "updatedAt": "2026-12-09T21:37:00+05:30"
+        "updatedAt": "2026-12-09T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-10",
+        "gmp": 2,
+        "gmpPct": 1.89,
+        "estListing": 108,
+        "estProfitPerLot": 2400,
+        "sauda": "1800",
+        "sub": 0.7,
+        "updatedAt": "2026-12-10T22:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.49,
-    "asOf": "2026-12-09T17:56:00+05:30",
+    "total": 0.7,
+    "asOf": "2026-12-10T17:56:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.83,
+        "times": 2.03,
         "offered": 394800,
-        "bid": 328800,
-        "amountCr": 3.49
+        "bid": 800400,
+        "amountCr": 8.48
       },
       {
         "key": "nii",
-        "times": 0.81,
+        "times": 0.96,
         "offered": 1185600,
-        "bid": 955200,
-        "amountCr": 10.13
+        "bid": 1140000,
+        "amountCr": 12.08
       },
       {
         "key": "bNii",
-        "times": 1.16,
+        "times": 1.25,
         "offered": 790400,
-        "bid": 913200,
-        "amountCr": 9.68
+        "bid": 990000,
+        "amountCr": 10.49
       },
       {
         "key": "sNii",
-        "times": 0.11,
+        "times": 0.38,
         "offered": 395200,
-        "bid": 42000,
-        "amountCr": 0.45
+        "bid": 150000,
+        "amountCr": 1.59
       },
       {
         "key": "retail",
-        "times": 0.31,
+        "times": 0.4,
         "offered": 2760000,
-        "bid": 849600,
-        "amountCr": 9.01
+        "bid": 1108800,
+        "amountCr": 11.75
       }
     ],
     "byDay": [
@@ -144,6 +154,13 @@
         "qib": 0.83,
         "nii": 0.81,
         "retail": 0.31
+      },
+      {
+        "date": "2026-12-10",
+        "sub": 0.7,
+        "qib": 2.03,
+        "nii": 0.96,
+        "retail": 0.4
       }
     ],
     "applications": {
@@ -151,28 +168,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 32,
+          "applied": 48,
           "reserved": 220,
-          "times": 0.15
+          "times": 0.22
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 9,
+          "applied": 26,
           "reserved": 110,
-          "times": 0.08
+          "times": 0.24
         },
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 354,
+          "applied": 462,
           "reserved": 1150,
-          "times": 0.31
+          "times": 0.4
         }
       ],
       "source": "ipoji.com",
-      "total": 397,
-      "asOf": "2026-12-09T17:55:00+05:30"
+      "total": 539,
+      "asOf": "2026-12-10T17:55:00+05:30"
     }
   },
   "listing": {
@@ -544,7 +561,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/",
-    "updated": "Dec 9th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
+    "updated": "Dec 10th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
   }
 }

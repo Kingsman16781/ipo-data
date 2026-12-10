@@ -6,7 +6,7 @@
   "companyName": "Yogiraj Powertech Ltd.",
   "category": "SME",
   "exchange": "NSE SME",
-  "status": "open",
+  "status": "allotted",
   "rating": 1,
   "sector": "Civil Construction",
   "issue": {
@@ -66,16 +66,16 @@
     "high": 15,
     "estListing": 82,
     "estProfitPerLot": 1600,
-    "updatedAt": "2026-12-09T21:02:00+05:30",
+    "updatedAt": "2026-12-10T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 4,
       "last": 1,
       "change": -3,
       "range": 14,
-      "upPct": 40,
-      "downPct": 40,
-      "sessions": 6
+      "upPct": 33.33,
+      "downPct": 33.33,
+      "sessions": 7
     },
     "history": [
       {
@@ -133,7 +133,16 @@
         "estProfitPerLot": 1600,
         "sauda": "1200",
         "sub": 1.75,
-        "updatedAt": "2026-12-09T21:37:00+05:30"
+        "updatedAt": "2026-12-09T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-10",
+        "gmp": 1,
+        "gmpPct": 1.23,
+        "estListing": 82,
+        "estProfitPerLot": 1600,
+        "sauda": "1200",
+        "updatedAt": "2026-12-10T22:37:00+05:30"
       }
     ]
   },
@@ -531,7 +540,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/",
-    "updated": "Dec 9th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
+    "updated": "Dec 10th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
   }
 }

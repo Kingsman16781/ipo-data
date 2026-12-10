@@ -6,8 +6,8 @@
   "companyName": "Govindah Nutrition Ltd.",
   "category": "SME",
   "exchange": "BSE SME",
-  "status": "upcoming",
-  "rating": 1,
+  "status": "open",
+  "rating": 2,
   "sector": "Other Food Products",
   "issue": {
     "type": "Book Build Issue",
@@ -63,21 +63,32 @@
     "listing": "2026-12-18"
   },
   "gmp": {
-    "low": 0,
-    "high": 0,
-    "estProfitPerLot": 0,
-    "updatedAt": "2026-12-09T20:57:00+05:30",
+    "current": 10,
+    "pct": 5.62,
+    "low": 10,
+    "high": 10,
+    "estListing": 188,
+    "estProfitPerLot": 8000,
+    "updatedAt": "2026-12-10T23:37:00+05:30",
     "trend": {
-      "direction": "Initial"
+      "direction": "Initial",
+      "first": 10,
+      "last": 10,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
     },
     "history": [
       {
-        "date": "2026-12-09",
-        "gmp": 0,
-        "gmpPct": 0,
-        "estListing": 178,
-        "estProfitPerLot": 0,
-        "updatedAt": "2026-12-09T21:31:00+05:30"
+        "date": "2026-12-10",
+        "gmp": 10,
+        "gmpPct": 5.62,
+        "estListing": 188,
+        "estProfitPerLot": 8000,
+        "sauda": "6100",
+        "updatedAt": "2026-12-10T22:37:00+05:30"
       }
     ]
   },
@@ -170,47 +181,55 @@
     "business": [
       {
         "type": "p",
-        "text": "Incorporated on November 07, 2017, Govindah Nutrition Ltd. is a milk & milk products company. The company operates under the brand name of “Govin”."
+        "text": "Govindah Nutrition Limited is engaged in the procurement, processing and marketing of packaged milk and dairy-based products under its brand name, “Govin”. The Company's product portfolio comprises six varieties of packaged milk, including Full Cream Milk, Cow Milk, Enriched Standard Milk, Daily Fresh Toned Milk and Double-Toned Milk, along with value-added dairy products such as curd (dahi), chaach, paneer and ghee. Its products and bulk milk supplies cater to individual consumers, institutional buyers and commercial establishments through multiple sales and distribution channels."
       },
       {
         "type": "p",
-        "text": "The company is in the business of collection, processing & distribution of packaged milk & milk-based products under the brand name of having distribution presence across the state of Madhya Pradesh."
+        "text": "The Company operates an automated dairy processing plant covering approximately 8 acres at Village Chayani, Kalapipal Tehsil, Shajapur district, Madhya Pradesh. The facility is equipped with a Supervisory Control and Data Acquisition (SCADA)-based control system and has an installed milk processing capacity of 1,00,000 litres per day, which can be increased to 2,00,000 litres per day within the existing building. Its additional manufacturing capacities include 8,000 kg of ghee, 2,000 kg of dahi, 1,500 kg of paneer and 3,000 litres of chaach per day. The plant incorporates automated processing and cleaning technologies, including machinery supplied by GEA and Alfa Laval, enabling efficient operations with limited manual intervention."
       },
       {
         "type": "p",
-        "text": "The company’s fully automated, SCADA-controlled processing facility at Village Chayani, Kalapipal Tehsil (Shajapur, MP) spans 8 acres and handles 1 lakh litres of milk daily, expandable to 2 lakh litres. It also produces 8,000 kg ghee, 2,000 kg dahi, 1,500 kg paneer, and 3,000 litres chaach per day."
+        "text": "The Company follows an integrated dairy business model encompassing milk procurement, processing, marketing and distribution. It procures raw milk directly from farmers through a network of more than 150 Village Level Collection Centres, providing access to over 4,000 farmers, supplemented by purchases from third-party suppliers. Its procurement infrastructure includes seven milk chilling centres, automated collection and testing facilities, and technology-driven monitoring systems. On the distribution front, the Company has established a network of over 90 distributors and agents across Madhya Pradesh, covering key urban and semi-urban markets."
       },
       {
         "type": "p",
-        "text": "Products: Fresh Milk, Chaach, Curd, Ghee, Paneer."
-      },
-      {
-        "type": "p",
-        "text": "As of March 31, 2025, the company had 54 employees."
+        "text": "In addition to its distributor-led operations, the Company has developed a direct-to-consumer (D2C) subscription channel through its Govin Milk application. This model currently operates in Indore and Bhopal, serving more than 3,000 households through seven delivery hubs and a network of 45 delivery agents, enabling direct delivery of dairy products to consumers."
       },
       {
         "type": "h",
-        "text": "Competitve Strengths:"
+        "text": "Competitive Strengths"
       },
       {
         "type": "li",
-        "text": "Quality Milk Sourcing"
+        "text": "Integrated milk procurement and supply chain connecting farmers directly with processing operations."
       },
       {
         "type": "li",
-        "text": "Natural Farm-Fresh Milk Offering"
+        "text": "Extensive village-level collection network supported by automated milk testing and chilling facilities."
       },
       {
         "type": "li",
-        "text": "Direct-to-Consumer (D2C) Subscription-Based Platform"
+        "text": "Strategically located dairy processing plant equipped with SCADA-based automation."
       },
       {
         "type": "li",
-        "text": "Milk Procurement and Chilling Process"
+        "text": "Substantial installed processing capacity with the flexibility to expand production within the existing facility."
       },
       {
         "type": "li",
-        "text": "Experienced Promoters and Management Team"
+        "text": "Diversified product range comprising packaged milk and multiple value-added dairy products."
+      },
+      {
+        "type": "li",
+        "text": "Established distribution infrastructure with a presence across key markets in Madhya Pradesh."
+      },
+      {
+        "type": "li",
+        "text": "Technology-driven quality control, monitoring and traceability processes throughout the procurement and production chain."
+      },
+      {
+        "type": "li",
+        "text": "Direct-to-consumer subscription platform supported by dedicated delivery hubs and last-mile distribution capabilities."
       }
     ],
     "promoters": "Vishal Jaiswal",
@@ -410,7 +429,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/",
-    "updated": "Dec 9th 2026 09:31 PM",
-    "gmpUpdatedAt": "2026-12-09T20:57:00+05:30"
+    "updated": "Dec 10th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
   }
 }

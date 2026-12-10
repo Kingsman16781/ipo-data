@@ -1,0 +1,372 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 1680,
+  "name": "Dasra Healthcare",
+  "companyName": "Dasra Healthcare Ltd.",
+  "category": "SME",
+  "exchange": "NSE SME",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Healthcare Service Provider",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 184,
+    "priceHigh": 194,
+    "faceValue": 10,
+    "lot": 600,
+    "sizeCr": 72.75,
+    "freshCr": 69.08,
+    "totalShares": 3750000,
+    "marketCapCr": 221.72,
+    "peIssue": 13.2,
+    "pePostIssue": 19.64,
+    "eps": 14.7,
+    "epsPostIssue": 9.88
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 1200,
+      "lots": 2,
+      "amount": 232800
+    },
+    "retailMax": {
+      "shares": 1200,
+      "lots": 2,
+      "amount": 232800
+    },
+    "sHniMin": {
+      "shares": 1800,
+      "lots": 3,
+      "amount": 349200
+    },
+    "bHniMin": {
+      "shares": 5400,
+      "lots": 9,
+      "amount": 1047600
+    }
+  },
+  "reservation": {
+    "qib": 37800,
+    "nii": 943200,
+    "retail": 2580000,
+    "marketMaker": 189000
+  },
+  "dates": {
+    "open": "2026-12-15",
+    "close": "2026-12-17",
+    "boa": "2026-12-18",
+    "refund": "2026-12-21",
+    "dematCredit": "2026-12-21",
+    "listing": "2026-12-22"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-10T23:29:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-10",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 194,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-10T22:33:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Bigshare Services Pvt.Ltd.",
+    "code": "BIGSHARE",
+    "email": "ipo@bigshareonline.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Dasra Healthcare IPO is a book-built issue of ₹72.75 crores. The issue is entirely a fresh issue of 37.50 lakh shares of ₹72.75 crore."
+      },
+      {
+        "type": "p",
+        "text": "Dasra Healthcare IPO opens for subscription on Dec 15, 2026 and closes on Dec 17, 2026. The allotment for the Dasra Healthcare IPO is expected to be finalized on Dec 18, 2026. Dasra Healthcare IPO will list on the NSE SME with a tentative listing date fixed as Dec 22, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Dasra Healthcare IPO is set issue price band at ₹184 to ₹194 per share. The lot size for an application is 600 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,32,800 (1,200 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (1,800 shares), amounting to ₹3,49,200."
+      },
+      {
+        "type": "p",
+        "text": "Mark Corporate Advisors Pvt.Ltd. was the book running lead manager and Bigshare Services Pvt.Ltd. was the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Dasra Healthcare IPO DRHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in March 2024, Dasra Healthcare Limited is a healthcare services company operating Krishna Hospital, a 150-bed multispecialty hospital in Bhilwara, Rajasthan. The Company provides comprehensive medical, surgical, diagnostic and emergency healthcare services, catering to patients from Bhilwara, South-East Rajasthan and adjoining regions. The hospital offers treatment across various specialties including Cardiology, Urology, Nephrology, Neurology, Oncology, Orthopaedics, Gynaecology & Obstetrics, Paediatrics, General Medicine and General Surgery."
+      },
+      {
+        "type": "p",
+        "text": "The Company operates Krishna Hospital as its business unit, which is equipped with advanced medical and diagnostic facilities including Cath Lab, CT Scan, Echo Cardiography, ECG, Colour Doppler, Dialysis, Endoscopy, Lithotripsy, Laparoscopic and Laser Surgery, along with SICU, MICU, CCU, NICU and PICU facilities. The hospital also provides 24-hour emergency care, radiology, laboratory, pharmacy and ambulance services and has an in-house oxygen plant, power backup and solar rooftop power facility."
+      },
+      {
+        "type": "p",
+        "text": "Dasra Healthcare serves patients through a team of qualified doctors and healthcare professionals, and is associated with government agencies, corporates, insurance companies and healthcare schemes including ESIC, RGHS and MAA. The hospital is ISO 9001:2015 certified and has applied for NABH accreditation."
+      },
+      {
+        "type": "p",
+        "text": "As of the date of the Draft Red Herring Prospectus, the Company had 32 doctors and 111 permanent employees across various functions."
+      },
+      {
+        "type": "h",
+        "text": "Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Clinical excellence and affordable healthcare services."
+      },
+      {
+        "type": "li",
+        "text": "Ability to attract and retain qualified doctors and medical professionals."
+      },
+      {
+        "type": "li",
+        "text": "150-bed multispecialty hospital with comprehensive healthcare facilities."
+      },
+      {
+        "type": "li",
+        "text": "Advanced diagnostic, surgical and critical care infrastructure."
+      },
+      {
+        "type": "li",
+        "text": "Established presence in Bhilwara and adjoining regions."
+      },
+      {
+        "type": "li",
+        "text": "Association with government healthcare schemes, corporates, insurance companies and TPA providers."
+      },
+      {
+        "type": "li",
+        "text": "24-hour emergency, diagnostic, pharmacy and ambulance services."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Alps Digital Devices Limited is engaged in the distribution and wholesale supply of digital devices and accessories across Kerala, Tamil Nadu and the Union Territory of Puducherry. The Company operates as a regional distributor and stockist of a leading global digital device manufacturer, offering a comprehensive range of products, including smartphones, laptops, computers, tablets, smartwatches, earphones, headphones, charging and connectivity accessories, and other related products. It also provides extended warranty and service packages. Its distribution business primarily caters to the general trade segment, serving independent retailers, mobile phone stores, consumer electronics dealers and traditional retail outlets."
+      },
+      {
+        "type": "p",
+        "text": "The Company has progressively expanded its geographical presence across its designated markets. Initially commencing operations in select districts of Kerala, it subsequently established a wider distribution network across the state. In 2023, the Company entered Tamil Nadu, initially covering districts such as Coimbatore, Madurai and Tiruppur, followed by further expansion into other districts of Tamil Nadu and Puducherry in 2024. As of March 31, 2026, its operations were supported by a registered office in Kochi, Kerala, and seven branch offices, serving approximately 1,100 active customers across 54 districts."
+      },
+      {
+        "type": "p",
+        "text": "The Company operates through an asset-light distribution model, leveraging established procurement arrangements and an extensive multi-tier retail network. Its B2B distribution operations enable it to supply products to retailers across Tier I to Tier V cities within its authorised territories. The Company has also received various recognitions from its Principal for its contribution to smartphone distribution, including the 'JAZBAA' Champion Award, 'Experience Champion' recognition in 2024 and the 'JIGAR' Revenue Champ Award in 2026."
+      },
+      {
+        "type": "p",
+        "text": "As of March 31, 2026, the Company employed 87 personnel across various business and operational functions. Its business is supported by experienced Promoters, key managerial personnel, established distribution rights and a well-developed network of retailers across its operating regions."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Asset-light business model supported by an established distribution framework."
+      },
+      {
+        "type": "li",
+        "text": "Consistent financial performance and business growth."
+      },
+      {
+        "type": "li",
+        "text": "Established procurement arrangements with its Principal."
+      },
+      {
+        "type": "li",
+        "text": "Extensive retailer network and strong market reach."
+      },
+      {
+        "type": "li",
+        "text": "Geographical presence across Kerala, Tamil Nadu and Puducherry."
+      },
+      {
+        "type": "li",
+        "text": "Established distribution rights supported by a multi-tier distribution network."
+      }
+    ],
+    "promoters": "Kailash Chandra Kabra, Sangeeta Kabra, Prateek Kabra",
+    "promoterHoldingPre": 100,
+    "promoterHoldingPost": 67.19,
+    "address": "3 rd Floor, Krishna Hospital,, Devriya Balaji Road,, R C Vyas Colony,, Bhilwara, Rajasthan",
+    "phone": "9166149166",
+    "email": "info@dasrahealthcare.com",
+    "website": "https://dasrahealthcare.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 42.77,
+      "debtEquity": 1.16,
+      "ronw": 42.77,
+      "priceToBook": 4.19,
+      "nav": 46.35
+    },
+    {
+      "asOf": "2026-09-30",
+      "roe": 19.3,
+      "debtEquity": 1.06,
+      "ronw": 19.3,
+      "priceToBook": 3.38,
+      "nav": 57.44
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          52.77
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          51.13
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          11.29
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          18.93
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          20.37
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          12.69
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          24.01
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Towards the purchase of capital equipment for the Existing Hospital",
+      "amountCr": 10.9
+    },
+    {
+      "text": "To undertake renovation and interior of existing Hospital",
+      "amountCr": 7.15
+    },
+    {
+      "text": "Funding the working capital requirement of the Company",
+      "amountCr": 6
+    },
+    {
+      "text": "Pre-payment / repayment of Bank Loans",
+      "amountCr": 21
+    },
+    {
+      "text": "General Corporate Purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 45.05
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Dasra Healthcare Limited",
+        "19.83",
+        "19.83",
+        "46.35",
+        "",
+        "42.77",
+        "",
+        "Restated"
+      ],
+      [
+        "Asarfi Hospital Ltd.",
+        "8.68",
+        "8.68",
+        "50.06",
+        "18.80",
+        "17.33",
+        "3.26",
+        "Standalone"
+      ],
+      [
+        "Sangani Hospitals Ltd.",
+        "1.74",
+        "1.74",
+        "27.93",
+        "33.33",
+        "6.23",
+        "2.15",
+        "Standalone"
+      ],
+      [
+        "Aashka Hospitals Ltd.",
+        "1.43",
+        "1.43",
+        "44.13",
+        "69.08",
+        "3.23",
+        "2.23",
+        "Standalone"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/sshetye_01102025182641_DasraDRHP.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/dasra-healthcare-ipo/1680/",
+    "updated": "Dec 10th 2026 10:33 PM",
+    "gmpUpdatedAt": "2026-12-10T23:29:00+05:30"
+  }
+}

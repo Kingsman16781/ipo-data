@@ -6,7 +6,7 @@
   "companyName": "Integris Medtech Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "allotted",
+  "status": "listed",
   "rating": 1,
   "sector": "Medical Equipment & Supplies",
   "issue": {
@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
-    "current": 3.5,
-    "pct": 0.74,
-    "low": 3.5,
+    "current": 12,
+    "pct": 2.54,
+    "low": 3.75,
     "high": 45,
-    "estListing": 476.5,
-    "estProfitPerLot": 108.5,
-    "updatedAt": "2026-12-09T21:02:00+05:30",
+    "estListing": 485,
+    "estProfitPerLot": 372,
+    "updatedAt": "2026-12-10T23:37:00+05:30",
     "trend": {
       "direction": "Downward",
       "first": 45,
-      "last": 3,
-      "change": -42,
+      "last": 12,
+      "change": -33,
       "range": 42,
-      "upPct": 11.11,
-      "downPct": 77.78,
-      "sessions": 10
+      "upPct": 20,
+      "downPct": 70,
+      "sessions": 11
     },
     "history": [
       {
@@ -176,12 +176,21 @@
       },
       {
         "date": "2026-12-09",
-        "gmp": 3.5,
-        "gmpPct": 0.74,
-        "estListing": 476.5,
-        "estProfitPerLot": 108.5,
+        "gmp": 3.75,
+        "gmpPct": 0.79,
+        "estListing": 476.75,
+        "estProfitPerLot": 116.25,
         "sauda": "100",
-        "updatedAt": "2026-12-09T21:37:00+05:30"
+        "updatedAt": "2026-12-09T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-10",
+        "gmp": 12,
+        "gmpPct": 2.54,
+        "estListing": 485,
+        "estProfitPerLot": 372,
+        "sauda": "300",
+        "updatedAt": "2026-12-10T22:37:00+05:30"
       }
     ]
   },
@@ -278,7 +287,8 @@
     }
   },
   "listing": {
-    "nseSymbol": "INTEGRIS"
+    "nseSymbol": "INTEGRIS",
+    "isin": "INE05GT01023"
   },
   "registrar": {
     "name": "Kfin Technologies Ltd.",
@@ -561,7 +571,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-    "updated": "Dec 9th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
+    "updated": "Dec 10th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
   }
 }

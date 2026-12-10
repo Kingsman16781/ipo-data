@@ -1,0 +1,378 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2514,
+  "name": "Alps Digital Devices",
+  "companyName": "Alps Digital Devices Ltd.",
+  "category": "SME",
+  "exchange": "NSE SME",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Consumer Electronics",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 112,
+    "priceHigh": 118,
+    "faceValue": 10,
+    "lot": 1200,
+    "sizeCr": 56.75,
+    "freshCr": 53.86,
+    "totalShares": 4809600,
+    "marketCapCr": 210.15,
+    "peIssue": 9.28,
+    "pePostIssue": 5.64,
+    "eps": 12.72,
+    "epsPostIssue": 20.91
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 2400,
+      "lots": 2,
+      "amount": 283200
+    },
+    "retailMax": {
+      "shares": 2400,
+      "lots": 2,
+      "amount": 283200
+    },
+    "sHniMin": {
+      "shares": 3600,
+      "lots": 3,
+      "amount": 424800
+    },
+    "bHniMin": {
+      "shares": 9600,
+      "lots": 8,
+      "amount": 1132800
+    }
+  },
+  "reservation": {
+    "nii": 687600,
+    "sNii": 230400,
+    "bNii": 457200,
+    "retail": 1598400,
+    "marketMaker": 244800
+  },
+  "dates": {
+    "anchorBid": "2026-12-14",
+    "open": "2026-12-15",
+    "close": "2026-12-17",
+    "boa": "2026-12-18",
+    "refund": "2026-12-21",
+    "dematCredit": "2026-12-21",
+    "listing": "2026-12-22",
+    "anchorLockIn50": "2027-01-17",
+    "anchorLockInRest": "2027-03-18"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-10T23:34:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-10",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 118,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-10T22:36:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Cameo Corporate Services Ltd.",
+    "code": "CAMEO",
+    "email": "priya@cameoindia.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Alps Digital Devices IPO is a book-built issue of ₹56.75 crores. The issue is entirely a fresh issue of 48.10 lakh shares of ₹56.75 crore."
+      },
+      {
+        "type": "p",
+        "text": "Alps Digital Devices IPO opens for subscription on Dec 15, 2026 and closes on Dec 17, 2026. The allotment for the Alps Digital Devices IPO is expected to be finalized on Dec 18, 2026. Alps Digital Devices IPO will list on the NSE SME with a tentative listing date fixed as Dec 22, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Alps Digital Devices IPO is set issue price band at ₹112 to ₹118 per share. The lot size for an application is 1,200 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,83,200 (2,400 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (3,600 shares), amounting to ₹4,24,800."
+      },
+      {
+        "type": "p",
+        "text": "Indcap Advisors Pvt.ltd. is the book running lead manager and Cameo Corporate Services Ltd. is the registrar of the issue. The Market Maker of the company is Hem Finlease Pvt.Ltd."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Alps Digital Devices IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated on January 31, 2014, Alps Digital Devices Limited is engaged in the distribution and stockist business of consumer electronics and digital devices in Kerala, Tamil Nadu and the Union Territory of Puducherry. It operates as a Regional Distributor and Stockist for a leading global digital device manufacturer, distributing its products through the general trade channel. The Company's product portfolio includes smartphones, laptops, desktop computers, tablets, smartwatches, earphones, headphones, charging and connectivity accessories, other electronic accessories and extended warranty packages. Its distribution operations cater to independent retailers, mobile phone stores, consumer electronics dealers and other traditional retail channels across Tier I to Tier V cities in its designated territories. In addition to product distribution, the Company facilitates the sale of extended service and warranty packages, which are independently administered and fulfilled by a third-party service provider."
+      },
+      {
+        "type": "p",
+        "text": "The Company follows a business-to-business (“B2B”) distribution model, procuring products from authorised distributors of its Principal and supplying them to its network of retailers. It has gradually expanded its geographical presence from Kerala to Tamil Nadu in 2023 and subsequently to additional districts of Tamil Nadu and Puducherry in 2024. Its distribution operations are supported by nine branch offices and a network of retailers across 54 districts. The Company also facilitates access to channel financing through third-party financing platforms, enabling eligible retailers to manage working capital requirements and maintain product inventory."
+      },
+      {
+        "type": "p",
+        "text": "The Company has developed an established distribution network and customer base, with more than 1,280 active customers during the six months ended September 30, 2026. Its distribution reach is supported by long-standing retailer relationships and recognition from its Principal, including the “JAZBAA” Champion Award, the Experience Champion recognition in 2024 and the “JIGAR” Revenue Champ Award in 2026."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, the Company had 144 employees across sales and marketing, accounts and finance, administration and operations, human resources, management, legal and compliance, and security and housekeeping."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Wide Retail Reach Across Tier I to Tier V Cities."
+      },
+      {
+        "type": "li",
+        "text": "Strong Retailer Relationships and Growing Active Customer Base."
+      },
+      {
+        "type": "li",
+        "text": "Asset-Light Business Model Focused on General Trade Distribution."
+      },
+      {
+        "type": "li",
+        "text": "Established Procurement Arrangements Through Authorised Distributors."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Product Portfolio Across Smartphones, Computers, Wearables and Accessories."
+      },
+      {
+        "type": "li",
+        "text": "Branch Network and Logistics Infrastructure Supporting Timely Product Distribution."
+      },
+      {
+        "type": "li",
+        "text": "Channel Financing Support Facilitating Retailer Growth and Inventory Management."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Alps Digital Devices Limited is engaged in the distribution and wholesale supply of digital devices and accessories across Kerala, Tamil Nadu and the Union Territory of Puducherry. The Company operates as a regional distributor and stockist of a leading global digital device manufacturer, offering a comprehensive range of products, including smartphones, laptops, computers, tablets, smartwatches, earphones, headphones, charging and connectivity accessories, and other related products. It also provides extended warranty and service packages. Its distribution business primarily caters to the general trade segment, serving independent retailers, mobile phone stores, consumer electronics dealers and traditional retail outlets."
+      },
+      {
+        "type": "p",
+        "text": "The Company has progressively expanded its geographical presence across its designated markets. Initially commencing operations in select districts of Kerala, it subsequently established a wider distribution network across the state. In 2023, the Company entered Tamil Nadu, initially covering districts such as Coimbatore, Madurai and Tiruppur, followed by further expansion into other districts of Tamil Nadu and Puducherry in 2024. As of March 31, 2026, its operations were supported by a registered office in Kochi, Kerala, and seven branch offices, serving approximately 1,100 active customers across 54 districts."
+      },
+      {
+        "type": "p",
+        "text": "The Company operates through an asset-light distribution model, leveraging established procurement arrangements and an extensive multi-tier retail network. Its B2B distribution operations enable it to supply products to retailers across Tier I to Tier V cities within its authorised territories. The Company has also received various recognitions from its Principal for its contribution to smartphone distribution, including the 'JAZBAA' Champion Award, 'Experience Champion' recognition in 2024 and the 'JIGAR' Revenue Champ Award in 2026."
+      },
+      {
+        "type": "p",
+        "text": "As of March 31, 2026, the Company employed 87 personnel across various business and operational functions. Its business is supported by experienced Promoters, key managerial personnel, established distribution rights and a well-developed network of retailers across its operating regions."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Asset-light business model supported by an established distribution framework."
+      },
+      {
+        "type": "li",
+        "text": "Consistent financial performance and business growth."
+      },
+      {
+        "type": "li",
+        "text": "Established procurement arrangements with its Principal."
+      },
+      {
+        "type": "li",
+        "text": "Extensive retailer network and strong market reach."
+      },
+      {
+        "type": "li",
+        "text": "Geographical presence across Kerala, Tamil Nadu and Puducherry."
+      },
+      {
+        "type": "li",
+        "text": "Established distribution rights supported by a multi-tier distribution network."
+      }
+    ],
+    "promoters": "George Thomas, Geela George",
+    "promoterHoldingPre": 100,
+    "promoterHoldingPost": 72.99,
+    "address": "Door No. Old No 28/73-A, G-63 (New Door No. 55/849/A), Elders Forum Road, Panampilly Nagar, Ernakulam, Kerala",
+    "phone": "99958 00798",
+    "email": "cs@alpsd.com",
+    "website": "https://alpsd.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 59.28,
+      "roce": 31.11,
+      "debtEquity": 1.17,
+      "ronw": 45.73,
+      "patMargin": 1.43,
+      "ebitdaMargin": 2,
+      "priceToBook": 4.24,
+      "nav": 27.81
+    },
+    {
+      "asOf": "2026-09-30",
+      "roe": 40.94,
+      "roce": 31.08,
+      "debtEquity": 0.51,
+      "ronw": 33.99,
+      "patMargin": 1.84,
+      "ebitdaMargin": 2.44,
+      "priceToBook": 2.8,
+      "nav": 42.13
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Sep 2026",
+        "date": "2026-09-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          143.13,
+          107.65,
+          104.53,
+          74.42
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          1010.69,
+          1160.76,
+          684.93,
+          587.05
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          18.62,
+          16.53,
+          7.77,
+          6.59
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          24.62,
+          23.15,
+          12.95,
+          10.25
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          54.77,
+          36.16,
+          19.63,
+          10.87
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          41.77,
+          35.16,
+          18.63,
+          10.86
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          27.96,
+          42.13,
+          27.84,
+          15.87
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "To meet working capital requirements",
+      "amountCr": 43.5
+    },
+    {
+      "text": "General Corporate Purpose"
+    },
+    {
+      "text": "Total",
+      "amountCr": 43.5
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "P/E (x)",
+      "RoNW (%)",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Alps Digital Devices Ltd.",
+        "12.72",
+        "12.72",
+        "",
+        "45.73",
+        ""
+      ],
+      [
+        "Hp Telecom India Ltd.",
+        "21.39",
+        "21.39",
+        "33.42",
+        "25.25",
+        ""
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/AD_IPO_7818_30092026183839.zip",
+    "rhp": "https://hemadmin.hemsecurities.com/images/Files/offer/3274.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/alps-digital-devices-ipo/2514/",
+    "updated": "Dec 10th 2026 10:36 PM",
+    "gmpUpdatedAt": "2026-12-10T23:34:00+05:30"
+  }
+}

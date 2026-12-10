@@ -20,16 +20,16 @@
   "gmp": {
     "low": 0,
     "high": 0,
-    "updatedAt": "2026-12-09T05:55:00+05:30",
+    "updatedAt": "2026-12-10T05:55:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "gmp": 0,
         "gmpPct": 0,
-        "updatedAt": "2026-12-09T05:55:00+05:30"
+        "updatedAt": "2026-12-10T05:55:00+05:30"
       }
     ]
   },
@@ -110,47 +110,39 @@
     "business": [
       {
         "type": "p",
-        "text": "Svatantra Microfin Limited is a non-banking financial company–microfinance institution (NBFC-MFI) engaged in extending financial services to underserved and low-income communities across India. Its core business revolves around providing microfinance loans through the Joint Liability Group (JLG) model, primarily catering to women borrowers in rural and semi-urban regions. The Company also offers individual lending products to selected borrowers outside the JLG framework through a separate credit assessment and underwriting process. In addition, its subsidiary, SMHFCL, operates in the secured housing finance segment."
+        "text": "Svatantra Microfin Limited is an NBFC-MFI focused on providing financial services to economically weaker and underserved borrowers across India, primarily through the Joint Liability Group (JLG) lending model, with a strong focus on women borrowers in rural and semi-urban areas. The Company also provides individual loans and operates a secured housing finance business through its subsidiary, SMHFCL."
       },
       {
         "type": "p",
-        "text": "The Company has established a widespread and diversified business network across India, supported by a technology-driven phygital operating framework. Its integrated platform facilitates various stages of lending, including customer sourcing, credit evaluation, loan disbursement and repayment collections. A customer-focused lending strategy, structured risk management practices and established collection infrastructure enable the Company to maintain operational efficiency and manage asset quality across different economic cycles. Its established relationships with financial institutions, favourable credit ratings and access to competitively priced funding further strengthen its business operations."
-      },
-      {
-        "type": "p",
-        "text": "As of March 31, 2026, the Company employed a total workforce of 26,835 people, comprising 24,594 employees at Svatantra Microfin Limited and 2,241 employees at its subsidiary, SMHFCL. The employees support multiple operational and corporate functions, including business operations, collections, internal audit, credit assessment, quality assurance, human resources, information technology, risk management, finance and legal services."
-      },
-      {
-        "type": "h",
-        "text": "Strengths"
+        "text": "The Company has a geographically diversified pan-India network supported by a technology-enabled and phygital operating model covering borrower acquisition, credit assessment, loan disbursement and collections. Its borrower-centric approach, strong risk management practices, established lender relationships and competitive borrowing costs support its business operations and asset quality."
       },
       {
         "type": "li",
-        "text": "Positioned as India's second-largest NBFC-MFI, with a strong track record of business expansion and growth."
+        "text": "Large-scale NBFC-MFI business with a geographically diversified network."
       },
       {
         "type": "li",
-        "text": "Established institutional backing from reputed investors, supported by an experienced leadership and management team."
+        "text": "Strong institutional investor backing and experienced management team."
       },
       {
         "type": "li",
-        "text": "Extensive geographical reach through a diversified microfinance distribution network across India."
+        "text": "Focus on women borrowers and underserved rural and semi-urban markets."
       },
       {
         "type": "li",
-        "text": "Sound asset quality supported by customised borrower-focused lending solutions and disciplined credit and risk management practices."
+        "text": "Robust asset quality supported by risk management and collection mechanisms."
       },
       {
         "type": "li",
-        "text": "Access to competitive funding costs, supported by strong credit ratings and long-standing relationships with lending institutions."
+        "text": "Competitive borrowing costs backed by strong credit ratings and lender relationships."
       },
       {
         "type": "li",
-        "text": "Technology-driven phygital infrastructure that enhances operational productivity, customer reach and business scalability."
+        "text": "Technology-enabled and scalable phygital operating model."
       },
       {
         "type": "li",
-        "text": "Demonstrated business and financial resilience through different economic and operating environments."
+        "text": "Diversified lending portfolio, including individual loans and housing finance."
       }
     ],
     "promoters": "Ananyashree Birla, Antimatter Media Pvt.Ltd.",
@@ -311,7 +303,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
-    "updated": "Dec 9th 2026 05:55 AM",
-    "gmpUpdatedAt": "2026-12-09T05:55:00+05:30"
+    "updated": "Dec 10th 2026 05:55 AM",
+    "gmpUpdatedAt": "2026-12-10T05:55:00+05:30"
   }
 }

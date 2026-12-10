@@ -1,0 +1,376 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2363,
+  "name": "Meta Tech Ventures",
+  "companyName": "Meta Tech Ventures Ltd.",
+  "category": "SME",
+  "exchange": "BSE SME",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Other Telecom Services",
+  "issue": {
+    "type": "Fixed Price Issue",
+    "priceHigh": 77,
+    "finalPrice": 77,
+    "faceValue": 10,
+    "lot": 1600,
+    "sizeCr": 16.18,
+    "freshCr": 12.14,
+    "ofsCr": 3.23,
+    "totalShares": 2100800,
+    "marketCapCr": 61.24,
+    "peIssue": 11.56,
+    "pePostIssue": 11.27,
+    "eps": 6.66,
+    "epsPostIssue": 6.83
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 3200,
+      "lots": 2,
+      "amount": 246400
+    },
+    "retailMax": {
+      "shares": 3200,
+      "lots": 2,
+      "amount": 246400
+    },
+    "sHniMin": {
+      "shares": 4800,
+      "lots": 3,
+      "amount": 369600
+    },
+    "bHniMin": {
+      "shares": 14400,
+      "lots": 9,
+      "amount": 1108800
+    }
+  },
+  "reservation": {
+    "nii": 996800,
+    "retail": 998400,
+    "marketMaker": 105600
+  },
+  "dates": {
+    "open": "2026-12-15",
+    "close": "2026-12-17",
+    "boa": "2026-12-18",
+    "refund": "2026-12-21",
+    "dematCredit": "2026-12-21",
+    "listing": "2026-12-22"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-10T23:35:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-10",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 77,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-10T22:29:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Kfin Technologies Ltd.",
+    "code": "KFIN",
+    "email": "metatech.ipo@kfintech.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Meta Tech Ventures IPO is a fixed issue price of ₹16.18 crores. The issue is a combination of fresh issue of 16.82 lakh shares aggregating to ₹12.95 crores and offer for sale of 4.19 lakh shares aggregating to ₹3.23 crores."
+      },
+      {
+        "type": "p",
+        "text": "Meta Tech Ventures IPO opens for subscription on Dec 15, 2026 and closes on Dec 17, 2026. The allotment for the Meta Tech Ventures IPO is expected to be finalized on Dec 18, 2026. Meta Tech Ventures IPO will list on the BSE SME with a tentative listing date fixed as Dec 22, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Meta Tech Ventures IPO is set final issue price at ₹77 per share. The lot size for an application is 1,600 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,46,400 (3,200 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (4,800 shares), amounting to ₹3,69,600."
+      },
+      {
+        "type": "p",
+        "text": "Finshore Management Services Ltd. is the book running lead manager and Kfin Technologies Ltd. is the registrar of the issue. The Market Maker of the company is Anant Securities Pvt.Ltd."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Meta Tech Ventures IPO DRHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in December 2018, Meta Tech Ventures Limited is an Indian technology-driven company operating in the EdTech and Communication Technology (CommTech) sectors through its two core divisions—Study At Home and LeminAi. The company provides online education, digital learning solutions, SaaS-based customer communication platforms, AI-powered automation, and CPaaS services for students, businesses, and institutions."
+      },
+      {
+        "type": "p",
+        "text": "The Study At Home division offers e-learning courses, e-books, digital study materials, online test series, mock examinations, and educational support services across professional education, finance, accounting, communication skills, and career development. The LeminAi division provides WhatsApp Business API, RCS messaging, chatbot solutions, workflow automation, and AI-powered customer engagement platforms for businesses."
+      },
+      {
+        "type": "p",
+        "text": "In 2024, the Company expanded its business activities by launching its “LeminAi” division, which focuses on providing technology-based communication solutions to businesses. Its services include WhatsApp Business API, RCS messaging, chatbot solutions, workflow automation, and customer engagement platforms. These solutions help businesses manage customer communication and automate various communication-related activities."
+      },
+      {
+        "type": "p",
+        "text": "The Company currently operates through two business divisions:"
+      },
+      {
+        "type": "li",
+        "text": "Study At Home: Provides online educational courses, recorded lectures, e-books, test series and professional and skill development learning programs."
+      },
+      {
+        "type": "li",
+        "text": "LeminAi: Provides SaaS-based communication solutions, including WhatsApp Business API services, RCS messaging, chatbots, workflow automation and AI-assisted customer engagement services."
+      },
+      {
+        "type": "p",
+        "text": "The Company operates through both Business-to-Consumer (B2C) and Business-to-Business (B2B) channels. Under its B2C segment, the Company offers courses through its Education OTT platform, covering academic subjects, competitive examinations and skill development programs across different disciplines."
+      },
+      {
+        "type": "p",
+        "text": "The company follows a scalable, technology-driven business model supported by experienced promoters and strong digital infrastructure. It has received several prestigious recognitions, including the National Startup Award 2021, and multiple industry awards for innovation in education technology."
+      },
+      {
+        "type": "p",
+        "text": "The Company uses various digital platforms, including its website, mobile application, YouTube channels, WhatsApp, Telegram, Instagram, Facebook, X (formerly Twitter), LinkedIn and Threads. These channels are used to share educational content, course details, examination updates, announcements and other learning-related information."
+      },
+      {
+        "type": "p",
+        "text": "As of December 2026, Meta Tech Ventures had 25 employees across marketing, technology, finance, operations, and secretarial functions."
+      },
+      {
+        "type": "h",
+        "text": "Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Integrated presence across EdTech and Communication Technology segments."
+      },
+      {
+        "type": "li",
+        "text": "Scalable and technology-driven business model."
+      },
+      {
+        "type": "li",
+        "text": "Strong customer engagement through digital platforms and AI-powered solutions."
+      },
+      {
+        "type": "li",
+        "text": "Experienced promoters with expertise in education technology and digital services."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Meta Tech Ventures Limited operates in the EdTech and Communication Technology sectors through two divisions: Study At Home and LeminAi ."
+      },
+      {
+        "type": "p",
+        "text": "Study At Home provides online courses, recorded lectures, e-books, digital study materials, mock tests and professional skill development programs. LeminAi offers SaaS-based communication solutions, including WhatsApp Business API, RCS messaging, chatbots, workflow automation and AI-powered customer engagement services."
+      },
+      {
+        "type": "p",
+        "text": "The company operates through B2C and B2B business models, serving students, businesses and institutions through digital platforms, websites and mobile applications."
+      },
+      {
+        "type": "li",
+        "text": "Presence across EdTech and Communication Technology segments."
+      },
+      {
+        "type": "li",
+        "text": "Diversified B2C and B2B business model."
+      },
+      {
+        "type": "li",
+        "text": "AI-powered communication and automation solutions."
+      },
+      {
+        "type": "li",
+        "text": "Digital platforms supporting scalable service delivery."
+      },
+      {
+        "type": "li",
+        "text": "Recognised for innovation, including the National Startup Award 2021."
+      }
+    ],
+    "promoters": "Raj Kumar Agrawal, Megha Agrawal",
+    "promoterHoldingPre": 89.68,
+    "promoterHoldingPost": 65.45,
+    "address": "D63/6B- 61, Shivaji Nagar Colony, Mahmoorganj, Varanasi, Uttar Pradesh",
+    "phone": "8881045200",
+    "email": "compliance@metatechventures.com",
+    "website": "https://metatechventures.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 38.34,
+      "roce": 53.26,
+      "ronw": 38.34,
+      "patMargin": 27.55,
+      "ebitdaMargin": 46.31,
+      "priceToBook": 4.45,
+      "nav": 17.31
+    },
+    {
+      "asOf": "2026-06-10",
+      "roe": 11.13,
+      "roce": 15.09,
+      "ronw": 11.13,
+      "patMargin": 40.55,
+      "ebitdaMargin": 67.12,
+      "priceToBook": 3.95,
+      "nav": 19.47
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          13.27,
+          12.76,
+          7.54,
+          6
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          3.35,
+          15.1,
+          10.35,
+          5.65
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          1.36,
+          4.18,
+          1.24,
+          0.1
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          2.23,
+          6.89,
+          2.48,
+          0.63
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          12.21,
+          10.86,
+          6.78,
+          5.56
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          5.94,
+          4.61,
+          6.76,
+          5.53
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Capital Expenditure",
+      "amountCr": 9.51
+    },
+    {
+      "text": "General Corporate Purpose",
+      "amountCr": 1.84
+    },
+    {
+      "text": "Total",
+      "amountCr": 11.34
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Meta Tech Ventures Limited",
+        "6.64",
+        "17.31",
+        "11.60",
+        "38.34",
+        "4.53",
+        "Restated"
+      ],
+      [
+        "Route Mobile Ltd.",
+        "21.39",
+        "210.33",
+        "19.31",
+        "10.17",
+        "1.98",
+        ""
+      ],
+      [
+        "Veranda Learning Solutions Ltd.",
+        "-0.10",
+        "126.61",
+        "-244.40",
+        "-0.08",
+        "1.06",
+        ""
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://www.bsesme.com/download/367627/SME_IPO%20InPrinciple/IP_2_DP_MetaTech_BSE_30072026_20260731011811.pdf",
+    "prospectus": "https://www.chittorgarh.net/reports/ipo_notes/metatech_venturesprospectus.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/",
+    "updated": "Dec 10th 2026 10:29 PM",
+    "gmpUpdatedAt": "2026-12-10T23:35:00+05:30"
+  }
+}

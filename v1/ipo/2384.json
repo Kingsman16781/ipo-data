@@ -6,13 +6,14 @@
   "companyName": "Vishwas Refoils & Consumer Ltd.",
   "category": "SME",
   "exchange": "BSE SME",
-  "status": "allotted",
+  "status": "listed",
   "rating": 1,
   "sector": "Edible Oil",
   "issue": {
     "type": "Book Build Issue",
     "priceLow": 85,
     "priceHigh": 90,
+    "finalPrice": 90,
     "faceValue": 10,
     "lot": 1600,
     "sizeCr": 25.78,
@@ -63,8 +64,8 @@
     "refund": "2026-12-09",
     "dematCredit": "2026-12-09",
     "listing": "2026-12-10",
-    "anchorLockIn50": "2027-01-07",
-    "anchorLockInRest": "2027-03-08"
+    "anchorLockIn50": "2027-01-06",
+    "anchorLockInRest": "2027-03-07"
   },
   "gmp": {
     "current": 2.5,
@@ -73,16 +74,16 @@
     "high": 5,
     "estListing": 92.5,
     "estProfitPerLot": 4000,
-    "updatedAt": "2026-12-09T21:02:00+05:30",
+    "updatedAt": "2026-12-10T09:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 5,
       "last": 2,
       "change": -3,
       "range": 4,
-      "upPct": 9.09,
-      "downPct": 18.18,
-      "sessions": 12
+      "upPct": 8.33,
+      "downPct": 16.67,
+      "sessions": 13
     },
     "history": [
       {
@@ -194,7 +195,16 @@
         "estListing": 92.5,
         "estProfitPerLot": 4000,
         "sauda": "3000",
-        "updatedAt": "2026-12-09T21:37:00+05:30"
+        "updatedAt": "2026-12-09T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-10",
+        "gmp": 2.5,
+        "gmpPct": 2.78,
+        "estListing": 92.5,
+        "estProfitPerLot": 4000,
+        "sauda": "3000",
+        "updatedAt": "2026-12-10T09:37:00+05:30"
       }
     ]
   },
@@ -291,6 +301,8 @@
     }
   },
   "listing": {
+    "price": 96,
+    "gainPct": 6.67,
     "nseSymbol": "VRCL",
     "isin": "INE0Q8001010"
   },
@@ -308,11 +320,11 @@
       },
       {
         "type": "p",
-        "text": "Vishwas Refoils & Consumer IPO bidding started from Dec 3, 2026 and ended on Dec 7, 2026. The allotment for Vishwas Refoils & Consumer IPO was finalized on Dec 8, 2026. Vishwas Refoils & Consumer IPO will list on the BSE SME with a tentative listing date fixed as Dec 10, 2026."
+        "text": "Vishwas Refoils & Consumer IPO bidding started from Dec 3, 2026 and ended on Dec 7, 2026. The allotment for Vishwas Refoils & Consumer IPO was finalized on Dec 8, 2026. The shares got listed on the BSE SME on Dec 10, 2026."
       },
       {
         "type": "p",
-        "text": "Vishwas Refoils & Consumer IPO is set issue price band at ₹85 to ₹90 per share. The lot size for an application is 1,600 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,88,000 (3,200 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (4,800 shares), amounting to ₹4,32,000."
+        "text": "Vishwas Refoils & Consumer IPO is set final issue price at ₹90 per share. The lot size for an application is 1,600 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,88,000 (3,200 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (4,800 shares), amounting to ₹4,32,000."
       },
       {
         "type": "p",
@@ -607,7 +619,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
-    "updated": "Dec 9th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
+    "updated": "Dec 10th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-10T09:37:00+05:30"
   }
 }

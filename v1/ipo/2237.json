@@ -6,7 +6,7 @@
   "companyName": "Gujarat Victory Forging Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "open",
+  "status": "allotted",
   "rating": 1,
   "sector": "Copper",
   "issue": {
@@ -78,16 +78,16 @@
     "high": 19,
     "estListing": 152.5,
     "estProfitPerLot": 49,
-    "updatedAt": "2026-12-09T21:02:00+05:30",
+    "updatedAt": "2026-12-10T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
       "last": 0,
       "change": -10,
       "range": 19,
-      "upPct": 28.57,
-      "downPct": 57.14,
-      "sessions": 8
+      "upPct": 25,
+      "downPct": 50,
+      "sessions": 9
     },
     "history": [
       {
@@ -162,7 +162,15 @@
         "estListing": 152.5,
         "estProfitPerLot": 49,
         "sub": 2.98,
-        "updatedAt": "2026-12-09T21:37:00+05:30"
+        "updatedAt": "2026-12-09T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-10",
+        "gmp": 0.5,
+        "gmpPct": 0.33,
+        "estListing": 152.5,
+        "estProfitPerLot": 49,
+        "updatedAt": "2026-12-10T22:37:00+05:30"
       }
     ]
   },
@@ -549,7 +557,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-    "updated": "Dec 9th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
+    "updated": "Dec 10th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
   }
 }

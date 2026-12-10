@@ -6,7 +6,7 @@
   "companyName": "Oravel Stays Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
+  "status": "open",
   "rating": 1,
   "sector": "Hotels & Resorts",
   "issue": {
@@ -63,25 +63,25 @@
     "anchorLockInRest": "2027-03-16"
   },
   "gmp": {
-    "current": 0.35,
-    "pct": 2.69,
-    "low": 0.35,
-    "high": 0.35,
-    "estListing": 13.35,
-    "estProfitPerLot": 403.55,
-    "updatedAt": "2026-12-09T21:02:00+05:30",
+    "current": 0.6,
+    "pct": 4.62,
+    "low": 0.6,
+    "high": 0.6,
+    "estListing": 13.6,
+    "estProfitPerLot": 749.45,
+    "updatedAt": "2026-12-10T23:35:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-09",
-        "gmp": 0.35,
-        "gmpPct": 2.69,
-        "estListing": 13.35,
-        "estProfitPerLot": 403.55,
-        "sauda": "300",
-        "updatedAt": "2026-12-09T21:36:00+05:30"
+        "date": "2026-12-10",
+        "gmp": 0.65,
+        "gmpPct": 5,
+        "estListing": 13.65,
+        "estProfitPerLot": 749.45,
+        "sauda": "600",
+        "updatedAt": "2026-12-10T22:32:00+05:30"
       }
     ]
   },
@@ -377,7 +377,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
-    "updated": "Dec 9th 2026 09:36 PM",
-    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
+    "updated": "Dec 10th 2026 10:32 PM",
+    "gmpUpdatedAt": "2026-12-10T23:35:00+05:30"
   }
 }

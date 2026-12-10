@@ -6,7 +6,7 @@
   "companyName": "Atomberg Technologies Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
+  "status": "open",
   "rating": 4,
   "sector": "Consumer Electronics",
   "issue": {
@@ -64,22 +64,22 @@
     "anchorLockInRest": "2027-03-16"
   },
   "gmp": {
-    "current": 29,
-    "pct": 22.83,
+    "current": 40,
+    "pct": 31.5,
     "low": 25.5,
-    "high": 29,
-    "estListing": 156,
-    "estProfitPerLot": 3422,
-    "updatedAt": "2026-12-09T21:02:00+05:30",
+    "high": 40,
+    "estListing": 167,
+    "estProfitPerLot": 4838,
+    "updatedAt": "2026-12-10T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 25,
-      "last": 29,
-      "change": 4,
-      "range": 4,
+      "last": 41,
+      "change": 16,
+      "range": 16,
       "upPct": 100,
       "downPct": 0,
-      "sessions": 2
+      "sessions": 3
     },
     "history": [
       {
@@ -98,7 +98,16 @@
         "estListing": 156,
         "estProfitPerLot": 3422,
         "sauda": "2600",
-        "updatedAt": "2026-12-09T21:37:00+05:30"
+        "updatedAt": "2026-12-09T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-10",
+        "gmp": 41,
+        "gmpPct": 32.28,
+        "estListing": 168,
+        "estProfitPerLot": 4838,
+        "sauda": "3700",
+        "updatedAt": "2026-12-10T22:37:00+05:30"
       }
     ]
   },
@@ -363,7 +372,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
-    "updated": "Dec 9th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
+    "updated": "Dec 10th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
   }
 }

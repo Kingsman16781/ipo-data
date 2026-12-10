@@ -6,7 +6,7 @@
   "companyName": "Lalbaba Engineering Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
+  "status": "open",
   "rating": 3,
   "sector": "Industrial Products",
   "issue": {
@@ -48,6 +48,14 @@
       "amount": 1004360
     }
   },
+  "reservation": {
+    "qib": 4835002,
+    "anchor": 6874405,
+    "nii": 3437203,
+    "sNii": 1145734,
+    "bNii": 2291469,
+    "retail": 8020140
+  },
   "dates": {
     "anchorBid": "2026-12-09",
     "open": "2026-12-10",
@@ -60,22 +68,22 @@
     "anchorLockInRest": "2027-03-15"
   },
   "gmp": {
-    "current": 75,
-    "pct": 17.77,
+    "current": 83,
+    "pct": 19.67,
     "low": 29,
-    "high": 75,
-    "estListing": 497,
-    "estProfitPerLot": 2275,
-    "updatedAt": "2026-12-09T21:02:00+05:30",
+    "high": 83,
+    "estListing": 505,
+    "estProfitPerLot": 2940,
+    "updatedAt": "2026-12-10T23:37:00+05:30",
     "trend": {
-      "direction": "Upward",
+      "direction": "Strong Upward",
       "first": 29,
-      "last": 65,
-      "change": 36,
-      "range": 36,
+      "last": 84,
+      "change": 55,
+      "range": 55,
       "upPct": 100,
       "downPct": 0,
-      "sessions": 3
+      "sessions": 4
     },
     "history": [
       {
@@ -103,9 +111,100 @@
         "estListing": 487,
         "estProfitPerLot": 2275,
         "sauda": "1700",
-        "updatedAt": "2026-12-09T21:37:00+05:30"
+        "updatedAt": "2026-12-09T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-10",
+        "gmp": 84,
+        "gmpPct": 19.91,
+        "estListing": 506,
+        "estProfitPerLot": 2940,
+        "sauda": "2200",
+        "sub": 0.41,
+        "updatedAt": "2026-12-10T22:37:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.41,
+    "asOf": "2026-12-10T17:07:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0.06,
+        "offered": 4835002,
+        "bid": 312340,
+        "amountCr": 13.18
+      },
+      {
+        "key": "nii",
+        "times": 0.65,
+        "offered": 3437203,
+        "bid": 2221065,
+        "amountCr": 93.73
+      },
+      {
+        "key": "bNii",
+        "times": 0.54,
+        "offered": 2291469,
+        "bid": 1233785,
+        "amountCr": 52.07
+      },
+      {
+        "key": "sNii",
+        "times": 0.86,
+        "offered": 1145734,
+        "bid": 987280,
+        "amountCr": 41.66
+      },
+      {
+        "key": "retail",
+        "times": 0.51,
+        "offered": 8020140,
+        "bid": 4083310,
+        "amountCr": 172.32
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-10",
+        "sub": 0.41,
+        "qib": 0.06,
+        "nii": 0.65,
+        "retail": 0.51
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 505,
+          "reserved": 4676,
+          "times": 0.11
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 1913,
+          "reserved": 2338,
+          "times": 0.82
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 100889,
+          "reserved": 229147,
+          "times": 0.44
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 103944,
+      "asOf": "2026-12-10T17:05:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "LALBABA"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
@@ -120,7 +219,7 @@
       },
       {
         "type": "p",
-        "text": "Lalbaba Engineering IPO opens for subscription on Dec 10, 2026 and closes on Dec 14, 2026. The allotment for the Lalbaba Engineering IPO is expected to be finalized on Dec 15, 2026. Lalbaba Engineering IPO will list on NSE and BSE with a tentative listing date fixed as Dec 17, 2026."
+        "text": "Lalbaba Engineering IPO bidding opened for subscription on Dec 10, 2026 and will close on Dec 14, 2026. The allotment for the Lalbaba Engineering IPO is expected to be finalized on Dec 15, 2026. Lalbaba Engineering IPO will list on NSE and BSE with a tentative listing date fixed as Dec 17, 2026."
       },
       {
         "type": "p",
@@ -516,12 +615,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_29092025224924_LalbabaEngineeringLimitedDRHP.pdf",
-    "rhp": "https://lalbabagroup.com/?rhp_doc=tmruqwy9idu2opi4qrsilmtw&rhp_t=7129f9ef8eb142eb8e5319829fc4f3daa03e28e6",
+    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_LALBABA.zip",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/lalbaba-engineering-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/",
-    "updated": "Dec 9th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-09T21:02:00+05:30"
+    "updated": "Dec 10th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
   }
 }

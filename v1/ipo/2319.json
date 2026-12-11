@@ -73,22 +73,22 @@
     "anchorLockInRest": "2027-03-15"
   },
   "gmp": {
-    "current": 2,
-    "pct": 1.12,
+    "current": 4,
+    "pct": 2.23,
     "low": 2,
     "high": 8,
-    "estListing": 181,
-    "estProfitPerLot": 166,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "estListing": 183,
+    "estProfitPerLot": 332,
+    "updatedAt": "2026-12-11T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 8,
-      "last": 2,
-      "change": -6,
+      "last": 4,
+      "change": -4,
       "range": 6,
-      "upPct": 0,
-      "downPct": 66.67,
-      "sessions": 4
+      "upPct": 25,
+      "downPct": 50,
+      "sessions": 5
     },
     "history": [
       {
@@ -126,55 +126,65 @@
         "estProfitPerLot": 166,
         "sauda": "100",
         "sub": 0.32,
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 4,
+        "gmpPct": 2.23,
+        "estListing": 183,
+        "estProfitPerLot": 332,
+        "sauda": "300",
+        "sub": 0.39,
+        "updatedAt": "2026-12-11T23:02:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.32,
-    "asOf": "2026-12-10T17:07:00+05:30",
+    "total": 0.39,
+    "asOf": "2026-12-11T17:09:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 1.05,
+        "times": 1.2,
         "offered": 15651497,
-        "bid": 16480978,
-        "amountCr": 295.01
+        "bid": 18715587,
+        "amountCr": 335.01
       },
       {
         "key": "nii",
-        "times": 0.01,
+        "times": 0.05,
         "offered": 11852457,
-        "bid": 159775,
-        "amountCr": 2.86
+        "bid": 643167,
+        "amountCr": 11.51
       },
       {
         "key": "bNii",
-        "times": 0.01,
+        "times": 0.06,
         "offered": 7901638,
-        "bid": 61918,
-        "amountCr": 1.11
+        "bid": 435335,
+        "amountCr": 7.79
       },
       {
         "key": "sNii",
-        "times": 0.02,
+        "times": 0.05,
         "offered": 3950819,
-        "bid": 97857,
-        "amountCr": 1.75
+        "bid": 207832,
+        "amountCr": 3.72
       },
       {
         "key": "retail",
-        "times": 0.04,
+        "times": 0.07,
         "offered": 27655732,
-        "bid": 1028287,
-        "amountCr": 18.41
+        "bid": 1866172,
+        "amountCr": 33.4
       },
       {
         "key": "employee",
-        "times": 0.84,
+        "times": 1.14,
         "offered": 246914,
-        "bid": 206753,
-        "amountCr": 3.7
+        "bid": 280872,
+        "amountCr": 5.03
       }
     ],
     "byDay": [
@@ -184,6 +194,13 @@
         "qib": 1.05,
         "nii": 0.01,
         "retail": 0.04
+      },
+      {
+        "date": "2026-12-11",
+        "sub": 0.39,
+        "qib": 1.2,
+        "nii": 0.05,
+        "retail": 0.07
       }
     ]
   },
@@ -532,7 +549,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 11:02 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
   }
 }

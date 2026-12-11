@@ -7,7 +7,7 @@
   "category": "SME",
   "exchange": "BSE SME",
   "status": "open",
-  "rating": 2,
+  "rating": 3,
   "sector": "Other Food Products",
   "issue": {
     "type": "Book Build Issue",
@@ -63,22 +63,22 @@
     "listing": "2026-12-18"
   },
   "gmp": {
-    "current": 10,
-    "pct": 5.62,
+    "current": 20,
+    "pct": 11.24,
     "low": 10,
-    "high": 10,
-    "estListing": 188,
-    "estProfitPerLot": 8000,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "high": 20,
+    "estListing": 198,
+    "estProfitPerLot": 16000,
+    "updatedAt": "2026-12-11T23:37:00+05:30",
     "trend": {
-      "direction": "Initial",
+      "direction": "Stable",
       "first": 10,
-      "last": 10,
-      "change": 0,
-      "range": 0,
-      "upPct": 0,
+      "last": 20,
+      "change": 10,
+      "range": 10,
+      "upPct": 100,
       "downPct": 0,
-      "sessions": 1
+      "sessions": 2
     },
     "history": [
       {
@@ -88,9 +88,100 @@
         "estListing": 188,
         "estProfitPerLot": 8000,
         "sauda": "6100",
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 20,
+        "gmpPct": 11.24,
+        "estListing": 198,
+        "estProfitPerLot": 16000,
+        "sauda": "12200",
+        "sub": 0.3,
+        "updatedAt": "2026-12-11T23:37:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.3,
+    "asOf": "2026-12-11T17:09:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 2.88,
+        "offered": 40800,
+        "bid": 117600,
+        "amountCr": 2.09
+      },
+      {
+        "key": "nii",
+        "times": 1.02,
+        "offered": 964800,
+        "bid": 980000,
+        "amountCr": 17.44
+      },
+      {
+        "key": "bNii",
+        "times": 1.05,
+        "offered": 643200,
+        "bid": 678400,
+        "amountCr": 12.08
+      },
+      {
+        "key": "sNii",
+        "times": 0.94,
+        "offered": 321600,
+        "bid": 301600,
+        "amountCr": 5.37
+      },
+      {
+        "key": "retail",
+        "times": 0.02,
+        "offered": 2840000,
+        "bid": 51200,
+        "amountCr": 0.91
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-11",
+        "sub": 0.3,
+        "qib": 2.88,
+        "nii": 1.02,
+        "retail": 0.02
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 1,
+          "reserved": 268,
+          "times": 0.0
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 55,
+          "reserved": 134,
+          "times": 0.41
+        },
+        {
+          "key": "retail",
+          "label": "Individual",
+          "applied": 32,
+          "reserved": 1775,
+          "times": 0.02
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 89,
+      "asOf": "2026-12-11T17:55:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "GOVIN"
   },
   "registrar": {
     "name": "Bigshare Services Pvt.Ltd.",
@@ -429,7 +520,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
   }
 }

@@ -51,6 +51,15 @@
       "amount": 1004263
     }
   },
+  "reservation": {
+    "qib": 772846153,
+    "anchor": 1159269231,
+    "nii": 386423076,
+    "sNii": 128807692,
+    "bNii": 257615384,
+    "retail": 257615384,
+    "employee": 833333
+  },
   "dates": {
     "anchorBid": "2026-12-10",
     "open": "2026-12-11",
@@ -63,27 +72,121 @@
     "anchorLockInRest": "2027-03-16"
   },
   "gmp": {
-    "current": 0.6,
-    "pct": 4.62,
-    "low": 0.6,
-    "high": 0.6,
-    "estListing": 13.6,
-    "estProfitPerLot": 749.45,
-    "updatedAt": "2026-12-10T23:35:00+05:30",
+    "current": 0.45,
+    "pct": 3.46,
+    "low": 0.45,
+    "high": 0.45,
+    "estListing": 13.45,
+    "estProfitPerLot": 518.85,
+    "updatedAt": "2026-12-11T23:32:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-10",
-        "gmp": 0.65,
-        "gmpPct": 5,
-        "estListing": 13.65,
-        "estProfitPerLot": 749.45,
-        "sauda": "600",
-        "updatedAt": "2026-12-10T22:32:00+05:30"
+        "date": "2026-12-11",
+        "gmp": 0.45,
+        "gmpPct": 3.46,
+        "estListing": 13.45,
+        "estProfitPerLot": 518.85,
+        "sauda": "400",
+        "sub": 0.44,
+        "updatedAt": "2026-12-11T23:32:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.44,
+    "asOf": "2026-12-11T17:09:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0.55,
+        "offered": 772846153,
+        "bid": 423804751,
+        "amountCr": 550.95
+      },
+      {
+        "key": "nii",
+        "times": 0.15,
+        "offered": 386423076,
+        "bid": 57430930,
+        "amountCr": 74.66
+      },
+      {
+        "key": "bNii",
+        "times": 0.16,
+        "offered": 257615384,
+        "bid": 42450001,
+        "amountCr": 55.19
+      },
+      {
+        "key": "sNii",
+        "times": 0.12,
+        "offered": 128807692,
+        "bid": 14980929,
+        "amountCr": 19.48
+      },
+      {
+        "key": "retail",
+        "times": 0.52,
+        "offered": 257615384,
+        "bid": 133055047,
+        "amountCr": 172.97
+      },
+      {
+        "key": "employee",
+        "times": 3.34,
+        "offered": 833333,
+        "bid": 2779883,
+        "amountCr": 3.61
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-11",
+        "sub": 0.44,
+        "qib": 0.55,
+        "nii": 0.15,
+        "retail": 0.52
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 75,
+          "reserved": 15959,
+          "times": 0.0
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 749,
+          "reserved": 7980,
+          "times": 0.09
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 76976,
+          "reserved": 223431,
+          "times": 0.34
+        },
+        {
+          "key": "employee",
+          "label": "Employee",
+          "applied": 1663
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 79471,
+      "asOf": "2026-12-11T17:05:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "PRISMOYO"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
@@ -98,11 +201,15 @@
       },
       {
         "type": "p",
-        "text": "Oravel Stays (OYO) IPO opens for subscription on Dec 11, 2026 and closes on Dec 15, 2026. The allotment for the Oravel Stays (OYO) IPO is expected to be finalized on Dec 16, 2026. Oravel Stays (OYO) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 18, 2026."
+        "text": "Oravel Stays (OYO) IPO bidding opened for subscription on Dec 11, 2026 and will close on Dec 15, 2026. The allotment for the Oravel Stays (OYO) IPO is expected to be finalized on Dec 16, 2026. Oravel Stays (OYO) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 18, 2026."
       },
       {
         "type": "p",
         "text": "Oravel Stays (OYO) IPO is set issue price band at ₹12 to ₹13 per share. The lot size for an application is 1,153 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,989 (1153 shares) (based on upper price)."
+      },
+      {
+        "type": "p",
+        "text": "The issue includes a reservation of up to 8,33,333 shares for employees offered at a discount of ₹1.00 to the issue price."
       },
       {
         "type": "p",
@@ -373,11 +480,12 @@
   },
   "documents": {
     "drhp": "https://www.sebi.gov.in/filings/public-issues/jun-2026/oravel-stays-limited-udrhp-i_102455.html",
-    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html"
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/oravel-stays-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
-    "updated": "Dec 10th 2026 10:32 PM",
-    "gmpUpdatedAt": "2026-12-10T23:35:00+05:30"
+    "updated": "Dec 11th 2026 11:32 PM",
+    "gmpUpdatedAt": "2026-12-11T23:32:00+05:30"
   }
 }

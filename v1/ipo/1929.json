@@ -19,7 +19,11 @@
     "freshCr": 680,
     "ofsCr": 287,
     "totalShares": 22914687,
-    "eps": 6.97
+    "marketCapCr": 5000.63,
+    "peIssue": 60.55,
+    "pePostIssue": 85.08,
+    "eps": 6.97,
+    "epsPostIssue": 4.96
   },
   "lotTiers": {
     "retailMin": {
@@ -68,22 +72,22 @@
     "anchorLockInRest": "2027-03-15"
   },
   "gmp": {
-    "current": 83,
-    "pct": 19.67,
+    "current": 80,
+    "pct": 18.96,
     "low": 29,
     "high": 83,
-    "estListing": 505,
-    "estProfitPerLot": 2940,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "estListing": 502,
+    "estProfitPerLot": 2800,
+    "updatedAt": "2026-12-11T23:37:00+05:30",
     "trend": {
       "direction": "Strong Upward",
       "first": 29,
-      "last": 84,
-      "change": 55,
-      "range": 55,
-      "upPct": 100,
-      "downPct": 0,
-      "sessions": 4
+      "last": 80,
+      "change": 51,
+      "range": 54,
+      "upPct": 75,
+      "downPct": 25,
+      "sessions": 5
     },
     "history": [
       {
@@ -115,54 +119,64 @@
       },
       {
         "date": "2026-12-10",
-        "gmp": 84,
-        "gmpPct": 19.91,
-        "estListing": 506,
-        "estProfitPerLot": 2940,
+        "gmp": 83,
+        "gmpPct": 19.67,
+        "estListing": 505,
+        "estProfitPerLot": 2905,
         "sauda": "2200",
         "sub": 0.41,
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 80,
+        "gmpPct": 18.96,
+        "estListing": 502,
+        "estProfitPerLot": 2800,
+        "sauda": "2100",
+        "sub": 1.59,
+        "updatedAt": "2026-12-11T23:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.41,
-    "asOf": "2026-12-10T17:07:00+05:30",
+    "total": 1.59,
+    "asOf": "2026-12-11T17:09:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.06,
+        "times": 0.07,
         "offered": 4835002,
-        "bid": 312340,
-        "amountCr": 13.18
+        "bid": 354690,
+        "amountCr": 14.97
       },
       {
         "key": "nii",
-        "times": 0.65,
+        "times": 2.83,
         "offered": 3437203,
-        "bid": 2221065,
-        "amountCr": 93.73
+        "bid": 9710540,
+        "amountCr": 409.78
       },
       {
         "key": "bNii",
-        "times": 0.54,
+        "times": 2.38,
         "offered": 2291469,
-        "bid": 1233785,
-        "amountCr": 52.07
+        "bid": 5454785,
+        "amountCr": 230.19
       },
       {
         "key": "sNii",
-        "times": 0.86,
+        "times": 3.71,
         "offered": 1145734,
-        "bid": 987280,
-        "amountCr": 41.66
+        "bid": 4255755,
+        "amountCr": 179.59
       },
       {
         "key": "retail",
-        "times": 0.51,
+        "times": 1.97,
         "offered": 8020140,
-        "bid": 4083310,
-        "amountCr": 172.32
+        "bid": 15791440,
+        "amountCr": 666.4
       }
     ],
     "byDay": [
@@ -172,6 +186,13 @@
         "qib": 0.06,
         "nii": 0.65,
         "retail": 0.51
+      },
+      {
+        "date": "2026-12-11",
+        "sub": 1.59,
+        "qib": 0.07,
+        "nii": 2.83,
+        "retail": 1.97
       }
     ],
     "applications": {
@@ -179,28 +200,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 505,
+          "applied": 2257,
           "reserved": 4676,
-          "times": 0.11
+          "times": 0.48
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 1913,
+          "applied": 8295,
           "reserved": 2338,
-          "times": 0.82
+          "times": 3.55
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 100889,
+          "applied": 398864,
           "reserved": 229147,
-          "times": 0.44
+          "times": 1.74
         }
       ],
       "source": "ipoji.com",
-      "total": 103944,
-      "asOf": "2026-12-10T17:05:00+05:30"
+      "total": 409887,
+      "asOf": "2026-12-11T17:05:00+05:30"
     }
   },
   "listing": {
@@ -403,6 +424,7 @@
       "ronw": 28.07,
       "patMargin": 6.5,
       "ebitdaMargin": 13.75,
+      "priceToBook": 17.83,
       "nav": 23.67
     },
     {
@@ -413,6 +435,7 @@
       "ronw": 5.02,
       "patMargin": 6.63,
       "ebitdaMargin": 16.56,
+      "priceToBook": 17,
       "nav": 24.83
     }
   ],
@@ -620,7 +643,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
   }
 }

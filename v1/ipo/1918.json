@@ -1,0 +1,312 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 1918,
+  "name": "Hotel Polo Towers",
+  "companyName": "Hotel Polo Towers Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Hotels & Resorts",
+  "issue": {
+    "type": "Book Build Issue",
+    "faceValue": 2,
+    "freshCr": 300,
+    "ofsCr": 0.71,
+    "eps": 3.82
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "updatedAt": "2026-12-11T14:30:00+05:30",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "gmp": 0,
+        "updatedAt": "2026-12-11T14:30:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "hotelpolo.ipo@in.mpms.mufg.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Hotel Polo Towers IPO is a book-built issue . The issue comprises of fresh issue of ₹300.00 crores and offer for sale of 71.20 lakh shares."
+      },
+      {
+        "type": "p",
+        "text": "Hotel Polo Towers IPO dates are yet to be announced."
+      },
+      {
+        "type": "p",
+        "text": "Hotel Polo Towers IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "Equirus Capital Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Hotel Polo Towers IPO DRHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in 1986, Hotel Polo Towers Ltd. develops, owns, operates, and manages a chain of upscale and midscale hotels and resorts in Northeast, East, and North India under the ‘Polo’ and ‘Max’ brands."
+      },
+      {
+        "type": "p",
+        "text": "As of August 31, 2025, the company’s hospitality portfolio includes nine operational hotels and resorts with a total of 425 keys, 17 on-premise cafés and restaurants, and two standalone cafés. It also operates 34 event and banquet spaces catering to meetings, incentives, conferences, and exhibitions (MICE)."
+      },
+      {
+        "type": "p",
+        "text": "Food and beverage (F&B) services form a core part of the business, generating stable revenues by serving both in-house guests and local community demand for organized dining."
+      },
+      {
+        "type": "p",
+        "text": "The company is expanding its portfolio under two brand identities: the established “Polo” brand and the new “Chapter Hotels by Polo” brand, a boutique offering designed to deliver intimate, experiential stays. Upcoming properties include Polo Kohima and Polo Dimapur in Nagaland, Chapter Shillong, Chapter Nongkhlaw, Chapter Cherrapunjee (Sohra) in Meghalaya, and Polo Planters Lodge Resort in Dooars, West Bengal."
+      },
+      {
+        "type": "p",
+        "text": "Over the years, Hotel Polo Towers has expanded its presence with hotels in Tura, Meghalaya, and Agartala, Tripura, along with resorts in Cherrapunjee (Sohra), Meghalaya, and Agartala, Tripura."
+      },
+      {
+        "type": "p",
+        "text": "As of August 31, 2025, the company employed 630 permanent employees."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Incorporated in 1986, Hotel Polo Towers Ltd. develops, owns, operates, and manages a chain of upscale and midscale hotels and resorts in Northeast, East, and North India under the ‘Polo’ and ‘Max’ brands."
+      },
+      {
+        "type": "p",
+        "text": "As of August 31, 2025, the company’s hospitality portfolio includes nine operational hotels and resorts with a total of 425 keys, 17 on-premise cafés and restaurants, and two standalone cafés. It also operates 34 event and banquet spaces catering to meetings, incentives, conferences, and exhibitions (MICE)."
+      },
+      {
+        "type": "p",
+        "text": "Food and beverage (F&B) services form a core part of the business, generating stable revenues by serving both in-house guests and local community demand for organized dining."
+      },
+      {
+        "type": "p",
+        "text": "The company is expanding its portfolio under two brand identities: the established “Polo” brand and the new “Chapter Hotels by Polo” brand, a boutique offering designed to deliver intimate, experiential stays. Upcoming properties include Polo Kohima and Polo Dimapur in Nagaland, Chapter Shillong, Chapter Nongkhlaw, Chapter Cherrapunjee (Sohra) in Meghalaya, and Polo Planters Lodge Resort in Dooars, West Bengal."
+      },
+      {
+        "type": "p",
+        "text": "Over the years, Hotel Polo Towers has expanded its presence with hotels in Tura, Meghalaya, and Agartala, Tripura, along with resorts in Cherrapunjee (Sohra), Meghalaya, and Agartala, Tripura."
+      },
+      {
+        "type": "p",
+        "text": "As of August 31, 2025, the company employed 630 permanent employees."
+      }
+    ],
+    "promoters": "Kishan Tibrewalla, Prem Tibrewalla, Deval Tibrewalla and Kishan Tibrewalla (HUF)",
+    "promoterHoldingPre": 100,
+    "address": "Hotel Polo Towers, Polo Grounds, Shillong, Meghalaya",
+    "phone": "+91 33 4814 7157",
+    "email": "cs@hotelpolotowers.co",
+    "website": "https://www.hotelpolotowers.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2025-03-31",
+      "roce": 15.9,
+      "ronw": 19.7,
+      "patMargin": 17.87,
+      "ebitdaMargin": 44.6,
+      "nav": 19.38
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      },
+      {
+        "label": "31 Mar 2023",
+        "date": "2023-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          269.38,
+          250.47,
+          229.58
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          123.62,
+          96.77,
+          87.53
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          22.09,
+          12,
+          13.13
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          55.14,
+          35.8,
+          35.06
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          112.14,
+          101.77,
+          85.14
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          111.72,
+          97.86,
+          85.14
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          48.33,
+          56.77,
+          56.31
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Part-financing for the cost of establishment, expansion and upgradation of the existing properties: Lake Side Resort Project and Dimapur Project” together with Lake Side Resort Project referred as “Projects",
+      "amountCr": 75.52
+    },
+    {
+      "text": "Financing the capital expenditure requirements of the Company",
+      "amountCr": 35.06
+    },
+    {
+      "text": "Investment in the Subsidiaries for capital expenditure requirements",
+      "amountCr": 27.04
+    },
+    {
+      "text": "Pre-payment/ re-payment, in part or full, of certain outstanding borrowings availed by the Company",
+      "amountCr": 36.3
+    },
+    {
+      "text": "Investment in the Subsidiary, HPT Orchid Resort, for repayment/prepayment, in part or full, of certain outstanding borrowings availed by the HPT Orchid Resort; and",
+      "amountCr": 14.99
+    },
+    {
+      "text": "Funding inorganic growth through unidentified acquisitions and general corporate purposes"
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (per share) (Rs)",
+      "P/E (x)",
+      "RoNW (%)",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Hotel Polo Towers",
+        "3.47",
+        "3.47",
+        "19.38",
+        "",
+        "19.70",
+        "Consolidated"
+      ],
+      [
+        "Indian Hotels Company",
+        "13.40",
+        "13.40",
+        "87.22",
+        "58.36",
+        "16.42",
+        "Consolidated"
+      ],
+      [
+        "ITC Hotels",
+        "3.05",
+        "3.05",
+        "51.55",
+        "79.16",
+        "5.94",
+        "Consolidated"
+      ],
+      [
+        "EIH",
+        "11.82",
+        "11.82",
+        "75.86",
+        "34.00",
+        "16.23",
+        "Consolidated"
+      ],
+      [
+        "Lemon Tree Hotels",
+        "2.48",
+        "2.48",
+        "22.60",
+        "69.41",
+        "13.59",
+        "Consolidated"
+      ],
+      [
+        "Schloss Bangalore",
+        "1.97",
+        "1.97",
+        "148.88",
+        "214.85",
+        "1.32",
+        "Consolidated"
+      ],
+      [
+        "Apeejay Surrendra Park Hotels",
+        "3.92",
+        "3.92",
+        "60.17",
+        "40.70",
+        "6.51",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://www.bseindia.com/corporates/download/382827/IPO%20Prior/HPTLDRHP_20250928184848.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/",
+    "updated": "Dec 11th 2026 02:30 PM",
+    "gmpUpdatedAt": "2026-12-11T14:30:00+05:30"
+  }
+}

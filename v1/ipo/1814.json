@@ -1,0 +1,510 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 1814,
+  "name": "Sillverton Industries",
+  "companyName": "Sillverton Industries Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 3,
+  "sector": "Paper & Paper Products",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 68,
+    "priceHigh": 72,
+    "faceValue": 5,
+    "lot": 208,
+    "sizeCr": 425,
+    "freshCr": 255.8,
+    "ofsCr": 169.2,
+    "totalShares": 59027777,
+    "marketCapCr": 2023.07,
+    "peIssue": 17.39,
+    "pePostIssue": 13.38,
+    "eps": 4.14,
+    "epsPostIssue": 5.38
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 208,
+      "lots": 1,
+      "amount": 14976
+    },
+    "retailMax": {
+      "shares": 2704,
+      "lots": 13,
+      "amount": 194688
+    },
+    "sHniMin": {
+      "shares": 2912,
+      "lots": 14,
+      "amount": 209664
+    },
+    "sHniMax": {
+      "shares": 13728,
+      "lots": 66,
+      "amount": 988416
+    },
+    "bHniMin": {
+      "shares": 13936,
+      "lots": 67,
+      "amount": 1003392
+    }
+  },
+  "dates": {
+    "anchorBid": "2026-12-15",
+    "open": "2026-12-16",
+    "close": "2026-12-18",
+    "boa": "2026-12-21",
+    "refund": "2026-12-22",
+    "dematCredit": "2026-12-22",
+    "listing": "2026-12-23",
+    "anchorLockIn50": "2027-01-20",
+    "anchorLockInRest": "2027-03-21"
+  },
+  "gmp": {
+    "current": 10,
+    "pct": 13.89,
+    "low": 10,
+    "high": 10,
+    "estListing": 82,
+    "estProfitPerLot": 2080,
+    "updatedAt": "2026-12-11T23:37:00+05:30",
+    "trend": {
+      "direction": "Initial",
+      "first": 10,
+      "last": 10,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
+    },
+    "history": [
+      {
+        "date": "2026-12-11",
+        "gmp": 10,
+        "gmpPct": 13.89,
+        "estListing": 82,
+        "estProfitPerLot": 2080,
+        "sauda": "1600",
+        "updatedAt": "2026-12-11T23:37:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Bigshare Services Pvt.Ltd.",
+    "code": "BIGSHARE",
+    "email": "ipo@bigshareonline.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Sillverton Industries IPO is a book-built issue of ₹425.00 crores. The issue is a combination of fresh issue of 3.55 crore shares aggregating to ₹255.80 crores and offer for sale of 2.35 crore shares aggregating to ₹169.20 crores."
+      },
+      {
+        "type": "p",
+        "text": "Sillverton Industries IPO opens for subscription on Dec 16, 2026 and closes on Dec 18, 2026. The allotment for the Sillverton Industries IPO is expected to be finalized on Dec 21, 2026. Sillverton Industries IPO will list on NSE and BSE with a tentative listing date fixed as Dec 23, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Sillverton Industries IPO is set issue price band at ₹68 to ₹72 per share. The lot size for an application is 208 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,976 (208 shares) (based on upper price)."
+      },
+      {
+        "type": "p",
+        "text": "Pantomath Capital Advisors Pvt.Ltd. is the book running lead manager and Bigshare Services Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Sillverton Industries IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated on May 15, 1995, as Silverton Pulp & Papers Limited is engaged in the manufacturing and marketing of eco-friendly specialty paper and paper-based packaging solutions. The Company offers a diversified portfolio of paper-based products, including writing and printing paper, kraft paper, cupstock paper and other specialty-grade paper, including flexible packaging solutions. These products cater to various end-use industries such as retail, corporate, education, government, packaging, FMCG, food and beverages, quick-service restaurants, pharmaceuticals, labels and stationery. Between April 1, 2023 and November 20, 2026, the Company manufactured and supplied more than 267 varieties of paper and related products. As part of its diversification strategy, it has also entered the packaged drinking water and bottle closures business."
+      },
+      {
+        "type": "p",
+        "text": "The Company operates an integrated manufacturing facility spread across approximately 58.92 acres at Muzaffarnagar, Uttar Pradesh, with an installed paper manufacturing capacity of 360,000 metric tonnes per annum. Its manufacturing operations cover raw material sourcing, sorting, grading, pulping, deinking, refining, pressing, drying and conversion into finished paper products. The facility is equipped with specialised deinking and bleaching systems, twin-wire and triple-wire paper machines, slitters, rewinders, sheeters and cutters. The Company also operates an automated packaged drinking water bottling plant at the same premises, with a capacity of 570 kilolitres per day or 40,000 bottles per hour. The plant commenced production readiness in September 2024 and operates under a five-year contract manufacturing agreement with an Indian consumer products company."
+      },
+      {
+        "type": "p",
+        "text": "The Company has invested in expanding and modernising its manufacturing infrastructure, including investments in captive power and waste-to-energy facilities. It has also entered into a long-term arrangement with Gulshan Polyols Limited for an onsite precipitated calcium carbonate plant to support its raw material requirements. Its manufacturing facility holds ISO 9001:2015, ISO 14001:2015 and ISO 45001:2018 certifications."
+      },
+      {
+        "type": "p",
+        "text": "As of November 20, 2026, the Company had 1,151 permanent employees across production and procurement, technology and engineering, quality control and assurance, human resources and administration, finance, sales and marketing, and other functions. It also engaged 82 contract labourers in various manufacturing activities."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Diversified Specialty Paper Portfolio."
+      },
+      {
+        "type": "li",
+        "text": "Continuous Product Development and Customisation."
+      },
+      {
+        "type": "li",
+        "text": "Integrated Manufacturing Infrastructure."
+      },
+      {
+        "type": "li",
+        "text": "Established Manufacturing Capacity."
+      },
+      {
+        "type": "li",
+        "text": "Diversification into Packaged Drinking Water."
+      },
+      {
+        "type": "li",
+        "text": "Focus on Operational Efficiency and Cost Optimisation."
+      },
+      {
+        "type": "li",
+        "text": "Quality and Environmental Management Systems."
+      },
+      {
+        "type": "li",
+        "text": "Long-Standing Industry Presence and Customer Understanding."
+      },
+      {
+        "type": "li",
+        "text": "Consistent Financial Performance."
+      },
+      {
+        "type": "li",
+        "text": "Experienced Workforce and Technical Capabilities."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Incorporated in 1995, Sillverton Industries Limited is engaged in the manufacturing and marketing of eco-friendly specialty paper, serving a diverse spectrum of end-use industries through integrated operations. The company’s comprehensive range of paper-based products comprises:"
+      },
+      {
+        "type": "li",
+        "text": "Writing and printing paper"
+      },
+      {
+        "type": "li",
+        "text": "Kraft paper"
+      },
+      {
+        "type": "li",
+        "text": "Cupstock paper"
+      },
+      {
+        "type": "li",
+        "text": "Other specialised grade papers"
+      },
+      {
+        "type": "p",
+        "text": "As of December 31, 2024, the company has successfully manufactured and supplied over 265 active varieties of paper and related products during the period from April 1, 2021 to December 31, 2024, reflecting the adaptability of its product portfolio."
+      },
+      {
+        "type": "p",
+        "text": "The product offerings find applications across:"
+      },
+      {
+        "type": "li",
+        "text": "Retail, corporate, educational, and government sectors"
+      },
+      {
+        "type": "li",
+        "text": "Packaging, FMCG, and secondary packaging"
+      },
+      {
+        "type": "li",
+        "text": "Food and beverage packaging, secondary and liquid packaging for quick service restaurants"
+      },
+      {
+        "type": "li",
+        "text": "Label and stationery solutions"
+      },
+      {
+        "type": "li",
+        "text": "Packaging for the pharmaceutical sector, among others"
+      },
+      {
+        "type": "p",
+        "text": "The manufacturing facility is spread across 251,502 square meters (~58.92 acres) and is located at Muzaffarnagar, Uttar Pradesh."
+      },
+      {
+        "type": "p",
+        "text": "Sillverton Industries has a pan-India presence, with products being sold in 22 states including, not limited to, New Delhi, Uttar Pradesh, Punjab, Bihar, Madhya Pradesh, West Bengal, Maharashtra, and Gujarat."
+      },
+      {
+        "type": "p",
+        "text": "As of the date of this Draft Red Herring Prospectus, the company supplies products directly to 227 authorized dealers and distributors, who in turn sell to a broad spectrum of end-use customers. The distribution network includes a total of 191 dealers strategically located across key regions to ensure strong market penetration."
+      },
+      {
+        "type": "p",
+        "text": "As of May 31, 2025, Sillverton Industries employed 953 permanent employees."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths:"
+      },
+      {
+        "type": "li",
+        "text": "Diversified and continuously expanding paper-based product portfolio with wide industry application"
+      },
+      {
+        "type": "li",
+        "text": "A comprehensive distribution network enabling access to diverse industries"
+      },
+      {
+        "type": "li",
+        "text": "Strategically located, integrated facilities resulting in quality products and cost and operational efficiencies"
+      },
+      {
+        "type": "li",
+        "text": "Focus on sustainability and recycling capabilities"
+      },
+      {
+        "type": "li",
+        "text": "Experienced promoters with a legacy of industry presence demonstrating execution capabilities"
+      },
+      {
+        "type": "li",
+        "text": "Financially stable business model"
+      }
+    ],
+    "promoters": "Akshay Jain, Rajeev Jain, Rajesh Jain, Monica Jain, Sanjeev Jain",
+    "promoterHoldingPre": 100,
+    "promoterHoldingPost": 79.07,
+    "address": "9 9 th KM, Bhopa Road, Muzaffarnagar, Uttar Pradesh",
+    "phone": "9762401790",
+    "email": "cs@sillvertonindustries.com",
+    "website": "https://www.sillvertonindustries.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 18.92,
+      "roce": 15.28,
+      "debtEquity": 0.93,
+      "ronw": 18.92,
+      "patMargin": 9.8,
+      "ebitdaMargin": 16.13,
+      "priceToBook": 3.29,
+      "nav": 21.87
+    },
+    {
+      "asOf": "2026-09-30",
+      "roe": 12.33,
+      "roce": 11.44,
+      "debtEquity": 0.71,
+      "ronw": 12.33,
+      "patMargin": 11.81,
+      "ebitdaMargin": 20.42,
+      "priceToBook": 2.88,
+      "nav": 24.96
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Sep 2026",
+        "date": "2026-09-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          1270.9,
+          1227,
+          786.08,
+          642.42
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          646.36,
+          1048.4,
+          1008.27,
+          890.09
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          75.54,
+          101.57,
+          103.81,
+          88.62
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          130.58,
+          167.15,
+          158.23,
+          120.05
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          612.6,
+          536.91,
+          435.05,
+          331.37
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          489.04,
+          413.5,
+          426.99,
+          323.18
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          437.55,
+          500.7,
+          204.82,
+          186.21
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - Captive Power Plant",
+      "amountCr": 107.55
+    },
+    {
+      "text": "Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - CBG Plant",
+      "amountCr": 8.3
+    },
+    {
+      "text": "Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - enhancement of rewinder and sheeter capacity",
+      "amountCr": 10.53
+    },
+    {
+      "text": "Funding capital expenditure requirements towards investment in sustainability initiatives within existing Manufacturing Facility and repayment of bridge loan utilized towards - construction of in-house warehouses",
+      "amountCr": 6.54
+    },
+    {
+      "text": "Repayment and/or prepayment, in part or full, of certain borrowings availed by Company",
+      "amountCr": 60
+    },
+    {
+      "text": "General corporate purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 192.92
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Sillverton Industries",
+        "4.14",
+        "4.14",
+        "21.87",
+        "",
+        "18.92",
+        "",
+        "Restated"
+      ],
+      [
+        "Jk Paper Ltd.",
+        "14.66",
+        "14.66",
+        "304.47",
+        "23.74",
+        "4.92",
+        "1.14",
+        "Consolidated"
+      ],
+      [
+        "Kuantum Papers Ltd.",
+        "4.81",
+        "4.81",
+        "140.76",
+        "13.14",
+        "3.42",
+        "0.45",
+        "Consolidated"
+      ],
+      [
+        "Seshasayee Paper & Boards Ltd.",
+        "13.70",
+        "13.70",
+        "323.77",
+        "15.89",
+        "4.04",
+        "0.67",
+        "Consolidated"
+      ],
+      [
+        "West Coast Paper Mills Ltd.",
+        "22.80",
+        "22.80",
+        "546.23",
+        "27.67",
+        "4.32",
+        "1.15",
+        "Consolidated"
+      ],
+      [
+        "Nr Agarwal Industries Ltd.",
+        "25.68",
+        "25.68",
+        "479.11",
+        "23.41",
+        "5.36",
+        "1.25",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://www.sebi.gov.in/filings/public-issues/jul-2025/sillverton-industries-limited_95023.html",
+    "rhp": "https://sillvertonindustries.com/assets/downloads/rhp/red-herring-prospectus.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/",
+    "updated": "Dec 11th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
+  }
+}

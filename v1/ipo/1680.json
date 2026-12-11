@@ -19,10 +19,10 @@
     "freshCr": 69.08,
     "totalShares": 3750000,
     "marketCapCr": 221.72,
-    "peIssue": 13.2,
-    "pePostIssue": 19.64,
-    "eps": 14.7,
-    "epsPostIssue": 9.88
+    "peIssue": 9.78,
+    "pePostIssue": 13.02,
+    "eps": 19.83,
+    "epsPostIssue": 14.9
   },
   "lotTiers": {
     "retailMin": {
@@ -49,6 +49,8 @@
   "reservation": {
     "qib": 37800,
     "nii": 943200,
+    "sNii": 314400,
+    "bNii": 628800,
     "retail": 2580000,
     "marketMaker": 189000
   },
@@ -64,18 +66,18 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-10T23:29:00+05:30",
+    "updatedAt": "2026-12-11T23:34:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 194,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-10T22:33:00+05:30"
+        "updatedAt": "2026-12-11T23:34:00+05:30"
       }
     ]
   },
@@ -100,61 +102,61 @@
       },
       {
         "type": "p",
-        "text": "Mark Corporate Advisors Pvt.Ltd. was the book running lead manager and Bigshare Services Pvt.Ltd. was the registrar of the issue."
+        "text": "Mark Corporate Advisors Pvt.Ltd. is the book running lead manager and Bigshare Services Pvt.Ltd. is the registrar of the issue. The Market Maker of the company is Giriraj Stock Broking Pvt.Ltd."
       },
       {
         "type": "p",
-        "text": "Refer to Dasra Healthcare IPO DRHP for detailed Information."
+        "text": "Refer to Dasra Healthcare IPO RHP for detailed Information."
       }
     ],
     "about": [
       {
         "type": "p",
-        "text": "Incorporated in March 2024, Dasra Healthcare Limited is a healthcare services company operating Krishna Hospital, a 150-bed multispecialty hospital in Bhilwara, Rajasthan. The Company provides comprehensive medical, surgical, diagnostic and emergency healthcare services, catering to patients from Bhilwara, South-East Rajasthan and adjoining regions. The hospital offers treatment across various specialties including Cardiology, Urology, Nephrology, Neurology, Oncology, Orthopaedics, Gynaecology & Obstetrics, Paediatrics, General Medicine and General Surgery."
+        "text": "Incorporated on March 27, 2024, as Dasra Healthcare Limited, the Company is engaged in providing multi-speciality healthcare services through its hospital units operating under the name “Krishna Hospital” in Bhilwara and Shahpura, Rajasthan. The Company operates a 150-bed multi-speciality hospital in Bhilwara, offering a range of inpatient, outpatient, diagnostic, surgical, imaging and emergency healthcare services. Its medical specialties include general medicine, emergency medicine, orthopaedics, gynaecology and obstetrics, paediatrics, urology, cardiology, nephrology, neurology, oncology, gastro-intestinal surgery, plastic surgery and joint replacement, among others. The hospital is equipped with advanced medical infrastructure, including a Cath Lab with Live Stent Booster, CT scan, MRI-related diagnostic facilities, echocardiography, colour Doppler, endoscopy, lithotripsy and dialysis facilities, along with SICU, MICU, CCU, NICU and PICU units. It also has an in-house oxygen plant, power backup generators and a 170 KVA rooftop solar power plant."
       },
       {
         "type": "p",
-        "text": "The Company operates Krishna Hospital as its business unit, which is equipped with advanced medical and diagnostic facilities including Cath Lab, CT Scan, Echo Cardiography, ECG, Colour Doppler, Dialysis, Endoscopy, Lithotripsy, Laparoscopic and Laser Surgery, along with SICU, MICU, CCU, NICU and PICU facilities. The hospital also provides 24-hour emergency care, radiology, laboratory, pharmacy and ambulance services and has an in-house oxygen plant, power backup and solar rooftop power facility."
+        "text": "The Company has also established a 50-bed secondary-care hospital at Shahpura, Bhilwara, as a spoke unit of its Krishna Hospital network. The facility provides services across general medicine, obstetrics and gynaecology, orthopaedics, paediatrics, ENT, general surgery, urology and ophthalmology, serving Shahpura and surrounding rural areas. This hub-and-spoke model is intended to improve access to organised healthcare and provide patients with treatment closer to their locations."
       },
       {
         "type": "p",
-        "text": "Dasra Healthcare serves patients through a team of qualified doctors and healthcare professionals, and is associated with government agencies, corporates, insurance companies and healthcare schemes including ESIC, RGHS and MAA. The hospital is ISO 9001:2015 certified and has applied for NABH accreditation."
+        "text": "The Company provides 24-hour emergency care, radiology, laboratory, pharmacy and ambulance services. It is associated with government healthcare schemes and institutions, including the Employees’ State Insurance Corporation (ESIC), Mukhyamantri Ayushmaan Arogya Yojana (MAA) and Rajasthan Government Health Scheme (RGHS), and is empanelled with insurance companies and third-party administrators (TPAs). The Company has applied for accreditation from the National Accreditation Board for Hospitals and Healthcare Providers (NABH)."
       },
       {
         "type": "p",
-        "text": "As of the date of the Draft Red Herring Prospectus, the Company had 32 doctors and 111 permanent employees across various functions."
+        "text": "As of the date of the Red Herring Prospectus, the Company had 39 doctors, including 36 full-time and 3 visiting doctors, along with approximately 83 full-time employees and 192 trainees supporting operations across its two hospital units."
       },
       {
         "type": "h",
-        "text": "Strengths"
+        "text": "Competitive Strengths"
       },
       {
         "type": "li",
-        "text": "Clinical excellence and affordable healthcare services."
+        "text": "Multi-Speciality Healthcare Services."
       },
       {
         "type": "li",
-        "text": "Ability to attract and retain qualified doctors and medical professionals."
+        "text": "Advanced Medical Infrastructure and Equipment."
       },
       {
         "type": "li",
-        "text": "150-bed multispecialty hospital with comprehensive healthcare facilities."
+        "text": "Expanding Hospital Network."
       },
       {
         "type": "li",
-        "text": "Advanced diagnostic, surgical and critical care infrastructure."
+        "text": "Hub-and-Spoke Healthcare Model."
       },
       {
         "type": "li",
-        "text": "Established presence in Bhilwara and adjoining regions."
+        "text": "Ability to Attract and Retain Qualified Medical Professionals."
       },
       {
         "type": "li",
-        "text": "Association with government healthcare schemes, corporates, insurance companies and TPA providers."
+        "text": "Empanelment with Government Healthcare Schemes and Insurance Providers."
       },
       {
         "type": "li",
-        "text": "24-hour emergency, diagnostic, pharmacy and ambulance services."
+        "text": "Focus on Affordable and Accessible Healthcare."
       }
     ],
     "business": [
@@ -203,10 +205,10 @@
         "text": "Established distribution rights supported by a multi-tier distribution network."
       }
     ],
-    "promoters": "Kailash Chandra Kabra, Sangeeta Kabra, Prateek Kabra",
+    "promoters": "Kailash Chandra Kabra, Sangeeta Kabra, Prateek Kabra, Rutu Bhattad",
     "promoterHoldingPre": 100,
     "promoterHoldingPost": 67.19,
-    "address": "3 rd Floor, Krishna Hospital,, Devriya Balaji Road,, R C Vyas Colony,, Bhilwara, Rajasthan",
+    "address": "3 rd Floor, Krishna Hospital, Devriya Balaji Road, R C Vyas Colony, Bhilwara, Rajasthan",
     "phone": "9166149166",
     "email": "info@dasrahealthcare.com",
     "website": "https://dasrahealthcare.com/"
@@ -217,6 +219,8 @@
       "roe": 42.77,
       "debtEquity": 1.16,
       "ronw": 42.77,
+      "patMargin": 24.46,
+      "ebitdaMargin": 43.05,
       "priceToBook": 4.19,
       "nav": 46.35
     },
@@ -225,6 +229,8 @@
       "roe": 19.3,
       "debtEquity": 1.06,
       "ronw": 19.3,
+      "patMargin": 23.63,
+      "ebitdaMargin": 44.26,
       "priceToBook": 3.38,
       "nav": 57.44
     }
@@ -233,51 +239,84 @@
     "unit": "₹ Cr",
     "periods": [
       {
+        "label": "30 Sep 2026",
+        "date": "2026-09-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
         "label": "31 Mar 2025",
         "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
       }
     ],
     "rows": [
       {
         "label": "Assets",
         "values": [
-          52.77
+          103.15,
+          56.52,
+          53.27,
+          0.05
         ]
       },
       {
         "label": "Total Income",
         "values": [
-          51.13
+          36.03,
+          62.39,
+          51.13,
+          null
         ]
       },
       {
         "label": "Profit After Tax",
         "values": [
-          11.29
+          8.51,
+          15.22,
+          11.29,
+          null
         ]
       },
       {
         "label": "EBITDA",
         "values": [
-          18.93
+          15.91,
+          26.8,
+          18.92,
+          18.59
         ]
       },
       {
         "label": "NET Worth",
         "values": [
-          20.37
+          44.11,
+          35.59,
+          20.37,
+          2.94
         ]
       },
       {
         "label": "Reserves and Surplus",
         "values": [
-          12.69
+          36.43,
+          27.91,
+          12.86,
+          null
         ]
       },
       {
         "label": "Total Borrowing",
         "values": [
-          24.01
+          46.4,
+          40.99,
+          24.39,
+          0
         ]
       }
     ]
@@ -285,11 +324,11 @@
   "objects": [
     {
       "text": "Towards the purchase of capital equipment for the Existing Hospital",
-      "amountCr": 10.9
+      "amountCr": 11.8
     },
     {
       "text": "To undertake renovation and interior of existing Hospital",
-      "amountCr": 7.15
+      "amountCr": 10.28
     },
     {
       "text": "Funding the working capital requirement of the Company",
@@ -297,14 +336,14 @@
     },
     {
       "text": "Pre-payment / repayment of Bank Loans",
-      "amountCr": 21
+      "amountCr": 26
     },
     {
       "text": "General Corporate Purposes"
     },
     {
       "text": "Total",
-      "amountCr": 45.05
+      "amountCr": 54.07
     }
   ],
   "peers": {
@@ -362,11 +401,12 @@
     ]
   },
   "documents": {
-    "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/sshetye_01102025182641_DasraDRHP.pdf"
+    "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/sshetye_01102025182641_DasraDRHP.pdf",
+    "rhp": "https://dasrahealthcare.com/wp-content/uploads/2026/12/RHP.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/dasra-healthcare-ipo/1680/",
-    "updated": "Dec 10th 2026 10:33 PM",
-    "gmpUpdatedAt": "2026-12-10T23:29:00+05:30"
+    "updated": "Dec 11th 2026 11:34 PM",
+    "gmpUpdatedAt": "2026-12-11T23:34:00+05:30"
   }
 }

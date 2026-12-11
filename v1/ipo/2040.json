@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2040,
+  "name": "Anjali Labtech",
+  "companyName": "Anjali Labtech Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Gems, Jewellery And Watches",
+  "issue": {
+    "type": "Book Build Issue",
+    "sizeCr": 1225,
+    "freshCr": 925,
+    "ofsCr": 300,
+    "eps": 13.39
+  },
+  "dates": {
+    "anchorBid": "2026-12-17",
+    "open": "2026-12-18",
+    "close": "2026-12-22",
+    "boa": "2026-12-23",
+    "refund": "2026-12-24",
+    "dematCredit": "2026-12-24",
+    "listing": "2026-12-28",
+    "anchorLockIn50": "2027-01-22",
+    "anchorLockInRest": "2027-03-23"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "updatedAt": "2026-12-11T11:20:00+05:30",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "gmp": 0,
+        "updatedAt": "2026-12-11T11:20:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "anjalilabtech.ipo@in.mpms.mufg.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Anjali Labtech IPO is a book-built issue of ₹1,225.00 crores. The issue is a combination of fresh issue of ₹925.00 crores and offer for sale of ₹300.00 crores.\\"
+      },
+      {
+        "type": "p",
+        "text": "Anjali Labtech IPO opens for subscription on Dec 18, 2026 and closes on Dec 22, 2026. The allotment for the Anjali Labtech IPO is expected to be finalized on Dec 23, 2026. Anjali Labtech IPO will list on NSE and BSE with a tentative listing date fixed as Dec 28, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Anjali Labtech IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "IIFL Capital Services Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Anjali Labtech IPO DRHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in May 2021, Anjali LabTech Limited is an Indian company engaged in the lab-grown diamond (LGD) industry, with an integrated presence across the value chain. Its operations cover the design and manufacturing of Microwave Plasma Chemical Vapor Deposition (MPCVD) machines, captive production of rough LGDs, processing of polished LGDs, and manufacturing and sale of LGD-studded jewelry."
+      },
+      {
+        "type": "p",
+        "text": "The company is also engaged in manufacturing diamond wafers used in applications such as semiconductors, quantum computing, high-performance optics, lasers, and advanced gemstone production. During Fiscal 2026, it further expanded into manufacturing MPCVD machine parts using CNC machines, including 4-gas-line systems."
+      },
+      {
+        "type": "p",
+        "text": "As of March 31, 2026, Anjali LabTech was among the leading global manufacturers of MPCVD machines, with an estimated 36% global market share and approximately 41% market share in India, in volume terms. The company operates through its subsidiaries, Anjali Diamond Inc., USA, and Geer Jewelry Private Limited, India."
+      },
+      {
+        "type": "p",
+        "text": "Its vertically integrated model enables the company to participate across multiple stages of the LGD value chain, from machinery manufacturing and diamond growing to processing, jewelry manufacturing and sales. The company’s revenue from operations grew at a CAGR of 66.07%, while profit grew at a CAGR of 49.36% between Fiscal 2024 and Fiscal 2026. As of March 31, 2026, the company had 1,743 employees."
+      },
+      {
+        "type": "h",
+        "text": "Key Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Vertically integrated business model covering MPCVD machines, rough and polished LGDs, diamond wafers, and LGD-studded jewelry."
+      },
+      {
+        "type": "li",
+        "text": "Leading MPCVD machine manufacturer , with an estimated 36% global and 41% Indian market share by volume as of March 31, 2026."
+      },
+      {
+        "type": "li",
+        "text": "Diversified revenue streams across machinery, diamonds, jewelry, and precision-engineered machine components."
+      },
+      {
+        "type": "li",
+        "text": "Growing presence in advanced applications through diamond wafers used in semiconductors, quantum computing, optics and other high-tech industries."
+      },
+      {
+        "type": "li",
+        "text": "Strong R&D capabilities across the LGD value chain, supported by integrated manufacturing infrastructure."
+      },
+      {
+        "type": "li",
+        "text": "End-to-end manufacturing capabilities provide greater control over costs, quality, and production processes."
+      },
+      {
+        "type": "li",
+        "text": "Strong financial growth , with revenue and profit CAGR of 66.07% and 49.36%, respectively, from Fiscal 2024 to Fiscal 2026."
+      },
+      {
+        "type": "li",
+        "text": "Experienced management team , with operations led by the promoters and supported by experienced senior management."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Incorporated in 2021, Anjali Labtech Ltd. is engaged in the manufacturing and supply of lab-grown diamonds, lab-grown diamond jewellery, diamond semiconductor materials and Microwave Plasma Chemical Vapour Deposition (MPCVD) systems."
+      },
+      {
+        "type": "p",
+        "text": "Headquartered in Surat, Gujarat, the company serves both B2B and B2C markets globally, offering sustainable, conflict-free diamond products and advanced manufacturing solutions."
+      },
+      {
+        "type": "p",
+        "text": "Its operations encompass the design, production and sale of high-quality lab-grown diamonds for jewellery applications, diamond semiconductor substrates for high-tech industries, and manufacturing of MPCVD equipment."
+      }
+    ],
+    "promoters": "Rajnikant M Radadiya, Sandipbhai Madhubhai Radadiya",
+    "promoterHoldingPre": 99.53,
+    "address": "Anjali House,, 2nd & 3rd Floor, Plot No. 210-211,, Opp. Gitanjali Petrol Pump, Varachha Road,, Surat, Gujarat",
+    "phone": "+91 261 255 4152",
+    "email": "sales@anjalidiamonds.com",
+    "website": "https://anjalilabtech.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 47.99,
+      "roce": 46.23,
+      "debtEquity": 0.27,
+      "ronw": 48.01,
+      "patMargin": 32.18,
+      "ebitdaMargin": 42.93,
+      "nav": 34.6
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          980.31,
+          580.04,
+          316.45
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          624.39,
+          478.48,
+          227.86
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          200.92,
+          146.79,
+          90.06
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          264.22,
+          184.64,
+          109.87
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          518.96,
+          318.56,
+          172.33
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          443.8,
+          243.53,
+          172.33
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          137.83,
+          111.94,
+          18.95
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Funding capital expenditure for the manufacturing and captive installation of MPCVD Machines to facilitate in-house growing of Rough LGDs",
+      "amountCr": 524.56
+    },
+    {
+      "text": "Funding capital expenditure for construction and development of Anjali Corporate House at Moje Kosmada, Surat, Gujarat",
+      "amountCr": 74.27
+    },
+    {
+      "text": "Prepayment or re-payment of a portion of certain outstanding borrowings availed by the Company",
+      "amountCr": 75
+    },
+    {
+      "text": "General corporate purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 673.83
+    }
+  ],
+  "documents": {
+    "drhp": "https://www.bseindia.com/corporates/download/318848/IPO%20Prior/AnjaliUpdatedDraftRedHerringProspectusI_20261002123938.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/",
+    "updated": "Dec 11th 2026 11:20 AM",
+    "gmpUpdatedAt": "2026-12-11T11:20:00+05:30"
+  }
+}

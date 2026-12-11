@@ -52,6 +52,15 @@
       "amount": 1004062
     }
   },
+  "reservation": {
+    "qib": 21301913,
+    "anchor": 46961517,
+    "nii": 15652686,
+    "sNii": 5217562,
+    "bNii": 10435124,
+    "retail": 10435124,
+    "employee": 338983
+  },
   "dates": {
     "anchorBid": "2026-12-10",
     "open": "2026-12-11",
@@ -64,22 +73,22 @@
     "anchorLockInRest": "2027-03-16"
   },
   "gmp": {
-    "current": 40,
-    "pct": 31.5,
+    "current": 50,
+    "pct": 39.37,
     "low": 25.5,
-    "high": 40,
-    "estListing": 167,
-    "estProfitPerLot": 4838,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "high": 50,
+    "estListing": 177,
+    "estProfitPerLot": 5900,
+    "updatedAt": "2026-12-11T23:37:00+05:30",
     "trend": {
-      "direction": "Stable",
+      "direction": "Upward",
       "first": 25,
-      "last": 41,
-      "change": 16,
-      "range": 16,
+      "last": 50,
+      "change": 25,
+      "range": 25,
       "upPct": 100,
       "downPct": 0,
-      "sessions": 3
+      "sessions": 4
     },
     "history": [
       {
@@ -102,14 +111,117 @@
       },
       {
         "date": "2026-12-10",
-        "gmp": 41,
-        "gmpPct": 32.28,
-        "estListing": 168,
-        "estProfitPerLot": 4838,
-        "sauda": "3700",
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "gmp": 40,
+        "gmpPct": 31.5,
+        "estListing": 167,
+        "estProfitPerLot": 4720,
+        "sauda": "3600",
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 50,
+        "gmpPct": 39.37,
+        "estListing": 177,
+        "estProfitPerLot": 5900,
+        "sauda": "4500",
+        "sub": 2.42,
+        "updatedAt": "2026-12-11T23:37:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 2.42,
+    "asOf": "2026-12-11T17:09:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0.97,
+        "offered": 21301913,
+        "bid": 20636666,
+        "amountCr": 262.09
+      },
+      {
+        "key": "nii",
+        "times": 2.74,
+        "offered": 15652686,
+        "bid": 42906570,
+        "amountCr": 544.91
+      },
+      {
+        "key": "bNii",
+        "times": 2.16,
+        "offered": 10435124,
+        "bid": 22588150,
+        "amountCr": 286.87
+      },
+      {
+        "key": "sNii",
+        "times": 3.89,
+        "offered": 5217562,
+        "bid": 20318420,
+        "amountCr": 258.04
+      },
+      {
+        "key": "retail",
+        "times": 4.94,
+        "offered": 10435124,
+        "bid": 51559274,
+        "amountCr": 654.8
+      },
+      {
+        "key": "employee",
+        "times": 1.05,
+        "offered": 338983,
+        "bid": 357422,
+        "amountCr": 4.54
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-11",
+        "sub": 2.42,
+        "qib": 0.97,
+        "nii": 2.74,
+        "retail": 4.94
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 2796,
+          "reserved": 6317,
+          "times": 0.44
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 11612,
+          "reserved": 3158,
+          "times": 3.68
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 337842,
+          "reserved": 88433,
+          "times": 3.82
+        },
+        {
+          "key": "employee",
+          "label": "Employee",
+          "applied": 1629
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 353940,
+      "asOf": "2026-12-11T17:05:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "ATOMBERG"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
@@ -124,7 +236,7 @@
       },
       {
         "type": "p",
-        "text": "Atomberg Technologies IPO opens for subscription on Dec 11, 2026 and closes on Dec 15, 2026. The allotment for the Atomberg Technologies IPO is expected to be finalized on Dec 16, 2026. Atomberg Technologies IPO will list on NSE and BSE with a tentative listing date fixed as Dec 18, 2026."
+        "text": "Atomberg Technologies IPO bidding opened for subscription on Dec 11, 2026 and will close on Dec 15, 2026. The allotment for the Atomberg Technologies IPO is expected to be finalized on Dec 16, 2026. Atomberg Technologies IPO will list on NSE and BSE with a tentative listing date fixed as Dec 18, 2026."
       },
       {
         "type": "p",
@@ -368,11 +480,12 @@
   ],
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_21082026022516_2DRHP.pdf",
-    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html"
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/atomberg-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
   }
 }

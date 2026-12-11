@@ -66,16 +66,16 @@
     "high": 15,
     "estListing": 82,
     "estProfitPerLot": 1600,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "updatedAt": "2026-12-11T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 4,
       "last": 1,
       "change": -3,
       "range": 14,
-      "upPct": 33.33,
-      "downPct": 33.33,
-      "sessions": 7
+      "upPct": 28.57,
+      "downPct": 28.57,
+      "sessions": 8
     },
     "history": [
       {
@@ -142,7 +142,16 @@
         "estListing": 82,
         "estProfitPerLot": 1600,
         "sauda": "1200",
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 1,
+        "gmpPct": 1.23,
+        "estListing": 82,
+        "estProfitPerLot": 1600,
+        "sauda": "1200",
+        "updatedAt": "2026-12-11T23:37:00+05:30"
       }
     ]
   },
@@ -204,7 +213,8 @@
     }
   },
   "listing": {
-    "nseSymbol": "YOGIRAJ"
+    "nseSymbol": "YOGIRAJ",
+    "isin": "INE22RC01013"
   },
   "registrar": {
     "name": "Integrated Registry Management Services Pvt.Ltd.",
@@ -540,7 +550,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
   }
 }

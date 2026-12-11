@@ -6,7 +6,7 @@
   "companyName": "Veritas Finance Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "open",
+  "status": "closed",
   "rating": 1,
   "sector": "Non Banking Financial Company (NBFC)",
   "issue": {
@@ -72,22 +72,19 @@
     "anchorLockInRest": "2027-03-14"
   },
   "gmp": {
-    "current": 3,
-    "pct": 0.85,
-    "low": 3,
+    "low": 0,
     "high": 7,
-    "estListing": 354,
-    "estProfitPerLot": 126,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-11T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 7,
-      "last": 3,
-      "change": -4,
-      "range": 4,
+      "last": 0,
+      "change": -7,
+      "range": 7,
       "upPct": 0,
-      "downPct": 40,
-      "sessions": 6
+      "downPct": 50,
+      "sessions": 7
     },
     "history": [
       {
@@ -144,48 +141,57 @@
         "estProfitPerLot": 126,
         "sauda": "100",
         "sub": 0.32,
-        "updatedAt": "2026-12-10T22:02:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 351,
+        "estProfitPerLot": 0,
+        "sub": 1.1,
+        "updatedAt": "2026-12-11T23:02:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.32,
-    "asOf": "2026-12-10T17:07:00+05:30",
+    "total": 1.1,
+    "asOf": "2026-12-11T17:55:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 1,
+        "times": 3.13,
         "offered": 6743998,
-        "bid": 6728568,
-        "amountCr": 236.17
+        "bid": 21122010,
+        "amountCr": 741.38
       },
       {
         "key": "nii",
-        "times": 0.04,
+        "times": 0.55,
         "offered": 5057998,
-        "bid": 216132,
-        "amountCr": 7.59
+        "bid": 2793714,
+        "amountCr": 98.06
       },
       {
         "key": "bNii",
-        "times": 0.04,
+        "times": 0.69,
         "offered": 3371999,
-        "bid": 143388,
-        "amountCr": 5.03
+        "bid": 2342928,
+        "amountCr": 82.24
       },
       {
         "key": "sNii",
-        "times": 0.04,
+        "times": 0.27,
         "offered": 1685999,
-        "bid": 72744,
-        "amountCr": 2.55
+        "bid": 450786,
+        "amountCr": 15.82
       },
       {
         "key": "retail",
-        "times": 0.06,
+        "times": 0.17,
         "offered": 11801996,
-        "bid": 662928,
-        "amountCr": 23.27
+        "bid": 2025744,
+        "amountCr": 71.1
       }
     ],
     "byDay": [
@@ -202,6 +208,13 @@
         "qib": 1,
         "nii": 0.04,
         "retail": 0.06
+      },
+      {
+        "date": "2026-12-11",
+        "sub": 1.1,
+        "qib": 3.13,
+        "nii": 0.55,
+        "retail": 0.17
       }
     ],
     "applications": {
@@ -209,28 +222,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 21,
+          "applied": 119,
           "reserved": 5735,
-          "times": 0.0
+          "times": 0.02
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 93,
+          "applied": 671,
           "reserved": 2867,
-          "times": 0.03
+          "times": 0.23
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 11890,
+          "applied": 32438,
           "reserved": 281000,
-          "times": 0.04
+          "times": 0.12
         }
       ],
       "source": "ipoji.com",
-      "total": 12016,
-      "asOf": "2026-12-10T17:05:00+05:30"
+      "total": 33261,
+      "asOf": "2026-12-11T17:57:00+05:30"
     }
   },
   "listing": {
@@ -523,7 +536,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
-    "updated": "Dec 10th 2026 10:02 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 11:02 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
   }
 }

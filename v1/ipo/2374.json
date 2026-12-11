@@ -7,29 +7,89 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "upcoming",
-  "rating": 1,
+  "rating": 2,
   "sector": "Microfinance Institutions",
   "issue": {
     "type": "Book Build Issue",
+    "priceLow": 104,
+    "priceHigh": 110,
     "faceValue": 10,
-    "sizeCr": 3000,
-    "freshCr": 1500,
-    "ofsCr": 1500,
-    "eps": 8.09
+    "lot": 136,
+    "sizeCr": 2116.21,
+    "freshCr": 1366.21,
+    "ofsCr": 750,
+    "totalShares": 192382725,
+    "marketCapCr": 10200.05,
+    "peIssue": 13.6,
+    "pePostIssue": 7.33,
+    "eps": 8.09,
+    "epsPostIssue": 15
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 136,
+      "lots": 1,
+      "amount": 14960
+    },
+    "retailMax": {
+      "shares": 1768,
+      "lots": 13,
+      "amount": 194480
+    },
+    "sHniMin": {
+      "shares": 1904,
+      "lots": 14,
+      "amount": 209440
+    },
+    "sHniMax": {
+      "shares": 8976,
+      "lots": 66,
+      "amount": 987360
+    },
+    "bHniMin": {
+      "shares": 9112,
+      "lots": 67,
+      "amount": 1002320
+    }
+  },
+  "dates": {
+    "anchorBid": "2026-12-15",
+    "open": "2026-12-16",
+    "close": "2026-12-18",
+    "boa": "2026-12-21",
+    "refund": "2026-12-22",
+    "dematCredit": "2026-12-22",
+    "listing": "2026-12-23",
+    "anchorLockIn50": "2027-01-20",
+    "anchorLockInRest": "2027-03-21"
   },
   "gmp": {
-    "low": 0,
-    "high": 0,
-    "updatedAt": "2026-12-10T05:55:00+05:30",
+    "current": 6,
+    "pct": 5.45,
+    "low": 6,
+    "high": 6,
+    "estListing": 116,
+    "estProfitPerLot": 816,
+    "updatedAt": "2026-12-11T23:37:00+05:30",
     "trend": {
-      "direction": "Initial"
+      "direction": "Initial",
+      "first": 6,
+      "last": 6,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
     },
     "history": [
       {
-        "date": "2026-12-10",
-        "gmp": 0,
-        "gmpPct": 0,
-        "updatedAt": "2026-12-10T05:55:00+05:30"
+        "date": "2026-12-11",
+        "gmp": 6,
+        "gmpPct": 5.45,
+        "estListing": 116,
+        "estProfitPerLot": 816,
+        "sauda": "600",
+        "updatedAt": "2026-12-11T23:37:00+05:30"
       }
     ]
   },
@@ -42,15 +102,15 @@
     "summary": [
       {
         "type": "p",
-        "text": "Svatantra Microfin IPO is a book-built issue of ₹3,000.00 crores. The issue is a combination of fresh issue of ₹1,500.00 crores and offer for sale of ₹1,500.00 crores.\\"
+        "text": "Svatantra Microfin IPO is a book-built issue of ₹2,116.21 crores. The issue is a combination of fresh issue of 12.42 crore shares aggregating to ₹1,366.21 crores and offer for sale of 6.82 crore shares aggregating to ₹750.00 crores."
       },
       {
         "type": "p",
-        "text": "Svatantra Microfin IPO dates are yet to be announced."
+        "text": "Svatantra Microfin IPO opens for subscription on Dec 16, 2026 and closes on Dec 18, 2026. The allotment for the Svatantra Microfin IPO is expected to be finalized on Dec 21, 2026. Svatantra Microfin IPO will list on NSE and BSE with a tentative listing date fixed as Dec 23, 2026."
       },
       {
         "type": "p",
-        "text": "Svatantra Microfin IPO is set issue price band at [.] to [.] per share."
+        "text": "Svatantra Microfin IPO is set issue price band at ₹104 to ₹110 per share. The lot size for an application is 136 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,960 (136 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -58,53 +118,61 @@
       },
       {
         "type": "p",
-        "text": "Refer to Svatantra Microfin IPO DRHP for detailed Information."
+        "text": "Refer to Svatantra Microfin IPO RHP for detailed Information."
       }
     ],
     "about": [
       {
         "type": "p",
-        "text": "Incorporated in February 2012, Svatantra Microfin Limited is a non-banking financial company–microfinance institution (NBFC-MFI) focused on providing financial services to economically weaker and financially underserved borrowers across India. The Company primarily offers microfinance loans through the Joint Liability Group (JLG) lending model, with a strong focus on women borrowers in rural and semi-urban areas. It also provides individual loans to select non-JLG borrowers through a dedicated lending and underwriting channel. Through its subsidiary, SMHFCL, the Company also operates a secured housing finance business."
+        "text": "Incorporated in February 2012, Svatantra Microfin Limited is an NBFC-MFI that provides financial services to low-income and underserved communities across India. The Company primarily offers microfinance loans to women in rural and semi-urban areas through the Joint Liability Group (JLG) model. It also provides individual loans to select borrowers and, through its subsidiary, SMHFCL, offers secured housing finance."
       },
       {
         "type": "p",
-        "text": "The Company has built a geographically diversified microfinance network with pan-India presence, supported by a technology-enabled and phygital operating model covering borrower acquisition, underwriting, disbursement and collections. Its borrower-centric approach, robust risk management framework and established collection mechanisms have supported resilient asset quality and consistent growth across changing macroeconomic conditions. The Company also benefits from strong lender relationships, a high credit rating and a competitive cost of borrowings."
+        "text": "As of September 30, 2026, the Company had consolidated assets under management (AUM) of ₹259,326.68 million and served approximately 4.42 million borrowers through 2,410 branches across 23 states and union territories and 486 districts. Microfinance accounted for 88.13% of its AUM, while secured lending contributed the remaining 11.87%."
       },
       {
         "type": "p",
-        "text": "As of March 31, 2026, the Company had 26,835 employees, including 24,594 employees of Svatantra Microfin Limited and 2,241 employees of its subsidiary, SMHFCL. The workforce is engaged across business management, collections, audit, credit, quality control, human resources, technology, risk, finance, legal and other functions."
+        "text": "Svatantra Microfin is the second-largest NBFC-MFI in India and was the fastest-growing among its key peers between FY2024 and FY2026, with microfinance AUM growing at a CAGR of 20.87%. It also holds leading market positions in Bihar, Uttar Pradesh and West Bengal."
+      },
+      {
+        "type": "p",
+        "text": "The Company operates through a combination of physical branches, a strong field workforce and digital processes covering loan sourcing, underwriting, disbursement and collections. All loan disbursements are made directly into borrowers' bank accounts, ensuring transparency and reducing cash-handling risks."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, the Company had 26,241 employees."
       },
       {
         "type": "h",
-        "text": "Strengths"
+        "text": "Key Strengths"
       },
       {
         "type": "li",
-        "text": "India’s second-largest and fastest-growing NBFC-MFI with consistent growth."
+        "text": "Strong market position: India's second-largest NBFC-MFI with consistent growth and an expanding market presence."
       },
       {
         "type": "li",
-        "text": "Strong legacy supported by marquee institutional investors and an experienced management team."
+        "text": "Experienced management and investor support: Backed by an experienced leadership team and reputed institutional investors."
       },
       {
         "type": "li",
-        "text": "Geographically diversified microfinance network with pan-India presence."
+        "text": "Wide geographical reach: A diversified branch network covering multiple states, union territories and districts across India."
       },
       {
         "type": "li",
-        "text": "Robust asset quality supported by borrower-centric products and strong risk management."
+        "text": "Strong risk management: Focus on borrower affordability, disciplined lending practices and maintaining asset quality."
       },
       {
         "type": "li",
-        "text": "Competitive cost of borrowings backed by strong credit ratings and lender relationships."
+        "text": "Competitive borrowing costs: Supported by strong credit ratings and established lender relationships."
       },
       {
         "type": "li",
-        "text": "Technology-enabled and phygital operating model supporting scalable operations."
+        "text": "Technology-driven operations: Combines physical branches and field teams with digital processes to improve efficiency and scalability."
       },
       {
         "type": "li",
-        "text": "Resilient financial performance across varying economic conditions."
+        "text": "Resilient business performance: Demonstrated the ability to sustain growth and manage operations across changing economic conditions."
       }
     ],
     "business": [
@@ -147,6 +215,7 @@
     ],
     "promoters": "Ananyashree Birla, Antimatter Media Pvt.Ltd.",
     "promoterHoldingPre": 60.23,
+    "promoterHoldingPost": 52.32,
     "address": "Sunshine Tower, Level 20, Senapati Bapat Marg, Elphinstone Road, Mumbai, Maharashtra",
     "phone": "22 6141 5900",
     "email": "cs@svatantramicrofin.com",
@@ -155,14 +224,28 @@
   "kpis": [
     {
       "asOf": "2026-03-31",
+      "roe": 15,
       "debtEquity": 3.93,
       "ronw": 15.63,
+      "priceToBook": 1.87,
       "nav": 58.82
+    },
+    {
+      "asOf": "2026-09-30",
+      "roe": 13.11,
+      "debtEquity": 3.5,
+      "ronw": 13.64,
+      "priceToBook": 1.62,
+      "nav": 67.76
     }
   ],
   "financials": {
     "unit": "₹ Cr",
     "periods": [
+      {
+        "label": "30 Sep 2026",
+        "date": "2026-09-30"
+      },
       {
         "label": "31 Mar 2026",
         "date": "2026-03-31"
@@ -180,6 +263,7 @@
       {
         "label": "Assets",
         "values": [
+          25072,
           23837.38,
           15933.83,
           15681.68
@@ -188,6 +272,7 @@
       {
         "label": "Total Income",
         "values": [
+          2808.25,
           4188.84,
           3494.01,
           2465.2
@@ -196,6 +281,7 @@
       {
         "label": "Profit After Tax",
         "values": [
+          695.31,
           649.4,
           445.38,
           345.14
@@ -204,6 +290,7 @@
       {
         "label": "EBITDA",
         "values": [
+          1698.29,
           2132.63,
           1852.65,
           1436.31
@@ -212,6 +299,7 @@
       {
         "label": "NET Worth",
         "values": [
+          3021.72,
           4738.01,
           3569.72,
           2369.81
@@ -220,7 +308,8 @@
       {
         "label": "Reserves and Surplus",
         "values": [
-          3932.31,
+          3934.93,
+          3934.93,
           2862.31,
           846.83
         ]
@@ -228,6 +317,7 @@
       {
         "label": "Total Borrowing",
         "values": [
+          19122.32,
           18613.26,
           11988.37,
           12917.28
@@ -263,7 +353,7 @@
         "58.82",
         "",
         "15.63",
-        "",
+        "1.90",
         ""
       ],
       [
@@ -271,7 +361,7 @@
         "48.63",
         "48.44",
         "481.79",
-        "31.90",
+        "20.07",
         "10.58",
         "3.21",
         ""
@@ -281,7 +371,7 @@
         "10.16",
         "10.15",
         "167.42",
-        "20.99",
+        "15.45",
         "6.21",
         "1.28",
         ""
@@ -291,7 +381,7 @@
         "30.20",
         "30.20",
         "259.20",
-        "7.40",
+        "8.04",
         "12.29",
         "0.86",
         ""
@@ -299,11 +389,12 @@
     ]
   },
   "documents": {
-    "drhp": "https://nsearchives.nseindia.com/corporate/Registration_13082026231409_DRHP.pdf"
+    "drhp": "https://nsearchives.nseindia.com/corporate/Registration_13082026231409_DRHP.pdf",
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/svatantra-microfin-limited-rhp_106218.html"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
-    "updated": "Dec 10th 2026 05:55 AM",
-    "gmpUpdatedAt": "2026-12-10T05:55:00+05:30"
+    "updated": "Dec 11th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
   }
 }

@@ -67,16 +67,16 @@
     "low": 0,
     "high": 5,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "updatedAt": "2026-12-11T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
       "last": 0,
       "change": -3,
       "range": 5,
-      "upPct": 14.29,
-      "downPct": 28.57,
-      "sessions": 8
+      "upPct": 12.5,
+      "downPct": 25,
+      "sessions": 9
     },
     "history": [
       {
@@ -146,7 +146,15 @@
         "gmpPct": 0,
         "estListing": 66,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 66,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-11T23:37:00+05:30"
       }
     ]
   },
@@ -243,7 +251,8 @@
     }
   },
   "listing": {
-    "nseSymbol": "CLOUD"
+    "nseSymbol": "CLOUD",
+    "isin": "INE2P8501025"
   },
   "registrar": {
     "name": "Bigshare Services Pvt.Ltd.",
@@ -506,7 +515,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
   }
 }

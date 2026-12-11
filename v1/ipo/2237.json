@@ -78,16 +78,16 @@
     "high": 19,
     "estListing": 152.5,
     "estProfitPerLot": 49,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "updatedAt": "2026-12-11T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
       "last": 0,
       "change": -10,
       "range": 19,
-      "upPct": 25,
-      "downPct": 50,
-      "sessions": 9
+      "upPct": 22.22,
+      "downPct": 44.44,
+      "sessions": 10
     },
     "history": [
       {
@@ -170,7 +170,15 @@
         "gmpPct": 0.33,
         "estListing": 152.5,
         "estProfitPerLot": 49,
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 0.5,
+        "gmpPct": 0.33,
+        "estListing": 152.5,
+        "estProfitPerLot": 49,
+        "updatedAt": "2026-12-11T23:37:00+05:30"
       }
     ]
   },
@@ -267,7 +275,8 @@
     }
   },
   "listing": {
-    "nseSymbol": "GUJVICTORY"
+    "nseSymbol": "GUJVICTORY",
+    "isin": "INE2CH301028"
   },
   "registrar": {
     "name": "Kfin Technologies Ltd.",
@@ -282,7 +291,7 @@
       },
       {
         "type": "p",
-        "text": "Gujarat Victory Forging IPO bidding opened for subscription on Dec 7, 2026 and will close on Dec 9, 2026. The allotment for the Gujarat Victory Forging IPO is expected to be finalized on Dec 10, 2026. Gujarat Victory Forging IPO will list on NSE and BSE with a tentative listing date fixed as Dec 14, 2026."
+        "text": "Gujarat Victory Forging IPO bidding started from Dec 7, 2026 and ended on Dec 9, 2026. The allotment for Gujarat Victory Forging IPO was finalized on Dec 10, 2026. Gujarat Victory Forging IPO will list on NSE and BSE with a tentative listing date fixed as Dec 14, 2026."
       },
       {
         "type": "p",
@@ -509,11 +518,12 @@
       "amountCr": 40
     },
     {
-      "text": "General Corporate Purposes"
+      "text": "General Corporate Purposes",
+      "amountCr": 15.27
     },
     {
       "text": "Total",
-      "amountCr": 72.92
+      "amountCr": 88.19
     }
   ],
   "peers": {
@@ -553,11 +563,12 @@
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_30032026184609_GujaratVictoryForgingsDRHP.pdf",
     "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
+    "prospectus": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-prospectus_106154.html",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/gujrat-victory-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
   }
 }

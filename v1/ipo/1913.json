@@ -1,0 +1,385 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 1913,
+  "name": "Appl Containers",
+  "companyName": "Appl Containers Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Industrial Products",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 774,
+    "priceHigh": 819,
+    "faceValue": 10,
+    "lot": 18,
+    "sizeCr": 306.72,
+    "freshCr": 100.74,
+    "ofsCr": 205.98,
+    "totalShares": 3745000,
+    "marketCapCr": 1225.11,
+    "peIssue": 71.47,
+    "pePostIssue": 92.02,
+    "eps": 11.46,
+    "epsPostIssue": 8.9
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 18,
+      "lots": 1,
+      "amount": 14742
+    },
+    "retailMax": {
+      "shares": 234,
+      "lots": 13,
+      "amount": 191646
+    },
+    "sHniMin": {
+      "shares": 252,
+      "lots": 14,
+      "amount": 206388
+    },
+    "sHniMax": {
+      "shares": 1206,
+      "lots": 67,
+      "amount": 987714
+    },
+    "bHniMin": {
+      "shares": 1224,
+      "lots": 68,
+      "amount": 1002456
+    }
+  },
+  "dates": {
+    "anchorBid": "2026-12-16",
+    "open": "2026-12-17",
+    "close": "2026-12-21",
+    "boa": "2026-12-22",
+    "refund": "2026-12-23",
+    "dematCredit": "2026-12-23",
+    "listing": "2026-12-24",
+    "anchorLockIn50": "2027-01-21",
+    "anchorLockInRest": "2027-03-22"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-11T23:32:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-11",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 819,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-11T23:32:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Bigshare Services Pvt.Ltd.",
+    "code": "BIGSHARE",
+    "email": "ipo@bigshareonline.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Appl Containers IPO is a book-built issue of ₹306.72 crores. The issue is a combination of fresh issue of 12.30 lakh shares aggregating to ₹100.74 crores and offer for sale of 25.15 lakh shares aggregating to ₹205.98 crores."
+      },
+      {
+        "type": "p",
+        "text": "Appl Containers IPO opens for subscription on Dec 17, 2026 and closes on Dec 21, 2026. The allotment for the Appl Containers IPO is expected to be finalized on Dec 22, 2026. Appl Containers IPO will list on NSE and BSE with a tentative listing date fixed as Dec 24, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Appl Containers IPO is set issue price band at ₹774 to ₹819 per share. The lot size for an application is 18 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,742 (18 shares) (based on upper price)."
+      },
+      {
+        "type": "p",
+        "text": "Cumulative Capital Pvt.Ltd. is the book running lead manager and Bigshare Services Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Appl Containers IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "li",
+        "text": "Standard Containers: 10ft, 20ft, and 40ft units (including high cube), alongside open-top, diagonal/centre door, cement tank, and both-end open models."
+      },
+      {
+        "type": "li",
+        "text": "Specialized & Custom Containers: Coil containers, flat rack lashing bins, and Battery Energy Storage Systems (BESS) containers."
+      },
+      {
+        "type": "li",
+        "text": "Container Leasing: In Fiscal 2026, APPL introduced flexible container leasing services to better serve clients who prefer renting over buying."
+      },
+      {
+        "type": "li",
+        "text": "Industrial Machinery: In August 2025, APPL acquired its former group company, Aawadkrupa Plastomech Private Limited , as a wholly owned subsidiary. With over two decades of engineering experience, this subsidiary designs and manufactures plastic extrusion plants and rope-making machinery."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Experienced promoters and professional management with domain knowledge"
+      },
+      {
+        "type": "li",
+        "text": "Positioned to capitalize on high global and domestic demand"
+      },
+      {
+        "type": "li",
+        "text": "Strategically located manufacturing facility and manufacturing efficiency"
+      },
+      {
+        "type": "li",
+        "text": "Focus on product advancement and technology integration"
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Appl Container is a container manufacturing company based in Bhavnagar, Gujarat, with a facility spread across 59,115 sq. mt. Its plant can produce up to 15,000 containers every year."
+      },
+      {
+        "type": "p",
+        "text": "In 2026, it has also started container leasing services, offering flexible options to meet customer needs. Further, through our subsidiary Aawadkrupa Plastomech Pvt. Ltd. (acquired in August 2025), it started manufacturing plastic extrusion plants and rope-making machinery."
+      },
+      {
+        "type": "p",
+        "text": "It manufactures a wide range of containers, including:"
+      },
+      {
+        "type": "li",
+        "text": "ISO standard containers : 10ft, 20ft, 40ft (standard and high cube), open-top, diagonal/centre door, cement tank, and both-end open containers."
+      },
+      {
+        "type": "li",
+        "text": "Specialised containers : Coil containers, lashing bin containers, and BESS (Battery Energy Storage Systems) containers."
+      },
+      {
+        "type": "p",
+        "text": "The company has supplied products like 10ft and 20ft containers, flat rack lashing bins, and high cube containers, while prototypes for coil, cement tank, and BESS containers have been developed."
+      },
+      {
+        "type": "p",
+        "text": "Since starting in 2021, the company manufactured 13,101 containers (till March 31, 2025) and, as of August 31, 2025, the company has an order book of 802 containers worth about Rs 2,834.27 lakhs, along with service orders for 170 containers. Additionally, it provide container leasing services."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Experienced promoters and professional management with domain knowledge"
+      },
+      {
+        "type": "li",
+        "text": "Positioned to capitalize on high global and domestic demand"
+      },
+      {
+        "type": "li",
+        "text": "Strategically located manufacturing facility and manufacturing efficiency"
+      },
+      {
+        "type": "li",
+        "text": "Focus on product advancement and technology integration"
+      }
+    ],
+    "promoters": "Hasmukhbhai Meghjibhai Viradiya, Vallabhbhai Meghjibhai Viradiya, Vaibhav Vallabhbhai Viradiya, Manishaben Viradiya, Saritaben Viradiya, Ektaben Vaibhavbhai Viradiya, Tejasbhai Vallabhbhai Viradiya, Tirthraj Hasmukhbhai Viradiya",
+    "promoterHoldingPre": 96.12,
+    "promoterHoldingPost": 71.4,
+    "address": "Survey No.131-B,132,132P1, Near Khodiyar Mandir,, Bhavnagar Rajkot Highway, Shampara (Khodiyar),, Shampara, Vartej, Bhavnagar, Gujarat",
+    "phone": "+ 91 2846359240",
+    "email": "info@applcontainers.com",
+    "website": "http://www.applcontainers.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 26.67,
+      "roce": 17.77,
+      "debtEquity": 0.26,
+      "ronw": 16.84,
+      "patMargin": 12.98,
+      "ebitdaMargin": 19.37,
+      "priceToBook": 18.67,
+      "nav": 70.44
+    },
+    {
+      "asOf": "2026-09-30",
+      "roe": 3.5,
+      "roce": 3.13,
+      "debtEquity": 0.23,
+      "ronw": 3.44,
+      "patMargin": 11.51,
+      "ebitdaMargin": 15.49,
+      "priceToBook": 11.74,
+      "nav": 69.74
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          153.88,
+          134.85,
+          135.02,
+          96.59
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          28.94,
+          121.23,
+          328.94,
+          244.77
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          3.33,
+          15.74,
+          51.92,
+          26.19
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          4.26,
+          22.77,
+          71.54,
+          39.88
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          96.7,
+          93.48,
+          24.53,
+          -27.38
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          82.97,
+          79.75,
+          22.03,
+          -29.88
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          22.07,
+          28.54,
+          23.11,
+          23.16
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Funding of incremental working capital requirements of the Company",
+      "amountCr": 55
+    },
+    {
+      "text": "Pre-payment or re-payment, in full or in part, of all or a portion of certain outstanding borrowings availed by our Company",
+      "amountCr": 16
+    },
+    {
+      "text": "General corporate purposes"
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "APPL Containers Limited",
+        "11.74",
+        "11.74",
+        "69.74",
+        "",
+        "16.84",
+        "",
+        "Consolidated"
+      ],
+      [
+        "Jupiter Wagons Ltd.",
+        "4.02",
+        "4.02",
+        "70.03",
+        "48.64",
+        "5.74",
+        "3.40",
+        "Consolidated"
+      ],
+      [
+        "Kalyani Cast-tech Ltd.",
+        "23.89",
+        "23.89",
+        "113.75",
+        "40.94",
+        "20.91",
+        "4.83",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/corporate/Registration_26092025061806_DRHP_APPL_Containers_Limited.pdf",
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/",
+    "updated": "Dec 11th 2026 11:32 PM",
+    "gmpUpdatedAt": "2026-12-11T23:32:00+05:30"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2390,
+  "name": "NDR InvIT Trust InvIT",
+  "companyName": "NDR InvIT Trust",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Residential, Commercial Projects",
+  "issue": {
+    "type": "Book Build Issue",
+    "sizeCr": 750,
+    "freshCr": 450,
+    "ofsCr": 300,
+    "eps": 2.48
+  },
+  "dates": {
+    "open": "2026-12-18",
+    "close": "2026-12-22",
+    "boa": "2026-12-23",
+    "refund": "2026-12-24",
+    "dematCredit": "2026-12-24",
+    "listing": "2026-12-28"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "updatedAt": "2026-12-11T11:30:00+05:30",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "gmp": 0,
+        "updatedAt": "2026-12-11T11:30:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "ndr.invit@in.mpms.mufg.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "NDR InvIT Trust InvIT is a book-built issue of ₹750.00 crores. The issue is a combination of fresh issue of ₹450.00 crores and offer for sale of ₹300.00 crores.\\"
+      },
+      {
+        "type": "p",
+        "text": "NDR InvIT Trust InvIT opens for subscription on Dec 18, 2026 and closes on Dec 22, 2026. The allotment for the NDR InvIT Trust InvIT is expected to be finalized on Dec 23, 2026. NDR InvIT Trust InvIT will list on NSE and BSE with a tentative listing date fixed as Dec 28, 2026."
+      },
+      {
+        "type": "p",
+        "text": "NDR InvIT Trust InvIT is set offered price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "ICICI Securities Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to NDR InvIT Trust InvIT RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Established as India’s first perpetual warehousing and industrial parks InvIT, NDR Warehousing and Industrial Parks InvIT is an infrastructure investment trust focused on owning, developing and operating warehouses and industrial parks across India. Backed by its Sponsor, NDR Warehousing Private Limited, the Trust manages a total leasable area of 22.97 million sq. ft., of which 21.58 million sq. ft. was developed as of June 30, 2026. Its diversified portfolio comprises 97 warehouses and 40 industrial parks across 17 cities, strategically located across major Tier-1, Tier-2 and Tier-3 markets."
+      },
+      {
+        "type": "p",
+        "text": "The Trust provides logistics and industrial infrastructure solutions supporting first- and last-mile distribution, light manufacturing and supply chain operations. Its portfolio serves 132 domestic and multinational tenants across sectors including 3PL, retail, automotive, industrial, home appliances, e-commerce, FMCG, quick commerce and pharmaceuticals. As of March 31, 2026, the portfolio had a WALE of 11.30 years and an occupancy rate of 98.25%, supported by a diversified tenant base and long-term contracted rentals."
+      },
+      {
+        "type": "p",
+        "text": "The Trust benefits from the experience of the NDR Group, with expertise across warehousing, bonded warehousing, Container Freight Stations, Private Freight Terminals, temperature-controlled facilities and 3PL services. Its portfolio has expanded from 16.91 million sq. ft. at the Initial Offering to 22.97 million sq. ft. as of June 30, 2026. The Trust also focuses on ESG initiatives, including rainwater harvesting, water treatment, waste management, natural lighting and ventilation."
+      },
+      {
+        "type": "p",
+        "text": "As of March 31, 2026, the Initial Portfolio Assets, Project Manager and Investment Manager had an aggregate of 209 employees across administration, finance, human resources, legal and compliance, operations and technology functions."
+      },
+      {
+        "type": "h",
+        "text": "Strengths"
+      },
+      {
+        "type": "li",
+        "text": "India’s First Perpetual Warehousing and Industrial Parks InvIT."
+      },
+      {
+        "type": "li",
+        "text": "One of India’s Largest Warehouse and Industrial Park Platforms by Potential Leasable Area."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Portfolio Across 17 Cities."
+      },
+      {
+        "type": "li",
+        "text": "Strong Tenant Base Across Multiple Sectors."
+      },
+      {
+        "type": "li",
+        "text": "High Portfolio Occupancy and Long-term Contracted Rentals."
+      },
+      {
+        "type": "li",
+        "text": "Experienced Management Team and Strong Sponsor Backing."
+      },
+      {
+        "type": "li",
+        "text": "Extensive Expertise Across the Logistics and Warehousing Value Chain."
+      },
+      {
+        "type": "li",
+        "text": "Long-term Commitment to ESG Initiatives."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "NDR InvIT Trust, formerly known as NDR Warehousing and Industrial Parks InvIT, is an infrastructure investment trust established as India's first perpetual InvIT dedicated to warehousing and industrial parks. The Trust is engaged in the ownership, development and management of warehousing facilities and industrial parks across the country, with NDR Warehousing Private Limited serving as its Sponsor. As of June 30, 2026, the Trust's portfolio covered a total leasable area of 22.97 million sq. ft., including 21.58 million sq. ft. of developed space. Its nationwide presence comprises 97 warehouses and 40 industrial parks spread across 17 cities, covering key Tier-1, Tier-2 and Tier-3 locations."
+      },
+      {
+        "type": "p",
+        "text": "The Trust offers integrated logistics and industrial infrastructure facilities designed to support distribution networks, manufacturing activities and supply chain requirements, including first-mile and last-mile logistics. Its properties are leased to 132 Indian and international tenants operating across diverse industries, such as third-party logistics (3PL), retail, automotive, manufacturing, home appliances, e-commerce, FMCG, quick commerce and pharmaceuticals."
+      },
+      {
+        "type": "p",
+        "text": "The portfolio is supported by long-duration lease agreements and a diversified tenant mix. As of March 31, 2026, the Trust reported a weighted average lease expiry (WALE) of 11.30 years and an occupancy level of 98.25%, reflecting sustained demand for its warehousing and industrial infrastructure assets. The Group's experience encompasses conventional and bonded warehousing, Container Freight Stations (CFS), Private Freight Terminals (PFTs), temperature-controlled storage facilities and third-party logistics services."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Pioneer position as India's first perpetual warehousing and industrial parks InvIT."
+      },
+      {
+        "type": "li",
+        "text": "Large-scale warehousing and industrial infrastructure platform with significant potential leasable area."
+      },
+      {
+        "type": "li",
+        "text": "Geographically diversified asset portfolio covering 17 cities across India."
+      },
+      {
+        "type": "li",
+        "text": "Broad tenant mix comprising established domestic and multinational companies from multiple industries."
+      },
+      {
+        "type": "li",
+        "text": "Strong occupancy levels supported by long-term lease arrangements and a favourable WALE."
+      },
+      {
+        "type": "li",
+        "text": "Experienced sponsor and management team with established industry knowledge."
+      },
+      {
+        "type": "li",
+        "text": "Integrated capabilities spanning warehousing, freight terminals, temperature-controlled storage and logistics services."
+      },
+      {
+        "type": "li",
+        "text": "Focus on sustainable infrastructure through energy, water and waste management initiatives."
+      }
+    ],
+    "address": "Ground Floor, KHIL House, CTS No. 54, Vile Parle (East), Mumbai, Maharashtra",
+    "phone": "22 2610 1040",
+    "email": "compliance@ndrinvit.com",
+    "website": "https://www.ndrinvit.com/"
+  },
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          6804.76,
+          6443.31,
+          5594.53
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          132.1,
+          436.09,
+          338.35
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          36.01,
+          113.44,
+          136.73
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          null,
+          1993.11,
+          1353.86
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Acquisition of 100% of the issued and paid up equity share capital of NDR Advanced Storage Private Limited",
+      "amountCr": 297.6
+    },
+    {
+      "text": "Acquisition of 100% of the interest of NDR Storewell Warehousing LLP",
+      "amountCr": 84.2
+    },
+    {
+      "text": "General Corporate Purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 381.8
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "NAV (₹ per share)",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "NDR InvIT Trust",
+        "119.39",
+        ""
+      ],
+      [
+        "Intelligent Supply Chain Infrastructure Trust",
+        "100.33",
+        ""
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://www.sebi.gov.in/filings/invit-public-issues/aug-2026/ndr-invit-trust-private-to-public-_103486.html",
+    "rhp": "https://www.icicisecurities.com/console/uploads/actual/NDR-INVIT-TRUST---OFFER-DOCUMENT_1796926291_81.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/",
+    "updated": "Dec 11th 2026 11:30 AM",
+    "gmpUpdatedAt": "2026-12-11T11:30:00+05:30"
+  }
+}

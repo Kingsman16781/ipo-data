@@ -6,7 +6,7 @@
   "companyName": "Aditya Creative Ornaments Ltd.",
   "category": "SME",
   "exchange": "NSE SME",
-  "status": "open",
+  "status": "closed",
   "rating": 1,
   "sector": "Gems, Jewellery And Watches",
   "issue": {
@@ -67,22 +67,22 @@
     "anchorLockInRest": "2027-03-14"
   },
   "gmp": {
-    "current": 2,
-    "pct": 1.89,
-    "low": 2,
+    "current": 0.5,
+    "pct": 0.47,
+    "low": 0.5,
     "high": 2,
-    "estListing": 108,
-    "estProfitPerLot": 2400,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "estListing": 106.5,
+    "estProfitPerLot": 600,
+    "updatedAt": "2026-12-11T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 2,
-      "last": 2,
-      "change": 0,
-      "range": 0,
+      "last": 0,
+      "change": -2,
+      "range": 2,
       "upPct": 0,
-      "downPct": 0,
-      "sessions": 2
+      "downPct": 50,
+      "sessions": 3
     },
     "history": [
       {
@@ -103,48 +103,58 @@
         "estProfitPerLot": 2400,
         "sauda": "1800",
         "sub": 0.7,
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 0.5,
+        "gmpPct": 0.47,
+        "estListing": 106.5,
+        "estProfitPerLot": 600,
+        "sauda": "500",
+        "sub": 1.43,
+        "updatedAt": "2026-12-11T23:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.7,
-    "asOf": "2026-12-10T17:56:00+05:30",
+    "total": 1.43,
+    "asOf": "2026-12-11T17:56:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 2.03,
+        "times": 5.61,
         "offered": 394800,
-        "bid": 800400,
-        "amountCr": 8.48
+        "bid": 2215200,
+        "amountCr": 23.48
       },
       {
         "key": "nii",
-        "times": 0.96,
+        "times": 1.39,
         "offered": 1185600,
-        "bid": 1140000,
-        "amountCr": 12.08
+        "bid": 1646400,
+        "amountCr": 17.45
       },
       {
         "key": "bNii",
-        "times": 1.25,
+        "times": 1.74,
         "offered": 790400,
-        "bid": 990000,
-        "amountCr": 10.49
+        "bid": 1372800,
+        "amountCr": 14.55
       },
       {
         "key": "sNii",
-        "times": 0.38,
+        "times": 0.69,
         "offered": 395200,
-        "bid": 150000,
-        "amountCr": 1.59
+        "bid": 273600,
+        "amountCr": 2.9
       },
       {
         "key": "retail",
-        "times": 0.4,
+        "times": 0.84,
         "offered": 2760000,
-        "bid": 1108800,
-        "amountCr": 11.75
+        "bid": 2325600,
+        "amountCr": 24.65
       }
     ],
     "byDay": [
@@ -161,6 +171,13 @@
         "qib": 2.03,
         "nii": 0.96,
         "retail": 0.4
+      },
+      {
+        "date": "2026-12-11",
+        "sub": 1.43,
+        "qib": 5.61,
+        "nii": 1.39,
+        "retail": 0.84
       }
     ],
     "applications": {
@@ -168,28 +185,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 48,
+          "applied": 85,
           "reserved": 220,
-          "times": 0.22
+          "times": 0.39
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 26,
+          "applied": 57,
           "reserved": 110,
-          "times": 0.24
+          "times": 0.52
         },
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 462,
+          "applied": 969,
           "reserved": 1150,
-          "times": 0.4
+          "times": 0.84
         }
       ],
       "source": "ipoji.com",
-      "total": 539,
-      "asOf": "2026-12-10T17:55:00+05:30"
+      "total": 1120,
+      "asOf": "2026-12-11T17:57:00+05:30"
     }
   },
   "listing": {
@@ -208,7 +225,7 @@
       },
       {
         "type": "p",
-        "text": "Aditya Creative Ornaments IPO bidding opened for subscription on Dec 9, 2026 and will close on Dec 11, 2026. The allotment for the Aditya Creative Ornaments IPO is expected to be finalized on Dec 14, 2026. Aditya Creative Ornaments IPO will list on the NSE SME with a tentative listing date fixed as Dec 16, 2026."
+        "text": "Aditya Creative Ornaments IPO opens for subscription on Dec 9, 2026 and closes on Dec 11, 2026. The allotment for the Aditya Creative Ornaments IPO is expected to be finalized on Dec 14, 2026. Aditya Creative Ornaments IPO will list on the NSE SME with a tentative listing date fixed as Dec 16, 2026."
       },
       {
         "type": "p",
@@ -556,12 +573,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_25082026234956_ACOL_DRHP.pdf",
-    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_ACOL.zip",
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/aditya-creative-ornaments-limited_106173.html",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/aditya-creative-ipo-anchor-allocation.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
   }
 }

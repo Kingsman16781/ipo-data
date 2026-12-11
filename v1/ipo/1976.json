@@ -6,8 +6,8 @@
   "companyName": "Sobo Films Holdings Ltd.",
   "category": "SME",
   "exchange": "BSE SME",
-  "status": "open",
-  "rating": 3,
+  "status": "closed",
+  "rating": 1,
   "sector": "Film Production, Distribution & Exhibition",
   "issue": {
     "type": "Fixed Price Issue",
@@ -60,22 +60,22 @@
     "listing": "2026-12-16"
   },
   "gmp": {
-    "current": 11,
-    "pct": 13.58,
-    "low": 7,
+    "current": 1,
+    "pct": 1.23,
+    "low": 1,
     "high": 11,
-    "estListing": 92,
-    "estProfitPerLot": 17600,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "estListing": 82,
+    "estProfitPerLot": 1600,
+    "updatedAt": "2026-12-11T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 7,
-      "last": 11,
-      "change": 4,
-      "range": 4,
-      "upPct": 100,
-      "downPct": 0,
-      "sessions": 2
+      "last": 1,
+      "change": -6,
+      "range": 10,
+      "upPct": 50,
+      "downPct": 50,
+      "sessions": 3
     },
     "history": [
       {
@@ -96,27 +96,37 @@
         "estProfitPerLot": 17600,
         "sauda": "13400",
         "sub": 0.24,
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 1,
+        "gmpPct": 1.23,
+        "estListing": 82,
+        "estProfitPerLot": 1600,
+        "sauda": "1200",
+        "sub": 1.44,
+        "updatedAt": "2026-12-11T23:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.24,
-    "asOf": "2026-12-10T17:07:00+05:30",
+    "total": 1.44,
+    "asOf": "2026-12-11T17:55:00+05:30",
     "categories": [
       {
         "key": "nii",
-        "times": 0.06,
+        "times": 0.34,
         "offered": 1625600,
-        "bid": 91200,
-        "amountCr": 0.74
+        "bid": 556800,
+        "amountCr": 4.51
       },
       {
         "key": "retail",
-        "times": 0.42,
+        "times": 2.54,
         "offered": 1632000,
-        "bid": 681600,
-        "amountCr": 5.52
+        "bid": 4144000,
+        "amountCr": 33.57
       }
     ],
     "byDay": [
@@ -133,6 +143,13 @@
         "qib": 0,
         "nii": 0.06,
         "retail": 0.42
+      },
+      {
+        "date": "2026-12-11",
+        "sub": 1.44,
+        "qib": 0,
+        "nii": 0.34,
+        "retail": 2.54
       }
     ],
     "applications": {
@@ -140,14 +157,14 @@
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 213,
+          "applied": 1295,
           "reserved": 510,
-          "times": 0.42
+          "times": 2.54
         }
       ],
       "source": "ipoji.com",
-      "total": 228,
-      "asOf": "2026-12-10T17:55:00+05:30"
+      "total": 1375,
+      "asOf": "2026-12-11T17:57:00+05:30"
     }
   },
   "listing": {
@@ -488,7 +505,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
   }
 }

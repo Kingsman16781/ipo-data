@@ -13,6 +13,7 @@
     "type": "Book Build Issue",
     "priceLow": 450,
     "priceHigh": 473,
+    "finalPrice": 473,
     "faceValue": 1,
     "lot": 31,
     "sizeCr": 1112.6,
@@ -53,7 +54,7 @@
     }
   },
   "reservation": {
-    "qib": 7056676,
+    "qib": 7056677,
     "anchor": 10585015,
     "nii": 3528338,
     "sNii": 1176112,
@@ -68,8 +69,8 @@
     "refund": "2026-12-10",
     "dematCredit": "2026-12-10",
     "listing": "2026-12-11",
-    "anchorLockIn50": "2027-01-08",
-    "anchorLockInRest": "2027-03-09"
+    "anchorLockIn50": "2027-01-07",
+    "anchorLockInRest": "2027-03-08"
   },
   "gmp": {
     "current": 12,
@@ -78,16 +79,16 @@
     "high": 45,
     "estListing": 485,
     "estProfitPerLot": 372,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "updatedAt": "2026-12-11T09:37:00+05:30",
     "trend": {
       "direction": "Downward",
       "first": 45,
       "last": 12,
       "change": -33,
       "range": 42,
-      "upPct": 20,
-      "downPct": 70,
-      "sessions": 11
+      "upPct": 18.18,
+      "downPct": 63.64,
+      "sessions": 12
     },
     "history": [
       {
@@ -190,7 +191,16 @@
         "estListing": 485,
         "estProfitPerLot": 372,
         "sauda": "300",
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 12,
+        "gmpPct": 2.54,
+        "estListing": 485,
+        "estProfitPerLot": 372,
+        "sauda": "300",
+        "updatedAt": "2026-12-11T09:37:00+05:30"
       }
     ]
   },
@@ -287,6 +297,8 @@
     }
   },
   "listing": {
+    "price": 481,
+    "gainPct": 1.69,
     "nseSymbol": "INTEGRIS",
     "isin": "INE05GT01023"
   },
@@ -303,11 +315,11 @@
       },
       {
         "type": "p",
-        "text": "Integris Medtech IPO bidding opened for subscription on Dec 4, 2026 and will close on Dec 8, 2026. The allotment for the Integris Medtech IPO is expected to be finalized on Dec 9, 2026. Integris Medtech IPO will list on NSE and BSE with a tentative listing date fixed as Dec 11, 2026."
+        "text": "Integris Medtech IPO bidding started from Dec 4, 2026 and ended on Dec 8, 2026. The allotment for Integris Medtech IPO was finalized on Dec 9, 2026. The shares got listed on NSE and BSE on Dec 11, 2026."
       },
       {
         "type": "p",
-        "text": "Integris Medtech IPO is set issue price band at ₹450 to ₹473 per share. The lot size for an application is 31 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,663 (31 shares) (based on upper price)."
+        "text": "Integris Medtech IPO is set final issue price at ₹473 per share. The lot size for an application is 31 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,663 (31 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -387,8 +399,8 @@
       }
     ],
     "promoters": "Evercure Holdings Pte.Ltd., Medicore Holdings Pte.Ltd., Gurmit Singh Chugh, Punita Sharma",
-    "promoterHoldingPre": 83.24,
-    "promoterHoldingPost": 66.28,
+    "promoterHoldingPre": 83.5,
+    "promoterHoldingPost": 66.81,
     "address": "1st Floor, Metro Tower LSC, M.O.R Land, New Rajinder Nagar, Delhi, New Delhi",
     "phone": "+91 120 4531422",
     "email": "investors@integrismedtech.com",
@@ -513,11 +525,16 @@
       "amountCr": 415.98
     },
     {
-      "text": "General Corporate Purposes"
+      "text": "General Corporate Purposes",
+      "amountCr": 26.91
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 113.25
     },
     {
       "text": "Total",
-      "amountCr": 509.85
+      "amountCr": 650.01
     }
   ],
   "peers": {
@@ -567,11 +584,12 @@
   "documents": {
     "drhp": "https://www.sebi.gov.in/filings/public-issues/oct-2025/integris-medtech-limited_97425.html",
     "rhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/integris-medtech-limited-rhp_98912.html",
+    "prospectus": "https://www.sebi.gov.in/filings/public-issues/dec-2026/integris-medtech-limited-prospectus_106166.html",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/integris-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-11T09:37:00+05:30"
   }
 }

@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "allotted",
-  "rating": 2,
+  "rating": 3,
   "sector": "Industrial Products",
   "issue": {
     "type": "Book Build Issue",
@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-11"
   },
   "gmp": {
-    "current": 21,
-    "pct": 8.75,
+    "current": 24,
+    "pct": 10,
     "low": 21,
     "high": 30,
-    "estListing": 261,
-    "estProfitPerLot": 1260,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "estListing": 264,
+    "estProfitPerLot": 1440,
+    "updatedAt": "2026-12-11T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 24,
-      "last": 21,
-      "change": -3,
+      "last": 24,
+      "change": 0,
       "range": 9,
-      "upPct": 37.5,
-      "downPct": 50,
-      "sessions": 9
+      "upPct": 44.44,
+      "downPct": 44.44,
+      "sessions": 10
     },
     "history": [
       {
@@ -171,7 +171,16 @@
         "estProfitPerLot": 1260,
         "sauda": "1000",
         "sub": 83.03,
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 24,
+        "gmpPct": 10,
+        "estListing": 264,
+        "estProfitPerLot": 1440,
+        "sauda": "1100",
+        "updatedAt": "2026-12-11T23:37:00+05:30"
       }
     ]
   },
@@ -615,7 +624,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
   }
 }

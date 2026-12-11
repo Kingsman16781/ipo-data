@@ -6,7 +6,7 @@
   "companyName": "InCred Holdings Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "open",
+  "status": "closed",
   "rating": 1,
   "sector": "Other Financial Services",
   "issue": {
@@ -73,22 +73,22 @@
     "anchorLockInRest": "2027-03-14"
   },
   "gmp": {
-    "current": 1.25,
-    "pct": 0.96,
-    "low": 1.25,
+    "current": 0.85,
+    "pct": 0.65,
+    "low": 0.85,
     "high": 4,
-    "estListing": 131.25,
-    "estProfitPerLot": 143.75,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "estListing": 130.85,
+    "estProfitPerLot": 97.75,
+    "updatedAt": "2026-12-11T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 4,
-      "last": 1,
-      "change": -3,
-      "range": 3,
+      "last": 0,
+      "change": -4,
+      "range": 4,
       "upPct": 0,
-      "downPct": 50,
-      "sessions": 7
+      "downPct": 57.14,
+      "sessions": 8
     },
     "history": [
       {
@@ -154,55 +154,65 @@
         "estProfitPerLot": 143.75,
         "sauda": "100",
         "sub": 0.71,
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 0.85,
+        "gmpPct": 0.65,
+        "estListing": 130.85,
+        "estProfitPerLot": 97.75,
+        "sauda": "100",
+        "sub": 4.5,
+        "updatedAt": "2026-12-11T23:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.71,
-    "asOf": "2026-12-10T17:07:00+05:30",
+    "total": 4.5,
+    "asOf": "2026-12-11T17:55:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 2.19,
+        "times": 13.05,
         "offered": 22502257,
-        "bid": 49308435,
-        "amountCr": 641.01
+        "bid": 293651580,
+        "amountCr": 3817.47
       },
       {
         "key": "nii",
-        "times": 0.15,
+        "times": 1.82,
         "offered": 17123646,
-        "bid": 2493315,
-        "amountCr": 32.41
+        "bid": 31169255,
+        "amountCr": 405.2
       },
       {
         "key": "bNii",
-        "times": 0.15,
+        "times": 1.89,
         "offered": 11415764,
-        "bid": 1656575,
-        "amountCr": 21.54
+        "bid": 21547205,
+        "amountCr": 280.11
       },
       {
         "key": "sNii",
-        "times": 0.15,
+        "times": 1.69,
         "offered": 5707882,
-        "bid": 836740,
-        "amountCr": 10.88
+        "bid": 9622050,
+        "amountCr": 125.09
       },
       {
         "key": "retail",
-        "times": 0.13,
+        "times": 0.91,
         "offered": 39955174,
-        "bid": 5008480,
-        "amountCr": 65.11
+        "bid": 36398075,
+        "amountCr": 473.17
       },
       {
         "key": "employee",
-        "times": 0.3,
+        "times": 1.04,
         "offered": 847458,
-        "bid": 253920,
-        "amountCr": 3.3
+        "bid": 880555,
+        "amountCr": 11.45
       }
     ],
     "byDay": [
@@ -219,6 +229,13 @@
         "qib": 2.19,
         "nii": 0.15,
         "retail": 0.13
+      },
+      {
+        "date": "2026-12-11",
+        "sub": 4.5,
+        "qib": 13.05,
+        "nii": 1.82,
+        "retail": 0.91
       }
     ],
     "applications": {
@@ -226,33 +243,33 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 86,
+          "applied": 1950,
           "reserved": 7091,
-          "times": 0.01
+          "times": 0.27
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 391,
+          "applied": 5365,
           "reserved": 3545,
-          "times": 0.11
+          "times": 1.51
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 28473,
+          "applied": 135128,
           "reserved": 347436,
-          "times": 0.08
+          "times": 0.39
         },
         {
           "key": "employee",
           "label": "Employee",
-          "applied": 553
+          "applied": 1846
         }
       ],
       "source": "ipoji.com",
-      "total": 29507,
-      "asOf": "2026-12-10T17:05:00+05:30"
+      "total": 144382,
+      "asOf": "2026-12-11T17:57:00+05:30"
     }
   },
   "listing": {
@@ -565,7 +582,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
   }
 }

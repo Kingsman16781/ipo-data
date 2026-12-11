@@ -13,12 +13,13 @@
     "type": "Book Build Issue",
     "priceLow": 166,
     "priceHigh": 175,
+    "finalPrice": 175,
     "faceValue": 1,
     "lot": 85,
-    "sizeCr": 662.65,
+    "sizeCr": 646.37,
     "freshCr": 200,
     "ofsCr": 462.65,
-    "totalShares": 37865807,
+    "totalShares": 36935308,
     "marketCapCr": 2755.34,
     "peIssue": 59.12,
     "pePostIssue": 233.33,
@@ -53,12 +54,12 @@
     }
   },
   "reservation": {
-    "qib": 11359743,
+    "qib": 10717267,
     "anchor": 17039613,
-    "nii": 5679871,
-    "sNii": 1893290,
-    "bNii": 3786581,
-    "retail": 3786581
+    "nii": 5551375,
+    "sNii": 1850458,
+    "bNii": 3700917,
+    "retail": 3700918
   },
   "dates": {
     "anchorBid": "2026-12-03",
@@ -68,14 +69,14 @@
     "refund": "2026-12-10",
     "dematCredit": "2026-12-10",
     "listing": "2026-12-11",
-    "anchorLockIn50": "2027-01-08",
-    "anchorLockInRest": "2027-03-09"
+    "anchorLockIn50": "2027-01-07",
+    "anchorLockInRest": "2027-03-08"
   },
   "gmp": {
     "low": 0,
     "high": 2.5,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "updatedAt": "2026-12-11T09:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 2,
@@ -83,8 +84,8 @@
       "change": -2,
       "range": 2,
       "upPct": 0,
-      "downPct": 12.5,
-      "sessions": 9
+      "downPct": 11.11,
+      "sessions": 10
     },
     "history": [
       {
@@ -165,7 +166,15 @@
         "gmpPct": 0,
         "estListing": 175,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 175,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-11T09:37:00+05:30"
       }
     ]
   },
@@ -262,6 +271,8 @@
     }
   },
   "listing": {
+    "price": 173.9,
+    "gainPct": -0.63,
     "nseSymbol": "TRAVELPLUS",
     "isin": "INE077301021"
   },
@@ -275,15 +286,15 @@
     "summary": [
       {
         "type": "p",
-        "text": "Travelstack Tech IPO is a book-built issue of ₹662.65 crores. The issue is a combination of fresh issue of 1.14 crore shares aggregating to ₹200.00 crores and offer for sale of 2.64 crore shares aggregating to ₹462.65 crores."
+        "text": "Travelstack Tech IPO is a book-built issue of ₹646.37 crores. The issue is a combination of fresh issue of 1.14 crore shares aggregating to ₹198.71 crores and offer for sale of 2.56 crore shares aggregating to ₹447.66 crores."
       },
       {
         "type": "p",
-        "text": "Travelstack Tech IPO bidding opened for subscription on Dec 4, 2026 and will close on Dec 8, 2026. The allotment for the Travelstack Tech IPO is expected to be finalized on Dec 9, 2026. Travelstack Tech IPO will list on NSE and BSE with a tentative listing date fixed as Dec 11, 2026."
+        "text": "Travelstack Tech IPO bidding started from Dec 4, 2026 and ended on Dec 8, 2026. The allotment for Travelstack Tech IPO was finalized on Dec 9, 2026. The shares got listed on NSE and BSE on Dec 11, 2026."
       },
       {
         "type": "p",
-        "text": "Travelstack Tech IPO is set issue price band at ₹166 to ₹175 per share. The lot size for an application is 85 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,875 (85 shares) (based on upper price)."
+        "text": "Travelstack Tech IPO is set final issue price at ₹175 per share. The lot size for an application is 85 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,875 (85 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -388,7 +399,7 @@
     ],
     "promoters": "Vaibhav Aggarwal, Adarssh Mnpuria",
     "promoterHoldingPre": 25.48,
-    "promoterHoldingPost": 18.1,
+    "promoterHoldingPost": 18.29,
     "address": "H-294, Plot 2A, First Floor, Kehar Singh Estate, Saidulajab, Lane no. 2, Saket, Delhi, New Delhi",
     "phone": "+9111 4117 0189",
     "email": "compliance@travelplusapp.com",
@@ -528,7 +539,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-11T09:37:00+05:30"
   }
 }

@@ -64,22 +64,22 @@
     "anchorLockInRest": "2027-03-10"
   },
   "gmp": {
-    "current": 3,
-    "pct": 4.29,
+    "current": 2,
+    "pct": 2.86,
     "low": 2,
     "high": 3,
-    "estListing": 73,
-    "estProfitPerLot": 6000,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "estListing": 72,
+    "estProfitPerLot": 4000,
+    "updatedAt": "2026-12-11T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
-      "last": 3,
-      "change": 0,
+      "last": 2,
+      "change": -1,
       "range": 1,
-      "upPct": 12.5,
-      "downPct": 12.5,
-      "sessions": 9
+      "upPct": 11.11,
+      "downPct": 22.22,
+      "sessions": 10
     },
     "history": [
       {
@@ -164,7 +164,16 @@
         "estListing": 73,
         "estProfitPerLot": 6000,
         "sauda": "4600",
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 2,
+        "gmpPct": 2.86,
+        "estListing": 72,
+        "estProfitPerLot": 4000,
+        "sauda": "3000",
+        "updatedAt": "2026-12-11T23:37:00+05:30"
       }
     ]
   },
@@ -261,12 +270,13 @@
     }
   },
   "listing": {
-    "nseSymbol": "SFABTECH"
+    "nseSymbol": "SFABTECH",
+    "isin": "INE0QB701013"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
     "code": "MUFG_INTIME",
-    "allotmentUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+    "allotmentUrl": "https://in.mpms.mufg.com/Investor/PublicIssues",
     "email": "shreyasfabtech.smeipo@linkintime.co.in"
   },
   "company": {
@@ -539,7 +549,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
   }
 }

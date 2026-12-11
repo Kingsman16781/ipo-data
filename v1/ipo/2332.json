@@ -13,6 +13,7 @@
     "type": "Book Build Issue",
     "priceLow": 611,
     "priceHigh": 642,
+    "finalPrice": 642,
     "faceValue": 10,
     "lot": 23,
     "sizeCr": 550,
@@ -68,8 +69,8 @@
     "refund": "2026-12-10",
     "dematCredit": "2026-12-10",
     "listing": "2026-12-11",
-    "anchorLockIn50": "2027-01-08",
-    "anchorLockInRest": "2027-03-09"
+    "anchorLockIn50": "2027-01-07",
+    "anchorLockInRest": "2027-03-08"
   },
   "gmp": {
     "current": 14,
@@ -78,16 +79,16 @@
     "high": 80,
     "estListing": 656,
     "estProfitPerLot": 322,
-    "updatedAt": "2026-12-10T23:37:00+05:30",
+    "updatedAt": "2026-12-11T09:37:00+05:30",
     "trend": {
       "direction": "Volatile",
       "first": 80,
       "last": 14,
       "change": -66,
       "range": 75,
-      "upPct": 30,
-      "downPct": 50,
-      "sessions": 11
+      "upPct": 27.27,
+      "downPct": 45.45,
+      "sessions": 12
     },
     "history": [
       {
@@ -189,7 +190,16 @@
         "estListing": 656,
         "estProfitPerLot": 322,
         "sauda": "200",
-        "updatedAt": "2026-12-10T22:37:00+05:30"
+        "updatedAt": "2026-12-10T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-11",
+        "gmp": 14,
+        "gmpPct": 2.18,
+        "estListing": 656,
+        "estProfitPerLot": 322,
+        "sauda": "200",
+        "updatedAt": "2026-12-11T09:37:00+05:30"
       }
     ]
   },
@@ -298,6 +308,8 @@
     }
   },
   "listing": {
+    "price": 700,
+    "gainPct": 9.03,
     "nseSymbol": "TMCINDIA",
     "isin": "INE1EKW01013"
   },
@@ -315,11 +327,11 @@
       },
       {
         "type": "p",
-        "text": "TMC Transformers (India) IPO bidding started from Dec 4, 2026 and ended on Dec 8, 2026. The allotment for TMC Transformers (India) IPO was finalized on Dec 9, 2026. TMC Transformers (India) IPO will list on NSE and BSE with a tentative listing date fixed as Dec 11, 2026."
+        "text": "TMC Transformers (India) IPO bidding started from Dec 4, 2026 and ended on Dec 8, 2026. The allotment for TMC Transformers (India) IPO was finalized on Dec 9, 2026. The shares got listed on NSE and BSE on Dec 11, 2026."
       },
       {
         "type": "p",
-        "text": "TMC Transformers (India) IPO is set issue price band at ₹611 to ₹642 per share. The lot size for an application is 23 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,766 (23 shares) (based on upper price)."
+        "text": "TMC Transformers (India) IPO is set final issue price at ₹642 per share. The lot size for an application is 23 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,766 (23 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -622,7 +634,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-    "updated": "Dec 10th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-10T23:37:00+05:30"
+    "updated": "Dec 11th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-11T09:37:00+05:30"
   }
 }

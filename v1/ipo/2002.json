@@ -69,16 +69,16 @@
     "high": 20,
     "estListing": 198,
     "estProfitPerLot": 16000,
-    "updatedAt": "2026-12-11T23:37:00+05:30",
+    "updatedAt": "2026-12-12T22:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
       "last": 20,
       "change": 10,
       "range": 10,
-      "upPct": 100,
+      "upPct": 50,
       "downPct": 0,
-      "sessions": 2
+      "sessions": 3
     },
     "history": [
       {
@@ -99,6 +99,15 @@
         "sauda": "12200",
         "sub": 0.3,
         "updatedAt": "2026-12-11T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-12",
+        "gmp": 20,
+        "gmpPct": 11.24,
+        "estListing": 198,
+        "estProfitPerLot": 16000,
+        "sauda": "12200",
+        "updatedAt": "2026-12-12T22:37:00+05:30"
       }
     ]
   },
@@ -520,7 +529,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/",
-    "updated": "Dec 11th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
+    "updated": "Dec 12th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-12T22:37:00+05:30"
   }
 }

@@ -13,6 +13,7 @@
     "type": "Book Build Issue",
     "priceLow": 142,
     "priceHigh": 152,
+    "finalPrice": 152,
     "faceValue": 10,
     "lot": 98,
     "sizeCr": 281.2,
@@ -78,16 +79,16 @@
     "high": 19,
     "estListing": 152.5,
     "estProfitPerLot": 49,
-    "updatedAt": "2026-12-11T23:37:00+05:30",
+    "updatedAt": "2026-12-12T22:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
       "last": 0,
       "change": -10,
       "range": 19,
-      "upPct": 22.22,
-      "downPct": 44.44,
-      "sessions": 10
+      "upPct": 20,
+      "downPct": 40,
+      "sessions": 11
     },
     "history": [
       {
@@ -179,6 +180,14 @@
         "estListing": 152.5,
         "estProfitPerLot": 49,
         "updatedAt": "2026-12-11T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-12",
+        "gmp": 0.5,
+        "gmpPct": 0.33,
+        "estListing": 152.5,
+        "estProfitPerLot": 49,
+        "updatedAt": "2026-12-12T22:37:00+05:30"
       }
     ]
   },
@@ -291,11 +300,11 @@
       },
       {
         "type": "p",
-        "text": "Gujarat Victory Forging IPO bidding started from Dec 7, 2026 and ended on Dec 9, 2026. The allotment for Gujarat Victory Forging IPO was finalized on Dec 10, 2026. Gujarat Victory Forging IPO will list on NSE and BSE with a tentative listing date fixed as Dec 14, 2026."
+        "text": "Gujarat Victory Forging IPO bidding started from Dec 7, 2026 and ended on Dec 9, 2026. The allotment for Gujarat Victory Forging IPO was finalized on Dec 10, 2026. Gujarat Victory Forging IPO will list on NSE and BSE on Dec 14, 2026."
       },
       {
         "type": "p",
-        "text": "Gujarat Victory Forging IPO is set issue price band at ₹142 to ₹152 per share. The lot size for an application is 98 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,896 (98 shares) (based on upper price)."
+        "text": "Gujarat Victory Forging IPO is set final issue price at ₹152 per share. The lot size for an application is 98 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,896 (98 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -568,7 +577,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-    "updated": "Dec 11th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
+    "updated": "Dec 12th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-12T22:37:00+05:30"
   }
 }

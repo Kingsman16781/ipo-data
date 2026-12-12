@@ -12,19 +12,34 @@
   "issue": {
     "type": "Book Build Issue",
     "faceValue": 2,
-    "freshCr": 300,
-    "ofsCr": 0.71,
-    "eps": 3.82
+    "freshCr": 250,
+    "ofsCr": 0.63,
+    "eps": 3.74
+  },
+  "dates": {
+    "anchorBid": "2026-12-16",
+    "open": "2026-12-17",
+    "close": "2026-12-21",
+    "boa": "2026-12-22",
+    "refund": "2026-12-23",
+    "dematCredit": "2026-12-23",
+    "listing": "2026-12-24",
+    "anchorLockIn50": "2027-01-21",
+    "anchorLockInRest": "2027-03-22"
   },
   "gmp": {
     "low": 0,
     "high": 0,
-    "updatedAt": "2026-12-11T14:30:00+05:30",
+    "updatedAt": "2026-12-12T05:55:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
     "history": [
       {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "gmp": 0,
-        "updatedAt": "2026-12-11T14:30:00+05:30"
+        "gmpPct": 0,
+        "updatedAt": "2026-12-12T05:55:00+05:30"
       }
     ]
   },
@@ -37,11 +52,11 @@
     "summary": [
       {
         "type": "p",
-        "text": "Hotel Polo Towers IPO is a book-built issue . The issue comprises of fresh issue of ₹300.00 crores and offer for sale of 71.20 lakh shares."
+        "text": "Hotel Polo Towers IPO is a book-built issue . The issue comprises of fresh issue of ₹250.00 crores and offer for sale of 62.69 lakh shares."
       },
       {
         "type": "p",
-        "text": "Hotel Polo Towers IPO dates are yet to be announced."
+        "text": "Hotel Polo Towers IPO opens for subscription on Dec 17, 2026 and closes on Dec 21, 2026. The allotment for the Hotel Polo Towers IPO is expected to be finalized on Dec 22, 2026. Hotel Polo Towers IPO will list on NSE and BSE with a tentative listing date fixed as Dec 24, 2026."
       },
       {
         "type": "p",
@@ -53,7 +68,7 @@
       },
       {
         "type": "p",
-        "text": "Refer to Hotel Polo Towers IPO DRHP for detailed Information."
+        "text": "Refer to Hotel Polo Towers IPO RHP for detailed Information."
       }
     ],
     "about": [
@@ -63,7 +78,7 @@
       },
       {
         "type": "p",
-        "text": "As of August 31, 2025, the company’s hospitality portfolio includes nine operational hotels and resorts with a total of 425 keys, 17 on-premise cafés and restaurants, and two standalone cafés. It also operates 34 event and banquet spaces catering to meetings, incentives, conferences, and exhibitions (MICE)."
+        "text": "As of March 31, 2026, the company’s hospitality portfolio includes nine operational hotels and resorts with a total of 411 keys, 16 on-premise cafés and restaurants, and two standalone cafés. It also operates 34 event and banquet spaces catering to meetings, incentives, conferences, and exhibitions (MICE)."
       },
       {
         "type": "p",
@@ -79,7 +94,7 @@
       },
       {
         "type": "p",
-        "text": "As of August 31, 2025, the company employed 630 permanent employees."
+        "text": "As of September 30, 2026, the company employed 766 permanent employees."
       }
     ],
     "business": [
@@ -108,7 +123,7 @@
         "text": "As of August 31, 2025, the company employed 630 permanent employees."
       }
     ],
-    "promoters": "Kishan Tibrewalla, Prem Tibrewalla, Deval Tibrewalla and Kishan Tibrewalla (HUF)",
+    "promoters": "Kishan Tibrewalla, Prem Tibrewalla, Deval Tibrewalla, Kishan Tibrewalla (HUF)",
     "promoterHoldingPre": 100,
     "address": "Hotel Polo Towers, Polo Grounds, Shillong, Meghalaya",
     "phone": "+91 33 4814 7157",
@@ -117,17 +132,35 @@
   },
   "kpis": [
     {
-      "asOf": "2025-03-31",
-      "roce": 15.9,
-      "ronw": 19.7,
-      "patMargin": 17.87,
-      "ebitdaMargin": 44.6,
-      "nav": 19.38
+      "asOf": "2026-03-31",
+      "roce": 6.05,
+      "debtEquity": 0.55,
+      "ronw": 16.61,
+      "patMargin": 15.8,
+      "ebitdaMargin": 42.11,
+      "nav": 22.55
+    },
+    {
+      "asOf": "2026-06-30",
+      "roce": 15,
+      "debtEquity": 0.53,
+      "ronw": 6.9,
+      "patMargin": 23.7,
+      "ebitdaMargin": 52.53,
+      "nav": 23.97
     }
   ],
   "financials": {
     "unit": "₹ Cr",
     "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
       {
         "label": "31 Mar 2025",
         "date": "2025-03-31"
@@ -135,94 +168,101 @@
       {
         "label": "31 Mar 2024",
         "date": "2024-03-31"
-      },
-      {
-        "label": "31 Mar 2023",
-        "date": "2023-03-31"
       }
     ],
     "rows": [
       {
         "label": "Assets",
         "values": [
+          329.49,
+          307.23,
           269.38,
-          250.47,
-          229.58
+          250.47
         ]
       },
       {
         "label": "Total Income",
         "values": [
+          40.39,
+          137.14,
           123.62,
-          96.77,
-          87.53
+          96.77
         ]
       },
       {
         "label": "Profit After Tax",
         "values": [
+          9.58,
+          21.67,
           22.09,
-          12,
-          13.13
+          12
         ]
       },
       {
         "label": "EBITDA",
         "values": [
+          21.22,
+          57.75,
           55.14,
-          35.8,
-          35.06
+          35.8
         ]
       },
       {
         "label": "NET Worth",
         "values": [
+          null,
+          130.51,
           112.14,
-          101.77,
-          85.14
+          101.77
         ]
       },
       {
         "label": "Reserves and Surplus",
         "values": [
+          124,
+          115.6,
           111.72,
-          97.86,
-          85.14
+          97.86
         ]
       },
       {
         "label": "Total Borrowing",
         "values": [
+          72.57,
+          71.15,
           48.33,
-          56.77,
-          56.31
+          56.77
         ]
       }
     ]
   },
   "objects": [
     {
-      "text": "Part-financing for the cost of establishment, expansion and upgradation of the existing properties: Lake Side Resort Project and Dimapur Project” together with Lake Side Resort Project referred as “Projects",
-      "amountCr": 75.52
+      "text": "Part-financing for the cost of establishment, expansion and upgradation of the existing properties: Lake Side Resort Project and Dimapur Project together with Lake Side Resort Project referred as Projects",
+      "amountCr": 62.88
     },
     {
       "text": "Financing the capital expenditure requirements of the Company",
-      "amountCr": 35.06
+      "amountCr": 28.41
     },
     {
       "text": "Investment in the Subsidiaries for capital expenditure requirements",
-      "amountCr": 27.04
+      "amountCr": 21.7
     },
     {
       "text": "Pre-payment/ re-payment, in part or full, of certain outstanding borrowings availed by the Company",
-      "amountCr": 36.3
+      "amountCr": 29.3
     },
     {
-      "text": "Investment in the Subsidiary, HPT Orchid Resort, for repayment/prepayment, in part or full, of certain outstanding borrowings availed by the HPT Orchid Resort; and",
-      "amountCr": 14.99
+      "text": "Investment in the Subsidiary, HPT Orchid Resort, for repayment/prepayment, in part or full, of certain outstanding borrowings availed by the HPT Orchid Resort",
+      "amountCr": 12.1
     },
     {
       "text": "Funding inorganic growth through unidentified acquisitions and general corporate purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 154.39
     }
   ],
   "peers": {
@@ -230,7 +270,7 @@
       "Company Name",
       "EPS (Basic)",
       "EPS (Diluted)",
-      "NAV (per share) (Rs)",
+      "NAV (₹ per share)",
       "P/E (x)",
       "RoNW (%)",
       "Financial statements"
@@ -238,75 +278,76 @@
     "rows": [
       [
         "Hotel Polo Towers",
-        "3.47",
-        "3.47",
-        "19.38",
+        "3.40",
+        "3.40",
+        "22.55",
         "",
-        "19.70",
+        "16.61",
         "Consolidated"
       ],
       [
-        "Indian Hotels Company",
-        "13.40",
-        "13.40",
-        "87.22",
-        "58.36",
-        "16.42",
+        "The Indian Hotels Company",
+        "14.64",
+        "14.64",
+        "104.95",
+        "62.30",
+        "15.04",
         "Consolidated"
       ],
       [
         "ITC Hotels",
-        "3.05",
-        "3.05",
-        "51.55",
-        "79.16",
-        "5.94",
+        "3.92",
+        "3.92",
+        "56.16",
+        "47.00",
+        "7.02",
         "Consolidated"
       ],
       [
         "EIH",
-        "11.82",
-        "11.82",
-        "75.86",
-        "34.00",
-        "16.23",
+        "10.05",
+        "10.05",
+        "86.50",
+        "33.25",
+        "12.15",
         "Consolidated"
       ],
       [
         "Lemon Tree Hotels",
-        "2.48",
-        "2.48",
-        "22.60",
-        "69.41",
-        "13.59",
+        "2.87",
+        "2.87",
+        "26.26",
+        "44.44",
+        "13.87",
         "Consolidated"
       ],
       [
-        "Schloss Bangalore",
-        "1.97",
-        "1.97",
-        "148.88",
-        "214.85",
-        "1.32",
+        "Leela Palaces Hotels & Resorts (formerly known as Schloss Bangalore)",
+        "12.43",
+        "12.43",
+        "193.22",
+        "56.16",
+        "6.25",
         "Consolidated"
       ],
       [
         "Apeejay Surrendra Park Hotels",
-        "3.92",
-        "3.92",
-        "60.17",
-        "40.70",
-        "6.51",
+        "3.08",
+        "3.08",
+        "62.90",
+        "33.15",
+        "4.90",
         "Consolidated"
       ]
     ]
   },
   "documents": {
-    "drhp": "https://www.bseindia.com/corporates/download/382827/IPO%20Prior/HPTLDRHP_20250928184848.pdf"
+    "drhp": "https://www.bseindia.com/corporates/download/382827/IPO%20Prior/HPTLDRHP_20250928184848.pdf",
+    "rhp": "https://cdn1.simplotel.com/generic_uploads/production/BXjNO7Xz/hotel_polo_towers_limited_red_herring_prospectus.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/",
-    "updated": "Dec 11th 2026 02:30 PM",
-    "gmpUpdatedAt": "2026-12-11T14:30:00+05:30"
+    "updated": "Dec 12th 2026 05:55 AM",
+    "gmpUpdatedAt": "2026-12-12T05:55:00+05:30"
   }
 }

@@ -73,13 +73,13 @@
     "anchorLockInRest": "2027-03-14"
   },
   "gmp": {
-    "current": 0.85,
-    "pct": 0.65,
-    "low": 0.85,
+    "current": 0.75,
+    "pct": 0.58,
+    "low": 0.75,
     "high": 4,
-    "estListing": 130.85,
-    "estProfitPerLot": 97.75,
-    "updatedAt": "2026-12-11T23:37:00+05:30",
+    "estListing": 130.75,
+    "estProfitPerLot": 86.25,
+    "updatedAt": "2026-12-12T22:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 4,
@@ -87,8 +87,8 @@
       "change": -4,
       "range": 4,
       "upPct": 0,
-      "downPct": 57.14,
-      "sessions": 8
+      "downPct": 50,
+      "sessions": 9
     },
     "history": [
       {
@@ -165,6 +165,15 @@
         "sauda": "100",
         "sub": 4.5,
         "updatedAt": "2026-12-11T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-12",
+        "gmp": 0.75,
+        "gmpPct": 0.58,
+        "estListing": 130.75,
+        "estProfitPerLot": 86.25,
+        "sauda": "100",
+        "updatedAt": "2026-12-12T22:37:00+05:30"
       }
     ]
   },
@@ -582,7 +591,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
-    "updated": "Dec 11th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
+    "updated": "Dec 12th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-12T22:37:00+05:30"
   }
 }

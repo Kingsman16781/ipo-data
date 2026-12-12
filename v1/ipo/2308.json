@@ -1,0 +1,336 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2308,
+  "name": "Ujin Pharma",
+  "companyName": "Ujin Pharma Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Specialty Chemicals",
+  "issue": {
+    "type": "Book Build Issue",
+    "faceValue": 10,
+    "freshCr": 1.19,
+    "ofsCr": 0.73,
+    "totalShares": 19151400,
+    "eps": 8.21,
+    "epsPostIssue": 16.21
+  },
+  "dates": {
+    "anchorBid": "2026-12-16",
+    "open": "2026-12-17",
+    "close": "2026-12-21",
+    "boa": "2026-12-22",
+    "refund": "2026-12-23",
+    "dematCredit": "2026-12-23",
+    "listing": "2026-12-24",
+    "anchorLockIn50": "2027-01-21",
+    "anchorLockInRest": "2027-03-22"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "updatedAt": "2026-12-12T10:00:00+05:30",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "gmp": 0,
+        "updatedAt": "2026-12-12T10:00:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Kfin Technologies Ltd.",
+    "code": "KFIN",
+    "email": "ujinpharma.ipo@kfintech.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Ujin Pharma IPO is a book-built issue of 1.92 crore shares. The issue is a combination of fresh issue of 1.19 crore shares and offer for sale of 72.82 lakh shares."
+      },
+      {
+        "type": "p",
+        "text": "Ujin Pharma IPO opens for subscription on Dec 17, 2026 and closes on Dec 21, 2026. The allotment for the Ujin Pharma IPO is expected to be finalized on Dec 22, 2026. Ujin Pharma IPO will list on NSE and BSE with a tentative listing date fixed as Dec 24, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Ujin Pharma IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "SMC Capitals Ltd. is the book running lead manager and Kfin Technologies Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Ujin Pharma IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in May 2024, Ujin Pharma Limited is a chemical distribution and supply company engaged in the trading and distribution of solvents, specialty chemicals, acids, monomers, pharmaceutical raw materials, and nutraceuticals. The company serves a diverse customer base across pharmaceuticals, agrochemicals, specialty chemicals, petrochemicals, automotive, paints & coatings, printing inks, packaging, and industrial sectors."
+      },
+      {
+        "type": "p",
+        "text": "With over two decades of industry experience through its predecessor partnership firm, the company has built a strong sourcing network comprising 1,363 suppliers and distribution infrastructure supported by warehouses in Bhiwandi (Maharashtra) and Kandla (Gujarat). During the last three financial years and the period ended June 30, 2026, the company supplied approximately 931,734.98 MT of chemical products to over 3,116 customers."
+      },
+      {
+        "type": "p",
+        "text": "Through its subsidiary, Shiv Shakti Oxalate Private Limited (SSOPL), the company has expanded into value-added chemical processing activities including solvent recycling, solvent recovery, and printing chemical manufacturing. SSOPL operates a manufacturing facility at Kurkumbh, Pune, equipped with distillation, extraction, blending, storage, and laboratory testing facilities."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, the company had 87 employees across management, finance, operations, logistics, sales, compliance, production, quality, and safety functions."
+      },
+      {
+        "type": "h",
+        "text": "Key Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Efficient sourcing network and supply chain management capabilities."
+      },
+      {
+        "type": "li",
+        "text": "Diversified portfolio across chemical distribution and value-added processing."
+      },
+      {
+        "type": "li",
+        "text": "Established relationships with customers and suppliers."
+      },
+      {
+        "type": "li",
+        "text": "Strategically located warehousing and logistics infrastructure."
+      },
+      {
+        "type": "li",
+        "text": "Experienced leadership and professional management team."
+      },
+      {
+        "type": "li",
+        "text": "Strong growth in operational scale and profitability."
+      },
+      {
+        "type": "li",
+        "text": "Integrated distribution and solvent recycling business model."
+      },
+      {
+        "type": "li",
+        "text": "Ability to serve multiple end-user industries through a broad product range."
+      }
+    ],
+    "promoters": "Jinesh Rasiklal Sheth, Umang Ketan Mehta, Neha Umang Mehta",
+    "promoterHoldingPre": 98.5,
+    "promoterHoldingPost": 70.13,
+    "address": "610/6th floor Neelkanth Corporate Park,, Kirol Road,, Vidyavihar West,, Mumbai, Maharashtra",
+    "phone": "+91 83558 47502",
+    "email": "cs@ujinpharma.com",
+    "website": "https://www.ujinpharma.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 30.28,
+      "roce": 19.05,
+      "debtEquity": 1.63,
+      "ronw": 29.16,
+      "patMargin": 2.04,
+      "ebitdaMargin": 3.32,
+      "nav": 27.42
+    },
+    {
+      "asOf": "2026-06-30",
+      "roe": 14.72,
+      "roce": 8.98,
+      "debtEquity": 1.46,
+      "ronw": 14.19,
+      "patMargin": 2.28,
+      "ebitdaMargin": 3.32,
+      "nav": 31.61
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          1025.96,
+          853.41,
+          616.29,
+          483.5
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          1188.11,
+          2211.26,
+          1636.06,
+          1497.33
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          27.11,
+          45.16,
+          14.29,
+          16.01
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          39.18,
+          72.92,
+          35.45,
+          29.62
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          204.55,
+          177.46,
+          132.29,
+          108.58
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          124.62,
+          157.49,
+          114.52,
+          108.58
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          299.36,
+          288.78,
+          207.68,
+          147.22
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Investment in Altra Agro-Chem Private Limited, Associate Company, by way of subscription to equity shares for making it Subsidiary",
+      "amountCr": 61.72
+    },
+    {
+      "text": "Investment in Altra Pharma-Chem Private Limited, Associate Company, by way of subscription to equity shares for making it Subsidiary",
+      "amountCr": 21.64
+    },
+    {
+      "text": "Repayment or pre-payment, in in part or full of certain borrowings availed by the Company from financial institutions",
+      "amountCr": 32
+    },
+    {
+      "text": "General Corporate Purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 115.37
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Ujin Pharma",
+        "6.64",
+        "6.64",
+        "27.42",
+        "",
+        "29.16",
+        "",
+        ""
+      ],
+      [
+        "Shiv Texchem",
+        "49.61",
+        "49.61",
+        "177.22",
+        "2.41",
+        "20.93",
+        "0.67",
+        ""
+      ],
+      [
+        "Deepak Nitrite",
+        "40.36",
+        "40.36",
+        "430.30",
+        "39.37",
+        "10.67",
+        "3.29",
+        ""
+      ],
+      [
+        "Balaji Amines",
+        "51.60",
+        "51.60",
+        "664.09",
+        "35.32",
+        "8.64",
+        "2.74",
+        ""
+      ],
+      [
+        "Alkyl Amines Chemical",
+        "35.20",
+        "35.15",
+        "299.52",
+        "45.93",
+        "13.48",
+        "5.39",
+        ""
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/corporate/Registration_22062026193337_UjinPharmaLtdDRHP.zip",
+    "rhp": "https://www.smccapitals.com/uploads/compliancedocuments/7c299ef241434c41-uijnpharmarhp.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/",
+    "updated": "Dec 12th 2026 10:00 AM",
+    "gmpUpdatedAt": "2026-12-12T10:00:00+05:30"
+  }
+}

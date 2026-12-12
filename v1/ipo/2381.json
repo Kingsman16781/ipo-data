@@ -73,22 +73,22 @@
     "anchorLockInRest": "2027-03-16"
   },
   "gmp": {
-    "current": 50,
-    "pct": 39.37,
+    "current": 60,
+    "pct": 47.24,
     "low": 25.5,
-    "high": 50,
-    "estListing": 177,
-    "estProfitPerLot": 5900,
-    "updatedAt": "2026-12-11T23:37:00+05:30",
+    "high": 60,
+    "estListing": 187,
+    "estProfitPerLot": 7080,
+    "updatedAt": "2026-12-12T22:37:00+05:30",
     "trend": {
       "direction": "Upward",
       "first": 25,
-      "last": 50,
-      "change": 25,
-      "range": 25,
+      "last": 60,
+      "change": 35,
+      "range": 35,
       "upPct": 100,
       "downPct": 0,
-      "sessions": 4
+      "sessions": 5
     },
     "history": [
       {
@@ -127,6 +127,15 @@
         "sauda": "4500",
         "sub": 2.42,
         "updatedAt": "2026-12-11T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-12",
+        "gmp": 60,
+        "gmpPct": 47.24,
+        "estListing": 187,
+        "estProfitPerLot": 7080,
+        "sauda": "5400",
+        "updatedAt": "2026-12-12T22:37:00+05:30"
       }
     ]
   },
@@ -485,7 +494,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
-    "updated": "Dec 11th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
+    "updated": "Dec 12th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-12T22:37:00+05:30"
   }
 }

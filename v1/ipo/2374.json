@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "upcoming",
-  "rating": 2,
+  "rating": 1,
   "sector": "Microfinance Institutions",
   "issue": {
     "type": "Book Build Issue",
@@ -64,22 +64,22 @@
     "anchorLockInRest": "2027-03-21"
   },
   "gmp": {
-    "current": 6,
-    "pct": 5.45,
-    "low": 6,
+    "current": 5,
+    "pct": 4.55,
+    "low": 5,
     "high": 6,
-    "estListing": 116,
-    "estProfitPerLot": 816,
-    "updatedAt": "2026-12-11T23:37:00+05:30",
+    "estListing": 115,
+    "estProfitPerLot": 680,
+    "updatedAt": "2026-12-12T22:37:00+05:30",
     "trend": {
-      "direction": "Initial",
+      "direction": "Stable",
       "first": 6,
-      "last": 6,
-      "change": 0,
-      "range": 0,
+      "last": 5,
+      "change": -1,
+      "range": 1,
       "upPct": 0,
-      "downPct": 0,
-      "sessions": 1
+      "downPct": 100,
+      "sessions": 2
     },
     "history": [
       {
@@ -90,6 +90,15 @@
         "estProfitPerLot": 816,
         "sauda": "600",
         "updatedAt": "2026-12-11T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-12",
+        "gmp": 5,
+        "gmpPct": 4.55,
+        "estListing": 115,
+        "estProfitPerLot": 680,
+        "sauda": "500",
+        "updatedAt": "2026-12-12T22:37:00+05:30"
       }
     ]
   },
@@ -394,7 +403,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
-    "updated": "Dec 11th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-11T23:37:00+05:30"
+    "updated": "Dec 12th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-12T22:37:00+05:30"
   }
 }

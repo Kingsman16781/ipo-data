@@ -64,18 +64,18 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-11T23:36:00+05:30",
+    "updatedAt": "2026-12-12T22:36:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 77,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-11T23:36:00+05:30"
+        "updatedAt": "2026-12-12T22:55:00+05:30"
       }
     ]
   },
@@ -370,7 +370,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/",
-    "updated": "Dec 11th 2026 11:36 PM",
-    "gmpUpdatedAt": "2026-12-11T23:36:00+05:30"
+    "updated": "Dec 12th 2026 10:55 PM",
+    "gmpUpdatedAt": "2026-12-12T22:36:00+05:30"
   }
 }

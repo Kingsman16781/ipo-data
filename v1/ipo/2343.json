@@ -1,0 +1,336 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2343,
+  "name": "Carlsberg India",
+  "companyName": "Carlsberg India Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Diversified FMCG",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceHigh": 0,
+    "faceValue": 1,
+    "ofsCr": 8.64,
+    "totalShares": 86418887,
+    "eps": 9.28,
+    "epsPostIssue": 10.64
+  },
+  "dates": {
+    "anchorBid": "2026-12-16",
+    "open": "2026-12-17",
+    "close": "2026-12-21",
+    "boa": "2026-12-22",
+    "refund": "2026-12-23",
+    "dematCredit": "2026-12-23",
+    "listing": "2026-12-24",
+    "anchorLockIn50": "2027-01-21",
+    "anchorLockInRest": "2027-03-22"
+  },
+  "gmp": {
+    "current": 128,
+    "pct": 0,
+    "low": 128,
+    "high": 128,
+    "estListing": 128,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-12T22:37:00+05:30",
+    "trend": {
+      "direction": "Initial",
+      "first": 128,
+      "last": 128,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
+    },
+    "history": [
+      {
+        "date": "2026-12-12",
+        "gmp": 128,
+        "gmpPct": 0,
+        "estListing": 128,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-12T22:37:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "carlsberg.ipo@in.mpms.mufg.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Carlsberg India IPO is a book-built issue of 8.64 crore shares. The issue is entirely an offer for sale of 8.64 crore shares."
+      },
+      {
+        "type": "p",
+        "text": "Carlsberg India IPO opens for subscription on Dec 17, 2026 and closes on Dec 21, 2026. The allotment for the Carlsberg India IPO is expected to be finalized on Dec 22, 2026. Carlsberg India IPO will list on NSE and BSE with a tentative listing date fixed as Dec 24, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Carlsberg India IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "Kotak Mahindra Capital Co.Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Carlsberg India IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated on May 3, 2006, Carlsberg India Limited is engaged in the manufacturing, marketing and distribution of beer and other alcoholic beverages in India. It is part of the Carlsberg Group, an international brewing group with a long-standing presence in the global alcoholic beverages industry. The Company offers a portfolio of internationally recognised beer brands across super-premium, premium and mainstream price segments, including Carlsberg, Tuborg and 1664 Blanc. Its operations focus on brand development, product innovation, quality control and distribution to cater to diverse consumer preferences across Indian markets."
+      },
+      {
+        "type": "p",
+        "text": "As of June 30, 2026, the Company operated through seven owned breweries and a network of third-party contract manufacturers. Its distribution network covered approximately 80,000 licensed outlets, supported by sales teams and a cluster-based market strategy. The Company combines strategically located manufacturing facilities with an extensive supply chain to improve operational efficiency and product availability."
+      },
+      {
+        "type": "p",
+        "text": "The Company benefits from the brewing expertise, quality standards, brand-building capabilities and operational support of the Carlsberg Group."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, the Company had 1,300 permanent employees and 222 contract employees across brewery operations, sales, marketing, general administration and other functions."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Strategic cluster-based market targeting across India."
+      },
+      {
+        "type": "li",
+        "text": "Strategically located breweries supported by an efficient supply chain."
+      },
+      {
+        "type": "li",
+        "text": "Strong execution capabilities, driving revenue growth and profitability."
+      },
+      {
+        "type": "li",
+        "text": "Strong go-to-market strategy supported by innovative brand-building initiatives."
+      },
+      {
+        "type": "li",
+        "text": "Portfolio of leading international beer brands across multiple categories and price segments."
+      },
+      {
+        "type": "li",
+        "text": "Experienced management team backed by the expertise and resources of the Carlsberg Group."
+      }
+    ],
+    "promoters": "Carlsberg A/S, South Asian Breweries Pte.Ltd.",
+    "promoterHoldingPre": 100,
+    "promoterHoldingPost": 85,
+    "address": "4th Floor, Rectangle No. 1, Commercial Complex, D4, Saket, Delhi, New Delhi",
+    "phone": "124 6923530",
+    "email": "cs@carlsberg.asia",
+    "website": "https://carlsbergindia.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 23.76,
+      "roce": 61.7,
+      "debtEquity": 0.01,
+      "ronw": 24.87,
+      "patMargin": 13.73,
+      "ebitdaMargin": 20.9,
+      "nav": 37.31
+    },
+    {
+      "asOf": "2026-09-30",
+      "roe": 12.95,
+      "roce": 54,
+      "debtEquity": 0.01,
+      "ronw": 12.46,
+      "patMargin": 47.57,
+      "ebitdaMargin": 18.15,
+      "nav": 42.68
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Sep 2026",
+        "date": "2026-09-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          3603.64,
+          3350.55,
+          3232.49,
+          2642.01
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          5543.38,
+          8814.96,
+          9018.15,
+          8022.54
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          306.39,
+          534.51,
+          437.94,
+          321.03
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          457.66,
+          813.25,
+          682.55,
+          501.89
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          2458.7,
+          2149.31,
+          2261.4,
+          1823.45
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          2405.44,
+          2097.91,
+          2215.66,
+          1778.5
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          null,
+          0.96,
+          33.37,
+          24.51
+        ]
+      }
+    ]
+  },
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Hotel Polo Towers",
+        "3.40",
+        "3.40",
+        "22.55",
+        "",
+        "16.61",
+        "Consolidated"
+      ],
+      [
+        "The Indian Hotels Company",
+        "14.64",
+        "14.64",
+        "104.95",
+        "62.30",
+        "15.04",
+        "Consolidated"
+      ],
+      [
+        "ITC Hotels",
+        "3.92",
+        "3.92",
+        "56.16",
+        "47.00",
+        "7.02",
+        "Consolidated"
+      ],
+      [
+        "EIH",
+        "10.05",
+        "10.05",
+        "86.50",
+        "33.25",
+        "12.15",
+        "Consolidated"
+      ],
+      [
+        "Lemon Tree Hotels",
+        "2.87",
+        "2.87",
+        "26.26",
+        "44.44",
+        "13.87",
+        "Consolidated"
+      ],
+      [
+        "Leela Palaces Hotels & Resorts (formerly known as “Schloss Bangalore”)",
+        "12.43",
+        "12.43",
+        "193.22",
+        "56.16",
+        "6.25",
+        "Consolidated"
+      ],
+      [
+        "Apeejay Surrendra Park Hotels",
+        "3.08",
+        "3.08",
+        "62.90",
+        "33.15",
+        "4.90",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://www.bseindia.com/corporates/download/304596/IPO%20Prior/CarlsbergIndiaLimited_UDRHP1_20261028123111.pdf",
+    "rhp": "https://investmentbank.kotak.com//kib-cms/sites/default/files/offer-documets/Carlsberg%20India%20Limited%20-%20RHP.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/",
+    "updated": "Dec 12th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-12T22:37:00+05:30"
+  }
+}

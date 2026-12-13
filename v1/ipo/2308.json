@@ -32,12 +32,16 @@
   "gmp": {
     "low": 0,
     "high": 0,
-    "updatedAt": "2026-12-12T10:00:00+05:30",
+    "updatedAt": "2026-12-13T05:55:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
     "history": [
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "gmp": 0,
-        "updatedAt": "2026-12-12T10:00:00+05:30"
+        "gmpPct": 0,
+        "updatedAt": "2026-12-13T05:55:00+05:30"
       }
     ]
   },
@@ -121,6 +125,60 @@
       {
         "type": "li",
         "text": "Ability to serve multiple end-user industries through a broad product range."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Ujin Pharma Limited is engaged in the sourcing, trading and distribution of a wide range of chemicals, including solvents, specialty chemicals, acids, monomers, pharmaceutical ingredients and nutraceutical products. The Company caters to customers operating in various industries, such as pharmaceuticals, agrochemicals, specialty chemicals, petrochemicals, automotive, paints and coatings, printing inks, packaging and other industrial segments."
+      },
+      {
+        "type": "p",
+        "text": "Building on more than 20 years of industry experience gained through its predecessor partnership firm, the Company has developed an extensive supplier base comprising 1,363 suppliers, supported by warehousing facilities at Bhiwandi, Maharashtra, and Kandla, Gujarat. Across the last three financial years and the period ended June 30, 2026, the Company distributed approximately 931,734.98 MT of chemical products to more than 3,116 customers, reflecting its established market reach and distribution capabilities."
+      },
+      {
+        "type": "p",
+        "text": "The Company has further diversified its operations through its subsidiary, Shiv Shakti Oxalate Private Limited (SSOPL), which undertakes value-added chemical processing activities, including solvent recycling, solvent recovery and the production of printing chemicals. SSOPL operates a manufacturing facility at Kurkumbh, Pune, featuring distillation, extraction, blending, storage and laboratory testing infrastructure to support its manufacturing and processing operations."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, the Company had a workforce of 87 employees engaged in various functions, including management, finance, operations, logistics, sales, regulatory compliance, production, quality control and safety."
+      },
+      {
+        "type": "h",
+        "text": "Key Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Well-developed procurement and supplier network supported by efficient sourcing and supply chain capabilities."
+      },
+      {
+        "type": "li",
+        "text": "Diversified business operations spanning chemical distribution and specialised value-added processing."
+      },
+      {
+        "type": "li",
+        "text": "Established business relationships with a broad base of suppliers and customers across multiple industries."
+      },
+      {
+        "type": "li",
+        "text": "Strategically positioned warehousing and logistics facilities supporting efficient product distribution."
+      },
+      {
+        "type": "li",
+        "text": "Experienced leadership supported by a capable and professionally managed team."
+      },
+      {
+        "type": "li",
+        "text": "Consistent expansion in business operations, accompanied by growth in revenue and profitability."
+      },
+      {
+        "type": "li",
+        "text": "Complementary business model integrating chemical distribution with solvent recovery and recycling operations."
+      },
+      {
+        "type": "li",
+        "text": "Broad product portfolio and diversified customer base enabling the Company to cater to varied industrial requirements."
       }
     ],
     "promoters": "Jinesh Rasiklal Sheth, Umang Ketan Mehta, Neha Umang Mehta",
@@ -330,7 +388,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/",
-    "updated": "Dec 12th 2026 10:00 AM",
-    "gmpUpdatedAt": "2026-12-12T10:00:00+05:30"
+    "updated": "Dec 13th 2026 05:55 AM",
+    "gmpUpdatedAt": "2026-12-13T05:55:00+05:30"
   }
 }

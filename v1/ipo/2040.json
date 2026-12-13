@@ -30,16 +30,16 @@
   "gmp": {
     "low": 0,
     "high": 0,
-    "updatedAt": "2026-12-12T05:55:00+05:30",
+    "updatedAt": "2026-12-13T05:55:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "gmp": 0,
         "gmpPct": 0,
-        "updatedAt": "2026-12-12T05:55:00+05:30"
+        "updatedAt": "2026-12-13T05:55:00+05:30"
       }
     ]
   },
@@ -259,7 +259,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/",
-    "updated": "Dec 12th 2026 05:55 AM",
-    "gmpUpdatedAt": "2026-12-12T05:55:00+05:30"
+    "updated": "Dec 13th 2026 05:55 AM",
+    "gmpUpdatedAt": "2026-12-13T05:55:00+05:30"
   }
 }

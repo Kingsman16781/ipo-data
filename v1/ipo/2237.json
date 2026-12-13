@@ -79,16 +79,16 @@
     "high": 19,
     "estListing": 152.5,
     "estProfitPerLot": 49,
-    "updatedAt": "2026-12-12T22:37:00+05:30",
+    "updatedAt": "2026-12-13T22:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
       "last": 0,
       "change": -10,
       "range": 19,
-      "upPct": 20,
-      "downPct": 40,
-      "sessions": 11
+      "upPct": 18.18,
+      "downPct": 36.36,
+      "sessions": 12
     },
     "history": [
       {
@@ -187,7 +187,15 @@
         "gmpPct": 0.33,
         "estListing": 152.5,
         "estProfitPerLot": 49,
-        "updatedAt": "2026-12-12T22:37:00+05:30"
+        "updatedAt": "2026-12-12T23:02:00+05:30"
+      },
+      {
+        "date": "2026-12-13",
+        "gmp": 0.5,
+        "gmpPct": 0.33,
+        "estListing": 152.5,
+        "estProfitPerLot": 49,
+        "updatedAt": "2026-12-13T21:37:00+05:30"
       }
     ]
   },
@@ -577,7 +585,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-    "updated": "Dec 12th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-12T22:37:00+05:30"
+    "updated": "Dec 13th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
   }
 }

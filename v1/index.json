@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "investorgain.com",
-  "updatedAt": "2026-12-12T22:37:00+05:30",
+  "updatedAt": "2026-12-13T22:37:00+05:30",
   "statusDate": "2026-12-13",
   "counts": {
     "live": 5,
@@ -24,7 +24,7 @@
       "boa": "2026-12-23",
       "listing": "2026-12-28",
       "anchor": false,
-      "gmpUpdatedAt": "2026-12-12T05:55:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T05:55:00+05:30",
       "hasDetail": true
     },
     {
@@ -42,7 +42,7 @@
       "boa": "2026-12-23",
       "listing": "2026-12-28",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T05:55:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T05:55:00+05:30",
       "hasDetail": true
     },
     {
@@ -53,17 +53,17 @@
       "status": "upcoming",
       "rating": 1,
       "price": 0,
-      "gmp": 128,
+      "gmp": 120,
       "gmpPct": 0,
-      "gmpLow": 128,
-      "gmpHigh": 128,
-      "estListing": 128,
+      "gmpLow": 111,
+      "gmpHigh": 120,
+      "estListing": 120,
       "open": "2026-12-17",
       "close": "2026-12-21",
       "boa": "2026-12-22",
       "listing": "2026-12-24",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -80,7 +80,7 @@
       "boa": "2026-12-22",
       "listing": "2026-12-24",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T10:00:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T05:55:00+05:30",
       "hasDetail": true
     },
     {
@@ -104,7 +104,7 @@
       "boa": "2026-12-22",
       "listing": "2026-12-24",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -121,7 +121,7 @@
       "boa": "2026-12-22",
       "listing": "2026-12-24",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T05:55:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T05:55:00+05:30",
       "hasDetail": true
     },
     {
@@ -145,7 +145,7 @@
       "boa": "2026-12-21",
       "listing": "2026-12-23",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -154,13 +154,13 @@
       "category": "MAINBOARD",
       "exchange": "Mainboard",
       "status": "upcoming",
-      "rating": 1,
+      "rating": 2,
       "price": 110,
-      "gmp": 5,
-      "gmpPct": 4.55,
+      "gmp": 9,
+      "gmpPct": 8.18,
       "gmpLow": 5,
-      "gmpHigh": 6,
-      "estListing": 115,
+      "gmpHigh": 9,
+      "estListing": 119,
       "sizeCr": 2116.21,
       "lot": 136,
       "pe": 13.6,
@@ -169,7 +169,7 @@
       "boa": "2026-12-21",
       "listing": "2026-12-23",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -190,7 +190,7 @@
       "boa": "2026-12-18",
       "listing": "2026-12-22",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:31:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:30:00+05:30",
       "hasDetail": true
     },
     {
@@ -211,7 +211,7 @@
       "boa": "2026-12-18",
       "listing": "2026-12-22",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:31:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:28:00+05:30",
       "hasDetail": true
     },
     {
@@ -232,7 +232,7 @@
       "boa": "2026-12-18",
       "listing": "2026-12-22",
       "anchor": false,
-      "gmpUpdatedAt": "2026-12-12T22:36:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -253,7 +253,7 @@
       "boa": "2026-12-18",
       "listing": "2026-12-22",
       "anchor": false,
-      "gmpUpdatedAt": "2026-12-12T22:32:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:33:00+05:30",
       "hasDetail": true
     },
     {
@@ -264,11 +264,11 @@
       "status": "open",
       "rating": 1,
       "price": 13,
-      "gmp": 0.55,
-      "gmpPct": 4.23,
-      "gmpLow": 0.55,
-      "gmpHigh": 0.55,
-      "estListing": 13.55,
+      "gmp": 0.5,
+      "gmpPct": 3.85,
+      "gmpLow": 0.5,
+      "gmpHigh": 0.5,
+      "estListing": 13.5,
       "sub": 0.44,
       "sizeCr": 3350,
       "lot": 1153,
@@ -278,7 +278,7 @@
       "boa": "2026-12-16",
       "listing": "2026-12-18",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -289,11 +289,11 @@
       "status": "open",
       "rating": 3,
       "price": 178,
-      "gmp": 20,
-      "gmpPct": 11.24,
+      "gmp": 30,
+      "gmpPct": 16.85,
       "gmpLow": 10,
-      "gmpHigh": 20,
-      "estListing": 198,
+      "gmpHigh": 30,
+      "estListing": 208,
       "sub": 0.3,
       "sizeCr": 72.08,
       "lot": 800,
@@ -303,7 +303,7 @@
       "boa": "2026-12-16",
       "listing": "2026-12-18",
       "anchor": false,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -312,13 +312,13 @@
       "category": "MAINBOARD",
       "exchange": "Mainboard",
       "status": "open",
-      "rating": 4,
+      "rating": 5,
       "price": 127,
-      "gmp": 60,
-      "gmpPct": 47.24,
+      "gmp": 65,
+      "gmpPct": 51.18,
       "gmpLow": 25.5,
-      "gmpHigh": 60,
-      "estListing": 187,
+      "gmpHigh": 65,
+      "estListing": 192,
       "sub": 2.42,
       "sizeCr": 1329.57,
       "lot": 118,
@@ -328,7 +328,7 @@
       "boa": "2026-12-16",
       "listing": "2026-12-18",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -339,11 +339,11 @@
       "status": "open",
       "rating": 3,
       "price": 422,
-      "gmp": 83,
-      "gmpPct": 19.67,
+      "gmp": 82,
+      "gmpPct": 19.43,
       "gmpLow": 29,
       "gmpHigh": 83,
-      "estListing": 505,
+      "estListing": 504,
       "sub": 1.59,
       "sizeCr": 967,
       "lot": 35,
@@ -353,7 +353,7 @@
       "boa": "2026-12-15",
       "listing": "2026-12-17",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -364,11 +364,11 @@
       "status": "open",
       "rating": 1,
       "price": 179,
-      "gmp": 4.5,
-      "gmpPct": 2.51,
+      "gmp": 6,
+      "gmpPct": 3.35,
       "gmpLow": 2,
       "gmpHigh": 8,
-      "estListing": 183.5,
+      "estListing": 185,
       "sub": 0.39,
       "sizeCr": 1418.39,
       "lot": 83,
@@ -378,7 +378,7 @@
       "boa": "2026-12-15",
       "listing": "2026-12-17",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -389,11 +389,11 @@
       "status": "closed",
       "rating": 1,
       "price": 130,
-      "gmp": 0.75,
-      "gmpPct": 0.58,
-      "gmpLow": 0.75,
+      "gmp": 0.5,
+      "gmpPct": 0.38,
+      "gmpLow": 0.5,
       "gmpHigh": 4,
-      "estListing": 130.75,
+      "estListing": 130.5,
       "sub": 4.5,
       "sizeCr": 1494.05,
       "lot": 115,
@@ -403,7 +403,7 @@
       "boa": "2026-12-14",
       "listing": "2026-12-16",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -425,7 +425,7 @@
       "boa": "2026-12-14",
       "listing": "2026-12-16",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -450,7 +450,7 @@
       "boa": "2026-12-14",
       "listing": "2026-12-16",
       "anchor": false,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -475,7 +475,7 @@
       "boa": "2026-12-14",
       "listing": "2026-12-16",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -497,7 +497,7 @@
       "boa": "2026-12-11",
       "listing": "2026-12-15",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:34:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:35:00+05:30",
       "hasDetail": true
     },
     {
@@ -508,11 +508,11 @@
       "status": "allotted",
       "rating": 1,
       "price": 222,
-      "gmp": 2,
-      "gmpPct": 0.9,
+      "gmp": 8,
+      "gmpPct": 3.6,
       "gmpLow": 0.5,
       "gmpHigh": 20,
-      "estListing": 224,
+      "estListing": 230,
       "sub": 1.06,
       "sizeCr": 975,
       "lot": 67,
@@ -522,7 +522,7 @@
       "boa": "2026-12-11",
       "listing": "2026-12-15",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -547,7 +547,7 @@
       "boa": "2026-12-11",
       "listing": "2026-12-15",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -572,7 +572,7 @@
       "boa": "2026-12-10",
       "listing": "2026-12-14",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -594,7 +594,7 @@
       "boa": "2026-12-10",
       "listing": "2026-12-14",
       "anchor": false,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -618,7 +618,7 @@
       "boa": "2026-12-10",
       "listing": "2026-12-14",
       "anchor": true,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {
@@ -643,7 +643,7 @@
       "boa": "2026-12-10",
       "listing": "2026-12-14",
       "anchor": false,
-      "gmpUpdatedAt": "2026-12-12T22:37:00+05:30",
+      "gmpUpdatedAt": "2026-12-13T22:37:00+05:30",
       "hasDetail": true
     },
     {

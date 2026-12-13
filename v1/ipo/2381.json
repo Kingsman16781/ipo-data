@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "open",
-  "rating": 4,
+  "rating": 5,
   "sector": "Consumer Electronics",
   "issue": {
     "type": "Book Build Issue",
@@ -73,22 +73,22 @@
     "anchorLockInRest": "2027-03-16"
   },
   "gmp": {
-    "current": 60,
-    "pct": 47.24,
+    "current": 65,
+    "pct": 51.18,
     "low": 25.5,
-    "high": 60,
-    "estListing": 187,
-    "estProfitPerLot": 7080,
-    "updatedAt": "2026-12-12T22:37:00+05:30",
+    "high": 65,
+    "estListing": 192,
+    "estProfitPerLot": 7670,
+    "updatedAt": "2026-12-13T22:37:00+05:30",
     "trend": {
       "direction": "Upward",
       "first": 25,
-      "last": 60,
-      "change": 35,
-      "range": 35,
+      "last": 65,
+      "change": 40,
+      "range": 40,
       "upPct": 100,
       "downPct": 0,
-      "sessions": 5
+      "sessions": 6
     },
     "history": [
       {
@@ -135,7 +135,16 @@
         "estListing": 187,
         "estProfitPerLot": 7080,
         "sauda": "5400",
-        "updatedAt": "2026-12-12T22:37:00+05:30"
+        "updatedAt": "2026-12-12T23:02:00+05:30"
+      },
+      {
+        "date": "2026-12-13",
+        "gmp": 65,
+        "gmpPct": 51.18,
+        "estListing": 192,
+        "estProfitPerLot": 7670,
+        "sauda": "5800",
+        "updatedAt": "2026-12-13T21:37:00+05:30"
       }
     ]
   },
@@ -494,7 +503,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
-    "updated": "Dec 12th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-12T22:37:00+05:30"
+    "updated": "Dec 13th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
   }
 }

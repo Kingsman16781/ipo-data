@@ -72,25 +72,25 @@
     "anchorLockInRest": "2027-03-16"
   },
   "gmp": {
-    "current": 0.55,
-    "pct": 4.23,
-    "low": 0.55,
-    "high": 0.55,
-    "estListing": 13.55,
-    "estProfitPerLot": 634.15,
-    "updatedAt": "2026-12-12T22:37:00+05:30",
+    "current": 0.5,
+    "pct": 3.85,
+    "low": 0.5,
+    "high": 0.5,
+    "estListing": 13.5,
+    "estProfitPerLot": 576.5,
+    "updatedAt": "2026-12-13T22:37:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-12",
-        "gmp": 0.55,
-        "gmpPct": 4.23,
-        "estListing": 13.55,
-        "estProfitPerLot": 634.15,
-        "sauda": "500",
-        "updatedAt": "2026-12-12T22:37:00+05:30"
+        "date": "2026-12-13",
+        "gmp": 0.5,
+        "gmpPct": 3.85,
+        "estListing": 13.5,
+        "estProfitPerLot": 576.5,
+        "sauda": "400",
+        "updatedAt": "2026-12-13T21:31:00+05:30"
       }
     ]
   },
@@ -484,7 +484,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
-    "updated": "Dec 12th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-12T22:37:00+05:30"
+    "updated": "Dec 13th 2026 09:31 PM",
+    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
   }
 }

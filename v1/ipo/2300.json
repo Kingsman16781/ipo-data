@@ -67,16 +67,16 @@
     "low": 0,
     "high": 5,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-12T22:37:00+05:30",
+    "updatedAt": "2026-12-13T22:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
       "last": 0,
       "change": -3,
       "range": 5,
-      "upPct": 11.11,
-      "downPct": 22.22,
-      "sessions": 10
+      "upPct": 10,
+      "downPct": 20,
+      "sessions": 11
     },
     "history": [
       {
@@ -162,7 +162,15 @@
         "gmpPct": 0,
         "estListing": 66,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-12T22:37:00+05:30"
+        "updatedAt": "2026-12-12T23:02:00+05:30"
+      },
+      {
+        "date": "2026-12-13",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 66,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-13T21:37:00+05:30"
       }
     ]
   },
@@ -275,7 +283,7 @@
       },
       {
         "type": "p",
-        "text": "Cloud Interiors IPO bidding opened for subscription on Dec 7, 2026 and will close on Dec 9, 2026. The allotment for the Cloud Interiors IPO is expected to be finalized on Dec 10, 2026. Cloud Interiors IPO will list on the BSE SME with a tentative listing date fixed as Dec 14, 2026."
+        "text": "Cloud Interiors IPO bidding started from Dec 7, 2026 and ended on Dec 9, 2026. The allotment for Cloud Interiors IPO was finalized on Dec 10, 2026. Cloud Interiors IPO will list on the BSE SME on Dec 14, 2026."
       },
       {
         "type": "p",
@@ -510,20 +518,26 @@
       "amountCr": 3.4
     },
     {
-      "text": "General Corporate Purposes"
+      "text": "General Corporate Purposes",
+      "amountCr": 5.46
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 5.87
     },
     {
       "text": "Total",
-      "amountCr": 26
+      "amountCr": 37.33
     }
   ],
   "documents": {
     "drhp": "https://www.bsesme.com/download/377422/SME_IPO%20InPrinciple/DRHPandDRAFTABRIDGEDCLOUDINTERIORS11062026_20260611202804.zip",
-    "rhp": "https://www.bseindia.com/downloads/ipo/RHP_041220261826.zip"
+    "rhp": "https://www.bseindia.com/downloads/ipo/RHP_041220261826.zip",
+    "prospectus": "https://cloudinteriors.in/Offer%20Documents/Prospectus_Cloud_10.12.2026.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/",
-    "updated": "Dec 12th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-12T22:37:00+05:30"
+    "updated": "Dec 13th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
   }
 }

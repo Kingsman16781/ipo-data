@@ -30,31 +30,39 @@
     "anchorLockInRest": "2027-03-22"
   },
   "gmp": {
-    "current": 128,
+    "current": 120,
     "pct": 0,
-    "low": 128,
-    "high": 128,
-    "estListing": 128,
+    "low": 111,
+    "high": 120,
+    "estListing": 120,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-12T22:37:00+05:30",
+    "updatedAt": "2026-12-13T22:37:00+05:30",
     "trend": {
-      "direction": "Initial",
-      "first": 128,
-      "last": 128,
-      "change": 0,
-      "range": 0,
-      "upPct": 0,
+      "direction": "Stable",
+      "first": 111,
+      "last": 120,
+      "change": 9,
+      "range": 9,
+      "upPct": 100,
       "downPct": 0,
-      "sessions": 1
+      "sessions": 2
     },
     "history": [
       {
         "date": "2026-12-12",
-        "gmp": 128,
+        "gmp": 111,
         "gmpPct": 0,
-        "estListing": 128,
+        "estListing": 111,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-12T22:37:00+05:30"
+        "updatedAt": "2026-12-12T23:02:00+05:30"
+      },
+      {
+        "date": "2026-12-13",
+        "gmp": 120,
+        "gmpPct": 0,
+        "estListing": 120,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-13T21:37:00+05:30"
       }
     ]
   },
@@ -130,6 +138,52 @@
       {
         "type": "li",
         "text": "Experienced management team backed by the expertise and resources of the Carlsberg Group."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Carlsberg India Limited is engaged in the production, marketing and distribution of beer and other alcoholic beverages in India. The Company is a part of the Carlsberg Group, a globally established brewing company with an extensive international presence. Its product portfolio comprises well-known international beer brands, including Carlsberg, Tuborg and 1664 Blanc, catering to consumers across super-premium, premium and mainstream market segments. The Company's business operations are centred on strengthening its brands, introducing product innovations, maintaining quality standards and expanding its distribution reach across the Indian market."
+      },
+      {
+        "type": "p",
+        "text": "As of June 30, 2026, the Company operated seven company-owned breweries along with several third-party contract manufacturing facilities. It had an extensive distribution network covering approximately 80,000 licensed outlets across India, supported by dedicated sales teams and a cluster-based market approach. Its strategically positioned manufacturing units and integrated supply chain enable the Company to enhance operational efficiency and ensure product availability across different markets."
+      },
+      {
+        "type": "p",
+        "text": "The Company draws upon the Carlsberg Group's international brewing experience, established quality processes, brand management expertise and operational capabilities to strengthen its market position and business operations in India."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, the Company employed 1,300 permanent employees and 222 contractual employees across various functions, including brewery operations, sales, marketing, general administration and other business activities."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Focused cluster-based market strategy enabling effective penetration across key Indian markets."
+      },
+      {
+        "type": "li",
+        "text": "Well-positioned brewery infrastructure complemented by an extensive and efficient supply chain network."
+      },
+      {
+        "type": "li",
+        "text": "Strong operational execution capabilities contributing to business expansion, revenue growth and improved profitability."
+      },
+      {
+        "type": "li",
+        "text": "Effective go-to-market approach supported by differentiated marketing and brand development initiatives."
+      },
+      {
+        "type": "li",
+        "text": "Diverse portfolio of established international beer brands catering to multiple consumer segments and price categories."
+      },
+      {
+        "type": "li",
+        "text": "Experienced leadership and management team supported by the global expertise, resources and brewing capabilities of the Carlsberg Group."
       }
     ],
     "promoters": "Carlsberg A/S, South Asian Breweries Pte.Ltd.",
@@ -330,7 +384,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/",
-    "updated": "Dec 12th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-12T22:37:00+05:30"
+    "updated": "Dec 13th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
   }
 }

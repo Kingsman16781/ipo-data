@@ -70,7 +70,7 @@
     "high": 10,
     "estListing": 79,
     "estProfitPerLot": 1456,
-    "updatedAt": "2026-12-12T22:37:00+05:30",
+    "updatedAt": "2026-12-13T22:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
@@ -78,8 +78,8 @@
       "change": -3,
       "range": 3,
       "upPct": 0,
-      "downPct": 100,
-      "sessions": 2
+      "downPct": 50,
+      "sessions": 3
     },
     "history": [
       {
@@ -98,7 +98,16 @@
         "estListing": 79,
         "estProfitPerLot": 1456,
         "sauda": "1100",
-        "updatedAt": "2026-12-12T22:37:00+05:30"
+        "updatedAt": "2026-12-12T23:02:00+05:30"
+      },
+      {
+        "date": "2026-12-13",
+        "gmp": 7,
+        "gmpPct": 9.72,
+        "estListing": 79,
+        "estProfitPerLot": 1456,
+        "sauda": "1100",
+        "updatedAt": "2026-12-13T21:37:00+05:30"
       }
     ]
   },
@@ -513,7 +522,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/",
-    "updated": "Dec 12th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-12T22:37:00+05:30"
+    "updated": "Dec 13th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
   }
 }

@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-15"
   },
   "gmp": {
-    "current": 83,
-    "pct": 19.67,
+    "current": 82,
+    "pct": 19.43,
     "low": 29,
     "high": 83,
-    "estListing": 505,
-    "estProfitPerLot": 2905,
-    "updatedAt": "2026-12-12T22:37:00+05:30",
+    "estListing": 504,
+    "estProfitPerLot": 2870,
+    "updatedAt": "2026-12-13T22:37:00+05:30",
     "trend": {
       "direction": "Strong Upward",
       "first": 29,
-      "last": 83,
-      "change": 54,
+      "last": 82,
+      "change": 53,
       "range": 54,
-      "upPct": 80,
-      "downPct": 20,
-      "sessions": 6
+      "upPct": 66.67,
+      "downPct": 33.33,
+      "sessions": 7
     },
     "history": [
       {
@@ -144,7 +144,16 @@
         "estListing": 505,
         "estProfitPerLot": 2905,
         "sauda": "2200",
-        "updatedAt": "2026-12-12T22:37:00+05:30"
+        "updatedAt": "2026-12-12T23:02:00+05:30"
+      },
+      {
+        "date": "2026-12-13",
+        "gmp": 82,
+        "gmpPct": 19.43,
+        "estListing": 504,
+        "estProfitPerLot": 2870,
+        "sauda": "2200",
+        "updatedAt": "2026-12-13T21:37:00+05:30"
       }
     ]
   },
@@ -652,7 +661,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/",
-    "updated": "Dec 12th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-12T22:37:00+05:30"
+    "updated": "Dec 13th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
   }
 }

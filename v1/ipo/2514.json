@@ -68,18 +68,18 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-12T22:31:00+05:30",
+    "updatedAt": "2026-12-13T22:30:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 118,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-12T22:31:00+05:30"
+        "updatedAt": "2026-12-13T21:34:00+05:30"
       }
     ]
   },
@@ -372,7 +372,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/alps-digital-devices-ipo/2514/",
-    "updated": "Dec 12th 2026 10:31 PM",
-    "gmpUpdatedAt": "2026-12-12T22:31:00+05:30"
+    "updated": "Dec 13th 2026 09:34 PM",
+    "gmpUpdatedAt": "2026-12-13T22:30:00+05:30"
   }
 }

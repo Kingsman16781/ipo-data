@@ -73,7 +73,7 @@
     "high": 2,
     "estListing": 106.5,
     "estProfitPerLot": 600,
-    "updatedAt": "2026-12-12T22:37:00+05:30",
+    "updatedAt": "2026-12-13T22:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 2,
@@ -81,8 +81,8 @@
       "change": -2,
       "range": 2,
       "upPct": 0,
-      "downPct": 33.33,
-      "sessions": 4
+      "downPct": 25,
+      "sessions": 5
     },
     "history": [
       {
@@ -122,7 +122,16 @@
         "estListing": 106.5,
         "estProfitPerLot": 600,
         "sauda": "500",
-        "updatedAt": "2026-12-12T22:37:00+05:30"
+        "updatedAt": "2026-12-12T23:02:00+05:30"
+      },
+      {
+        "date": "2026-12-13",
+        "gmp": 0.5,
+        "gmpPct": 0.47,
+        "estListing": 106.5,
+        "estProfitPerLot": 600,
+        "sauda": "500",
+        "updatedAt": "2026-12-13T21:37:00+05:30"
       }
     ]
   },
@@ -587,7 +596,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/",
-    "updated": "Dec 12th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-12T22:37:00+05:30"
+    "updated": "Dec 13th 2026 09:37 PM",
+    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
   }
 }

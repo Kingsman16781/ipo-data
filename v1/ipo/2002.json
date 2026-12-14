@@ -63,22 +63,22 @@
     "listing": "2026-12-18"
   },
   "gmp": {
-    "current": 30,
-    "pct": 16.85,
+    "current": 34,
+    "pct": 19.1,
     "low": 10,
-    "high": 30,
-    "estListing": 208,
-    "estProfitPerLot": 24000,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "high": 34,
+    "estListing": 212,
+    "estProfitPerLot": 27200,
+    "updatedAt": "2026-12-14T22:37:00+05:30",
     "trend": {
-      "direction": "Upward",
+      "direction": "Stable",
       "first": 10,
-      "last": 30,
-      "change": 20,
-      "range": 20,
-      "upPct": 66.67,
+      "last": 34,
+      "change": 24,
+      "range": 24,
+      "upPct": 50,
       "downPct": 0,
-      "sessions": 4
+      "sessions": 5
     },
     "history": [
       {
@@ -111,18 +111,28 @@
       },
       {
         "date": "2026-12-13",
-        "gmp": 30,
-        "gmpPct": 16.85,
-        "estListing": 208,
-        "estProfitPerLot": 24000,
-        "sauda": "18200",
-        "updatedAt": "2026-12-13T21:37:00+05:30"
+        "gmp": 34,
+        "gmpPct": 19.1,
+        "estListing": 212,
+        "estProfitPerLot": 27200,
+        "sauda": "20700",
+        "updatedAt": "2026-12-13T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-14",
+        "gmp": 34,
+        "gmpPct": 19.1,
+        "estListing": 212,
+        "estProfitPerLot": 27200,
+        "sauda": "20700",
+        "sub": 0.66,
+        "updatedAt": "2026-12-14T23:02:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.3,
-    "asOf": "2026-12-11T17:09:00+05:30",
+    "total": 0.66,
+    "asOf": "2026-12-14T17:55:00+05:30",
     "categories": [
       {
         "key": "qib",
@@ -133,31 +143,31 @@
       },
       {
         "key": "nii",
-        "times": 1.02,
+        "times": 1.34,
         "offered": 964800,
-        "bid": 980000,
-        "amountCr": 17.44
+        "bid": 1296800,
+        "amountCr": 23.08
       },
       {
         "key": "bNii",
-        "times": 1.05,
+        "times": 1.24,
         "offered": 643200,
-        "bid": 678400,
-        "amountCr": 12.08
+        "bid": 796800,
+        "amountCr": 14.18
       },
       {
         "key": "sNii",
-        "times": 0.94,
+        "times": 1.55,
         "offered": 321600,
-        "bid": 301600,
-        "amountCr": 5.37
+        "bid": 500000,
+        "amountCr": 8.9
       },
       {
         "key": "retail",
-        "times": 0.02,
+        "times": 0.39,
         "offered": 2840000,
-        "bid": 51200,
-        "amountCr": 0.91
+        "bid": 1112000,
+        "amountCr": 19.79
       }
     ],
     "byDay": [
@@ -167,35 +177,28 @@
         "qib": 2.88,
         "nii": 1.02,
         "retail": 0.02
+      },
+      {
+        "date": "2026-12-14",
+        "sub": 0.66,
+        "qib": 2.88,
+        "nii": 1.34,
+        "retail": 0.39
       }
     ],
     "applications": {
       "rows": [
         {
-          "key": "bNii",
-          "label": "BNIIs",
-          "applied": 1,
-          "reserved": 268,
-          "times": 0.0
-        },
-        {
-          "key": "sNii",
-          "label": "SNIIs",
-          "applied": 55,
-          "reserved": 134,
-          "times": 0.41
-        },
-        {
           "key": "retail",
           "label": "Individual",
-          "applied": 32,
+          "applied": 695,
           "reserved": 1775,
-          "times": 0.02
+          "times": 0.39
         }
       ],
       "source": "ipoji.com",
-      "total": 89,
-      "asOf": "2026-12-11T17:55:00+05:30"
+      "total": 869,
+      "asOf": "2026-12-14T17:55:00+05:30"
     }
   },
   "listing": {
@@ -538,7 +541,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/",
-    "updated": "Dec 13th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 11:02 PM",
+    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
   }
 }

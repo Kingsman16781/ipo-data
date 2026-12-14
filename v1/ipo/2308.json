@@ -11,12 +11,46 @@
   "sector": "Specialty Chemicals",
   "issue": {
     "type": "Book Build Issue",
+    "priceLow": 145,
+    "priceHigh": 153,
     "faceValue": 10,
-    "freshCr": 1.19,
-    "ofsCr": 0.73,
+    "lot": 90,
+    "sizeCr": 293.02,
+    "freshCr": 181.6,
+    "ofsCr": 111.42,
     "totalShares": 19151400,
+    "marketCapCr": 1023.1,
+    "peIssue": 18.64,
+    "pePostIssue": 9.44,
     "eps": 8.21,
     "epsPostIssue": 16.21
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 90,
+      "lots": 1,
+      "amount": 13770
+    },
+    "retailMax": {
+      "shares": 1260,
+      "lots": 14,
+      "amount": 192780
+    },
+    "sHniMin": {
+      "shares": 1350,
+      "lots": 15,
+      "amount": 206550
+    },
+    "sHniMax": {
+      "shares": 6480,
+      "lots": 72,
+      "amount": 991440
+    },
+    "bHniMin": {
+      "shares": 6570,
+      "lots": 73,
+      "amount": 1005210
+    }
   },
   "dates": {
     "anchorBid": "2026-12-16",
@@ -30,18 +64,32 @@
     "anchorLockInRest": "2027-03-22"
   },
   "gmp": {
-    "low": 0,
-    "high": 0,
-    "updatedAt": "2026-12-13T05:55:00+05:30",
+    "current": 5,
+    "pct": 3.27,
+    "low": 5,
+    "high": 5,
+    "estListing": 158,
+    "estProfitPerLot": 450,
+    "updatedAt": "2026-12-14T22:37:00+05:30",
     "trend": {
-      "direction": "Initial"
+      "direction": "Initial",
+      "first": 5,
+      "last": 5,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
     },
     "history": [
       {
-        "date": "2026-12-13",
-        "gmp": 0,
-        "gmpPct": 0,
-        "updatedAt": "2026-12-13T05:55:00+05:30"
+        "date": "2026-12-14",
+        "gmp": 5,
+        "gmpPct": 3.27,
+        "estListing": 158,
+        "estProfitPerLot": 450,
+        "sauda": "300",
+        "updatedAt": "2026-12-14T23:37:00+05:30"
       }
     ]
   },
@@ -54,7 +102,7 @@
     "summary": [
       {
         "type": "p",
-        "text": "Ujin Pharma IPO is a book-built issue of 1.92 crore shares. The issue is a combination of fresh issue of 1.19 crore shares and offer for sale of 72.82 lakh shares."
+        "text": "Ujin Pharma IPO is a book-built issue of ₹293.02 crores. The issue is a combination of fresh issue of 1.19 crore shares aggregating to ₹181.60 crores and offer for sale of 72.82 lakh shares aggregating to ₹111.42 crores."
       },
       {
         "type": "p",
@@ -62,7 +110,7 @@
       },
       {
         "type": "p",
-        "text": "Ujin Pharma IPO is set issue price band at [.] to [.] per share."
+        "text": "Ujin Pharma IPO is set issue price band at ₹145 to ₹153 per share. The lot size for an application is 90 shares. The minimum amount of investment required by an individual investor (retail) is ₹13,770 (90 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -198,6 +246,7 @@
       "ronw": 29.16,
       "patMargin": 2.04,
       "ebitdaMargin": 3.32,
+      "priceToBook": 5.58,
       "nav": 27.42
     },
     {
@@ -388,7 +437,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/",
-    "updated": "Dec 13th 2026 05:55 AM",
-    "gmpUpdatedAt": "2026-12-13T05:55:00+05:30"
+    "updated": "Dec 14th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
   }
 }

@@ -1,0 +1,396 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2221,
+  "name": "Harit Industries",
+  "companyName": "Harit Industries Ltd.",
+  "category": "SME",
+  "exchange": "NSE SME",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Other Textile Products",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 114,
+    "priceHigh": 120,
+    "faceValue": 10,
+    "lot": 1200,
+    "sizeCr": 70,
+    "freshCr": 70,
+    "totalShares": 5833200,
+    "marketCapCr": 247.98,
+    "peIssue": 12.62,
+    "pePostIssue": 15.4,
+    "eps": 9.51,
+    "epsPostIssue": 7.79
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 2400,
+      "lots": 2,
+      "amount": 288000
+    },
+    "retailMax": {
+      "shares": 2400,
+      "lots": 2,
+      "amount": 288000
+    },
+    "sHniMin": {
+      "shares": 3600,
+      "lots": 3,
+      "amount": 432000
+    },
+    "bHniMin": {
+      "shares": 8400,
+      "lots": 7,
+      "amount": 1008000
+    }
+  },
+  "reservation": {
+    "marketMaker": 292800
+  },
+  "dates": {
+    "open": "2026-12-17",
+    "close": "2026-12-21",
+    "boa": "2026-12-22",
+    "refund": "2026-12-23",
+    "dematCredit": "2026-12-23",
+    "listing": "2026-12-24"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-14T22:36:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-14",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 120,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-14T23:30:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Bigshare Services Pvt.Ltd.",
+    "code": "BIGSHARE",
+    "email": "info@bigshareonline.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Harit Industries IPO is a book-built issue of ₹70.00 crores. The issue is entirely a fresh issue of 58.33 lakh shares of ₹70.00 crore."
+      },
+      {
+        "type": "p",
+        "text": "Harit Industries IPO opens for subscription on Dec 17, 2026 and closes on Dec 21, 2026. The allotment for the Harit Industries IPO is expected to be finalized on Dec 22, 2026. Harit Industries IPO will list on the NSE SME with a tentative listing date fixed as Dec 24, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Harit Industries IPO is set issue price band at ₹114 to ₹120 per share. The lot size for an application is 1,200 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,88,000 (2,400 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (3,600 shares), amounting to ₹4,32,000."
+      },
+      {
+        "type": "p",
+        "text": "Indorient Financial Services Ltd. is the book running lead manager and Bigshare Services Pvt.Ltd. is the registrar of the issue. The Market Maker of the company is Allwin Securities Ltd."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Harit Industries IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated on November 1, 2019, Harit Industries Limited is engaged in the manufacturing and processing of home textile products, with a primary focus on ready-made curtains, curtain fabrics and upholstery fabrics. It operates an integrated textile manufacturing model covering design, weaving, processing and finishing, with certain weaving activities outsourced during periods of peak demand. The Company operates through three principal business divisions: fabrics for curtains and upholstery, fabric processing services and ready-made curtains. Its curtain and upholstery fabric portfolio caters to both economy and premium market segments. The ready-made curtain division covers the complete manufacturing process, including design, weaving, dyeing, stitching and finishing. The fabric processing division primarily undertakes dyeing on a job-work basis, along with weaving and embroidery services, mainly for customers in the apparel and curtain industries."
+      },
+      {
+        "type": "p",
+        "text": "The Company operates through a combination of owned, rented and long-term leased manufacturing facilities, supported by owned and leased machinery. Its integrated capabilities include weaving, digital printing, dyeing, embroidery, stitching and finishing, enabling it to provide customised textile solutions to customers. The Company primarily procures yarn and greige fabric for its ready-made curtains and curtain and upholstery fabrics, while customers provide fabrics for job-work processing. Its customer base includes wholesalers, retailers, corporate customers and textile manufacturers, with business primarily undertaken through purchase orders and job-work assignments."
+      },
+      {
+        "type": "p",
+        "text": "The Company follows a diversified business model, with revenue generated from ready-made curtains, curtain and upholstery fabrics, and fabric processing services. In Fiscal 2026, these divisions contributed ₹935.01 lakh, ₹5,356.24 lakh and ₹6,996.56 lakh, respectively, representing 6.67%, 38.23% and 49.94% of revenue from operations. It also provides an in-house cloud-based application for retail and wholesale customers to support its business operations."
+      },
+      {
+        "type": "p",
+        "text": "As of October 31, 2026, the Company had 212 permanent employees across production, sales and marketing, accounts and finance, administration, design and sampling, dispatch and logistics, quality control, engineering and maintenance, and other functions."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Integrated Textile Manufacturing Capabilities."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Home Textile Product Portfolio."
+      },
+      {
+        "type": "li",
+        "text": "Single-Stop Solution for Customers."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Customer Base."
+      },
+      {
+        "type": "li",
+        "text": "In-House Cloud-Based Application."
+      },
+      {
+        "type": "li",
+        "text": "Flexible Manufacturing Infrastructure."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Revenue Streams."
+      },
+      {
+        "type": "li",
+        "text": "Experienced and Committed Management Team."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Apar Advertisers Limited is engaged in advertising and publicity services, primarily specialising in Out-of-Home (OOH) advertising across India. Its offerings include outdoor hoardings, railway and bus branding, kiosks, mall branding and digital advertising, along with media planning and campaign execution. The Company operates more than 150 hoardings in Mumbai and over 500 hoardings across various locations in India."
+      },
+      {
+        "type": "p",
+        "text": "The Company caters to clients across financial services, education, FMCG, real estate and automotive sectors. Its operations are supported by an associate network, data analytics and audience targeting capabilities to execute advertising campaigns across different markets. Revenue is primarily derived from the sale of advertising space and campaign execution services."
+      },
+      {
+        "type": "p",
+        "text": "The Company also participates in Indian Railways tenders for advertising and media display rights, undertaking the development, operation and maintenance of awarded advertising spaces. Further, it entered into a Non-Compete Agreement dated May 13, 2026, with Promoter Tejen Bharat Botadra to address potential conflicts of interest arising from his involvement in a similar business."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Established presence in the OOH advertising industry."
+      },
+      {
+        "type": "li",
+        "text": "Extensive advertising hoarding network across India."
+      },
+      {
+        "type": "li",
+        "text": "Diverse outdoor, transit, retail and digital media formats."
+      },
+      {
+        "type": "li",
+        "text": "Pan-India campaign execution capabilities."
+      },
+      {
+        "type": "li",
+        "text": "Diversified client base across multiple industries."
+      },
+      {
+        "type": "li",
+        "text": "Participation in Indian Railways advertising tenders."
+      },
+      {
+        "type": "li",
+        "text": "Integrated media planning and campaign management services."
+      }
+    ],
+    "promoters": "Pankaj Chandrakant Mishra, Devyani Pankaj Mishra, Chandrakant Ramswaroop Mishra",
+    "promoterHoldingPre": 94.57,
+    "promoterHoldingPost": 67.88,
+    "address": "1109, Building E-4, Gala-1, 2nd Floor, Shri Arihant Complex, Kalher, Bhiwandi, Thane, Maharashtra",
+    "phone": "8411008593",
+    "email": "compliance.desk@haritindustries.com",
+    "website": "https://www.haritindustries.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 27.42,
+      "roce": 16.73,
+      "debtEquity": 1.25,
+      "ronw": 27.42,
+      "patMargin": 10.06,
+      "ebitdaMargin": 17.54,
+      "priceToBook": 2.8,
+      "nav": 42.93
+    },
+    {
+      "asOf": "2026-08-31",
+      "roe": 10.01,
+      "roce": 7.09,
+      "debtEquity": 1.18,
+      "ronw": 10.01,
+      "patMargin": 10.22,
+      "ebitdaMargin": 17.39,
+      "priceToBook": 2.53,
+      "nav": 47.45
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "31 Aug 2026",
+        "date": "2026-08-31"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          164.09,
+          157.58,
+          102.63,
+          98.11
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          65.79,
+          140.8,
+          130.08,
+          119.09
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          6.71,
+          14.1,
+          12.17,
+          7.35
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          11.41,
+          24.57,
+          22.05,
+          15.48
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          70.38,
+          63.68,
+          39.18,
+          27
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          55.55,
+          48.85,
+          38.18,
+          26
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          82.78,
+          79.71,
+          57.48,
+          65.66
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Repayment / pre-payment, in full or in part, of certain outstanding loans availed by the Company",
+      "amountCr": 48.78
+    },
+    {
+      "text": "General Corporate Purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 48.78
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Harit Industries Ltd.",
+        "9.97",
+        "42.93",
+        "",
+        "27.42",
+        "",
+        "Consolidated"
+      ],
+      [
+        "Orbit Exports Ltd.",
+        "12.29",
+        "115.97",
+        "21.11",
+        "11.23",
+        "2.25",
+        ""
+      ],
+      [
+        "Himatsingka Seide Ltd.",
+        "4.93",
+        "170.25",
+        "13.46",
+        "2.97",
+        "0.39",
+        ""
+      ],
+      [
+        "Shree Karni Fabcom Ltd.",
+        "21.08",
+        "160.92",
+        "24.75",
+        "15.05",
+        "3.26",
+        ""
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_19032026173524_HaritIndustriesLimitedDRHP.pdf",
+    "rhp": "https://harit-pdfs.s3.us-east-1.amazonaws.com/pdf/1797101383087-rj837p.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/harit-industries-ipo/2221/",
+    "updated": "Dec 14th 2026 11:30 PM",
+    "gmpUpdatedAt": "2026-12-14T22:36:00+05:30"
+  }
+}

@@ -6,7 +6,7 @@
   "companyName": "Veritas Finance Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "closed",
+  "status": "allotted",
   "rating": 1,
   "sector": "Non Banking Financial Company (NBFC)",
   "issue": {
@@ -55,10 +55,10 @@
   "reservation": {
     "qib": 6743998,
     "anchor": 10115997,
-    "nii": 5057998,
-    "sNii": 1685999,
+    "nii": 5057999,
+    "sNii": 1686000,
     "bNii": 3371999,
-    "retail": 11801996
+    "retail": 11801997
   },
   "dates": {
     "anchorBid": "2026-12-08",
@@ -75,7 +75,7 @@
     "low": 0,
     "high": 7,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "updatedAt": "2026-12-14T22:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 7,
@@ -83,8 +83,8 @@
       "change": -7,
       "range": 7,
       "upPct": 0,
-      "downPct": 37.5,
-      "sessions": 9
+      "downPct": 33.33,
+      "sessions": 10
     },
     "history": [
       {
@@ -166,7 +166,15 @@
         "gmpPct": 0,
         "estListing": 351,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-13T21:37:00+05:30"
+        "updatedAt": "2026-12-13T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-14",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 351,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-14T23:37:00+05:30"
       }
     ]
   },
@@ -278,7 +286,7 @@
       },
       {
         "type": "p",
-        "text": "Veritas Finance IPO bidding opened for subscription on Dec 9, 2026 and will close on Dec 11, 2026. The allotment for the Veritas Finance IPO is expected to be finalized on Dec 14, 2026. Veritas Finance IPO will list on NSE and BSE with a tentative listing date fixed as Dec 16, 2026."
+        "text": "Veritas Finance IPO bidding started from Dec 9, 2026 and ended on Dec 11, 2026. The allotment for Veritas Finance IPO was finalized on Dec 14, 2026. Veritas Finance IPO will list on NSE and BSE with a tentative listing date fixed as Dec 16, 2026."
       },
       {
         "type": "p",
@@ -464,11 +472,16 @@
   },
   "objects": [
     {
-      "text": "Augmenting the capital base to meet future business requirements of the Company towards onward lending"
+      "text": "Augmenting the capital base to meet future business requirements of the Company towards onward lending",
+      "amountCr": 854.9
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 59.31
     },
     {
       "text": "Total",
-      "amountCr": 0
+      "amountCr": 914.21
     }
   ],
   "peers": {
@@ -548,11 +561,12 @@
   "documents": {
     "drhp": "https://www.bseindia.com/corporates/download/12163/IPO%20Prior/DRHP_20260729212007.zip",
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_VERITASFIN.zip",
+    "prospectus": "https://www.icicisecurities.com/console/uploads/actual/PROSPECTUS_1797092181_89.pdf",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/veritas-finance-ipo-anchor-allocaton-letter.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
-    "updated": "Dec 13th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
   }
 }

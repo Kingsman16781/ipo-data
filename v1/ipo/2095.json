@@ -72,73 +72,74 @@
     "anchorLockInRest": "2027-03-16"
   },
   "gmp": {
-    "current": 0.5,
-    "pct": 3.85,
-    "low": 0.5,
-    "high": 0.5,
-    "estListing": 13.5,
-    "estProfitPerLot": 576.5,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "current": 0.25,
+    "pct": 1.92,
+    "low": 0.25,
+    "high": 0.25,
+    "estListing": 13.25,
+    "estProfitPerLot": 288.25,
+    "updatedAt": "2026-12-14T22:32:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-13",
-        "gmp": 0.5,
-        "gmpPct": 3.85,
-        "estListing": 13.5,
-        "estProfitPerLot": 576.5,
-        "sauda": "400",
-        "updatedAt": "2026-12-13T21:31:00+05:30"
+        "date": "2026-12-14",
+        "gmp": 0.25,
+        "gmpPct": 1.92,
+        "estListing": 13.25,
+        "estProfitPerLot": 288.25,
+        "sauda": "200",
+        "sub": 0.87,
+        "updatedAt": "2026-12-14T23:28:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.44,
-    "asOf": "2026-12-11T17:09:00+05:30",
+    "total": 0.87,
+    "asOf": "2026-12-14T17:55:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.55,
+        "times": 0.89,
         "offered": 772846153,
-        "bid": 423804751,
-        "amountCr": 550.95
+        "bid": 684145233,
+        "amountCr": 889.39
       },
       {
         "key": "nii",
-        "times": 0.15,
+        "times": 0.44,
         "offered": 386423076,
-        "bid": 57430930,
-        "amountCr": 74.66
+        "bid": 169512907,
+        "amountCr": 220.37
       },
       {
         "key": "bNii",
-        "times": 0.16,
+        "times": 0.35,
         "offered": 257615384,
-        "bid": 42450001,
-        "amountCr": 55.19
+        "bid": 88989693,
+        "amountCr": 115.69
       },
       {
         "key": "sNii",
-        "times": 0.12,
+        "times": 0.63,
         "offered": 128807692,
-        "bid": 14980929,
-        "amountCr": 19.48
+        "bid": 80523214,
+        "amountCr": 104.68
       },
       {
         "key": "retail",
-        "times": 0.52,
+        "times": 1.46,
         "offered": 257615384,
-        "bid": 133055047,
-        "amountCr": 172.97
+        "bid": 375995606,
+        "amountCr": 488.79
       },
       {
         "key": "employee",
-        "times": 3.34,
+        "times": 8.33,
         "offered": 833333,
-        "bid": 2779883,
-        "amountCr": 3.61
+        "bid": 6943366,
+        "amountCr": 9.03
       }
     ],
     "byDay": [
@@ -148,6 +149,13 @@
         "qib": 0.55,
         "nii": 0.15,
         "retail": 0.52
+      },
+      {
+        "date": "2026-12-14",
+        "sub": 0.87,
+        "qib": 0.89,
+        "nii": 0.44,
+        "retail": 1.46
       }
     ],
     "applications": {
@@ -155,33 +163,33 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 75,
+          "applied": 567,
           "reserved": 15959,
-          "times": 0.0
+          "times": 0.04
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 749,
+          "applied": 4500,
           "reserved": 7980,
-          "times": 0.09
+          "times": 0.56
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 76976,
+          "applied": 224189,
           "reserved": 223431,
-          "times": 0.34
+          "times": 1.0
         },
         {
           "key": "employee",
           "label": "Employee",
-          "applied": 1663
+          "applied": 4268
         }
       ],
       "source": "ipoji.com",
-      "total": 79471,
-      "asOf": "2026-12-11T17:05:00+05:30"
+      "total": 233538,
+      "asOf": "2026-12-14T17:55:00+05:30"
     }
   },
   "listing": {
@@ -484,7 +492,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
-    "updated": "Dec 13th 2026 09:31 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 11:28 PM",
+    "gmpUpdatedAt": "2026-12-14T22:32:00+05:30"
   }
 }

@@ -7,16 +7,49 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "upcoming",
-  "rating": 1,
-  "sector": "Diversified FMCG",
+  "rating": 4,
+  "sector": "Breweries & Distilleries",
   "issue": {
     "type": "Book Build Issue",
-    "priceHigh": 0,
+    "priceLow": 404,
+    "priceHigh": 425,
     "faceValue": 1,
-    "ofsCr": 8.64,
+    "lot": 35,
+    "sizeCr": 3672.8,
+    "ofsCr": 3672.8,
     "totalShares": 86418887,
+    "marketCapCr": 24485.35,
+    "peIssue": 45.8,
+    "pePostIssue": 39.94,
     "eps": 9.28,
     "epsPostIssue": 10.64
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 35,
+      "lots": 1,
+      "amount": 14875
+    },
+    "retailMax": {
+      "shares": 455,
+      "lots": 13,
+      "amount": 193375
+    },
+    "sHniMin": {
+      "shares": 490,
+      "lots": 14,
+      "amount": 208250
+    },
+    "sHniMax": {
+      "shares": 2345,
+      "lots": 67,
+      "amount": 996625
+    },
+    "bHniMin": {
+      "shares": 2380,
+      "lots": 68,
+      "amount": 1011500
+    }
   },
   "dates": {
     "anchorBid": "2026-12-16",
@@ -30,22 +63,22 @@
     "anchorLockInRest": "2027-03-22"
   },
   "gmp": {
-    "current": 120,
-    "pct": 0,
-    "low": 111,
+    "current": 96,
+    "pct": 22.59,
+    "low": 96,
     "high": 120,
-    "estListing": 120,
-    "estProfitPerLot": 0,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "estListing": 521,
+    "estProfitPerLot": 3465,
+    "updatedAt": "2026-12-14T22:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 111,
-      "last": 120,
-      "change": 9,
-      "range": 9,
-      "upPct": 100,
-      "downPct": 0,
-      "sessions": 2
+      "last": 99,
+      "change": -12,
+      "range": 21,
+      "upPct": 50,
+      "downPct": 50,
+      "sessions": 3
     },
     "history": [
       {
@@ -62,7 +95,16 @@
         "gmpPct": 0,
         "estListing": 120,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-13T21:37:00+05:30"
+        "updatedAt": "2026-12-13T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-14",
+        "gmp": 99,
+        "gmpPct": 23.29,
+        "estListing": 524,
+        "estProfitPerLot": 3465,
+        "sauda": "2600",
+        "updatedAt": "2026-12-14T23:37:00+05:30"
       }
     ]
   },
@@ -75,7 +117,7 @@
     "summary": [
       {
         "type": "p",
-        "text": "Carlsberg India IPO is a book-built issue of 8.64 crore shares. The issue is entirely an offer for sale of 8.64 crore shares."
+        "text": "Carlsberg India IPO is a book-built issue of ₹3,672.80 crores. The issue is entirely an offer for sale of 8.64 crore shares of ₹3,672.80 crore."
       },
       {
         "type": "p",
@@ -83,7 +125,7 @@
       },
       {
         "type": "p",
-        "text": "Carlsberg India IPO is set issue price band at [.] to [.] per share."
+        "text": "Carlsberg India IPO is set issue price band at ₹404 to ₹425 per share. The lot size for an application is 35 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,875 (35 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -203,6 +245,7 @@
       "ronw": 24.87,
       "patMargin": 13.73,
       "ebitdaMargin": 20.9,
+      "priceToBook": 11.39,
       "nav": 37.31
     },
     {
@@ -310,70 +353,58 @@
       "NAV (₹ per share)",
       "P/E (x)",
       "RoNW (%)",
+      "P/BV Ratio",
       "Financial statements"
     ],
     "rows": [
       [
-        "Hotel Polo Towers",
-        "3.40",
-        "3.40",
-        "22.55",
+        "Carlsberg India Ltd.",
+        "9.28",
+        "6.75",
+        "37.31",
         "",
-        "16.61",
+        "24.87",
+        "",
+        ""
+      ],
+      [
+        "United Breweries Ltd.",
+        "15.63",
+        "15.63",
+        "171.03",
+        "83.31",
+        "9.14",
+        "7.61",
         "Consolidated"
       ],
       [
-        "The Indian Hotels Company",
-        "14.64",
-        "14.64",
-        "104.95",
-        "62.30",
-        "15.04",
+        "United Spirits Ltd.",
+        "24.07",
+        "24.07",
+        "116.30",
+        "59.83",
+        "21.73",
+        "12.41",
         "Consolidated"
       ],
       [
-        "ITC Hotels",
-        "3.92",
-        "3.92",
-        "56.16",
-        "47.00",
-        "7.02",
+        "Radico Khaitan Ltd.",
+        "45.16",
+        "45.12",
+        "247.63",
+        "103.72",
+        "18.23",
+        "18.95",
         "Consolidated"
       ],
       [
-        "EIH",
-        "10.05",
-        "10.05",
-        "86.50",
-        "33.25",
-        "12.15",
-        "Consolidated"
-      ],
-      [
-        "Lemon Tree Hotels",
-        "2.87",
-        "2.87",
-        "26.26",
-        "44.44",
-        "13.87",
-        "Consolidated"
-      ],
-      [
-        "Leela Palaces Hotels & Resorts (formerly known as “Schloss Bangalore”)",
-        "12.43",
-        "12.43",
-        "193.22",
-        "56.16",
-        "6.25",
-        "Consolidated"
-      ],
-      [
-        "Apeejay Surrendra Park Hotels",
-        "3.08",
-        "3.08",
-        "62.90",
-        "33.15",
-        "4.90",
+        "Allied Blenders & Distillers Ltd.",
+        "8.16",
+        "8.16",
+        "59.41",
+        "101.66",
+        "13.25",
+        "14.05",
         "Consolidated"
       ]
     ]
@@ -384,7 +415,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/",
-    "updated": "Dec 13th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
   }
 }

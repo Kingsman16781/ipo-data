@@ -6,7 +6,7 @@
   "companyName": "Gujarat Victory Forging Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "allotted",
+  "status": "listed",
   "rating": 1,
   "sector": "Copper",
   "issue": {
@@ -69,8 +69,8 @@
     "refund": "2026-12-11",
     "dematCredit": "2026-12-11",
     "listing": "2026-12-14",
-    "anchorLockIn50": "2027-01-09",
-    "anchorLockInRest": "2027-03-10"
+    "anchorLockIn50": "2027-01-08",
+    "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
     "current": 0.5,
@@ -79,16 +79,16 @@
     "high": 19,
     "estListing": 152.5,
     "estProfitPerLot": 49,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "updatedAt": "2026-12-14T09:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
       "last": 0,
       "change": -10,
       "range": 19,
-      "upPct": 18.18,
-      "downPct": 36.36,
-      "sessions": 12
+      "upPct": 16.67,
+      "downPct": 33.33,
+      "sessions": 13
     },
     "history": [
       {
@@ -195,7 +195,15 @@
         "gmpPct": 0.33,
         "estListing": 152.5,
         "estProfitPerLot": 49,
-        "updatedAt": "2026-12-13T21:37:00+05:30"
+        "updatedAt": "2026-12-13T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-14",
+        "gmp": 0.5,
+        "gmpPct": 0.33,
+        "estListing": 152.5,
+        "estProfitPerLot": 49,
+        "updatedAt": "2026-12-14T09:37:00+05:30"
       }
     ]
   },
@@ -292,6 +300,8 @@
     }
   },
   "listing": {
+    "price": 152,
+    "gainPct": 0.0,
     "nseSymbol": "GUJVICTORY",
     "isin": "INE2CH301028"
   },
@@ -585,7 +595,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-    "updated": "Dec 13th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-14T09:37:00+05:30"
   }
 }

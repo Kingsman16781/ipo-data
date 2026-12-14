@@ -6,13 +6,14 @@
   "companyName": "Cloud Interiors Ltd.",
   "category": "SME",
   "exchange": "BSE SME",
-  "status": "allotted",
+  "status": "listed",
   "rating": 1,
   "sector": "Other Consumer Services",
   "issue": {
     "type": "Book Build Issue",
     "priceLow": 64,
     "priceHigh": 66,
+    "finalPrice": 66,
     "faceValue": 5,
     "lot": 2000,
     "sizeCr": 43.03,
@@ -67,16 +68,16 @@
     "low": 0,
     "high": 5,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "updatedAt": "2026-12-14T09:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
       "last": 0,
       "change": -3,
       "range": 5,
-      "upPct": 10,
-      "downPct": 20,
-      "sessions": 11
+      "upPct": 9.09,
+      "downPct": 18.18,
+      "sessions": 12
     },
     "history": [
       {
@@ -170,7 +171,15 @@
         "gmpPct": 0,
         "estListing": 66,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-13T21:37:00+05:30"
+        "updatedAt": "2026-12-13T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-14",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 66,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-14T09:37:00+05:30"
       }
     ]
   },
@@ -267,6 +276,8 @@
     }
   },
   "listing": {
+    "price": 63,
+    "gainPct": -4.55,
     "nseSymbol": "CLOUD",
     "isin": "INE2P8501025"
   },
@@ -283,11 +294,11 @@
       },
       {
         "type": "p",
-        "text": "Cloud Interiors IPO bidding started from Dec 7, 2026 and ended on Dec 9, 2026. The allotment for Cloud Interiors IPO was finalized on Dec 10, 2026. Cloud Interiors IPO will list on the BSE SME on Dec 14, 2026."
+        "text": "Cloud Interiors IPO bidding started from Dec 7, 2026 and ended on Dec 9, 2026. The allotment for Cloud Interiors IPO was finalized on Dec 10, 2026. The shares got listed on the BSE SME on Dec 14, 2026."
       },
       {
         "type": "p",
-        "text": "Cloud Interiors IPO is set issue price band at ₹64 to ₹66 per share. The lot size for an application is 2,000 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,64,000 (4,000 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (6,000 shares), amounting to ₹3,96,000."
+        "text": "Cloud Interiors IPO is set final issue price at ₹66 per share. The lot size for an application is 2,000 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,64,000 (4,000 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (6,000 shares), amounting to ₹3,96,000."
       },
       {
         "type": "p",
@@ -537,7 +548,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/",
-    "updated": "Dec 13th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-14T09:37:00+05:30"
   }
 }

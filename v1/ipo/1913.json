@@ -64,22 +64,22 @@
     "anchorLockInRest": "2027-03-22"
   },
   "gmp": {
-    "current": 18,
-    "pct": 2.2,
+    "current": 24,
+    "pct": 2.93,
     "low": 18,
-    "high": 18,
-    "estListing": 837,
-    "estProfitPerLot": 324,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "high": 24,
+    "estListing": 843,
+    "estProfitPerLot": 432,
+    "updatedAt": "2026-12-14T22:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 18,
-      "last": 18,
-      "change": 0,
-      "range": 0,
-      "upPct": 0,
+      "last": 24,
+      "change": 6,
+      "range": 6,
+      "upPct": 50,
       "downPct": 0,
-      "sessions": 2
+      "sessions": 3
     },
     "history": [
       {
@@ -98,7 +98,16 @@
         "estListing": 837,
         "estProfitPerLot": 324,
         "sauda": "200",
-        "updatedAt": "2026-12-13T21:37:00+05:30"
+        "updatedAt": "2026-12-13T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-14",
+        "gmp": 24,
+        "gmpPct": 2.93,
+        "estListing": 843,
+        "estProfitPerLot": 432,
+        "sauda": "300",
+        "updatedAt": "2026-12-14T23:37:00+05:30"
       }
     ]
   },
@@ -399,7 +408,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/",
-    "updated": "Dec 13th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
   }
 }

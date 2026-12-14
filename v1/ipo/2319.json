@@ -6,7 +6,7 @@
   "companyName": "Social Worth Technologies Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "open",
+  "status": "allotted",
   "rating": 1,
   "sector": "Non Banking Financial Company (NBFC)",
   "issue": {
@@ -53,7 +53,7 @@
     }
   },
   "reservation": {
-    "qib": 15651497,
+    "qib": 15803276,
     "anchor": 23704912,
     "nii": 11852457,
     "sNii": 3950819,
@@ -73,22 +73,22 @@
     "anchorLockInRest": "2027-03-15"
   },
   "gmp": {
-    "current": 6,
-    "pct": 3.35,
+    "current": 2.25,
+    "pct": 1.26,
     "low": 2,
     "high": 8,
-    "estListing": 185,
-    "estProfitPerLot": 498,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "estListing": 181.25,
+    "estProfitPerLot": 186.75,
+    "updatedAt": "2026-12-14T22:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 8,
-      "last": 6,
-      "change": -2,
+      "last": 2,
+      "change": -6,
       "range": 6,
-      "upPct": 33.33,
-      "downPct": 33.33,
-      "sessions": 7
+      "upPct": 28.57,
+      "downPct": 42.86,
+      "sessions": 8
     },
     "history": [
       {
@@ -154,55 +154,65 @@
         "estListing": 185,
         "estProfitPerLot": 498,
         "sauda": "400",
-        "updatedAt": "2026-12-13T21:37:00+05:30"
+        "updatedAt": "2026-12-13T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-14",
+        "gmp": 2.25,
+        "gmpPct": 1.26,
+        "estListing": 181.25,
+        "estProfitPerLot": 186.75,
+        "sauda": "100",
+        "sub": 2.85,
+        "updatedAt": "2026-12-14T23:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.39,
-    "asOf": "2026-12-11T17:09:00+05:30",
+    "total": 2.85,
+    "asOf": "2026-12-14T17:57:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 1.2,
-        "offered": 15651497,
-        "bid": 18715587,
-        "amountCr": 335.01
+        "times": 7.3,
+        "offered": 15803276,
+        "bid": 115344270,
+        "amountCr": 2064.66
       },
       {
         "key": "nii",
-        "times": 0.05,
+        "times": 2.15,
         "offered": 11852457,
-        "bid": 643167,
-        "amountCr": 11.51
+        "bid": 25497849,
+        "amountCr": 456.41
       },
       {
         "key": "bNii",
-        "times": 0.06,
+        "times": 2.62,
         "offered": 7901638,
-        "bid": 435335,
-        "amountCr": 7.79
+        "bid": 20677956,
+        "amountCr": 370.14
       },
       {
         "key": "sNii",
-        "times": 0.05,
+        "times": 1.22,
         "offered": 3950819,
-        "bid": 207832,
-        "amountCr": 3.72
+        "bid": 4819893,
+        "amountCr": 86.28
       },
       {
         "key": "retail",
-        "times": 0.07,
+        "times": 0.61,
         "offered": 27655732,
-        "bid": 1866172,
-        "amountCr": 33.4
+        "bid": 16769984,
+        "amountCr": 300.18
       },
       {
         "key": "employee",
-        "times": 1.14,
+        "times": 1.94,
         "offered": 246914,
-        "bid": 280872,
-        "amountCr": 5.03
+        "bid": 480238,
+        "amountCr": 8.6
       }
     ],
     "byDay": [
@@ -219,6 +229,13 @@
         "qib": 1.2,
         "nii": 0.05,
         "retail": 0.07
+      },
+      {
+        "date": "2026-12-14",
+        "sub": 2.85,
+        "qib": 7.3,
+        "nii": 2.15,
+        "retail": 0.61
       }
     ]
   },
@@ -567,7 +584,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/",
-    "updated": "Dec 13th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
   }
 }

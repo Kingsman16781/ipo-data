@@ -11,6 +11,7 @@
   "sector": "Gems, Jewellery And Watches",
   "issue": {
     "type": "Book Build Issue",
+    "priceHigh": 0,
     "sizeCr": 1225,
     "freshCr": 925,
     "ofsCr": 300,
@@ -28,18 +29,31 @@
     "anchorLockInRest": "2027-03-23"
   },
   "gmp": {
-    "low": 0,
-    "high": 0,
-    "updatedAt": "2026-12-13T05:55:00+05:30",
+    "current": 210,
+    "pct": 0,
+    "low": 210,
+    "high": 210,
+    "estListing": 210,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-14T22:37:00+05:30",
     "trend": {
-      "direction": "Initial"
+      "direction": "Initial",
+      "first": 210,
+      "last": 210,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
     },
     "history": [
       {
-        "date": "2026-12-13",
-        "gmp": 0,
+        "date": "2026-12-14",
+        "gmp": 210,
         "gmpPct": 0,
-        "updatedAt": "2026-12-13T05:55:00+05:30"
+        "estListing": 210,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-14T23:37:00+05:30"
       }
     ]
   },
@@ -259,7 +273,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/",
-    "updated": "Dec 13th 2026 05:55 AM",
-    "gmpUpdatedAt": "2026-12-13T05:55:00+05:30"
+    "updated": "Dec 14th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
   }
 }

@@ -6,7 +6,7 @@
   "companyName": "Meta Tech Ventures Ltd.",
   "category": "SME",
   "exchange": "BSE SME",
-  "status": "upcoming",
+  "status": "open",
   "rating": 1,
   "sector": "Other Telecom Services",
   "issue": {
@@ -64,18 +64,18 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "updatedAt": "2026-12-14T22:35:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 77,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-13T21:33:00+05:30"
+        "updatedAt": "2026-12-14T23:35:00+05:30"
       }
     ]
   },
@@ -370,7 +370,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/",
-    "updated": "Dec 13th 2026 09:33 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 11:35 PM",
+    "gmpUpdatedAt": "2026-12-14T22:35:00+05:30"
   }
 }

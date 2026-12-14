@@ -1,0 +1,349 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2350,
+  "name": "Apar Advertisers",
+  "companyName": "Apar Advertisers Ltd.",
+  "category": "SME",
+  "exchange": "BSE SME",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Advertising & Media Agencies",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 71,
+    "priceHigh": 75,
+    "faceValue": 10,
+    "lot": 1600,
+    "sizeCr": 18.74,
+    "freshCr": 17.84,
+    "totalShares": 2499200,
+    "marketCapCr": 71.32,
+    "peIssue": 7.46,
+    "pePostIssue": 7.68,
+    "eps": 10.05,
+    "epsPostIssue": 9.77
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 3200,
+      "lots": 2,
+      "amount": 240000
+    },
+    "retailMax": {
+      "shares": 3200,
+      "lots": 2,
+      "amount": 240000
+    },
+    "sHniMin": {
+      "shares": 4800,
+      "lots": 3,
+      "amount": 360000
+    },
+    "bHniMin": {
+      "shares": 14400,
+      "lots": 9,
+      "amount": 1080000
+    }
+  },
+  "reservation": {
+    "qib": 473600,
+    "anchor": 710400,
+    "nii": 360000,
+    "sNii": 120000,
+    "bNii": 240000,
+    "retail": 835200,
+    "marketMaker": 120000
+  },
+  "dates": {
+    "anchorBid": "2026-12-17",
+    "open": "2026-12-18",
+    "close": "2026-12-22",
+    "boa": "2026-12-23",
+    "refund": "2026-12-24",
+    "dematCredit": "2026-12-24",
+    "listing": "2026-12-28",
+    "anchorLockIn50": "2027-01-22",
+    "anchorLockInRest": "2027-03-23"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-14T22:30:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-14",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 75,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-14T23:28:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Bigshare Services Pvt.Ltd.",
+    "code": "BIGSHARE",
+    "email": "ipo@bigshareonline.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Apar Advertisers IPO is a book-built issue of ₹18.74 crores. The issue is entirely a fresh issue of 24.99 lakh shares of ₹18.74 crore."
+      },
+      {
+        "type": "p",
+        "text": "Apar Advertisers IPO opens for subscription on Dec 18, 2026 and closes on Dec 22, 2026. The allotment for the Apar Advertisers IPO is expected to be finalized on Dec 23, 2026. Apar Advertisers IPO will list on the BSE SME with a tentative listing date fixed as Dec 28, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Apar Advertisers IPO is set issue price band at ₹71 to ₹75 per share. The lot size for an application is 1,600 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,40,000 (3,200 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (4,800 shares), amounting to ₹3,60,000."
+      },
+      {
+        "type": "p",
+        "text": "Pune E Stock Broking Ltd. is the book running lead manager and Bigshare Services Pvt.Ltd. is the registrar of the issue. The Market Maker of the company is Pune E Stock Broking Ltd."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Apar Advertisers IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated on May 11, 2020, Apar Advertisers Limited is engaged in providing advertising and publicity services, primarily focusing on Out-of-Home (“OOH”) advertising media across India. The Company offers advertising solutions through multiple media formats, including outdoor hoardings, transit media such as railway and bus branding, kiosks, mall branding and digital marketing platforms. Its services also include media planning, advertising space allocation, campaign execution and client management. The Company has an inventory of more than 150 hoardings in Mumbai and over 500 hoardings across various locations in India, enabling it to execute campaigns across rural and urban markets based on client requirements."
+      },
+      {
+        "type": "p",
+        "text": "The Company serves clients across various sectors, including financial services, education, FMCG, real estate and automotive industries. Its operations are supported by an associate network that facilitates the execution of advertising campaigns across multiple locations. The Company also uses data analytics, audience targeting methodologies and digital OOH solutions to plan and execute advertising campaigns. Its revenue is primarily generated from the sale of outdoor advertising media space and the execution of advertising campaigns."
+      },
+      {
+        "type": "p",
+        "text": "In addition to its regular advertising operations, the Company participates in tenders floated by Indian Railways for outdoor advertising and media display rights. Upon successful award of such tenders, it undertakes the development, operation, maintenance and commercialisation of advertising spaces in accordance with the applicable contractual terms. The Company has also entered into a Non-Compete Agreement dated May 13, 2026, with Promoter Tejen Bharat Botadra to address potential conflicts of interest arising from his involvement in a similar business."
+      },
+      {
+        "type": "p",
+        "text": "As of December 1, 2026, the Company had 32 personnel across sales and marketing, accounts and finance, operations and management, administrative operations, secretarial and compliance, and other functions."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Established Presence in the OOH Advertising Industry."
+      },
+      {
+        "type": "li",
+        "text": "Extensive Advertising Media Inventory."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Advertising Media Formats."
+      },
+      {
+        "type": "li",
+        "text": "Pan-India Campaign Execution Capabilities."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Client Base Across Multiple Industries."
+      },
+      {
+        "type": "li",
+        "text": "Participation in Indian Railways Advertising Tenders."
+      },
+      {
+        "type": "li",
+        "text": "Integrated Advertising and Campaign Management Services."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Apar Advertisers Limited is engaged in providing advertising and publicity services, primarily focusing on Out-of-Home (OOH) advertising solutions across India. Its advertising formats include outdoor hoardings, railway and bus branding, kiosks, mall branding and digital media. The Company also offers media planning, advertising space allocation, campaign execution and client management services. It operates a network of more than 150 hoardings in Mumbai and over 500 hoardings across various locations in India, catering to advertising requirements in urban and rural markets."
+      },
+      {
+        "type": "p",
+        "text": "The Company serves clients across multiple sectors, including financial services, education, FMCG, real estate and automotive industries. Its operations are supported by an associate network that facilitates campaign execution across different locations. It also uses data analytics, audience targeting and digital OOH solutions to enhance advertising campaign planning and delivery. Revenue is primarily generated through the sale of advertising space and execution of campaigns."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Established presence in the OOH advertising industry."
+      },
+      {
+        "type": "li",
+        "text": "Extensive hoarding network across Mumbai and other Indian locations."
+      },
+      {
+        "type": "li",
+        "text": "Diverse advertising formats, including outdoor, transit, mall and digital media."
+      },
+      {
+        "type": "li",
+        "text": "Pan-India campaign execution capabilities supported by an associate network."
+      },
+      {
+        "type": "li",
+        "text": "Diversified clientele across multiple industries."
+      },
+      {
+        "type": "li",
+        "text": "Participation in Indian Railways advertising tenders."
+      },
+      {
+        "type": "li",
+        "text": "Comprehensive services covering media planning, campaign execution and client management."
+      }
+    ],
+    "promoters": "Vinod Basant Pandey, Amit Chandrakant Sheth, Tejen Bharat Botadra",
+    "promoterHoldingPre": 100,
+    "promoterHoldingPost": 73.72,
+    "address": "Gala No 310 Samruddhi Commercial Complex, Plot No. D Chincholi Bunder Rd Extension, Opp. Serenity Height Ivory,  Malad west, Mumbai, Maharashtra",
+    "phone": "993 025 2003",
+    "email": "info@aparadvertisers.com",
+    "website": "https://www.aparadvertisers.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 55.16,
+      "roce": 55.18,
+      "debtEquity": 0.02,
+      "ronw": 43.03,
+      "patMargin": 11.5,
+      "ebitdaMargin": 16.3,
+      "priceToBook": 3.21,
+      "nav": 23.35
+    },
+    {
+      "asOf": "2026-06-30",
+      "roe": 13.25,
+      "roce": 16.37,
+      "debtEquity": 0.06,
+      "ronw": 12.43,
+      "patMargin": 13.5,
+      "ebitdaMargin": 18.62,
+      "priceToBook": 2.81,
+      "nav": 26.66
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          38.15,
+          32.27,
+          23.77,
+          20.8
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          17.29,
+          61.56,
+          52.66,
+          42.66
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          2.32,
+          7.04,
+          3.67,
+          2.77
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          3.2,
+          9.98,
+          5.58,
+          4.31
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          18.69,
+          16.42,
+          9.32,
+          5.65
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          11.68,
+          9.36,
+          9.31,
+          5.64
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          1.06,
+          0.31,
+          1.4,
+          2.22
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Capital expenditure towards the conversion of existing billboards into digital billboards",
+      "amountCr": 10.2
+    },
+    {
+      "text": "Funding inorganic growth through unidentified acquisitions and General corporate purposes",
+      "amountCr": 3.71
+    },
+    {
+      "text": "Total",
+      "amountCr": 13.91
+    }
+  ],
+  "documents": {
+    "drhp": "https://www.bsesme.com/download/381384/SME_IPO%20InPrinciple/DRHPAbridgedAparAdvertisersLimited_20260717140125.zip",
+    "rhp": "https://www.aparadvertisers.com/files/RHP-AAL-12122026.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/apar-advertisers-ipo/2350/",
+    "updated": "Dec 14th 2026 11:28 PM",
+    "gmpUpdatedAt": "2026-12-14T22:30:00+05:30"
+  }
+}

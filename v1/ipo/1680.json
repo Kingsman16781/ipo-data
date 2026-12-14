@@ -6,8 +6,8 @@
   "companyName": "Dasra Healthcare Ltd.",
   "category": "SME",
   "exchange": "NSE SME",
-  "status": "upcoming",
-  "rating": 1,
+  "status": "open",
+  "rating": 3,
   "sector": "Healthcare Service Provider",
   "issue": {
     "type": "Book Build Issue",
@@ -63,21 +63,32 @@
     "listing": "2026-12-22"
   },
   "gmp": {
-    "low": 0,
-    "high": 0,
-    "estProfitPerLot": 0,
-    "updatedAt": "2026-12-13T22:33:00+05:30",
+    "current": 20,
+    "pct": 10.31,
+    "low": 20,
+    "high": 20,
+    "estListing": 214,
+    "estProfitPerLot": 12000,
+    "updatedAt": "2026-12-14T22:37:00+05:30",
     "trend": {
-      "direction": "Initial"
+      "direction": "Initial",
+      "first": 20,
+      "last": 20,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
     },
     "history": [
       {
-        "date": "2026-12-13",
-        "gmp": 0,
-        "gmpPct": 0,
-        "estListing": 194,
-        "estProfitPerLot": 0,
-        "updatedAt": "2026-12-13T21:33:00+05:30"
+        "date": "2026-12-14",
+        "gmp": 20,
+        "gmpPct": 10.31,
+        "estListing": 214,
+        "estProfitPerLot": 12000,
+        "sauda": "9100",
+        "updatedAt": "2026-12-14T22:37:00+05:30"
       }
     ]
   },
@@ -406,7 +417,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/dasra-healthcare-ipo/1680/",
-    "updated": "Dec 13th 2026 09:33 PM",
-    "gmpUpdatedAt": "2026-12-13T22:33:00+05:30"
+    "updated": "Dec 14th 2026 10:37 PM",
+    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
   }
 }

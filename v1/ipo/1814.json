@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "upcoming",
-  "rating": 2,
+  "rating": 3,
   "sector": "Paper & Paper Products",
   "issue": {
     "type": "Book Build Issue",
@@ -64,22 +64,22 @@
     "anchorLockInRest": "2027-03-21"
   },
   "gmp": {
-    "current": 7,
-    "pct": 9.72,
+    "current": 9,
+    "pct": 12.5,
     "low": 7,
     "high": 10,
-    "estListing": 79,
-    "estProfitPerLot": 1456,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "estListing": 81,
+    "estProfitPerLot": 1872,
+    "updatedAt": "2026-12-14T22:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
-      "last": 7,
-      "change": -3,
+      "last": 9,
+      "change": -1,
       "range": 3,
-      "upPct": 0,
-      "downPct": 50,
-      "sessions": 3
+      "upPct": 33.33,
+      "downPct": 33.33,
+      "sessions": 4
     },
     "history": [
       {
@@ -107,7 +107,16 @@
         "estListing": 79,
         "estProfitPerLot": 1456,
         "sauda": "1100",
-        "updatedAt": "2026-12-13T21:37:00+05:30"
+        "updatedAt": "2026-12-13T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-14",
+        "gmp": 9,
+        "gmpPct": 12.5,
+        "estListing": 81,
+        "estProfitPerLot": 1872,
+        "sauda": "1400",
+        "updatedAt": "2026-12-14T23:37:00+05:30"
       }
     ]
   },
@@ -522,7 +531,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/",
-    "updated": "Dec 13th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
   }
 }

@@ -6,8 +6,8 @@
   "companyName": "Lalbaba Engineering Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "open",
-  "rating": 3,
+  "status": "allotted",
+  "rating": 4,
   "sector": "Industrial Products",
   "issue": {
     "type": "Book Build Issue",
@@ -53,7 +53,7 @@
     }
   },
   "reservation": {
-    "qib": 4835002,
+    "qib": 4582939,
     "anchor": 6874405,
     "nii": 3437203,
     "sNii": 1145734,
@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-15"
   },
   "gmp": {
-    "current": 82,
-    "pct": 19.43,
+    "current": 97,
+    "pct": 22.99,
     "low": 29,
-    "high": 83,
-    "estListing": 504,
-    "estProfitPerLot": 2870,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "high": 97,
+    "estListing": 519,
+    "estProfitPerLot": 3395,
+    "updatedAt": "2026-12-14T22:37:00+05:30",
     "trend": {
       "direction": "Strong Upward",
       "first": 29,
-      "last": 82,
-      "change": 53,
-      "range": 54,
-      "upPct": 66.67,
-      "downPct": 33.33,
-      "sessions": 7
+      "last": 97,
+      "change": 68,
+      "range": 68,
+      "upPct": 71.43,
+      "downPct": 28.57,
+      "sessions": 8
     },
     "history": [
       {
@@ -153,48 +153,58 @@
         "estListing": 504,
         "estProfitPerLot": 2870,
         "sauda": "2200",
-        "updatedAt": "2026-12-13T21:37:00+05:30"
+        "updatedAt": "2026-12-13T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-14",
+        "gmp": 97,
+        "gmpPct": 22.99,
+        "estListing": 519,
+        "estProfitPerLot": 3395,
+        "sauda": "2600",
+        "sub": 66.16,
+        "updatedAt": "2026-12-14T23:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 1.59,
-    "asOf": "2026-12-11T17:09:00+05:30",
+    "total": 66.16,
+    "asOf": "2026-12-14T17:55:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.07,
-        "offered": 4835002,
-        "bid": 354690,
-        "amountCr": 14.97
+        "times": 148.87,
+        "offered": 4582939,
+        "bid": 682276280,
+        "amountCr": 28792.06
       },
       {
         "key": "nii",
-        "times": 2.83,
+        "times": 70.77,
         "offered": 3437203,
-        "bid": 9710540,
-        "amountCr": 409.78
+        "bid": 243239535,
+        "amountCr": 10264.71
       },
       {
         "key": "bNii",
-        "times": 2.38,
+        "times": 77.63,
         "offered": 2291469,
-        "bid": 5454785,
-        "amountCr": 230.19
+        "bid": 177877035,
+        "amountCr": 7506.41
       },
       {
         "key": "sNii",
-        "times": 3.71,
+        "times": 57.05,
         "offered": 1145734,
-        "bid": 4255755,
-        "amountCr": 179.59
+        "bid": 65362500,
+        "amountCr": 2758.3
       },
       {
         "key": "retail",
-        "times": 1.97,
+        "times": 16.92,
         "offered": 8020140,
-        "bid": 15791440,
-        "amountCr": 666.4
+        "bid": 135736650,
+        "amountCr": 5728.09
       }
     ],
     "byDay": [
@@ -211,6 +221,13 @@
         "qib": 0.07,
         "nii": 2.83,
         "retail": 1.97
+      },
+      {
+        "date": "2026-12-14",
+        "sub": 66.16,
+        "qib": 148.87,
+        "nii": 70.77,
+        "retail": 16.92
       }
     ],
     "applications": {
@@ -218,28 +235,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 2257,
+          "applied": 73893,
           "reserved": 4676,
-          "times": 0.48
+          "times": 15.8
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 8295,
+          "applied": 129571,
           "reserved": 2338,
-          "times": 3.55
+          "times": 55.42
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 398864,
+          "applied": 3425183,
           "reserved": 229147,
-          "times": 1.74
+          "times": 14.95
         }
       ],
       "source": "ipoji.com",
-      "total": 409887,
-      "asOf": "2026-12-11T17:05:00+05:30"
+      "total": 3628980,
+      "asOf": "2026-12-14T17:57:00+05:30"
     }
   },
   "listing": {
@@ -661,7 +678,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/",
-    "updated": "Dec 13th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
   }
 }

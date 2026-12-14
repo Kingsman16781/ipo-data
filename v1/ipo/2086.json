@@ -6,7 +6,7 @@
   "companyName": "Mehta Hitech Industries Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "allotted",
+  "status": "listed",
   "rating": 3,
   "sector": "Industrial Products",
   "issue": {
@@ -68,26 +68,26 @@
     "refund": "2026-12-14",
     "dematCredit": "2026-12-14",
     "listing": "2026-12-15",
-    "anchorLockIn50": "2027-01-10",
-    "anchorLockInRest": "2027-03-11"
+    "anchorLockIn50": "2027-01-09",
+    "anchorLockInRest": "2027-03-10"
   },
   "gmp": {
-    "current": 25,
-    "pct": 10.42,
+    "current": 26,
+    "pct": 10.83,
     "low": 21,
     "high": 30,
-    "estListing": 265,
-    "estProfitPerLot": 1500,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "estListing": 266,
+    "estProfitPerLot": 1560,
+    "updatedAt": "2026-12-14T22:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 24,
-      "last": 25,
-      "change": 1,
+      "last": 26,
+      "change": 2,
       "range": 9,
-      "upPct": 45.45,
-      "downPct": 36.36,
-      "sessions": 12
+      "upPct": 50,
+      "downPct": 33.33,
+      "sessions": 13
     },
     "history": [
       {
@@ -198,7 +198,16 @@
         "estListing": 265,
         "estProfitPerLot": 1500,
         "sauda": "1100",
-        "updatedAt": "2026-12-13T21:37:00+05:30"
+        "updatedAt": "2026-12-13T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-14",
+        "gmp": 26,
+        "gmpPct": 10.83,
+        "estListing": 266,
+        "estProfitPerLot": 1560,
+        "sauda": "1200",
+        "updatedAt": "2026-12-14T23:37:00+05:30"
       }
     ]
   },
@@ -307,7 +316,8 @@
     }
   },
   "listing": {
-    "nseSymbol": "MEHTAHITEC"
+    "nseSymbol": "MEHTAHITEC",
+    "isin": "INE1FZX01016"
   },
   "registrar": {
     "name": "Kfin Technologies Ltd.",
@@ -648,7 +658,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
-    "updated": "Dec 13th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
   }
 }

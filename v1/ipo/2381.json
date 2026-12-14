@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "open",
-  "rating": 5,
+  "rating": 4,
   "sector": "Consumer Electronics",
   "issue": {
     "type": "Book Build Issue",
@@ -15,8 +15,8 @@
     "priceHigh": 127,
     "faceValue": 10,
     "lot": 118,
-    "sizeCr": 1329.57,
-    "freshCr": 425,
+    "sizeCr": 1329.26,
+    "freshCr": 424.69,
     "ofsCr": 904.57,
     "totalShares": 104690222,
     "marketCapCr": 6968.69,
@@ -53,7 +53,7 @@
     }
   },
   "reservation": {
-    "qib": 21301913,
+    "qib": 31301913,
     "anchor": 46961517,
     "nii": 15652686,
     "sNii": 5217562,
@@ -73,22 +73,22 @@
     "anchorLockInRest": "2027-03-16"
   },
   "gmp": {
-    "current": 65,
-    "pct": 51.18,
+    "current": 52,
+    "pct": 40.94,
     "low": 25.5,
     "high": 65,
-    "estListing": 192,
-    "estProfitPerLot": 7670,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "estListing": 179,
+    "estProfitPerLot": 6136,
+    "updatedAt": "2026-12-14T22:37:00+05:30",
     "trend": {
       "direction": "Upward",
       "first": 25,
-      "last": 65,
-      "change": 40,
+      "last": 52,
+      "change": 27,
       "range": 40,
-      "upPct": 100,
-      "downPct": 0,
-      "sessions": 6
+      "upPct": 83.33,
+      "downPct": 16.67,
+      "sessions": 7
     },
     "history": [
       {
@@ -144,55 +144,65 @@
         "estListing": 192,
         "estProfitPerLot": 7670,
         "sauda": "5800",
-        "updatedAt": "2026-12-13T21:37:00+05:30"
+        "updatedAt": "2026-12-13T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-14",
+        "gmp": 52,
+        "gmpPct": 40.94,
+        "estListing": 179,
+        "estProfitPerLot": 6136,
+        "sauda": "4700",
+        "sub": 15.74,
+        "updatedAt": "2026-12-14T23:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 2.42,
-    "asOf": "2026-12-11T17:09:00+05:30",
+    "total": 15.74,
+    "asOf": "2026-12-14T17:56:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.97,
-        "offered": 21301913,
-        "bid": 20636666,
-        "amountCr": 262.09
+        "times": 1.08,
+        "offered": 31301913,
+        "bid": 33740566,
+        "amountCr": 428.51
       },
       {
         "key": "nii",
-        "times": 2.74,
+        "times": 35.3,
         "offered": 15652686,
-        "bid": 42906570,
-        "amountCr": 544.91
+        "bid": 552561196,
+        "amountCr": 7017.53
       },
       {
         "key": "bNii",
-        "times": 2.16,
+        "times": 39.63,
         "offered": 10435124,
-        "bid": 22588150,
-        "amountCr": 286.87
+        "bid": 413585752,
+        "amountCr": 5252.54
       },
       {
         "key": "sNii",
-        "times": 3.89,
+        "times": 38.99,
         "offered": 5217562,
-        "bid": 20318420,
-        "amountCr": 258.04
+        "bid": 203441676,
+        "amountCr": 2583.71
       },
       {
         "key": "retail",
-        "times": 4.94,
+        "times": 30.67,
         "offered": 10435124,
-        "bid": 51559274,
-        "amountCr": 654.8
+        "bid": 320059778,
+        "amountCr": 4064.76
       },
       {
         "key": "employee",
-        "times": 1.05,
+        "times": 7.42,
         "offered": 338983,
-        "bid": 357422,
-        "amountCr": 4.54
+        "bid": 2513990,
+        "amountCr": 31.93
       }
     ],
     "byDay": [
@@ -202,6 +212,13 @@
         "qib": 0.97,
         "nii": 2.74,
         "retail": 4.94
+      },
+      {
+        "date": "2026-12-14",
+        "sub": 15.74,
+        "qib": 1.08,
+        "nii": 35.3,
+        "retail": 30.67
       }
     ],
     "applications": {
@@ -209,33 +226,33 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 2796,
+          "applied": 51026,
           "reserved": 6317,
-          "times": 0.44
+          "times": 8.08
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 11612,
+          "applied": 116687,
           "reserved": 3158,
-          "times": 3.68
+          "times": 36.95
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 337842,
+          "applied": 2099590,
           "reserved": 88433,
-          "times": 3.82
+          "times": 23.74
         },
         {
           "key": "employee",
           "label": "Employee",
-          "applied": 1629
+          "applied": 12261
         }
       ],
       "source": "ipoji.com",
-      "total": 353940,
-      "asOf": "2026-12-11T17:05:00+05:30"
+      "total": 2284605,
+      "asOf": "2026-12-14T17:55:00+05:30"
     }
   },
   "listing": {
@@ -250,7 +267,7 @@
     "summary": [
       {
         "type": "p",
-        "text": "Atomberg Technologies IPO is a book-built issue of ₹1,329.57 crores. The issue is a combination of fresh issue of 3.35 crore shares aggregating to ₹425.00 crores and offer for sale of 7.12 crore shares aggregating to ₹904.57 crores."
+        "text": "Atomberg Technologies IPO is a book-built issue of ₹1,329.26 crores. The issue is a combination of fresh issue of 3.35 crore shares aggregating to ₹424.69 crores and offer for sale of 7.12 crore shares aggregating to ₹904.57 crores."
       },
       {
         "type": "p",
@@ -259,6 +276,10 @@
       {
         "type": "p",
         "text": "Atomberg Technologies IPO is set issue price band at ₹120 to ₹127 per share. The lot size for an application is 118 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,986 (118 shares) (based on upper price)."
+      },
+      {
+        "type": "p",
+        "text": "The issue includes a reservation of up to 3,38,983 shares for employees offered at a discount of ₹9.00 to the issue price."
       },
       {
         "type": "p",
@@ -503,7 +524,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
-    "updated": "Dec 13th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
   }
 }

@@ -6,7 +6,7 @@
   "companyName": "Milestone Gears Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "allotted",
+  "status": "listed",
   "rating": 1,
   "sector": "Auto Components & Equipments",
   "issue": {
@@ -18,7 +18,7 @@
     "sizeCr": 975,
     "freshCr": 800,
     "ofsCr": 175,
-    "totalShares": 43918918,
+    "totalShares": 43918915,
     "marketCapCr": 2798,
     "peIssue": 59.68,
     "pePostIssue": 42.13,
@@ -53,10 +53,10 @@
     }
   },
   "reservation": {
-    "qib": 8783787,
+    "qib": 8783783,
     "anchor": 13175673,
-    "nii": 6587837,
-    "sNii": 2195945,
+    "nii": 6587838,
+    "sNii": 2195946,
     "bNii": 4391892,
     "retail": 15371621
   },
@@ -72,22 +72,22 @@
     "anchorLockInRest": "2027-03-11"
   },
   "gmp": {
-    "current": 8,
-    "pct": 3.6,
+    "current": 6,
+    "pct": 2.7,
     "low": 0.5,
     "high": 20,
-    "estListing": 230,
-    "estProfitPerLot": 536,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "estListing": 228,
+    "estProfitPerLot": 402,
+    "updatedAt": "2026-12-14T22:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 20,
-      "last": 8,
-      "change": -12,
+      "last": 6,
+      "change": -14,
       "range": 20,
-      "upPct": 30,
-      "downPct": 40,
-      "sessions": 11
+      "upPct": 27.27,
+      "downPct": 45.45,
+      "sessions": 12
     },
     "history": [
       {
@@ -189,7 +189,16 @@
         "estListing": 230,
         "estProfitPerLot": 536,
         "sauda": "400",
-        "updatedAt": "2026-12-13T21:37:00+05:30"
+        "updatedAt": "2026-12-13T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-14",
+        "gmp": 6,
+        "gmpPct": 2.7,
+        "estListing": 228,
+        "estProfitPerLot": 402,
+        "sauda": "300",
+        "updatedAt": "2026-12-14T23:37:00+05:30"
       }
     ]
   },
@@ -286,7 +295,8 @@
     }
   },
   "listing": {
-    "nseSymbol": "MILEGEARS"
+    "nseSymbol": "MILEGEARS",
+    "isin": "INE1V5E01021"
   },
   "registrar": {
     "name": "Kfin Technologies Ltd.",
@@ -301,7 +311,7 @@
       },
       {
         "type": "p",
-        "text": "Milestone Gears IPO bidding opened for subscription on Dec 8, 2026 and will close on Dec 10, 2026. The allotment for the Milestone Gears IPO is expected to be finalized on Dec 11, 2026. Milestone Gears IPO will list on NSE and BSE with a tentative listing date fixed as Dec 15, 2026."
+        "text": "Milestone Gears IPO bidding started from Dec 8, 2026 and ended on Dec 10, 2026. The allotment for Milestone Gears IPO was finalized on Dec 11, 2026. Milestone Gears IPO will list on NSE and BSE with a tentative listing date fixed as Dec 15, 2026."
       },
       {
         "type": "p",
@@ -437,8 +447,8 @@
       }
     ],
     "promoters": "Ashok Kumar Tandon, Aman Tandon",
-    "promoterHoldingPre": 100,
-    "promoterHoldingPost": 59.94,
+    "promoterHoldingPre": 87.91,
+    "promoterHoldingPost": 57.26,
     "address": "58, Sector 1, Industrial Area, Parwanoo, District, Solan, Himachal Pradesh",
     "phone": "+91 1733 218212",
     "email": "investor.relations@milestonegroup.co.in",
@@ -564,11 +574,16 @@
       "amountCr": 317.91
     },
     {
-      "text": "General Corporate Purposes"
+      "text": "General Corporate Purposes",
+      "amountCr": 61.04
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 57.88
     },
     {
       "text": "Total",
-      "amountCr": 692.91
+      "amountCr": 811.83
     }
   ],
   "peers": {
@@ -648,11 +663,12 @@
   "documents": {
     "drhp": "https://www.sebi.gov.in/filings/public-issues/nov-2025/milestone-gears-limited-drhp_97973.html",
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_MILEGEARS.zip",
+    "prospectus": "https://live.jmfl.com/od/UploadedFiles/16CDB092-0B1B-4287-A902-D198548C2EFE.pdf",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/milestone-gears-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
-    "updated": "Dec 13th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
   }
 }

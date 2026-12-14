@@ -6,7 +6,7 @@
   "companyName": "Mother Agri Food Ltd.",
   "category": "SME",
   "exchange": "BSE SME",
-  "status": "allotted",
+  "status": "listed",
   "rating": 1,
   "sector": "Other Agricultural Products",
   "issue": {
@@ -63,25 +63,25 @@
     "refund": "2026-12-14",
     "dematCredit": "2026-12-14",
     "listing": "2026-12-15",
-    "anchorLockIn50": "2027-01-10",
-    "anchorLockInRest": "2027-03-11"
+    "anchorLockIn50": "2027-01-09",
+    "anchorLockInRest": "2027-03-10"
   },
   "gmp": {
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-13T22:35:00+05:30",
+    "updatedAt": "2026-12-14T22:31:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 42,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-13T21:29:00+05:30"
+        "updatedAt": "2026-12-14T23:31:00+05:30"
       }
     ]
   },
@@ -178,7 +178,8 @@
     }
   },
   "listing": {
-    "nseSymbol": "MOTHERAGRI"
+    "nseSymbol": "MOTHERAGRI",
+    "isin": "INE0ROK01014"
   },
   "registrar": {
     "name": "Purva Sharegistry (India) Pvt.Ltd.",
@@ -193,7 +194,7 @@
       },
       {
         "type": "p",
-        "text": "Mother Agri Food IPO opens for subscription on Dec 8, 2026 and closes on Dec 10, 2026. The allotment for the Mother Agri Food IPO is expected to be finalized on Dec 11, 2026. Mother Agri Food IPO will list on the BSE SME with a tentative listing date fixed as Dec 15, 2026."
+        "text": "Mother Agri Food IPO bidding started from Dec 8, 2026 and ended on Dec 10, 2026. The allotment for Mother Agri Food IPO was finalized on Dec 11, 2026. Mother Agri Food IPO will list on the BSE SME with a tentative listing date fixed as Dec 15, 2026."
       },
       {
         "type": "p",
@@ -444,11 +445,16 @@
       "amountCr": 8.83
     },
     {
-      "text": "General Corporate Purposes"
+      "text": "General Corporate Purposes",
+      "amountCr": 2.5
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 2.84
     },
     {
       "text": "Total",
-      "amountCr": 21.23
+      "amountCr": 26.57
     }
   ],
   "peers": {
@@ -503,11 +509,12 @@
   "documents": {
     "drhp": "https://www.bsesme.com/download/300703/SME_IPO%20InPrinciple/DRHP_MAFL_BSE_18122025_Final_20251218214528.pdf",
     "rhp": "https://www.bsesme.com/download/300703/SME_IPO%20Open/1_RHP_MotherAgri_BSE_01122026_Final_20261202190703.pdf",
+    "prospectus": "https://motheragrifood.com/wp-content/uploads/2026/12/PROSPECTUS.pdf",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/mother-agri-food-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/",
-    "updated": "Dec 13th 2026 09:29 PM",
-    "gmpUpdatedAt": "2026-12-13T22:35:00+05:30"
+    "updated": "Dec 14th 2026 11:31 PM",
+    "gmpUpdatedAt": "2026-12-14T22:31:00+05:30"
   }
 }

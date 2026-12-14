@@ -6,7 +6,7 @@
   "companyName": "Yogiraj Powertech Ltd.",
   "category": "SME",
   "exchange": "NSE SME",
-  "status": "allotted",
+  "status": "listed",
   "rating": 1,
   "sector": "Civil Construction",
   "issue": {
@@ -66,16 +66,16 @@
     "high": 15,
     "estListing": 82,
     "estProfitPerLot": 1600,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "updatedAt": "2026-12-14T09:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 4,
       "last": 1,
       "change": -3,
       "range": 14,
-      "upPct": 22.22,
-      "downPct": 22.22,
-      "sessions": 10
+      "upPct": 20,
+      "downPct": 20,
+      "sessions": 11
     },
     "history": [
       {
@@ -169,7 +169,16 @@
         "estListing": 82,
         "estProfitPerLot": 1600,
         "sauda": "1200",
-        "updatedAt": "2026-12-13T21:37:00+05:30"
+        "updatedAt": "2026-12-13T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-14",
+        "gmp": 1,
+        "gmpPct": 1.23,
+        "estListing": 82,
+        "estProfitPerLot": 1600,
+        "sauda": "1200",
+        "updatedAt": "2026-12-14T09:37:00+05:30"
       }
     ]
   },
@@ -231,6 +240,8 @@
     }
   },
   "listing": {
+    "price": 81,
+    "gainPct": 0.0,
     "nseSymbol": "YOGIRAJ",
     "isin": "INE22RC01013"
   },
@@ -247,7 +258,7 @@
       },
       {
         "type": "p",
-        "text": "Yogiraj Powertech IPO opens for subscription on Dec 7, 2026 and closes on Dec 9, 2026. The allotment for the Yogiraj Powertech IPO is expected to be finalized on Dec 10, 2026. Yogiraj Powertech IPO will list on the NSE SME with a tentative listing date fixed as Dec 14, 2026."
+        "text": "Yogiraj Powertech IPO bidding started from Dec 7, 2026 and ended on Dec 9, 2026. The allotment for Yogiraj Powertech IPO was finalized on Dec 10, 2026. The shares got listed on the NSE SME on Dec 14, 2026."
       },
       {
         "type": "p",
@@ -568,7 +579,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/",
-    "updated": "Dec 13th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-14T09:37:00+05:30"
   }
 }

@@ -6,13 +6,14 @@
   "companyName": "Shreyas Fabtech Ltd.",
   "category": "SME",
   "exchange": "NSE SME",
-  "status": "allotted",
+  "status": "listed",
   "rating": 1,
   "sector": "Iron & Steel",
   "issue": {
     "type": "Book Build Issue",
     "priceLow": 66,
     "priceHigh": 70,
+    "finalPrice": 70,
     "faceValue": 10,
     "lot": 2000,
     "sizeCr": 40.4,
@@ -60,8 +61,8 @@
     "refund": "2026-12-11",
     "dematCredit": "2026-12-11",
     "listing": "2026-12-14",
-    "anchorLockIn50": "2027-01-09",
-    "anchorLockInRest": "2027-03-10"
+    "anchorLockIn50": "2027-01-08",
+    "anchorLockInRest": "2027-03-09"
   },
   "gmp": {
     "current": 3,
@@ -70,16 +71,16 @@
     "high": 3,
     "estListing": 73,
     "estProfitPerLot": 6000,
-    "updatedAt": "2026-12-13T22:37:00+05:30",
+    "updatedAt": "2026-12-14T09:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 3,
       "last": 3,
       "change": 0,
       "range": 1,
-      "upPct": 18.18,
-      "downPct": 18.18,
-      "sessions": 12
+      "upPct": 16.67,
+      "downPct": 16.67,
+      "sessions": 13
     },
     "history": [
       {
@@ -191,7 +192,16 @@
         "estListing": 73,
         "estProfitPerLot": 6000,
         "sauda": "4600",
-        "updatedAt": "2026-12-13T21:37:00+05:30"
+        "updatedAt": "2026-12-13T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-14",
+        "gmp": 3,
+        "gmpPct": 4.29,
+        "estListing": 73,
+        "estProfitPerLot": 6000,
+        "sauda": "4600",
+        "updatedAt": "2026-12-14T09:37:00+05:30"
       }
     ]
   },
@@ -288,6 +298,8 @@
     }
   },
   "listing": {
+    "price": 79.95,
+    "gainPct": 14.21,
     "nseSymbol": "SFABTECH",
     "isin": "INE0QB701013"
   },
@@ -305,11 +317,11 @@
       },
       {
         "type": "p",
-        "text": "Shreyas Fabtech IPO bidding opened for subscription on Dec 7, 2026 and will close on Dec 9, 2026. The allotment for the Shreyas Fabtech IPO is expected to be finalized on Dec 10, 2026. Shreyas Fabtech IPO will list on the NSE SME with a tentative listing date fixed as Dec 14, 2026."
+        "text": "Shreyas Fabtech IPO bidding started from Dec 7, 2026 and ended on Dec 9, 2026. The allotment for Shreyas Fabtech IPO was finalized on Dec 10, 2026. The shares got listed on the NSE SME on Dec 14, 2026."
       },
       {
         "type": "p",
-        "text": "Shreyas Fabtech IPO is set issue price band at ₹66 to ₹70 per share. The lot size for an application is 2,000 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,80,000 (4,000 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (6,000 shares), amounting to ₹4,20,000."
+        "text": "Shreyas Fabtech IPO is set final issue price at ₹70 per share. The lot size for an application is 2,000 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,80,000 (4,000 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (6,000 shares), amounting to ₹4,20,000."
       },
       {
         "type": "p",
@@ -522,11 +534,16 @@
       "amountCr": 27
     },
     {
-      "text": "General Corporate Purposes"
+      "text": "General Corporate Purposes",
+      "amountCr": 5.97
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 5.39
     },
     {
       "text": "Total",
-      "amountCr": 30
+      "amountCr": 41.35
     }
   ],
   "peers": {
@@ -563,11 +580,12 @@
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_30092025052936_Shreyas_DRHP.pdf",
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_SFABTECH.zip",
+    "prospectus": "https://gretexcorporate.com//assets/documents/ipo/shreyas-fabtech-limited/prospectusshreyasfabtechlimited.pdf",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/shreyas-fabtech-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/",
-    "updated": "Dec 13th 2026 09:37 PM",
-    "gmpUpdatedAt": "2026-12-13T22:37:00+05:30"
+    "updated": "Dec 14th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-14T09:37:00+05:30"
   }
 }

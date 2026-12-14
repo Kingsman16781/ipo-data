@@ -19,24 +19,24 @@
   "dates": {
     "open": "2026-12-18",
     "close": "2026-12-22",
-    "boa": "2026-12-23",
-    "refund": "2026-12-24",
-    "dematCredit": "2026-12-24",
-    "listing": "2026-12-28"
+    "boa": "2026-12-28",
+    "refund": "2026-12-29",
+    "dematCredit": "2026-12-29",
+    "listing": "2026-12-31"
   },
   "gmp": {
     "low": 0,
     "high": 0,
-    "updatedAt": "2026-12-13T05:55:00+05:30",
+    "updatedAt": "2026-12-14T05:55:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "gmp": 0,
         "gmpPct": 0,
-        "updatedAt": "2026-12-13T05:55:00+05:30"
+        "updatedAt": "2026-12-14T05:55:00+05:30"
       }
     ]
   },
@@ -53,7 +53,7 @@
       },
       {
         "type": "p",
-        "text": "NDR InvIT Trust InvIT opens for subscription on Dec 18, 2026 and closes on Dec 22, 2026. The allotment for the NDR InvIT Trust InvIT is expected to be finalized on Dec 23, 2026. NDR InvIT Trust InvIT will list on NSE and BSE with a tentative listing date fixed as Dec 28, 2026."
+        "text": "NDR InvIT Trust InvIT opens for subscription on Dec 18, 2026 and closes on Dec 22, 2026. The allotment for the NDR InvIT Trust InvIT is expected to be finalized on Dec 28, 2026. NDR InvIT Trust InvIT will list on NSE and BSE with a tentative listing date fixed as Dec 31, 2026."
       },
       {
         "type": "p",
@@ -270,7 +270,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/",
-    "updated": "Dec 13th 2026 05:55 AM",
-    "gmpUpdatedAt": "2026-12-13T05:55:00+05:30"
+    "updated": "Dec 14th 2026 05:55 AM",
+    "gmpUpdatedAt": "2026-12-14T05:55:00+05:30"
   }
 }

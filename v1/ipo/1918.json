@@ -11,10 +11,46 @@
   "sector": "Hotels & Resorts",
   "issue": {
     "type": "Book Build Issue",
+    "priceLow": 255,
+    "priceHigh": 268,
     "faceValue": 2,
+    "lot": 55,
+    "sizeCr": 418,
     "freshCr": 250,
-    "ofsCr": 0.63,
-    "eps": 3.74
+    "ofsCr": 168,
+    "totalShares": 15597010,
+    "marketCapCr": 1801,
+    "peIssue": 71.66,
+    "pePostIssue": 47.02,
+    "eps": 3.74,
+    "epsPostIssue": 5.7
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 55,
+      "lots": 1,
+      "amount": 14740
+    },
+    "retailMax": {
+      "shares": 715,
+      "lots": 13,
+      "amount": 191620
+    },
+    "sHniMin": {
+      "shares": 770,
+      "lots": 14,
+      "amount": 206360
+    },
+    "sHniMax": {
+      "shares": 3685,
+      "lots": 67,
+      "amount": 987580
+    },
+    "bHniMin": {
+      "shares": 3740,
+      "lots": 68,
+      "amount": 1002320
+    }
   },
   "dates": {
     "anchorBid": "2026-12-16",
@@ -30,16 +66,19 @@
   "gmp": {
     "low": 0,
     "high": 0,
-    "updatedAt": "2026-12-13T05:55:00+05:30",
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-14T22:34:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "gmp": 0,
         "gmpPct": 0,
-        "updatedAt": "2026-12-13T05:55:00+05:30"
+        "estListing": 268,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-14T23:32:00+05:30"
       }
     ]
   },
@@ -52,7 +91,7 @@
     "summary": [
       {
         "type": "p",
-        "text": "Hotel Polo Towers IPO is a book-built issue . The issue comprises of fresh issue of ₹250.00 crores and offer for sale of 62.69 lakh shares."
+        "text": "Hotel Polo Towers IPO is a book-built issue of ₹418.00 crores. The issue is a combination of fresh issue of 93.28 lakh shares aggregating to ₹250.00 crores and offer for sale of 62.69 lakh shares aggregating to ₹168.00 crores."
       },
       {
         "type": "p",
@@ -60,7 +99,7 @@
       },
       {
         "type": "p",
-        "text": "Hotel Polo Towers IPO is set issue price band at [.] to [.] per share."
+        "text": "Hotel Polo Towers IPO is set issue price band at ₹255 to ₹268 per share. The lot size for an application is 55 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,740 (55 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -125,6 +164,7 @@
     ],
     "promoters": "Kishan Tibrewalla, Prem Tibrewalla, Deval Tibrewalla, Kishan Tibrewalla (HUF)",
     "promoterHoldingPre": 100,
+    "promoterHoldingPost": 76.79,
     "address": "Hotel Polo Towers, Polo Grounds, Shillong, Meghalaya",
     "phone": "+91 33 4814 7157",
     "email": "cs@hotelpolotowers.co",
@@ -138,6 +178,7 @@
       "ronw": 16.61,
       "patMargin": 15.8,
       "ebitdaMargin": 42.11,
+      "priceToBook": 11.88,
       "nav": 22.55
     },
     {
@@ -347,7 +388,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/",
-    "updated": "Dec 13th 2026 05:55 AM",
-    "gmpUpdatedAt": "2026-12-13T05:55:00+05:30"
+    "updated": "Dec 14th 2026 11:32 PM",
+    "gmpUpdatedAt": "2026-12-14T22:34:00+05:30"
   }
 }

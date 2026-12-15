@@ -6,7 +6,7 @@
   "companyName": "Oravel Stays Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "open",
+  "status": "allotted",
   "rating": 1,
   "sector": "Hotels & Resorts",
   "issue": {
@@ -72,74 +72,73 @@
     "anchorLockInRest": "2027-03-16"
   },
   "gmp": {
-    "current": 0.25,
-    "pct": 1.92,
-    "low": 0.25,
-    "high": 0.25,
-    "estListing": 13.25,
-    "estProfitPerLot": 288.25,
-    "updatedAt": "2026-12-14T22:32:00+05:30",
+    "current": 0.05,
+    "pct": 0.38,
+    "low": 0.05,
+    "high": 0.05,
+    "estListing": 13.05,
+    "estProfitPerLot": 57.65,
+    "updatedAt": "2026-12-15T23:32:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-14",
-        "gmp": 0.25,
-        "gmpPct": 1.92,
-        "estListing": 13.25,
-        "estProfitPerLot": 288.25,
-        "sauda": "200",
-        "sub": 0.87,
-        "updatedAt": "2026-12-14T23:28:00+05:30"
+        "date": "2026-12-15",
+        "gmp": 0.05,
+        "gmpPct": 0.38,
+        "estListing": 13.05,
+        "estProfitPerLot": 57.65,
+        "sub": 1.89,
+        "updatedAt": "2026-12-15T23:32:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.87,
-    "asOf": "2026-12-14T17:55:00+05:30",
+    "total": 1.89,
+    "asOf": "2026-12-15T17:56:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 0.89,
+        "times": 1.71,
         "offered": 772846153,
-        "bid": 684145233,
-        "amountCr": 889.39
+        "bid": 1320234579,
+        "amountCr": 1716.3
       },
       {
         "key": "nii",
-        "times": 0.44,
+        "times": 1.58,
         "offered": 386423076,
-        "bid": 169512907,
-        "amountCr": 220.37
+        "bid": 612033154,
+        "amountCr": 795.64
       },
       {
         "key": "bNii",
-        "times": 0.35,
+        "times": 1.36,
         "offered": 257615384,
-        "bid": 88989693,
-        "amountCr": 115.69
+        "bid": 349151460,
+        "amountCr": 453.9
       },
       {
         "key": "sNii",
-        "times": 0.63,
+        "times": 2.04,
         "offered": 128807692,
-        "bid": 80523214,
-        "amountCr": 104.68
+        "bid": 262881694,
+        "amountCr": 341.75
       },
       {
         "key": "retail",
-        "times": 1.46,
+        "times": 2.88,
         "offered": 257615384,
-        "bid": 375995606,
-        "amountCr": 488.79
+        "bid": 740992745,
+        "amountCr": 963.29
       },
       {
         "key": "employee",
-        "times": 8.33,
+        "times": 14.26,
         "offered": 833333,
-        "bid": 6943366,
-        "amountCr": 9.03
+        "bid": 11883971,
+        "amountCr": 15.45
       }
     ],
     "byDay": [
@@ -156,6 +155,13 @@
         "qib": 0.89,
         "nii": 0.44,
         "retail": 1.46
+      },
+      {
+        "date": "2026-12-15",
+        "sub": 1.89,
+        "qib": 1.71,
+        "nii": 1.58,
+        "retail": 2.88
       }
     ],
     "applications": {
@@ -163,33 +169,33 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 567,
+          "applied": 3298,
           "reserved": 15959,
-          "times": 0.04
+          "times": 0.21
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 4500,
+          "applied": 15355,
           "reserved": 7980,
-          "times": 0.56
+          "times": 1.92
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 224189,
+          "applied": 462220,
           "reserved": 223431,
-          "times": 1.0
+          "times": 2.07
         },
         {
           "key": "employee",
           "label": "Employee",
-          "applied": 4268
+          "applied": 7311
         }
       ],
       "source": "ipoji.com",
-      "total": 233538,
-      "asOf": "2026-12-14T17:55:00+05:30"
+      "total": 488224,
+      "asOf": "2026-12-15T17:57:00+05:30"
     }
   },
   "listing": {
@@ -492,7 +498,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
-    "updated": "Dec 14th 2026 11:28 PM",
-    "gmpUpdatedAt": "2026-12-14T22:32:00+05:30"
+    "updated": "Dec 15th 2026 11:32 PM",
+    "gmpUpdatedAt": "2026-12-15T23:32:00+05:30"
   }
 }

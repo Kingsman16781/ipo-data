@@ -6,7 +6,7 @@
   "companyName": "Atomberg Technologies Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "open",
+  "status": "allotted",
   "rating": 4,
   "sector": "Consumer Electronics",
   "issue": {
@@ -73,22 +73,22 @@
     "anchorLockInRest": "2027-03-16"
   },
   "gmp": {
-    "current": 52,
-    "pct": 40.94,
+    "current": 57,
+    "pct": 44.88,
     "low": 25.5,
     "high": 65,
-    "estListing": 179,
-    "estProfitPerLot": 6136,
-    "updatedAt": "2026-12-14T22:37:00+05:30",
+    "estListing": 184,
+    "estProfitPerLot": 6726,
+    "updatedAt": "2026-12-15T23:37:00+05:30",
     "trend": {
       "direction": "Upward",
       "first": 25,
-      "last": 52,
-      "change": 27,
+      "last": 57,
+      "change": 32,
       "range": 40,
-      "upPct": 83.33,
-      "downPct": 16.67,
-      "sessions": 7
+      "upPct": 85.71,
+      "downPct": 14.29,
+      "sessions": 8
     },
     "history": [
       {
@@ -155,54 +155,64 @@
         "sauda": "4700",
         "sub": 15.74,
         "updatedAt": "2026-12-14T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-15",
+        "gmp": 57,
+        "gmpPct": 44.88,
+        "estListing": 184,
+        "estProfitPerLot": 6726,
+        "sauda": "5100",
+        "sub": 132.64,
+        "updatedAt": "2026-12-15T23:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 15.74,
-    "asOf": "2026-12-14T17:56:00+05:30",
+    "total": 132.64,
+    "asOf": "2026-12-15T17:56:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 1.08,
+        "times": 143.64,
         "offered": 31301913,
-        "bid": 33740566,
-        "amountCr": 428.51
+        "bid": 4496150578,
+        "amountCr": 57101.11
       },
       {
         "key": "nii",
-        "times": 35.3,
+        "times": 146.42,
         "offered": 15652686,
-        "bid": 552561196,
-        "amountCr": 7017.53
+        "bid": 2291895356,
+        "amountCr": 29107.07
       },
       {
         "key": "bNii",
-        "times": 39.63,
+        "times": 160.69,
         "offered": 10435124,
-        "bid": 413585752,
-        "amountCr": 5252.54
+        "bid": 1676823188,
+        "amountCr": 21295.65
       },
       {
         "key": "sNii",
-        "times": 38.99,
+        "times": 117.88,
         "offered": 5217562,
-        "bid": 203441676,
-        "amountCr": 2583.71
+        "bid": 615072168,
+        "amountCr": 7811.42
       },
       {
         "key": "retail",
-        "times": 30.67,
+        "times": 82.54,
         "offered": 10435124,
-        "bid": 320059778,
-        "amountCr": 4064.76
+        "bid": 861335454,
+        "amountCr": 10938.96
       },
       {
         "key": "employee",
-        "times": 7.42,
+        "times": 22.68,
         "offered": 338983,
-        "bid": 2513990,
-        "amountCr": 31.93
+        "bid": 7686874,
+        "amountCr": 97.62
       }
     ],
     "byDay": [
@@ -219,6 +229,13 @@
         "qib": 1.08,
         "nii": 35.3,
         "retail": 30.67
+      },
+      {
+        "date": "2026-12-15",
+        "sub": 132.64,
+        "qib": 143.64,
+        "nii": 146.42,
+        "retail": 82.54
       }
     ],
     "applications": {
@@ -226,33 +243,33 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 51026,
+          "applied": 207124,
           "reserved": 6317,
-          "times": 8.08
+          "times": 32.79
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 116687,
+          "applied": 353014,
           "reserved": 3158,
-          "times": 36.95
+          "times": 111.78
         },
         {
           "key": "retail",
           "label": "Retail",
-          "applied": 2099590,
+          "applied": 5635618,
           "reserved": 88433,
-          "times": 23.74
+          "times": 63.73
         },
         {
           "key": "employee",
           "label": "Employee",
-          "applied": 12261
+          "applied": 37438
         }
       ],
       "source": "ipoji.com",
-      "total": 2284605,
-      "asOf": "2026-12-14T17:55:00+05:30"
+      "total": 6244079,
+      "asOf": "2026-12-15T17:57:00+05:30"
     }
   },
   "listing": {
@@ -524,7 +541,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
-    "updated": "Dec 14th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
+    "updated": "Dec 15th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
   }
 }

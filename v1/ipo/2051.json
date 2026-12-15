@@ -6,7 +6,7 @@
   "companyName": "InCred Holdings Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "allotted",
+  "status": "listed",
   "rating": 1,
   "sector": "Other Financial Services",
   "issue": {
@@ -73,22 +73,22 @@
     "anchorLockInRest": "2027-03-14"
   },
   "gmp": {
-    "current": 0.5,
-    "pct": 0.38,
-    "low": 0.5,
+    "current": -3,
+    "pct": -2.31,
+    "low": -3,
     "high": 4,
-    "estListing": 130.5,
-    "estProfitPerLot": 57.5,
-    "updatedAt": "2026-12-14T22:37:00+05:30",
+    "estListing": 127,
+    "estProfitPerLot": -345,
+    "updatedAt": "2026-12-15T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 4,
-      "last": 0,
-      "change": -4,
-      "range": 4,
+      "last": -3,
+      "change": -7,
+      "range": 7,
       "upPct": 0,
-      "downPct": 40,
-      "sessions": 11
+      "downPct": 45.45,
+      "sessions": 12
     },
     "history": [
       {
@@ -189,7 +189,15 @@
         "gmpPct": 0.38,
         "estListing": 130.5,
         "estProfitPerLot": 57.5,
-        "updatedAt": "2026-12-14T23:02:00+05:30"
+        "updatedAt": "2026-12-14T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-15",
+        "gmp": -3,
+        "gmpPct": -2.31,
+        "estListing": 127,
+        "estProfitPerLot": -345,
+        "updatedAt": "2026-12-15T23:37:00+05:30"
       }
     ]
   },
@@ -298,11 +306,13 @@
     }
   },
   "listing": {
-    "nseSymbol": "INCRDFIN"
+    "nseSymbol": "INCRDFIN",
+    "isin": "INE732W01014"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
     "code": "MUFG_INTIME",
+    "allotmentUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
     "email": "incredholdings.ipo@in.mpms.mufg.com"
   },
   "company": {
@@ -313,7 +323,7 @@
       },
       {
         "type": "p",
-        "text": "InCred Holdings IPO bidding opened for subscription on Dec 9, 2026 and will close on Dec 11, 2026. The allotment for the InCred Holdings IPO is expected to be finalized on Dec 14, 2026. InCred Holdings IPO will list on NSE and BSE with a tentative listing date fixed as Dec 16, 2026."
+        "text": "InCred Holdings IPO bidding started from Dec 9, 2026 and ended on Dec 11, 2026. The allotment for InCred Holdings IPO was finalized on Dec 14, 2026. InCred Holdings IPO will list on NSE and BSE with a tentative listing date fixed as Dec 16, 2026."
       },
       {
         "type": "p",
@@ -499,11 +509,16 @@
   },
   "objects": [
     {
-      "text": "Investment in the wholly owned subsidiary InCred Financial Services Limited for augmenting its capital base. The Net Proceeds will be utilised to increase InCred Financial Services Limited’s Tier – I capital base, towards onward lending and improving InCred Financial Services Limited’s CRAR"
+      "text": "Investment in the wholly owned subsidiary InCred Financial Services Limited for augmenting its capital base. The Net Proceeds will be utilised to increase InCred Financial Services Limited’s Tier – I capital base, towards onward lending and improving InCred Financial Services Limited’s CRAR",
+      "amountCr": 706.66
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 86.13
     },
     {
       "text": "Total",
-      "amountCr": 0
+      "amountCr": 792.78
     }
   ],
   "peers": {
@@ -603,11 +618,12 @@
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/InCred_Holdings_Limited_UDRHP_I.zip",
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_INCRDFIN.zip",
+    "prospectus": "https://www.iiflcapital.com/institutional-equities/Upload/InvestmentBanking/Prospects/InCred_Holdings_Limited_-_Prospectus.pdf",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/incred-holdings-ipo-anchor-allocation-letter.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
-    "updated": "Dec 14th 2026 11:02 PM",
-    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
+    "updated": "Dec 15th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
   }
 }

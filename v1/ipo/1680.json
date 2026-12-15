@@ -63,34 +63,125 @@
     "listing": "2026-12-22"
   },
   "gmp": {
-    "current": 20,
-    "pct": 10.31,
-    "low": 20,
-    "high": 20,
-    "estListing": 214,
-    "estProfitPerLot": 12000,
-    "updatedAt": "2026-12-14T22:37:00+05:30",
+    "current": 25,
+    "pct": 12.89,
+    "low": 25,
+    "high": 25,
+    "estListing": 219,
+    "estProfitPerLot": 15000,
+    "updatedAt": "2026-12-15T23:37:00+05:30",
     "trend": {
-      "direction": "Initial",
-      "first": 20,
-      "last": 20,
+      "direction": "Stable",
+      "first": 25,
+      "last": 25,
       "change": 0,
       "range": 0,
       "upPct": 0,
       "downPct": 0,
-      "sessions": 1
+      "sessions": 2
     },
     "history": [
       {
         "date": "2026-12-14",
-        "gmp": 20,
-        "gmpPct": 10.31,
-        "estListing": 214,
-        "estProfitPerLot": 12000,
-        "sauda": "9100",
-        "updatedAt": "2026-12-14T22:37:00+05:30"
+        "gmp": 25,
+        "gmpPct": 12.89,
+        "estListing": 219,
+        "estProfitPerLot": 15000,
+        "sauda": "11400",
+        "updatedAt": "2026-12-14T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-15",
+        "gmp": 25,
+        "gmpPct": 12.89,
+        "estListing": 219,
+        "estProfitPerLot": 15000,
+        "sauda": "11400",
+        "sub": 0.35,
+        "updatedAt": "2026-12-15T23:37:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.35,
+    "asOf": "2026-12-15T17:57:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 3.76,
+        "offered": 37800,
+        "bid": 142200,
+        "amountCr": 2.76
+      },
+      {
+        "key": "nii",
+        "times": 0.95,
+        "offered": 943200,
+        "bid": 900600,
+        "amountCr": 17.47
+      },
+      {
+        "key": "bNii",
+        "times": 0.95,
+        "offered": 628800,
+        "bid": 597000,
+        "amountCr": 11.58
+      },
+      {
+        "key": "sNii",
+        "times": 0.97,
+        "offered": 314400,
+        "bid": 303600,
+        "amountCr": 5.89
+      },
+      {
+        "key": "retail",
+        "times": 0.08,
+        "offered": 2580000,
+        "bid": 206400,
+        "amountCr": 4
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-15",
+        "sub": 0.35,
+        "qib": 3.76,
+        "nii": 0.95,
+        "retail": 0.08
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 26,
+          "reserved": 349,
+          "times": 0.07
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 70,
+          "reserved": 175,
+          "times": 0.4
+        },
+        {
+          "key": "retail",
+          "label": "Individual",
+          "applied": 172,
+          "reserved": 2150,
+          "times": 0.08
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 270,
+      "asOf": "2026-12-15T17:55:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "DASRA"
   },
   "registrar": {
     "name": "Bigshare Services Pvt.Ltd.",
@@ -105,7 +196,7 @@
       },
       {
         "type": "p",
-        "text": "Dasra Healthcare IPO opens for subscription on Dec 15, 2026 and closes on Dec 17, 2026. The allotment for the Dasra Healthcare IPO is expected to be finalized on Dec 18, 2026. Dasra Healthcare IPO will list on the NSE SME with a tentative listing date fixed as Dec 22, 2026."
+        "text": "Dasra Healthcare IPO bidding opened for subscription on Dec 15, 2026 and will close on Dec 17, 2026. The allotment for the Dasra Healthcare IPO is expected to be finalized on Dec 18, 2026. Dasra Healthcare IPO will list on the NSE SME with a tentative listing date fixed as Dec 22, 2026."
       },
       {
         "type": "p",
@@ -173,19 +264,19 @@
     "business": [
       {
         "type": "p",
-        "text": "Alps Digital Devices Limited is engaged in the distribution and wholesale supply of digital devices and accessories across Kerala, Tamil Nadu and the Union Territory of Puducherry. The Company operates as a regional distributor and stockist of a leading global digital device manufacturer, offering a comprehensive range of products, including smartphones, laptops, computers, tablets, smartwatches, earphones, headphones, charging and connectivity accessories, and other related products. It also provides extended warranty and service packages. Its distribution business primarily caters to the general trade segment, serving independent retailers, mobile phone stores, consumer electronics dealers and traditional retail outlets."
+        "text": "Incorporated on March 27, 2024, as Dasra Healthcare Limited, the Company is engaged in providing multi-speciality healthcare services through its hospital units operating under the name “Krishna Hospital” in Bhilwara and Shahpura, Rajasthan. The Company operates a 150-bed multi-speciality hospital in Bhilwara, offering a range of inpatient, outpatient, diagnostic, surgical, imaging and emergency healthcare services. Its medical specialties include general medicine, emergency medicine, orthopaedics, gynaecology and obstetrics, paediatrics, urology, cardiology, nephrology, neurology, oncology, gastro-intestinal surgery, plastic surgery and joint replacement, among others. The hospital is equipped with advanced medical infrastructure, including a Cath Lab with Live Stent Booster, CT scan, MRI-related diagnostic facilities, echocardiography, colour Doppler, endoscopy, lithotripsy and dialysis facilities, along with SICU, MICU, CCU, NICU and PICU units. It also has an in-house oxygen plant, power backup generators and a 170 KVA rooftop solar power plant."
       },
       {
         "type": "p",
-        "text": "The Company has progressively expanded its geographical presence across its designated markets. Initially commencing operations in select districts of Kerala, it subsequently established a wider distribution network across the state. In 2023, the Company entered Tamil Nadu, initially covering districts such as Coimbatore, Madurai and Tiruppur, followed by further expansion into other districts of Tamil Nadu and Puducherry in 2024. As of March 31, 2026, its operations were supported by a registered office in Kochi, Kerala, and seven branch offices, serving approximately 1,100 active customers across 54 districts."
+        "text": "The Company has also established a 50-bed secondary-care hospital at Shahpura, Bhilwara, as a spoke unit of its Krishna Hospital network. The facility provides services across general medicine, obstetrics and gynaecology, orthopaedics, paediatrics, ENT, general surgery, urology and ophthalmology, serving Shahpura and surrounding rural areas. This hub-and-spoke model is intended to improve access to organised healthcare and provide patients with treatment closer to their locations."
       },
       {
         "type": "p",
-        "text": "The Company operates through an asset-light distribution model, leveraging established procurement arrangements and an extensive multi-tier retail network. Its B2B distribution operations enable it to supply products to retailers across Tier I to Tier V cities within its authorised territories. The Company has also received various recognitions from its Principal for its contribution to smartphone distribution, including the 'JAZBAA' Champion Award, 'Experience Champion' recognition in 2024 and the 'JIGAR' Revenue Champ Award in 2026."
+        "text": "The Company provides 24-hour emergency care, radiology, laboratory, pharmacy and ambulance services. It is associated with government healthcare schemes and institutions, including the Employees’ State Insurance Corporation (ESIC), Mukhyamantri Ayushmaan Arogya Yojana (MAA) and Rajasthan Government Health Scheme (RGHS), and is empanelled with insurance companies and third-party administrators (TPAs). The Company has applied for accreditation from the National Accreditation Board for Hospitals and Healthcare Providers (NABH)."
       },
       {
         "type": "p",
-        "text": "As of March 31, 2026, the Company employed 87 personnel across various business and operational functions. Its business is supported by experienced Promoters, key managerial personnel, established distribution rights and a well-developed network of retailers across its operating regions."
+        "text": "As of the date of the Red Herring Prospectus, the Company had 39 doctors, including 36 full-time and 3 visiting doctors, along with approximately 83 full-time employees and 192 trainees supporting operations across its two hospital units."
       },
       {
         "type": "h",
@@ -193,27 +284,31 @@
       },
       {
         "type": "li",
-        "text": "Asset-light business model supported by an established distribution framework."
+        "text": "Multi-Speciality Healthcare Services."
       },
       {
         "type": "li",
-        "text": "Consistent financial performance and business growth."
+        "text": "Advanced Medical Infrastructure and Equipment."
       },
       {
         "type": "li",
-        "text": "Established procurement arrangements with its Principal."
+        "text": "Expanding Hospital Network."
       },
       {
         "type": "li",
-        "text": "Extensive retailer network and strong market reach."
+        "text": "Hub-and-Spoke Healthcare Model."
       },
       {
         "type": "li",
-        "text": "Geographical presence across Kerala, Tamil Nadu and Puducherry."
+        "text": "Ability to Attract and Retain Qualified Medical Professionals."
       },
       {
         "type": "li",
-        "text": "Established distribution rights supported by a multi-tier distribution network."
+        "text": "Empanelment with Government Healthcare Schemes and Insurance Providers."
+      },
+      {
+        "type": "li",
+        "text": "Focus on Affordable and Accessible Healthcare."
       }
     ],
     "promoters": "Kailash Chandra Kabra, Sangeeta Kabra, Prateek Kabra, Rutu Bhattad",
@@ -413,11 +508,11 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/sshetye_01102025182641_DasraDRHP.pdf",
-    "rhp": "https://dasrahealthcare.com/wp-content/uploads/2026/12/RHP.pdf"
+    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_DASRA.zip"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/dasra-healthcare-ipo/1680/",
-    "updated": "Dec 14th 2026 10:37 PM",
-    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
+    "updated": "Dec 15th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
   }
 }

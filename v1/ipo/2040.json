@@ -7,15 +7,50 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "upcoming",
-  "rating": 1,
+  "rating": 5,
   "sector": "Gems, Jewellery And Watches",
   "issue": {
     "type": "Book Build Issue",
-    "priceHigh": 0,
-    "sizeCr": 1225,
+    "priceLow": 512,
+    "priceHigh": 539,
+    "faceValue": 5,
+    "lot": 27,
+    "sizeCr": 1100,
     "freshCr": 925,
-    "ofsCr": 300,
-    "eps": 13.39
+    "ofsCr": 175,
+    "totalShares": 20408163,
+    "marketCapCr": 9010,
+    "peIssue": 40.25,
+    "pePostIssue": 29.03,
+    "eps": 13.39,
+    "epsPostIssue": 18.57
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 27,
+      "lots": 1,
+      "amount": 14553
+    },
+    "retailMax": {
+      "shares": 351,
+      "lots": 13,
+      "amount": 189189
+    },
+    "sHniMin": {
+      "shares": 378,
+      "lots": 14,
+      "amount": 203742
+    },
+    "sHniMax": {
+      "shares": 1836,
+      "lots": 68,
+      "amount": 989604
+    },
+    "bHniMin": {
+      "shares": 1863,
+      "lots": 69,
+      "amount": 1004157
+    }
   },
   "dates": {
     "anchorBid": "2026-12-17",
@@ -29,22 +64,22 @@
     "anchorLockInRest": "2027-03-23"
   },
   "gmp": {
-    "current": 210,
-    "pct": 0,
+    "current": 295,
+    "pct": 54.73,
     "low": 210,
-    "high": 210,
-    "estListing": 210,
-    "estProfitPerLot": 0,
-    "updatedAt": "2026-12-14T22:37:00+05:30",
+    "high": 295,
+    "estListing": 834,
+    "estProfitPerLot": 7965,
+    "updatedAt": "2026-12-15T23:37:00+05:30",
     "trend": {
-      "direction": "Initial",
+      "direction": "Stable",
       "first": 210,
-      "last": 210,
-      "change": 0,
-      "range": 0,
-      "upPct": 0,
+      "last": 295,
+      "change": 85,
+      "range": 85,
+      "upPct": 100,
       "downPct": 0,
-      "sessions": 1
+      "sessions": 2
     },
     "history": [
       {
@@ -54,6 +89,15 @@
         "estListing": 210,
         "estProfitPerLot": 0,
         "updatedAt": "2026-12-14T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-15",
+        "gmp": 295,
+        "gmpPct": 54.73,
+        "estListing": 834,
+        "estProfitPerLot": 7965,
+        "sauda": "6100",
+        "updatedAt": "2026-12-15T23:37:00+05:30"
       }
     ]
   },
@@ -66,7 +110,7 @@
     "summary": [
       {
         "type": "p",
-        "text": "Anjali Labtech IPO is a book-built issue of ₹1,225.00 crores. The issue is a combination of fresh issue of ₹925.00 crores and offer for sale of ₹300.00 crores.\\"
+        "text": "Anjali Labtech IPO is a book-built issue of ₹1,100.00 crores. The issue is a combination of fresh issue of 1.72 crore shares aggregating to ₹925.00 crores and offer for sale of 32.47 lakh shares aggregating to ₹175.00 crores."
       },
       {
         "type": "p",
@@ -74,7 +118,7 @@
       },
       {
         "type": "p",
-        "text": "Anjali Labtech IPO is set issue price band at [.] to [.] per share."
+        "text": "Anjali Labtech IPO is set issue price band at ₹512 to ₹539 per share. The lot size for an application is 27 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,553 (27 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -82,17 +126,29 @@
       },
       {
         "type": "p",
-        "text": "Refer to Anjali Labtech IPO DRHP for detailed Information."
+        "text": "Refer to Anjali Labtech IPO RHP for detailed Information."
       }
     ],
     "about": [
       {
         "type": "p",
-        "text": "Incorporated in May 2021, Anjali LabTech Limited is an Indian company engaged in the lab-grown diamond (LGD) industry, with an integrated presence across the value chain. Its operations cover the design and manufacturing of Microwave Plasma Chemical Vapor Deposition (MPCVD) machines, captive production of rough LGDs, processing of polished LGDs, and manufacturing and sale of LGD-studded jewelry."
+        "text": "Incorporated in May 2021, Anjali LabTech Limited is an Indian company engaged in the lab-grown diamond (LGD) industry, with an integrated presence across the value chain. Its operations cover the design and manufacturing of Microwave Plasma Chemical Vapor Deposition (MPCVD) machines, captive production of rough LGDs, processing of polished LGDs, and manufacturing and sale of LGD-studded jewelry. The company is also engaged in manufacturing diamond wafers used in applications such as semiconductors, quantum computing, high-performance optics, lasers, and advanced gemstone production. During Fiscal 2026, it further expanded into manufacturing MPCVD machine parts using CNC machines, including 4-gas-line systems."
       },
       {
-        "type": "p",
-        "text": "The company is also engaged in manufacturing diamond wafers used in applications such as semiconductors, quantum computing, high-performance optics, lasers, and advanced gemstone production. During Fiscal 2026, it further expanded into manufacturing MPCVD machine parts using CNC machines, including 4-gas-line systems."
+        "type": "h",
+        "text": "Product Portfolio:"
+      },
+      {
+        "type": "li",
+        "text": "MPCVD Machine : MPCVD Machines manufactured by us are used to grow Rough LGDs by depositing carbon atoms onto a substrate to form diamond layers."
+      },
+      {
+        "type": "li",
+        "text": "Lab-Grown Diamonds: They grow Rough LGDs, which are carefully crafted and polished to meet the standards of brilliance and quality."
+      },
+      {
+        "type": "li",
+        "text": "LGD Studded Jewellery : They design and manufacture LGD Studded Jewellery as a value-added proposition leveraging our proprietary MPCVD Machines to produce sustainable, and quality jewelleries."
       },
       {
         "type": "p",
@@ -100,11 +156,11 @@
       },
       {
         "type": "p",
-        "text": "Its vertically integrated model enables the company to participate across multiple stages of the LGD value chain, from machinery manufacturing and diamond growing to processing, jewelry manufacturing and sales. The company’s revenue from operations grew at a CAGR of 66.07%, while profit grew at a CAGR of 49.36% between Fiscal 2024 and Fiscal 2026. As of March 31, 2026, the company had 1,743 employees."
+        "text": "Its vertically integrated model enables the company to participate across multiple stages of the LGD value chain, from machinery manufacturing and diamond growing to processing, jewelry manufacturing and sales. The company’s revenue from operations grew at a CAGR of 66.07%, while profit grew at a CAGR of 49.36% between Fiscal 2024 and Fiscal 2026. As of June 30, 2026, the company had 2,101 employees."
       },
       {
         "type": "h",
-        "text": "Key Strengths"
+        "text": "Key Strengths:"
       },
       {
         "type": "li",
@@ -155,8 +211,9 @@
     ],
     "promoters": "Rajnikant M Radadiya, Sandipbhai Madhubhai Radadiya",
     "promoterHoldingPre": 99.53,
+    "promoterHoldingPost": 87.37,
     "address": "Anjali House,, 2nd & 3rd Floor, Plot No. 210-211,, Opp. Gitanjali Petrol Pump, Varachha Road,, Surat, Gujarat",
-    "phone": "+91 261 255 4152",
+    "phone": "+91 261 255 4153",
     "email": "sales@anjalidiamonds.com",
     "website": "https://anjalilabtech.com/"
   },
@@ -169,12 +226,28 @@
       "ronw": 48.01,
       "patMargin": 32.18,
       "ebitdaMargin": 42.93,
+      "priceToBook": 15.58,
       "nav": 34.6
+    },
+    {
+      "asOf": "2026-06-30",
+      "roe": 13.92,
+      "roce": 14.29,
+      "debtEquity": 0.25,
+      "ronw": 13.92,
+      "patMargin": 31.59,
+      "ebitdaMargin": 42.58,
+      "priceToBook": 13.55,
+      "nav": 39.77
     }
   ],
   "financials": {
     "unit": "₹ Cr",
     "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
       {
         "label": "31 Mar 2026",
         "date": "2026-03-31"
@@ -192,6 +265,7 @@
       {
         "label": "Assets",
         "values": [
+          1055.95,
           980.31,
           580.04,
           316.45
@@ -200,6 +274,7 @@
       {
         "label": "Total Income",
         "values": [
+          245.62,
           624.39,
           478.48,
           227.86
@@ -208,6 +283,7 @@
       {
         "label": "Profit After Tax",
         "values": [
+          77.58,
           200.92,
           146.79,
           90.06
@@ -216,6 +292,7 @@
       {
         "label": "EBITDA",
         "values": [
+          101.79,
           264.22,
           184.64,
           109.87
@@ -224,6 +301,7 @@
       {
         "label": "NET Worth",
         "values": [
+          596.5,
           518.96,
           318.56,
           172.33
@@ -232,6 +310,7 @@
       {
         "label": "Reserves and Surplus",
         "values": [
+          521.31,
           443.8,
           243.53,
           172.33
@@ -240,6 +319,7 @@
       {
         "label": "Total Borrowing",
         "values": [
+          146.15,
           137.83,
           111.94,
           18.95
@@ -250,7 +330,7 @@
   "objects": [
     {
       "text": "Funding capital expenditure for the manufacturing and captive installation of MPCVD Machines to facilitate in-house growing of Rough LGDs",
-      "amountCr": 524.56
+      "amountCr": 514.97
     },
     {
       "text": "Funding capital expenditure for construction and development of Anjali Corporate House at Moje Kosmada, Surat, Gujarat",
@@ -265,15 +345,50 @@
     },
     {
       "text": "Total",
-      "amountCr": 673.83
+      "amountCr": 664.24
     }
   ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Anjali Labtech Ltd.",
+        "13.40",
+        "13.40",
+        "34.60",
+        "",
+        "48.01",
+        "15.85",
+        ""
+      ],
+      [
+        "Goldiam International Ltd.",
+        "11.33",
+        "11.57",
+        "97.95",
+        "24.49",
+        "18.40",
+        "2.92",
+        "Consolidated"
+      ]
+    ]
+  },
   "documents": {
-    "drhp": "https://www.bseindia.com/corporates/download/318848/IPO%20Prior/AnjaliUpdatedDraftRedHerringProspectusI_20261002123938.pdf"
+    "drhp": "https://www.bseindia.com/corporates/download/318848/IPO%20Prior/AnjaliUpdatedDraftRedHerringProspectusI_20261002123938.pdf",
+    "rhp": "https://www.chittorgarh.net/reports/ipo_notes/anjali_labtech_limited_-_red_herring_prospectus.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/",
-    "updated": "Dec 14th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
+    "updated": "Dec 15th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
   }
 }

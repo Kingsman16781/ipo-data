@@ -7,7 +7,7 @@
   "category": "SME",
   "exchange": "BSE SME",
   "status": "open",
-  "rating": 1,
+  "rating": 3,
   "sector": "Other Telecom Services",
   "issue": {
     "type": "Fixed Price Issue",
@@ -61,23 +61,81 @@
     "listing": "2026-12-22"
   },
   "gmp": {
-    "low": 0,
-    "high": 0,
-    "estProfitPerLot": 0,
-    "updatedAt": "2026-12-14T22:35:00+05:30",
+    "current": 8,
+    "pct": 10.39,
+    "low": 8,
+    "high": 8,
+    "estListing": 85,
+    "estProfitPerLot": 12800,
+    "updatedAt": "2026-12-15T23:37:00+05:30",
     "trend": {
-      "direction": "Initial"
+      "direction": "Initial",
+      "first": 8,
+      "last": 8,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
     },
     "history": [
       {
-        "date": "2026-12-14",
-        "gmp": 0,
-        "gmpPct": 0,
-        "estListing": 77,
-        "estProfitPerLot": 0,
-        "updatedAt": "2026-12-14T23:35:00+05:30"
+        "date": "2026-12-15",
+        "gmp": 8,
+        "gmpPct": 10.39,
+        "estListing": 85,
+        "estProfitPerLot": 12800,
+        "sauda": "9700",
+        "sub": 1.12,
+        "updatedAt": "2026-12-15T23:37:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 1.12,
+    "asOf": "2026-12-15T17:56:00+05:30",
+    "categories": [
+      {
+        "key": "nii",
+        "times": 1.45,
+        "offered": 996800,
+        "bid": 1444800,
+        "amountCr": 11.12
+      },
+      {
+        "key": "retail",
+        "times": 0.78,
+        "offered": 998400,
+        "bid": 780800,
+        "amountCr": 6.01
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-15",
+        "sub": 1.12,
+        "qib": 0,
+        "nii": 1.45,
+        "retail": 0.78
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "retail",
+          "label": "Individual",
+          "applied": 244,
+          "reserved": 312,
+          "times": 0.78
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 362,
+      "asOf": "2026-12-15T17:55:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "METATECH"
   },
   "registrar": {
     "name": "Kfin Technologies Ltd.",
@@ -370,7 +428,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/",
-    "updated": "Dec 14th 2026 11:35 PM",
-    "gmpUpdatedAt": "2026-12-14T22:35:00+05:30"
+    "updated": "Dec 15th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
   }
 }

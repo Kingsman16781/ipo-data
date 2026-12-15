@@ -59,7 +59,7 @@
     "sNii": 3950819,
     "bNii": 7901638,
     "retail": 27655732,
-    "employee": 246914
+    "employee": 246913
   },
   "dates": {
     "anchorBid": "2026-12-09",
@@ -73,22 +73,22 @@
     "anchorLockInRest": "2027-03-15"
   },
   "gmp": {
-    "current": 2.25,
-    "pct": 1.26,
-    "low": 2,
+    "current": 1.5,
+    "pct": 0.84,
+    "low": 1.5,
     "high": 8,
-    "estListing": 181.25,
-    "estProfitPerLot": 186.75,
-    "updatedAt": "2026-12-14T22:37:00+05:30",
+    "estListing": 180.5,
+    "estProfitPerLot": 124.5,
+    "updatedAt": "2026-12-15T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 8,
-      "last": 2,
-      "change": -6,
-      "range": 6,
-      "upPct": 28.57,
-      "downPct": 42.86,
-      "sessions": 8
+      "last": 1,
+      "change": -7,
+      "range": 7,
+      "upPct": 25,
+      "downPct": 50,
+      "sessions": 9
     },
     "history": [
       {
@@ -165,6 +165,15 @@
         "sauda": "100",
         "sub": 2.85,
         "updatedAt": "2026-12-14T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-15",
+        "gmp": 1.5,
+        "gmpPct": 0.84,
+        "estListing": 180.5,
+        "estProfitPerLot": 124.5,
+        "sauda": "100",
+        "updatedAt": "2026-12-15T23:37:00+05:30"
       }
     ]
   },
@@ -245,6 +254,7 @@
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
     "code": "MUFG_INTIME",
+    "allotmentUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
     "email": "fibe.ipo@in.mpms.mufg.com"
   },
   "company": {
@@ -255,7 +265,7 @@
       },
       {
         "type": "p",
-        "text": "Social Worth Technologies IPO bidding opened for subscription on Dec 10, 2026 and will close on Dec 14, 2026. The allotment for the Social Worth Technologies IPO is expected to be finalized on Dec 15, 2026. Social Worth Technologies IPO will list on NSE and BSE with a tentative listing date fixed as Dec 17, 2026."
+        "text": "Social Worth Technologies IPO bidding started from Dec 10, 2026 and ended on Dec 14, 2026. The allotment for Social Worth Technologies IPO was finalized on Dec 15, 2026. Social Worth Technologies IPO will list on NSE and BSE with a tentative listing date fixed as Dec 17, 2026."
       },
       {
         "type": "p",
@@ -263,7 +273,7 @@
       },
       {
         "type": "p",
-        "text": "The issue includes a reservation of up to 2,46,914 shares for employees offered at a discount of ₹17.00 to the issue price."
+        "text": "The issue includes a reservation of up to 2,46,913 shares for employees offered at a discount of ₹17.00 to the issue price."
       },
       {
         "type": "p",
@@ -496,11 +506,16 @@
       "amountCr": 562.6
     },
     {
-      "text": "General corporate purposes"
+      "text": "General corporate purposes",
+      "amountCr": 143.76
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 80.3
     },
     {
       "text": "Total",
-      "amountCr": 562.6
+      "amountCr": 786.65
     }
   ],
   "peers": {
@@ -580,11 +595,12 @@
   "documents": {
     "drhp": "https://www.bseindia.com/corporates/download/379463/IPO%20Prior/SWTLDRHPandAbridgedProspectus_20260630023006.zip",
     "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/social-worth-technologies-limited-rhp_106126.html",
+    "prospectus": "https://www.axiscapital.co.in/contents/SWPL-%20Prospectus%20%20December%2014,%202026-1797313621.pdf",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/social-worth-technologies-ipo-anchor-allocation-letter.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/",
-    "updated": "Dec 14th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
+    "updated": "Dec 15th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
   }
 }

@@ -70,18 +70,18 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-14T22:30:00+05:30",
+    "updatedAt": "2026-12-15T23:35:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 75,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-14T23:28:00+05:30"
+        "updatedAt": "2026-12-15T23:35:00+05:30"
       }
     ]
   },
@@ -343,7 +343,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/apar-advertisers-ipo/2350/",
-    "updated": "Dec 14th 2026 11:28 PM",
-    "gmpUpdatedAt": "2026-12-14T22:30:00+05:30"
+    "updated": "Dec 15th 2026 11:35 PM",
+    "gmpUpdatedAt": "2026-12-15T23:35:00+05:30"
   }
 }

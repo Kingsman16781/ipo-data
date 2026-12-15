@@ -53,12 +53,12 @@
     }
   },
   "reservation": {
-    "qib": 4582939,
+    "qib": 4582937,
     "anchor": 6874405,
-    "nii": 3437203,
-    "sNii": 1145734,
+    "nii": 3437204,
+    "sNii": 1145735,
     "bNii": 2291469,
-    "retail": 8020140
+    "retail": 8020141
   },
   "dates": {
     "anchorBid": "2026-12-09",
@@ -78,16 +78,16 @@
     "high": 97,
     "estListing": 519,
     "estProfitPerLot": 3395,
-    "updatedAt": "2026-12-14T22:37:00+05:30",
+    "updatedAt": "2026-12-15T23:37:00+05:30",
     "trend": {
-      "direction": "Strong Upward",
+      "direction": "Volatile",
       "first": 29,
       "last": 97,
       "change": 68,
       "range": 68,
-      "upPct": 71.43,
-      "downPct": 28.57,
-      "sessions": 8
+      "upPct": 62.5,
+      "downPct": 25,
+      "sessions": 9
     },
     "history": [
       {
@@ -164,6 +164,15 @@
         "sauda": "2600",
         "sub": 66.16,
         "updatedAt": "2026-12-14T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-15",
+        "gmp": 97,
+        "gmpPct": 22.99,
+        "estListing": 519,
+        "estProfitPerLot": 3395,
+        "sauda": "2600",
+        "updatedAt": "2026-12-15T23:37:00+05:30"
       }
     ]
   },
@@ -265,6 +274,7 @@
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
     "code": "MUFG_INTIME",
+    "allotmentUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
     "email": "lalbabaengineering.ipo@in.mpms.mufg.com"
   },
   "company": {
@@ -275,7 +285,7 @@
       },
       {
         "type": "p",
-        "text": "Lalbaba Engineering IPO bidding opened for subscription on Dec 10, 2026 and will close on Dec 14, 2026. The allotment for the Lalbaba Engineering IPO is expected to be finalized on Dec 15, 2026. Lalbaba Engineering IPO will list on NSE and BSE with a tentative listing date fixed as Dec 17, 2026."
+        "text": "Lalbaba Engineering IPO bidding started from Dec 10, 2026 and ended on Dec 14, 2026. The allotment for Lalbaba Engineering IPO was finalized on Dec 15, 2026. Lalbaba Engineering IPO will list on NSE and BSE with a tentative listing date fixed as Dec 17, 2026."
       },
       {
         "type": "p",
@@ -443,8 +453,8 @@
       }
     ],
     "promoters": "LBIC Engineering Pvt.Ltd., Kishan Dhanuka, Amit Dhanuka, Nikunj Dhanuka, Nishit Dhanuka",
-    "promoterHoldingPre": 100,
-    "promoterHoldingPost": 80.66,
+    "promoterHoldingPre": 96.83,
+    "promoterHoldingPost": 77.92,
     "address": "Kashberia, Bardhanyaghata Debhog,, East Midnapore,, Haldia, West Bengal",
     "phone": "+ 91 33 22879256",
     "email": "investorrelations@lalbabagroup.com",
@@ -570,11 +580,16 @@
       "amountCr": 250
     },
     {
-      "text": "General Corporate Purposes"
+      "text": "General Corporate Purposes",
+      "amountCr": 117.72
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 67.2
     },
     {
       "text": "Total",
-      "amountCr": 515.03
+      "amountCr": 699.95
     }
   ],
   "peers": {
@@ -674,11 +689,12 @@
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_29092025224924_LalbabaEngineeringLimitedDRHP.pdf",
     "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_LALBABA.zip",
+    "prospectus": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/lalbaba_engineering_limited_-_prospectus.pdf",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/lalbaba-engineering-ipo-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/",
-    "updated": "Dec 14th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
+    "updated": "Dec 15th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
   }
 }

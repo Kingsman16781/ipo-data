@@ -6,7 +6,7 @@
   "companyName": "Sobo Films Holdings Ltd.",
   "category": "SME",
   "exchange": "BSE SME",
-  "status": "allotted",
+  "status": "listed",
   "rating": 1,
   "sector": "Film Production, Distribution & Exhibition",
   "issue": {
@@ -66,16 +66,16 @@
     "high": 11,
     "estListing": 82,
     "estProfitPerLot": 1600,
-    "updatedAt": "2026-12-14T22:37:00+05:30",
+    "updatedAt": "2026-12-15T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 7,
       "last": 1,
       "change": -6,
       "range": 10,
-      "upPct": 20,
-      "downPct": 20,
-      "sessions": 6
+      "upPct": 16.67,
+      "downPct": 16.67,
+      "sessions": 7
     },
     "history": [
       {
@@ -134,6 +134,15 @@
         "estProfitPerLot": 1600,
         "sauda": "1200",
         "updatedAt": "2026-12-14T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-15",
+        "gmp": 1,
+        "gmpPct": 1.23,
+        "estListing": 82,
+        "estProfitPerLot": 1600,
+        "sauda": "1200",
+        "updatedAt": "2026-12-15T23:37:00+05:30"
       }
     ]
   },
@@ -210,7 +219,7 @@
       },
       {
         "type": "p",
-        "text": "Sobo Films Holdings IPO opens for subscription on Dec 9, 2026 and closes on Dec 11, 2026. The allotment for the Sobo Films Holdings IPO is expected to be finalized on Dec 14, 2026. Sobo Films Holdings IPO will list on the BSE SME with a tentative listing date fixed as Dec 16, 2026."
+        "text": "Sobo Films Holdings IPO bidding started from Dec 9, 2026 and ended on Dec 11, 2026. The allotment for Sobo Films Holdings IPO was finalized on Dec 14, 2026. Sobo Films Holdings IPO will list on the BSE SME with a tentative listing date fixed as Dec 16, 2026."
       },
       {
         "type": "p",
@@ -218,7 +227,7 @@
       },
       {
         "type": "p",
-        "text": "Comfort Securities Ltd. is the book running lead manager and Bigshare Services Pvt.Ltd. is the registrar of the issue. The Market Maker of the company is Comfort Securities Ltd."
+        "text": "Comfort Securities Ltd. is the book running lead manager and Bigshare Services Pvt.Ltd. is the registrar of the issue. The Market Maker of the company is Giriraj Stock Broking Pvt.Ltd."
       },
       {
         "type": "p",
@@ -532,7 +541,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
-    "updated": "Dec 14th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
+    "updated": "Dec 15th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
   }
 }

@@ -70,16 +70,16 @@
     "high": 5,
     "estListing": 158,
     "estProfitPerLot": 450,
-    "updatedAt": "2026-12-14T22:37:00+05:30",
+    "updatedAt": "2026-12-15T23:37:00+05:30",
     "trend": {
-      "direction": "Initial",
+      "direction": "Stable",
       "first": 5,
       "last": 5,
       "change": 0,
       "range": 0,
       "upPct": 0,
       "downPct": 0,
-      "sessions": 1
+      "sessions": 2
     },
     "history": [
       {
@@ -90,6 +90,15 @@
         "estProfitPerLot": 450,
         "sauda": "300",
         "updatedAt": "2026-12-14T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-15",
+        "gmp": 5,
+        "gmpPct": 3.27,
+        "estListing": 158,
+        "estProfitPerLot": 450,
+        "sauda": "300",
+        "updatedAt": "2026-12-15T23:37:00+05:30"
       }
     ]
   },
@@ -437,7 +446,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/",
-    "updated": "Dec 14th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
+    "updated": "Dec 15th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
   }
 }

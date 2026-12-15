@@ -6,8 +6,8 @@
   "companyName": "Govindah Nutrition Ltd.",
   "category": "SME",
   "exchange": "BSE SME",
-  "status": "open",
-  "rating": 3,
+  "status": "allotted",
+  "rating": 1,
   "sector": "Other Food Products",
   "issue": {
     "type": "Book Build Issue",
@@ -63,22 +63,22 @@
     "listing": "2026-12-18"
   },
   "gmp": {
-    "current": 34,
-    "pct": 19.1,
-    "low": 10,
+    "current": 1,
+    "pct": 0.56,
+    "low": 1,
     "high": 34,
-    "estListing": 212,
-    "estProfitPerLot": 27200,
-    "updatedAt": "2026-12-14T22:37:00+05:30",
+    "estListing": 179,
+    "estProfitPerLot": 800,
+    "updatedAt": "2026-12-15T23:37:00+05:30",
     "trend": {
-      "direction": "Stable",
+      "direction": "Volatile",
       "first": 10,
-      "last": 34,
-      "change": 24,
-      "range": 24,
-      "upPct": 50,
-      "downPct": 0,
-      "sessions": 5
+      "last": 1,
+      "change": -9,
+      "range": 33,
+      "upPct": 40,
+      "downPct": 20,
+      "sessions": 6
     },
     "history": [
       {
@@ -126,48 +126,58 @@
         "estProfitPerLot": 27200,
         "sauda": "20700",
         "sub": 0.66,
-        "updatedAt": "2026-12-14T23:02:00+05:30"
+        "updatedAt": "2026-12-14T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-15",
+        "gmp": 1,
+        "gmpPct": 0.56,
+        "estListing": 179,
+        "estProfitPerLot": 800,
+        "sauda": "600",
+        "sub": 2.18,
+        "updatedAt": "2026-12-15T23:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 0.66,
-    "asOf": "2026-12-14T17:55:00+05:30",
+    "total": 2.18,
+    "asOf": "2026-12-15T17:56:00+05:30",
     "categories": [
       {
         "key": "qib",
-        "times": 2.88,
+        "times": 3.88,
         "offered": 40800,
-        "bid": 117600,
-        "amountCr": 2.09
+        "bid": 158400,
+        "amountCr": 2.82
       },
       {
         "key": "nii",
-        "times": 1.34,
+        "times": 2.12,
         "offered": 964800,
-        "bid": 1296800,
-        "amountCr": 23.08
+        "bid": 2044800,
+        "amountCr": 36.4
       },
       {
         "key": "bNii",
-        "times": 1.24,
+        "times": 1.91,
         "offered": 643200,
-        "bid": 796800,
-        "amountCr": 14.18
+        "bid": 1230400,
+        "amountCr": 21.9
       },
       {
         "key": "sNii",
-        "times": 1.55,
+        "times": 2.53,
         "offered": 321600,
-        "bid": 500000,
-        "amountCr": 8.9
+        "bid": 814400,
+        "amountCr": 14.5
       },
       {
         "key": "retail",
-        "times": 0.39,
+        "times": 2.18,
         "offered": 2840000,
-        "bid": 1112000,
-        "amountCr": 19.79
+        "bid": 6198400,
+        "amountCr": 110.33
       }
     ],
     "byDay": [
@@ -184,6 +194,13 @@
         "qib": 2.88,
         "nii": 1.34,
         "retail": 0.39
+      },
+      {
+        "date": "2026-12-15",
+        "sub": 2.18,
+        "qib": 3.88,
+        "nii": 2.12,
+        "retail": 2.18
       }
     ],
     "applications": {
@@ -191,14 +208,14 @@
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 695,
+          "applied": 3874,
           "reserved": 1775,
-          "times": 0.39
+          "times": 2.18
         }
       ],
       "source": "ipoji.com",
-      "total": 869,
-      "asOf": "2026-12-14T17:55:00+05:30"
+      "total": 4205,
+      "asOf": "2026-12-15T17:57:00+05:30"
     }
   },
   "listing": {
@@ -541,7 +558,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/",
-    "updated": "Dec 14th 2026 11:02 PM",
-    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
+    "updated": "Dec 15th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
   }
 }

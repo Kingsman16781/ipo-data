@@ -11,10 +11,41 @@
   "sector": "Residential, Commercial Projects",
   "issue": {
     "type": "Book Build Issue",
+    "priceLow": 144,
+    "priceHigh": 145,
+    "lot": 103,
     "sizeCr": 750,
     "freshCr": 450,
     "ofsCr": 300,
+    "totalShares": 51724137,
     "eps": 2.48
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 103,
+      "lots": 1,
+      "amount": 14935
+    },
+    "retailMax": {
+      "shares": 1339,
+      "lots": 13,
+      "amount": 194155
+    },
+    "sHniMin": {
+      "shares": 1442,
+      "lots": 14,
+      "amount": 209090
+    },
+    "sHniMax": {
+      "shares": 6798,
+      "lots": 66,
+      "amount": 985710
+    },
+    "bHniMin": {
+      "shares": 6901,
+      "lots": 67,
+      "amount": 1000645
+    }
   },
   "dates": {
     "open": "2026-12-18",
@@ -27,16 +58,19 @@
   "gmp": {
     "low": 0,
     "high": 0,
-    "updatedAt": "2026-12-14T05:55:00+05:30",
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-15T23:33:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "gmp": 0,
         "gmpPct": 0,
-        "updatedAt": "2026-12-14T05:55:00+05:30"
+        "estListing": 145,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-15T23:33:00+05:30"
       }
     ]
   },
@@ -49,7 +83,7 @@
     "summary": [
       {
         "type": "p",
-        "text": "NDR InvIT Trust InvIT is a book-built issue of ₹750.00 crores. The issue is a combination of fresh issue of ₹450.00 crores and offer for sale of ₹300.00 crores.\\"
+        "text": "NDR InvIT Trust InvIT is a book-built issue of ₹750.00 crores. The issue is a combination of fresh issue of 3.10 crore shares aggregating to ₹450.00 crores and offer for sale of 2.07 crore shares aggregating to ₹300.00 crores."
       },
       {
         "type": "p",
@@ -57,7 +91,7 @@
       },
       {
         "type": "p",
-        "text": "NDR InvIT Trust InvIT is set offered price band at [.] to [.] per share."
+        "text": "NDR InvIT Trust InvIT is set offered price band at ₹144 to ₹145 per share. The lot size for an application is 103 shares. The minimum amount of investment required by an investor is ₹14,935 (103 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -270,7 +304,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/",
-    "updated": "Dec 14th 2026 05:55 AM",
-    "gmpUpdatedAt": "2026-12-14T05:55:00+05:30"
+    "updated": "Dec 15th 2026 11:33 PM",
+    "gmpUpdatedAt": "2026-12-15T23:33:00+05:30"
   }
 }

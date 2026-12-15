@@ -13,6 +13,7 @@
     "type": "Book Build Issue",
     "priceLow": 225,
     "priceHigh": 240,
+    "finalPrice": 240,
     "faceValue": 10,
     "lot": 60,
     "sizeCr": 153.24,
@@ -78,16 +79,16 @@
     "high": 30,
     "estListing": 266,
     "estProfitPerLot": 1560,
-    "updatedAt": "2026-12-14T22:37:00+05:30",
+    "updatedAt": "2026-12-15T09:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 24,
       "last": 26,
       "change": 2,
       "range": 9,
-      "upPct": 50,
-      "downPct": 33.33,
-      "sessions": 13
+      "upPct": 46.15,
+      "downPct": 30.77,
+      "sessions": 14
     },
     "history": [
       {
@@ -208,6 +209,15 @@
         "estProfitPerLot": 1560,
         "sauda": "1200",
         "updatedAt": "2026-12-14T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-15",
+        "gmp": 26,
+        "gmpPct": 10.83,
+        "estListing": 266,
+        "estProfitPerLot": 1560,
+        "sauda": "1200",
+        "updatedAt": "2026-12-15T09:37:00+05:30"
       }
     ]
   },
@@ -316,6 +326,8 @@
     }
   },
   "listing": {
+    "price": 270,
+    "gainPct": 12.5,
     "nseSymbol": "MEHTAHITEC",
     "isin": "INE1FZX01016"
   },
@@ -332,11 +344,11 @@
       },
       {
         "type": "p",
-        "text": "Mehta Hitech Industries IPO bidding started from Dec 8, 2026 and ended on Dec 10, 2026. The allotment for Mehta Hitech Industries IPO was finalized on Dec 11, 2026. Mehta Hitech Industries IPO will list on NSE and BSE with a tentative listing date fixed as Dec 15, 2026."
+        "text": "Mehta Hitech Industries IPO bidding started from Dec 8, 2026 and ended on Dec 10, 2026. The allotment for Mehta Hitech Industries IPO was finalized on Dec 11, 2026. The shares got listed on NSE and BSE on Dec 15, 2026."
       },
       {
         "type": "p",
-        "text": "Mehta Hitech Industries IPO is set issue price band at ₹225 to ₹240 per share. The lot size for an application is 60 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,400 (60 shares) (based on upper price)."
+        "text": "Mehta Hitech Industries IPO is set final issue price at ₹240 per share. The lot size for an application is 60 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,400 (60 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -658,7 +670,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
-    "updated": "Dec 14th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
+    "updated": "Dec 15th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-15T09:37:00+05:30"
   }
 }

@@ -47,6 +47,8 @@
     }
   },
   "reservation": {
+    "qib": 914800,
+    "anchor": 1364400,
     "nii": 687600,
     "sNii": 230400,
     "bNii": 457200,
@@ -68,20 +70,102 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-14T22:33:00+05:30",
+    "updatedAt": "2026-12-15T23:31:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 118,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-14T23:34:00+05:30"
+        "sub": 1.43,
+        "updatedAt": "2026-12-15T23:31:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 1.43,
+    "asOf": "2026-12-15T17:56:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 4.5,
+        "offered": 914800,
+        "bid": 4114800,
+        "amountCr": 48.55
+      },
+      {
+        "key": "nii",
+        "times": 0.46,
+        "offered": 687600,
+        "bid": 315600,
+        "amountCr": 3.72
+      },
+      {
+        "key": "bNii",
+        "times": 0.64,
+        "offered": 457200,
+        "bid": 292800,
+        "amountCr": 3.46
+      },
+      {
+        "key": "sNii",
+        "times": 0.1,
+        "offered": 230400,
+        "bid": 22800,
+        "amountCr": 0.27
+      },
+      {
+        "key": "retail",
+        "times": 0.09,
+        "offered": 1598400,
+        "bid": 146400,
+        "amountCr": 1.73
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-15",
+        "sub": 1.43,
+        "qib": 4.5,
+        "nii": 0.46,
+        "retail": 0.09
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 6,
+          "reserved": 127,
+          "times": 0.05
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 5,
+          "reserved": 64,
+          "times": 0.08
+        },
+        {
+          "key": "retail",
+          "label": "Individual",
+          "applied": 61,
+          "reserved": 666,
+          "times": 0.09
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 74,
+      "asOf": "2026-12-15T17:55:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "ADD"
   },
   "registrar": {
     "name": "Cameo Corporate Services Ltd.",
@@ -96,7 +180,7 @@
       },
       {
         "type": "p",
-        "text": "Alps Digital Devices IPO opens for subscription on Dec 15, 2026 and closes on Dec 17, 2026. The allotment for the Alps Digital Devices IPO is expected to be finalized on Dec 18, 2026. Alps Digital Devices IPO will list on the NSE SME with a tentative listing date fixed as Dec 22, 2026."
+        "text": "Alps Digital Devices IPO bidding opened for subscription on Dec 15, 2026 and will close on Dec 17, 2026. The allotment for the Alps Digital Devices IPO is expected to be finalized on Dec 18, 2026. Alps Digital Devices IPO will list on the NSE SME with a tentative listing date fixed as Dec 22, 2026."
       },
       {
         "type": "p",
@@ -368,12 +452,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/AD_IPO_7818_30092026183839.zip",
-    "rhp": "https://hemadmin.hemsecurities.com/images/Files/offer/3274.pdf",
+    "rhp": "https://nsearchives.nseindia.com/content/ipo/RHP_ADD.zip",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/alps-digital-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/alps-digital-devices-ipo/2514/",
-    "updated": "Dec 14th 2026 11:34 PM",
-    "gmpUpdatedAt": "2026-12-14T22:33:00+05:30"
+    "updated": "Dec 15th 2026 11:31 PM",
+    "gmpUpdatedAt": "2026-12-15T23:31:00+05:30"
   }
 }

@@ -13,6 +13,7 @@
     "type": "Book Build Issue",
     "priceLow": 211,
     "priceHigh": 222,
+    "finalPrice": 222,
     "faceValue": 2,
     "lot": 67,
     "sizeCr": 975,
@@ -68,8 +69,8 @@
     "refund": "2026-12-14",
     "dematCredit": "2026-12-14",
     "listing": "2026-12-15",
-    "anchorLockIn50": "2027-01-10",
-    "anchorLockInRest": "2027-03-11"
+    "anchorLockIn50": "2027-01-09",
+    "anchorLockInRest": "2027-03-10"
   },
   "gmp": {
     "current": 6,
@@ -78,16 +79,16 @@
     "high": 20,
     "estListing": 228,
     "estProfitPerLot": 402,
-    "updatedAt": "2026-12-14T22:37:00+05:30",
+    "updatedAt": "2026-12-15T09:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 20,
       "last": 6,
       "change": -14,
       "range": 20,
-      "upPct": 27.27,
-      "downPct": 45.45,
-      "sessions": 12
+      "upPct": 25,
+      "downPct": 41.67,
+      "sessions": 13
     },
     "history": [
       {
@@ -199,6 +200,15 @@
         "estProfitPerLot": 402,
         "sauda": "300",
         "updatedAt": "2026-12-14T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-15",
+        "gmp": 6,
+        "gmpPct": 2.7,
+        "estListing": 228,
+        "estProfitPerLot": 402,
+        "sauda": "300",
+        "updatedAt": "2026-12-15T09:37:00+05:30"
       }
     ]
   },
@@ -295,6 +305,8 @@
     }
   },
   "listing": {
+    "price": 227,
+    "gainPct": 2.25,
     "nseSymbol": "MILEGEARS",
     "isin": "INE1V5E01021"
   },
@@ -311,11 +323,11 @@
       },
       {
         "type": "p",
-        "text": "Milestone Gears IPO bidding started from Dec 8, 2026 and ended on Dec 10, 2026. The allotment for Milestone Gears IPO was finalized on Dec 11, 2026. Milestone Gears IPO will list on NSE and BSE with a tentative listing date fixed as Dec 15, 2026."
+        "text": "Milestone Gears IPO bidding started from Dec 8, 2026 and ended on Dec 10, 2026. The allotment for Milestone Gears IPO was finalized on Dec 11, 2026. The shares got listed on NSE and BSE on Dec 15, 2026."
       },
       {
         "type": "p",
-        "text": "Milestone Gears IPO is set issue price band at ₹211 to ₹222 per share. The lot size for an application is 67 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,874 (67 shares) (based on upper price)."
+        "text": "Milestone Gears IPO is set final issue price at ₹222 per share. The lot size for an application is 67 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,874 (67 shares) (based on upper price)."
       },
       {
         "type": "p",
@@ -668,7 +680,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
-    "updated": "Dec 14th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-14T22:37:00+05:30"
+    "updated": "Dec 15th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-15T09:37:00+05:30"
   }
 }

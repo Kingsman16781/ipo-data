@@ -70,7 +70,7 @@
     "high": 303,
     "estListing": 842,
     "estProfitPerLot": 8181,
-    "updatedAt": "2026-12-16T19:02:00+05:30",
+    "updatedAt": "2026-12-16T23:37:00+05:30",
     "trend": {
       "direction": "Upward",
       "first": 210,
@@ -106,7 +106,7 @@
         "estListing": 842,
         "estProfitPerLot": 8181,
         "sauda": "6200",
-        "updatedAt": "2026-12-16T19:37:00+05:30"
+        "updatedAt": "2026-12-16T23:37:00+05:30"
       }
     ]
   },
@@ -397,7 +397,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/",
-    "updated": "Dec 16th 2026 07:37 PM",
-    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
+    "updated": "Dec 16th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-16T23:37:00+05:30"
   }
 }

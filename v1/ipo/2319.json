@@ -6,7 +6,7 @@
   "companyName": "Social Worth Technologies Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "allotted",
+  "status": "listed",
   "rating": 1,
   "sector": "Non Banking Financial Company (NBFC)",
   "issue": {
@@ -69,24 +69,24 @@
     "refund": "2026-12-16",
     "dematCredit": "2026-12-16",
     "listing": "2026-12-17",
-    "anchorLockIn50": "2027-01-14",
-    "anchorLockInRest": "2027-03-15"
+    "anchorLockIn50": "2027-01-13",
+    "anchorLockInRest": "2027-03-14"
   },
   "gmp": {
-    "current": 1.6,
-    "pct": 0.89,
+    "current": 3,
+    "pct": 1.68,
     "low": 1.5,
     "high": 8,
-    "estListing": 180.6,
-    "estProfitPerLot": 132.8,
-    "updatedAt": "2026-12-16T19:02:00+05:30",
+    "estListing": 182,
+    "estProfitPerLot": 249,
+    "updatedAt": "2026-12-16T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 8,
-      "last": 1,
-      "change": -7,
+      "last": 3,
+      "change": -5,
       "range": 7,
-      "upPct": 22.22,
+      "upPct": 33.33,
       "downPct": 44.44,
       "sessions": 10
     },
@@ -177,12 +177,12 @@
       },
       {
         "date": "2026-12-16",
-        "gmp": 1.6,
-        "gmpPct": 0.89,
-        "estListing": 180.6,
-        "estProfitPerLot": 132.8,
-        "sauda": "100",
-        "updatedAt": "2026-12-16T19:37:00+05:30"
+        "gmp": 3,
+        "gmpPct": 1.68,
+        "estListing": 182,
+        "estProfitPerLot": 249,
+        "sauda": "200",
+        "updatedAt": "2026-12-16T23:37:00+05:30"
       }
     ]
   },
@@ -258,7 +258,8 @@
     ]
   },
   "listing": {
-    "nseSymbol": "FIBE"
+    "nseSymbol": "FIBE",
+    "isin": "INE563X01029"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
@@ -609,7 +610,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/",
-    "updated": "Dec 16th 2026 07:37 PM",
-    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
+    "updated": "Dec 16th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-16T23:37:00+05:30"
   }
 }

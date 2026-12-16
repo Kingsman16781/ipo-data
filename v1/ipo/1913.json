@@ -6,7 +6,7 @@
   "companyName": "Appl Containers Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
+  "status": "open",
   "rating": 1,
   "sector": "Industrial Products",
   "issue": {
@@ -70,7 +70,7 @@
     "high": 26,
     "estListing": 845,
     "estProfitPerLot": 468,
-    "updatedAt": "2026-12-16T19:02:00+05:30",
+    "updatedAt": "2026-12-16T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 18,
@@ -125,7 +125,7 @@
         "estListing": 845,
         "estProfitPerLot": 468,
         "sauda": "400",
-        "updatedAt": "2026-12-16T19:37:00+05:30"
+        "updatedAt": "2026-12-16T23:37:00+05:30"
       }
     ]
   },
@@ -427,7 +427,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/",
-    "updated": "Dec 16th 2026 07:37 PM",
-    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
+    "updated": "Dec 16th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-16T23:37:00+05:30"
   }
 }

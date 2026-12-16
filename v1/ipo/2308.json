@@ -6,7 +6,7 @@
   "companyName": "Ujin Pharma Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
+  "status": "open",
   "rating": 1,
   "sector": "Specialty Chemicals",
   "issue": {
@@ -70,7 +70,7 @@
     "high": 5,
     "estListing": 158,
     "estProfitPerLot": 450,
-    "updatedAt": "2026-12-16T19:02:00+05:30",
+    "updatedAt": "2026-12-16T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 5,
@@ -107,7 +107,7 @@
         "estListing": 158,
         "estProfitPerLot": 450,
         "sauda": "300",
-        "updatedAt": "2026-12-16T19:37:00+05:30"
+        "updatedAt": "2026-12-16T23:37:00+05:30"
       }
     ]
   },
@@ -456,7 +456,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/",
-    "updated": "Dec 16th 2026 07:37 PM",
-    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
+    "updated": "Dec 16th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-16T23:37:00+05:30"
   }
 }

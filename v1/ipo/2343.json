@@ -6,7 +6,7 @@
   "companyName": "Carlsberg India Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "upcoming",
+  "status": "open",
   "rating": 4,
   "sector": "Breweries & Distilleries",
   "issue": {
@@ -68,14 +68,14 @@
     "low": 90,
     "high": 120,
     "estListing": 515,
-    "estProfitPerLot": 3080,
-    "updatedAt": "2026-12-16T19:02:00+05:30",
+    "estProfitPerLot": 3150,
+    "updatedAt": "2026-12-16T23:37:00+05:30",
     "trend": {
       "direction": "Volatile",
       "first": 111,
-      "last": 88,
-      "change": -23,
-      "range": 32,
+      "last": 90,
+      "change": -21,
+      "range": 30,
       "upPct": 50,
       "downPct": 50,
       "sessions": 5
@@ -117,12 +117,12 @@
       },
       {
         "date": "2026-12-16",
-        "gmp": 88,
-        "gmpPct": 20.71,
-        "estListing": 513,
-        "estProfitPerLot": 3080,
-        "sauda": "2300",
-        "updatedAt": "2026-12-16T19:37:00+05:30"
+        "gmp": 90,
+        "gmpPct": 21.18,
+        "estListing": 515,
+        "estProfitPerLot": 3150,
+        "sauda": "2400",
+        "updatedAt": "2026-12-16T23:37:00+05:30"
       }
     ]
   },
@@ -429,11 +429,12 @@
   },
   "documents": {
     "drhp": "https://www.bseindia.com/corporates/download/304596/IPO%20Prior/CarlsbergIndiaLimited_UDRHP1_20261028123111.pdf",
-    "rhp": "https://investmentbank.kotak.com//kib-cms/sites/default/files/offer-documets/Carlsberg%20India%20Limited%20-%20RHP.pdf"
+    "rhp": "https://investmentbank.kotak.com//kib-cms/sites/default/files/offer-documets/Carlsberg%20India%20Limited%20-%20RHP.pdf",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/carlsberg-anchor-list.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/",
-    "updated": "Dec 16th 2026 07:37 PM",
-    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
+    "updated": "Dec 16th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-16T23:37:00+05:30"
   }
 }

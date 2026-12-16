@@ -79,7 +79,7 @@
     "high": 9,
     "estListing": 111,
     "estProfitPerLot": 136,
-    "updatedAt": "2026-12-16T19:02:00+05:30",
+    "updatedAt": "2026-12-16T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 6,
@@ -144,7 +144,7 @@
         "estProfitPerLot": 136,
         "sauda": "100",
         "sub": 0.4,
-        "updatedAt": "2026-12-16T19:37:00+05:30"
+        "updatedAt": "2026-12-16T23:37:00+05:30"
       }
     ]
   },
@@ -547,7 +547,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
-    "updated": "Dec 16th 2026 07:37 PM",
-    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
+    "updated": "Dec 16th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-16T23:37:00+05:30"
   }
 }

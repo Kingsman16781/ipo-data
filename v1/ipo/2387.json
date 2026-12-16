@@ -1,0 +1,372 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 2387,
+  "name": "Sagar Defence Engineering",
+  "companyName": "Sagar Defence Engineering Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Aerospace & Defense",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceHigh": 0,
+    "faceValue": 2,
+    "sizeCr": 3409.5,
+    "freshCr": 1200,
+    "ofsCr": 2209.5,
+    "eps": 0.42
+  },
+  "dates": {
+    "anchorBid": "2026-12-21",
+    "open": "2026-12-22",
+    "close": "2026-12-24",
+    "boa": "2026-12-28",
+    "refund": "2026-12-29",
+    "dematCredit": "2026-12-29",
+    "listing": "2026-12-30",
+    "anchorLockIn50": "2027-01-27",
+    "anchorLockInRest": "2027-03-28"
+  },
+  "gmp": {
+    "current": 27,
+    "pct": 0,
+    "low": 27,
+    "high": 27,
+    "estListing": 27,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-16T23:37:00+05:30",
+    "trend": {
+      "direction": "Initial",
+      "first": 27,
+      "last": 27,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
+    },
+    "history": [
+      {
+        "date": "2026-12-16",
+        "gmp": 27,
+        "gmpPct": 0,
+        "estListing": 27,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-16T23:37:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "sagardefence.ipo@in.mpms.mufg.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Sagar Defence Engineering IPO is a book-built issue of ₹3,409.50 crores. The issue is a combination of fresh issue of ₹1,200.00 crores and offer for sale of ₹2,209.50 crores.\\"
+      },
+      {
+        "type": "p",
+        "text": "Sagar Defence Engineering IPO opens for subscription on Dec 22, 2026 and closes on Dec 24, 2026. The allotment for the Sagar Defence Engineering IPO is expected to be finalized on Dec 28, 2026. Sagar Defence Engineering IPO will list on NSE and BSE with a tentative listing date fixed as Dec 30, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Sagar Defence Engineering IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "JM Financial Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Sagar Defence Engineering IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated on May 16, 2015, Sagar Defence Engineering Limited is an Indian deep-technology company engaged in the design, development, manufacturing, integration and lifecycle support of unmanned and autonomous systems across maritime surface, underwater, aerial and land domains. Its platforms are powered by proprietary AI-enabled autonomy software and cater to defence, scientific, commercial and industrial applications. The Company offers a portfolio of unmanned platforms, including Unmanned Surface Vehicles (USVs), Autonomous Underwater Vehicles (AUVs), Unmanned Underwater Vehicles (UUVs), tactical and heavy-lift Unmanned Aerial Vehicles (UAVs), and unmanned ground and ordnance-handling robotic systems. These platforms support applications such as maritime surveillance, intelligence and reconnaissance, mine countermeasures, anti-submarine operations, logistics, payload delivery and coordinated swarm operations. Its proprietary GENISYS autonomy and command-and-control software enables navigation, mission execution and integration of platforms across multiple domains."
+      },
+      {
+        "type": "p",
+        "text": "The Company follows an R&D-led, vertically integrated business model, with in-house capabilities spanning software development, embedded electronics, mechanical engineering, manufacturing, systems integration, testing and field support. It operates two manufacturing and integration facilities at Chakan, Pune, Maharashtra, with an aggregate built-up area of approximately 217,968 sq. ft., and is developing a third facility at the same location. It is also developing an Autonomous Maritime Shipyard and Systems Development Centre at Nellore, Andhra Pradesh, intended to support research and development, production, ocean testing and maintenance, repair and overhaul activities."
+      },
+      {
+        "type": "p",
+        "text": "The Company serves sovereign and commercial customers, including defence and government agencies, and has participated in development programmes and qualification trials for autonomous systems. It was selected under the Indian Navy’s iDEX DISC 7 / SPRINT programme for the Autonomous Boat Swarms challenge and subsequently received a contract for its development. The Company has also collaborated with international technology companies, including Liquid Robotics, a Boeing company, for the co-development and co-production of autonomous surface vessels in India. Its systems have demonstrated operational capabilities through initiatives such as the approximately 1,500-kilometre autonomous passage undertaken during Sagarmala Parikrama 2024."
+      },
+      {
+        "type": "p",
+        "text": "Its growth has been supported by institutional investors, including Maharashtra Defence and Aerospace Venture Fund, ONGC Start-up Fund, SVADHA India Emerging Opportunities Scheme 1 and Skegen Asset Management LLP."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, the Company had 442 permanent employees, including 382 employees across operations, research and development and manufacturing, and personnel across human resources, marketing, accounts and management."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Pioneer in India’s Autonomous Marine Systems Segment."
+      },
+      {
+        "type": "li",
+        "text": "Strategic Collaborations with International Technology Companies."
+      },
+      {
+        "type": "li",
+        "text": "Successful Qualification, Deployment and Validation of Mission-Critical Platforms."
+      },
+      {
+        "type": "li",
+        "text": "Proprietary GENISYS Multi-Domain Autonomy and Command-and-Control Technology."
+      },
+      {
+        "type": "li",
+        "text": "Indigenous Technology Development and Strong Alignment with Defence Indigenisation Priorities."
+      },
+      {
+        "type": "li",
+        "text": "End-to-End In-House Capabilities Across Design, Engineering, Manufacturing and Lifecycle Support."
+      },
+      {
+        "type": "li",
+        "text": "Multi-Domain Unmanned Systems Portfolio Across Maritime, Underwater, Aerial and Land Applications."
+      }
+    ],
+    "promoters": "Nikunj Parashar, Mridul Babbar, Lakshay Dang, Saurabh Avinash Patil, Ankit Kumar, Amit Singla, Manoj Kanhaiyalal Agrawal",
+    "promoterHoldingPre": 62.27,
+    "address": "101/104, Triveni Kripa, Opp. Ambaji Mandir, Carter Road No. 3, Borivali East, Mumbai, Maharashtra",
+    "phone": "21 3569 6300",
+    "email": "investor.relations@sagardefence.com",
+    "website": "https://www.sagardefence.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 24.44,
+      "roce": 24.31,
+      "debtEquity": 0.18,
+      "ronw": 19.47,
+      "patMargin": 34.53,
+      "ebitdaMargin": 47.5,
+      "nav": 3.14
+    },
+    {
+      "asOf": "2026-09-30",
+      "roe": 18.42,
+      "roce": 18.28,
+      "debtEquity": 0.3,
+      "ronw": 15.59,
+      "patMargin": 45.72,
+      "ebitdaMargin": 60.29,
+      "nav": 3.17
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Sep 2026",
+        "date": "2026-09-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          1000.89,
+          619.56,
+          351.6,
+          76.23
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          231.26,
+          264.95,
+          119.01,
+          40.09
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          101.61,
+          87.9,
+          30.86,
+          -6.26
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          133.99,
+          120.93,
+          49.55,
+          5.29
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          651.8,
+          451.44,
+          267.98,
+          -1.44
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          241.03,
+          451.32,
+          267.86,
+          -1.54
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          170.46,
+          54.62,
+          28.43,
+          72.21
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Funding of capital expenditure to be incurred for setting up of the Manufacturing and Technology Campus at Juvvaladinne Fishing Harbor, in Bogole Mandal, SPSR, Nellore District, in Andhra Pradesh",
+      "amountCr": 724.78
+    },
+    {
+      "text": "Funding purchase of new machinery for the facilities in Chakan, Pune, Maharashtra",
+      "amountCr": 82.72
+    },
+    {
+      "text": "Investment in research and development",
+      "amountCr": 170
+    },
+    {
+      "text": "Inorganic growth through unidentified acquisitions and other strategic initiatives and general corporate purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 977.5
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Sagar Defence Engineering Ltd.",
+        "0.61",
+        "0.49",
+        "3.14",
+        "",
+        "19.47",
+        "",
+        ""
+      ],
+      [
+        "Data Patterns (india) Ltd.",
+        "48.47",
+        "48.47",
+        "310.08",
+        "86.87",
+        "16.70",
+        "13.58",
+        "Consolidated"
+      ],
+      [
+        "Ideaforge Technology Ltd.",
+        "-3.90",
+        "-3.90",
+        "138.42",
+        "",
+        "-3.00",
+        "5.00",
+        "Consolidated"
+      ],
+      [
+        "Mtar Technologies Ltd.",
+        "30.57",
+        "30.57",
+        "267.42",
+        "186.69",
+        "12.10",
+        "21.37",
+        "Consolidated"
+      ],
+      [
+        "Apollo Micro Systems Ltd.",
+        "3.18",
+        "3.15",
+        "35.41",
+        "145.35",
+        "11.21",
+        "13.06",
+        "Consolidated"
+      ],
+      [
+        "Mazagon Dock Shipbuilders Ltd.",
+        "64.04",
+        "64.04",
+        "247.51",
+        "28.86",
+        "",
+        "7.48",
+        "Consolidated"
+      ],
+      [
+        "Bharat Electronics Ltd.",
+        "8.29",
+        "8.29",
+        "32.84",
+        "48.16",
+        "",
+        "12.47",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sagar-defence-engineering-limited-udrhp-i_105801.html",
+    "rhp": "https://live.jmfl.com/od/UploadedFiles/48F6B055-33A2-40A5-B3E0-5029D1F8A256.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/sagar-defence-engineering-ipo/2387/",
+    "updated": "Dec 16th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-16T23:37:00+05:30"
+  }
+}

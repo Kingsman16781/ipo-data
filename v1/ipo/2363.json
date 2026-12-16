@@ -67,7 +67,7 @@
     "high": 8,
     "estListing": 85,
     "estProfitPerLot": 12800,
-    "updatedAt": "2026-12-16T19:02:00+05:30",
+    "updatedAt": "2026-12-16T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 8,
@@ -97,7 +97,7 @@
         "estProfitPerLot": 12800,
         "sauda": "9700",
         "sub": 4.68,
-        "updatedAt": "2026-12-16T19:37:00+05:30"
+        "updatedAt": "2026-12-16T23:37:00+05:30"
       }
     ]
   },
@@ -445,7 +445,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/",
-    "updated": "Dec 16th 2026 07:37 PM",
-    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
+    "updated": "Dec 16th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-16T23:37:00+05:30"
   }
 }

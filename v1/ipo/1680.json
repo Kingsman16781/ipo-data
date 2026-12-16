@@ -69,7 +69,7 @@
     "high": 25,
     "estListing": 219,
     "estProfitPerLot": 15000,
-    "updatedAt": "2026-12-16T19:02:00+05:30",
+    "updatedAt": "2026-12-16T23:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 25,
@@ -108,7 +108,7 @@
         "estProfitPerLot": 15000,
         "sauda": "11400",
         "sub": 0.43,
-        "updatedAt": "2026-12-16T19:37:00+05:30"
+        "updatedAt": "2026-12-16T23:37:00+05:30"
       }
     ]
   },
@@ -529,7 +529,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/dasra-healthcare-ipo/1680/",
-    "updated": "Dec 16th 2026 07:37 PM",
-    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
+    "updated": "Dec 16th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-16T23:37:00+05:30"
   }
 }

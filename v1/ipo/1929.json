@@ -6,7 +6,7 @@
   "companyName": "Lalbaba Engineering Ltd.",
   "category": "MAINBOARD",
   "exchange": "Mainboard",
-  "status": "allotted",
+  "status": "listed",
   "rating": 4,
   "sector": "Industrial Products",
   "issue": {
@@ -68,23 +68,23 @@
     "refund": "2026-12-16",
     "dematCredit": "2026-12-16",
     "listing": "2026-12-17",
-    "anchorLockIn50": "2027-01-14",
-    "anchorLockInRest": "2027-03-15"
+    "anchorLockIn50": "2027-01-13",
+    "anchorLockInRest": "2027-03-14"
   },
   "gmp": {
-    "current": 107,
-    "pct": 25.36,
+    "current": 114,
+    "pct": 27.01,
     "low": 29,
-    "high": 107,
-    "estListing": 529,
-    "estProfitPerLot": 3815,
-    "updatedAt": "2026-12-16T19:02:00+05:30",
+    "high": 114,
+    "estListing": 536,
+    "estProfitPerLot": 3990,
+    "updatedAt": "2026-12-16T23:37:00+05:30",
     "trend": {
       "direction": "Strong Upward",
       "first": 29,
-      "last": 109,
-      "change": 80,
-      "range": 80,
+      "last": 114,
+      "change": 85,
+      "range": 85,
       "upPct": 66.67,
       "downPct": 22.22,
       "sessions": 10
@@ -176,12 +176,12 @@
       },
       {
         "date": "2026-12-16",
-        "gmp": 109,
-        "gmpPct": 25.83,
-        "estListing": 531,
-        "estProfitPerLot": 3815,
-        "sauda": "2900",
-        "updatedAt": "2026-12-16T19:37:00+05:30"
+        "gmp": 114,
+        "gmpPct": 27.01,
+        "estListing": 536,
+        "estProfitPerLot": 3990,
+        "sauda": "3000",
+        "updatedAt": "2026-12-16T23:37:00+05:30"
       }
     ]
   },
@@ -704,7 +704,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/",
-    "updated": "Dec 16th 2026 07:37 PM",
-    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
+    "updated": "Dec 16th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-16T23:37:00+05:30"
   }
 }

@@ -73,18 +73,18 @@
     "anchorLockInRest": "2027-03-16"
   },
   "gmp": {
-    "current": 48,
-    "pct": 37.8,
+    "current": 49,
+    "pct": 38.58,
     "low": 25.5,
     "high": 65,
-    "estListing": 175,
-    "estProfitPerLot": 5664,
-    "updatedAt": "2026-12-16T19:02:00+05:30",
+    "estListing": 176,
+    "estProfitPerLot": 5782,
+    "updatedAt": "2026-12-16T23:37:00+05:30",
     "trend": {
       "direction": "Upward",
       "first": 25,
-      "last": 48,
-      "change": 23,
+      "last": 49,
+      "change": 24,
       "range": 40,
       "upPct": 75,
       "downPct": 25,
@@ -168,12 +168,12 @@
       },
       {
         "date": "2026-12-16",
-        "gmp": 48,
-        "gmpPct": 37.8,
-        "estListing": 175,
-        "estProfitPerLot": 5664,
-        "sauda": "4300",
-        "updatedAt": "2026-12-16T19:37:00+05:30"
+        "gmp": 49,
+        "gmpPct": 38.58,
+        "estListing": 176,
+        "estProfitPerLot": 5782,
+        "sauda": "4400",
+        "updatedAt": "2026-12-16T23:37:00+05:30"
       }
     ]
   },
@@ -287,6 +287,7 @@
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
     "code": "MUFG_INTIME",
+    "allotmentUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
     "email": "ipo.team@in.mpms.mufg.com"
   },
   "company": {
@@ -556,7 +557,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
-    "updated": "Dec 16th 2026 07:37 PM",
-    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
+    "updated": "Dec 16th 2026 11:37 PM",
+    "gmpUpdatedAt": "2026-12-16T23:37:00+05:30"
   }
 }

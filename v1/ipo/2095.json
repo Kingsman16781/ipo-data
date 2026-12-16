@@ -75,7 +75,7 @@
     "low": 0,
     "high": 0.05,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-16T19:02:00+05:30",
+    "updatedAt": "2026-12-16T23:31:00+05:30",
     "trend": {
       "direction": "Initial"
     },
@@ -86,7 +86,7 @@
         "gmpPct": 0,
         "estListing": 13,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-16T19:34:00+05:30"
+        "updatedAt": "2026-12-16T23:31:00+05:30"
       }
     ]
   },
@@ -494,7 +494,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
-    "updated": "Dec 16th 2026 07:34 PM",
-    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
+    "updated": "Dec 16th 2026 11:31 PM",
+    "gmpUpdatedAt": "2026-12-16T23:31:00+05:30"
   }
 }

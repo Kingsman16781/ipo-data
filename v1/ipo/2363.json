@@ -67,16 +67,16 @@
     "high": 8,
     "estListing": 85,
     "estProfitPerLot": 12800,
-    "updatedAt": "2026-12-15T23:37:00+05:30",
+    "updatedAt": "2026-12-16T19:02:00+05:30",
     "trend": {
-      "direction": "Initial",
+      "direction": "Stable",
       "first": 8,
       "last": 8,
       "change": 0,
       "range": 0,
       "upPct": 0,
       "downPct": 0,
-      "sessions": 1
+      "sessions": 2
     },
     "history": [
       {
@@ -88,26 +88,36 @@
         "sauda": "9700",
         "sub": 1.12,
         "updatedAt": "2026-12-15T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-16",
+        "gmp": 8,
+        "gmpPct": 10.39,
+        "estListing": 85,
+        "estProfitPerLot": 12800,
+        "sauda": "9700",
+        "sub": 4.68,
+        "updatedAt": "2026-12-16T19:37:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 1.12,
-    "asOf": "2026-12-15T17:56:00+05:30",
+    "total": 4.68,
+    "asOf": "2026-12-16T17:56:00+05:30",
     "categories": [
       {
         "key": "nii",
-        "times": 1.45,
+        "times": 5.28,
         "offered": 996800,
-        "bid": 1444800,
-        "amountCr": 11.12
+        "bid": 5264000,
+        "amountCr": 40.53
       },
       {
         "key": "retail",
-        "times": 0.78,
+        "times": 4.08,
         "offered": 998400,
-        "bid": 780800,
-        "amountCr": 6.01
+        "bid": 4073600,
+        "amountCr": 31.37
       }
     ],
     "byDay": [
@@ -117,6 +127,13 @@
         "qib": 0,
         "nii": 1.45,
         "retail": 0.78
+      },
+      {
+        "date": "2026-12-16",
+        "sub": 4.68,
+        "qib": 0,
+        "nii": 5.28,
+        "retail": 4.08
       }
     ],
     "applications": {
@@ -124,14 +141,14 @@
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 244,
+          "applied": 1273,
           "reserved": 312,
-          "times": 0.78
+          "times": 4.08
         }
       ],
       "source": "ipoji.com",
-      "total": 362,
-      "asOf": "2026-12-15T17:55:00+05:30"
+      "total": 2083,
+      "asOf": "2026-12-16T17:55:00+05:30"
     }
   },
   "listing": {
@@ -428,7 +445,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/",
-    "updated": "Dec 15th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
+    "updated": "Dec 16th 2026 07:37 PM",
+    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
   }
 }

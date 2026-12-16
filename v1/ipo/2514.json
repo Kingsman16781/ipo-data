@@ -47,7 +47,7 @@
     }
   },
   "reservation": {
-    "qib": 914800,
+    "qib": 914400,
     "anchor": 1364400,
     "nii": 687600,
     "sNii": 230400,
@@ -70,60 +70,60 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-15T23:31:00+05:30",
+    "updatedAt": "2026-12-16T19:01:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 118,
         "estProfitPerLot": 0,
-        "sub": 1.43,
-        "updatedAt": "2026-12-15T23:31:00+05:30"
+        "sub": 1.5,
+        "updatedAt": "2026-12-16T19:30:00+05:30"
       }
     ]
   },
   "subscription": {
-    "total": 1.43,
-    "asOf": "2026-12-15T17:56:00+05:30",
+    "total": 1.5,
+    "asOf": "2026-12-16T17:56:00+05:30",
     "categories": [
       {
         "key": "qib",
         "times": 4.5,
-        "offered": 914800,
+        "offered": 914400,
         "bid": 4114800,
         "amountCr": 48.55
       },
       {
         "key": "nii",
-        "times": 0.46,
+        "times": 0.24,
         "offered": 687600,
-        "bid": 315600,
-        "amountCr": 3.72
+        "bid": 162000,
+        "amountCr": 1.91
       },
       {
         "key": "bNii",
-        "times": 0.64,
+        "times": 0.25,
         "offered": 457200,
-        "bid": 292800,
-        "amountCr": 3.46
+        "bid": 116400,
+        "amountCr": 1.37
       },
       {
         "key": "sNii",
-        "times": 0.1,
+        "times": 0.2,
         "offered": 230400,
-        "bid": 22800,
-        "amountCr": 0.27
+        "bid": 45600,
+        "amountCr": 0.54
       },
       {
         "key": "retail",
-        "times": 0.09,
+        "times": 0.32,
         "offered": 1598400,
-        "bid": 146400,
-        "amountCr": 1.73
+        "bid": 518400,
+        "amountCr": 6.12
       }
     ],
     "byDay": [
@@ -133,6 +133,13 @@
         "qib": 4.5,
         "nii": 0.46,
         "retail": 0.09
+      },
+      {
+        "date": "2026-12-16",
+        "sub": 1.5,
+        "qib": 4.5,
+        "nii": 0.24,
+        "retail": 0.32
       }
     ],
     "applications": {
@@ -140,28 +147,28 @@
         {
           "key": "bNii",
           "label": "BNIIs",
-          "applied": 6,
+          "applied": 11,
           "reserved": 127,
-          "times": 0.05
+          "times": 0.09
         },
         {
           "key": "sNii",
           "label": "SNIIs",
-          "applied": 5,
+          "applied": 10,
           "reserved": 64,
-          "times": 0.08
+          "times": 0.16
         },
         {
           "key": "retail",
           "label": "Individual",
-          "applied": 61,
+          "applied": 216,
           "reserved": 666,
-          "times": 0.09
+          "times": 0.32
         }
       ],
       "source": "ipoji.com",
-      "total": 74,
-      "asOf": "2026-12-15T17:55:00+05:30"
+      "total": 239,
+      "asOf": "2026-12-16T17:55:00+05:30"
     }
   },
   "listing": {
@@ -457,7 +464,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/alps-digital-devices-ipo/2514/",
-    "updated": "Dec 15th 2026 11:31 PM",
-    "gmpUpdatedAt": "2026-12-15T23:31:00+05:30"
+    "updated": "Dec 16th 2026 07:30 PM",
+    "gmpUpdatedAt": "2026-12-16T19:01:00+05:30"
   }
 }

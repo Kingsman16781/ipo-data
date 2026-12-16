@@ -73,22 +73,22 @@
     "anchorLockInRest": "2027-03-15"
   },
   "gmp": {
-    "current": 1.5,
-    "pct": 0.84,
+    "current": 1.6,
+    "pct": 0.89,
     "low": 1.5,
     "high": 8,
-    "estListing": 180.5,
-    "estProfitPerLot": 124.5,
-    "updatedAt": "2026-12-15T23:37:00+05:30",
+    "estListing": 180.6,
+    "estProfitPerLot": 132.8,
+    "updatedAt": "2026-12-16T19:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 8,
       "last": 1,
       "change": -7,
       "range": 7,
-      "upPct": 25,
-      "downPct": 50,
-      "sessions": 9
+      "upPct": 22.22,
+      "downPct": 44.44,
+      "sessions": 10
     },
     "history": [
       {
@@ -174,6 +174,15 @@
         "estProfitPerLot": 124.5,
         "sauda": "100",
         "updatedAt": "2026-12-15T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-16",
+        "gmp": 1.6,
+        "gmpPct": 0.89,
+        "estListing": 180.6,
+        "estProfitPerLot": 132.8,
+        "sauda": "100",
+        "updatedAt": "2026-12-16T19:37:00+05:30"
       }
     ]
   },
@@ -600,7 +609,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/",
-    "updated": "Dec 15th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
+    "updated": "Dec 16th 2026 07:37 PM",
+    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
   }
 }

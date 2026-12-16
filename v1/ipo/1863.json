@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 1863,
+  "name": "Transline Technologies",
+  "companyName": "Transline Technologies Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Software Products",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceHigh": 0,
+    "faceValue": 2,
+    "ofsCr": 1.62,
+    "totalShares": 16191500,
+    "eps": 5.39,
+    "epsPostIssue": 5.39
+  },
+  "gmp": {
+    "current": 7,
+    "pct": 0,
+    "low": 7,
+    "high": 7,
+    "estListing": 7,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-16T19:02:00+05:30",
+    "trend": {
+      "direction": "Initial",
+      "first": 7,
+      "last": 7,
+      "change": 0,
+      "range": 0,
+      "upPct": 0,
+      "downPct": 0,
+      "sessions": 1
+    },
+    "history": [
+      {
+        "date": "2026-12-16",
+        "gmp": 7,
+        "gmpPct": 0,
+        "estListing": 7,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-16T19:37:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Bigshare Services Pvt.Ltd.",
+    "code": "BIGSHARE",
+    "email": "ipo@bigshareonline.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Transline Technologies IPO is a book-built issue of 1.62 crore shares. The issue is entirely an offer for sale of 1.62 crore shares."
+      },
+      {
+        "type": "p",
+        "text": "Transline Technologies IPO dates are yet to be announced."
+      },
+      {
+        "type": "p",
+        "text": "Transline Technologies IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "Motilal Oswal Investment Advisors Ltd. is the book running lead manager and Bigshare Services Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Transline Technologies IPO DRHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in 2001, Transline Technologies is a specialised technology-solutions provider engaged in integrated security, surveillance, biometric authentication, and AI-driven software platforms. The company generates revenue through system integration contracts, SaaS subscriptions, hardware/software sales, and technical services."
+      },
+      {
+        "type": "p",
+        "text": "Its proprietary SaaS platforms—StorePulse (AI video analytics), CamStore (video compression & storage optimization), and CheckCam (CCTV health monitoring)—are offered as standalone cloud solutions or as part of turnkey deployments across government agencies, PSUs, smart city authorities, and private enterprises."
+      },
+      {
+        "type": "p",
+        "text": "Customers Served: 296 in FY 2025, 183 in FY 2024, and 158 in FY 2023. Order Book: ₹1,986.86 million as of March 31, 2025, comprising confirmed projects at various stages of execution. Revenue Mix (FY 2025): Video surveillance (36.22%), Biometric solutions (17.71%), IT Infra (26.43%), Services (18.96%), SaaS platforms (0.68%). Employees: 461 professionals across engineering, operations, support, and administration (as of March 31, 2025)."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Transline Technologies is a technology solutions company specialising in integrated security and surveillance systems, biometric authentication, and AI-powered software solutions. Its business model encompasses system integration projects, SaaS-based subscriptions, hardware and software sales, and technical support services."
+      },
+      {
+        "type": "p",
+        "text": "The company has developed proprietary SaaS platforms, including StorePulse for AI-based video analytics, CamStore for video compression and storage optimisation, and CheckCam for CCTV system health monitoring. These solutions are available as independent cloud-based offerings or integrated into end-to-end technology deployments for government departments, public sector undertakings (PSUs), smart city authorities, and private sector organisations."
+      },
+      {
+        "type": "p",
+        "text": "Key Business Highlights: Customers Served: 296 customers in FY 2025, compared with 183 in FY 2024 and 158 in FY 2023. Order Book: ₹1,986.86 million as of March 31, 2025, covering confirmed projects at different stages of execution. Revenue Mix (FY 2025): Video Surveillance contributed 36.22%, IT Infrastructure 26.43%, Services 18.96%, Biometric Solutions 17.71%, and SaaS Platforms 0.68% of revenue. Employee Strength: The company had 461 employees across engineering, operations, technical support, and administrative functions as of March 31, 2025."
+      }
+    ],
+    "promoters": "Arun Gupta, Amita Gupta, Drishti Gupta and RKG Enterprises Pvt.Ltd.",
+    "promoterHoldingPre": 70.81,
+    "address": "23-A, Shivaji Marg, Third Floor, New Delhi, New Delhi",
+    "phone": "+91 11-4150034",
+    "email": "investor.relation@translineindia.com",
+    "website": "http://www.translineindia.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2025-03-31",
+      "roe": 36.86,
+      "roce": 53.37,
+      "debtEquity": 0.48,
+      "ronw": 36.86,
+      "patMargin": 13,
+      "ebitdaMargin": 21.39,
+      "nav": 19.91
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      },
+      {
+        "label": "31 Mar 2023",
+        "date": "2023-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          397.47,
+          219.5,
+          86.72
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          371.91,
+          226.34,
+          115.49
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          48.33,
+          35.47,
+          9.88
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          79.37,
+          52.27,
+          15.73
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          178.56,
+          83.7,
+          30.05
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          160.63,
+          67.49,
+          22.48
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          86.08,
+          41.43,
+          6.9
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "The Company will not receive any proceeds from the Offer for Sale."
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (per share) (Rs)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Transline Technologies",
+        "5.44",
+        "5.44",
+        "19.91",
+        "",
+        "36.86",
+        "",
+        "Standalone"
+      ],
+      [
+        "Nelco Limited",
+        "4.18",
+        "4.18",
+        "56.05",
+        "212.58",
+        "7.58",
+        "15.86",
+        "Consolidated"
+      ],
+      [
+        "Orient Technologies Limited",
+        "12.85",
+        "12.85",
+        "79.17",
+        "24.86",
+        "19.98",
+        "4.04",
+        "Standalone"
+      ],
+      [
+        "Allied Digital Services Limited",
+        "4.98",
+        "4.91",
+        "106.73",
+        "31.27",
+        "5.44",
+        "1.46",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://www.sebi.gov.in/filings/public-issues/aug-2025/transline-technologies-limited_96056.html"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/transline-technologies-ipo/1863/",
+    "updated": "Dec 16th 2026 07:37 PM",
+    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
+  }
+}

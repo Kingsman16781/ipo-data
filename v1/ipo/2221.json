@@ -61,18 +61,18 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-15T23:37:00+05:30",
+    "updatedAt": "2026-12-16T19:01:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 120,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-15T23:37:00+05:30"
+        "updatedAt": "2026-12-16T19:30:00+05:30"
       }
     ]
   },
@@ -390,7 +390,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/harit-industries-ipo/2221/",
-    "updated": "Dec 15th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
+    "updated": "Dec 16th 2026 07:30 PM",
+    "gmpUpdatedAt": "2026-12-16T19:01:00+05:30"
   }
 }

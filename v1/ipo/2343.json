@@ -63,22 +63,22 @@
     "anchorLockInRest": "2027-03-22"
   },
   "gmp": {
-    "current": 101,
-    "pct": 23.76,
-    "low": 99,
+    "current": 90,
+    "pct": 21.18,
+    "low": 90,
     "high": 120,
-    "estListing": 526,
-    "estProfitPerLot": 3535,
-    "updatedAt": "2026-12-15T23:37:00+05:30",
+    "estListing": 515,
+    "estProfitPerLot": 3080,
+    "updatedAt": "2026-12-16T19:02:00+05:30",
     "trend": {
-      "direction": "Stable",
+      "direction": "Volatile",
       "first": 111,
-      "last": 101,
-      "change": -10,
-      "range": 21,
-      "upPct": 66.67,
-      "downPct": 33.33,
-      "sessions": 4
+      "last": 88,
+      "change": -23,
+      "range": 32,
+      "upPct": 50,
+      "downPct": 50,
+      "sessions": 5
     },
     "history": [
       {
@@ -114,6 +114,15 @@
         "estProfitPerLot": 3535,
         "sauda": "2700",
         "updatedAt": "2026-12-15T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-16",
+        "gmp": 88,
+        "gmpPct": 20.71,
+        "estListing": 513,
+        "estProfitPerLot": 3080,
+        "sauda": "2300",
+        "updatedAt": "2026-12-16T19:37:00+05:30"
       }
     ]
   },
@@ -424,7 +433,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/",
-    "updated": "Dec 15th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
+    "updated": "Dec 16th 2026 07:37 PM",
+    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
   }
 }

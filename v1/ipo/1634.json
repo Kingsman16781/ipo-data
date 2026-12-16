@@ -1,0 +1,355 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 1634,
+  "name": "Ecofuel Systems India",
+  "companyName": "Ecofuel Systems India Ltd.",
+  "category": "SME",
+  "exchange": "NSE SME",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Auto Components & Equipments",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 102,
+    "priceHigh": 108,
+    "faceValue": 10,
+    "lot": 1200,
+    "sizeCr": 64.83,
+    "freshCr": 61.57,
+    "totalShares": 6002400,
+    "marketCapCr": 234.88,
+    "peIssue": 13.76,
+    "pePostIssue": 15.58,
+    "eps": 7.85,
+    "epsPostIssue": 6.93
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 2400,
+      "lots": 2,
+      "amount": 259200
+    },
+    "retailMax": {
+      "shares": 2400,
+      "lots": 2,
+      "amount": 259200
+    },
+    "sHniMin": {
+      "shares": 3600,
+      "lots": 3,
+      "amount": 388800
+    },
+    "bHniMin": {
+      "shares": 9600,
+      "lots": 8,
+      "amount": 1036800
+    }
+  },
+  "reservation": {
+    "qib": 58800,
+    "nii": 1994400,
+    "sNii": 664800,
+    "bNii": 1329600,
+    "retail": 3648000,
+    "marketMaker": 301200
+  },
+  "dates": {
+    "open": "2026-12-21",
+    "close": "2026-12-23",
+    "boa": "2026-12-24",
+    "refund": "2026-12-28",
+    "dematCredit": "2026-12-28",
+    "listing": "2026-12-29"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-16T19:00:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-16",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 108,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-16T19:36:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Skyline Financial Services Pvt.Ltd.",
+    "code": "SKYLINE",
+    "email": "ipo@arihantcapital.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Ecofuel Systems India IPO is a book-built issue of ₹64.83 crores. The issue is entirely a fresh issue of 60.02 lakh shares of ₹64.83 crore."
+      },
+      {
+        "type": "p",
+        "text": "Ecofuel Systems India IPO opens for subscription on Dec 21, 2026 and closes on Dec 23, 2026. The allotment for the Ecofuel Systems India IPO is expected to be finalized on Dec 24, 2026. Ecofuel Systems India IPO will list on the NSE SME with a tentative listing date fixed as Dec 29, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Ecofuel Systems India IPO is set issue price band at ₹102 to ₹108 per share. The lot size for an application is 1,200 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,59,200 (2,400 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (3,600 shares), amounting to ₹3,88,800."
+      },
+      {
+        "type": "p",
+        "text": "Arihant Capital Markets Ltd. is the book running lead manager and Skyline Financial Services Pvt.Ltd. is the registrar of the issue. The Market Maker of the company is Nikunj Stock Brokers Ltd."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Ecofuel Systems India IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in January 2003, Eco Fuel Systems (India) Limited trades, distributes, retrofits, integrates, and tests alternative fuel systems, such as LPG, CNG, and LNG conversion kits for three-wheelers, four-wheelers, and heavy-duty vehicles. The company's operations are primarily conducted on a B2B and retail basis in India. The company has sole distribution rights in India for the promotion, marketing, sale, installation, and aftermarket assistance of LPG, CNG, and LNG conversion kits under the LOVATO brand."
+      },
+      {
+        "type": "h",
+        "text": "Product Portfolio:"
+      },
+      {
+        "type": "li",
+        "text": "High Pressure Reducer - NGB-L"
+      },
+      {
+        "type": "li",
+        "text": "ECU Wiring Harness - Smart- II"
+      },
+      {
+        "type": "li",
+        "text": "ECU - . C-OBDII-4 Cyl"
+      },
+      {
+        "type": "li",
+        "text": "High Pressure Reducer – RMJ"
+      },
+      {
+        "type": "li",
+        "text": "ECU Wiring Harness - C-OBDII-8 Cyl"
+      },
+      {
+        "type": "p",
+        "text": "As of the Six-month period ended September 30, 2026 and financial years 2026, 2025 and 2024, the company had revenue from operations of ₹7,441.43 lakhs, ₹9,506.03 lakhs, ₹8,102.62 lakhs, and ₹7,572.3, respectively"
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, the company employed 62 people, including their Directors."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strength"
+      },
+      {
+        "type": "li",
+        "text": "Experienced Management Team"
+      },
+      {
+        "type": "li",
+        "text": "Poised to capture growth in the CNG Vehicles Market India."
+      },
+      {
+        "type": "li",
+        "text": "Exclusive agreement with Landi Renzo SpA"
+      },
+      {
+        "type": "li",
+        "text": "Involved in automobile ancillary projects for retail customers via dealers, distributors, government tenders, and corporate clients."
+      },
+      {
+        "type": "li",
+        "text": "Distribute products based on customer demand."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Eco Fuel Systems (India) Limited is engaged in the trading, distribution, installation, retrofitting, integration, and testing of alternative fuel systems. Its product portfolio includes LPG, CNG, and LNG conversion kits designed for three-wheelers, passenger vehicles, and heavy-duty commercial vehicles. The company operates through both B2B partnerships and retail channels across India."
+      },
+      {
+        "type": "p",
+        "text": "The company holds exclusive distribution rights in India for the promotion, marketing, distribution, installation, and after-sales support of LPG, CNG, and LNG conversion systems under the LOVATO brand."
+      },
+      {
+        "type": "p",
+        "text": "The company reported revenue from operations of ₹4,647.13 lakhs for the period ended September 2024, compared with ₹7,539.08 lakhs in FY 2024, ₹4,702.39 lakhs in FY 2023, and ₹16,471.92 lakhs in FY 2022."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Experienced management team with knowledge of the alternative fuel systems industry."
+      },
+      {
+        "type": "li",
+        "text": "Positioned to benefit from the expanding adoption of CNG-powered vehicles in India."
+      },
+      {
+        "type": "li",
+        "text": "Exclusive distribution arrangement with Landi Renzo S.p.A."
+      },
+      {
+        "type": "li",
+        "text": "Diverse customer reach through dealers, distributors, government tenders, retail customers, and corporate clients."
+      },
+      {
+        "type": "li",
+        "text": "Product distribution strategy aligned with customer requirements and market demand."
+      }
+    ],
+    "promoters": "Virendra Maneklal Vora, Nemin Virendra Vora, Vibha Virendra Vora",
+    "promoterHoldingPre": 98.28,
+    "address": "B-102, Bellona Bldg.,, Pant Nagar 90 Feet Road,, Ghatkopar (E), Mumbai, Maharashtra",
+    "phone": "+91 022-4089550",
+    "email": "ipo@ecofuelsystemindia.com",
+    "website": "http://www.ecofuel.in/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-09-30",
+      "roe": 8.28,
+      "roce": 10.64,
+      "debtEquity": 14.99,
+      "ronw": 8.28,
+      "patMargin": 10.13,
+      "ebitdaMargin": 15.48,
+      "priceToBook": 1.87,
+      "nav": 57.85
+    },
+    {
+      "asOf": "2026-03-31",
+      "roe": 14.8,
+      "roce": 17.19,
+      "debtEquity": 33.02,
+      "ronw": 14.8,
+      "patMargin": 13,
+      "ebitdaMargin": 19.71,
+      "priceToBook": 2.04,
+      "nav": 53.02
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Sep 2026",
+        "date": "2026-09-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          124.58,
+          127.41,
+          90.79,
+          91.17
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          74.9,
+          95.81,
+          81.58,
+          76.3
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          7.54,
+          12.36,
+          12.26,
+          7.36
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          11.52,
+          18.74,
+          17.72,
+          11.75
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          91.08,
+          83.49,
+          71.07,
+          58.81
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          75.34,
+          67.74,
+          55.33,
+          55.81
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          13.17,
+          27.53,
+          11.76,
+          18.99
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Funding capital expenditure requirements by investment in Purchase of Vehicles, Modification, Development & Approval Cos",
+      "amountCr": 13.01
+    },
+    {
+      "text": "Funding the working capital requirements of the Company",
+      "amountCr": 32.59
+    },
+    {
+      "text": "General corporate purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 45.59
+    }
+  ],
+  "documents": {
+    "drhp": "https://nsearchives.nseindia.com/emerge/corporates/content/Registration_25022025211154_Eco_fuel_Systems_India_Limited_DRHP.pdf",
+    "rhp": "https://www.chittorgarh.net/reports/ipo_notes/ecofuel-systems-rhp.pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/",
+    "updated": "Dec 16th 2026 07:36 PM",
+    "gmpUpdatedAt": "2026-12-16T19:00:00+05:30"
+  }
+}

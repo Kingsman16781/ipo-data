@@ -69,16 +69,16 @@
     "high": 34,
     "estListing": 179,
     "estProfitPerLot": 800,
-    "updatedAt": "2026-12-15T23:37:00+05:30",
+    "updatedAt": "2026-12-16T19:02:00+05:30",
     "trend": {
       "direction": "Volatile",
       "first": 10,
       "last": 1,
       "change": -9,
       "range": 33,
-      "upPct": 40,
-      "downPct": 20,
-      "sessions": 6
+      "upPct": 33.33,
+      "downPct": 16.67,
+      "sessions": 7
     },
     "history": [
       {
@@ -137,6 +137,15 @@
         "sauda": "600",
         "sub": 2.18,
         "updatedAt": "2026-12-15T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-16",
+        "gmp": 1,
+        "gmpPct": 0.56,
+        "estListing": 179,
+        "estProfitPerLot": 800,
+        "sauda": "600",
+        "updatedAt": "2026-12-16T19:37:00+05:30"
       }
     ]
   },
@@ -234,7 +243,7 @@
       },
       {
         "type": "p",
-        "text": "Govindah Nutrition IPO opens for subscription on Dec 11, 2026 and closes on Dec 15, 2026. The allotment for the Govindah Nutrition IPO is expected to be finalized on Dec 16, 2026. Govindah Nutrition IPO will list on the BSE SME with a tentative listing date fixed as Dec 18, 2026."
+        "text": "Govindah Nutrition IPO bidding started from Dec 11, 2026 and ended on Dec 15, 2026. The allotment for Govindah Nutrition IPO was finalized on Dec 16, 2026. Govindah Nutrition IPO will list on the BSE SME with a tentative listing date fixed as Dec 18, 2026."
       },
       {
         "type": "p",
@@ -486,18 +495,23 @@
     },
     {
       "text": "Working Capital Requirement",
-      "amountCr": 33.3
+      "amountCr": 33
     },
     {
       "text": "Repayment of Borrowings",
       "amountCr": 14.6
     },
     {
-      "text": "General Corporate Purposes"
+      "text": "General Corporate Purposes",
+      "amountCr": 10
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 9.86
     },
     {
       "text": "Total",
-      "amountCr": 52.52
+      "amountCr": 72.08
     }
   ],
   "peers": {
@@ -554,11 +568,12 @@
   },
   "documents": {
     "drhp": "https://www.chittorgarh.net/reports/ipo_notes/govindah-nutrition-drhp.pdf",
-    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/govindah-nutrition-limited_106135.html"
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/govindah-nutrition-limited_106135.html",
+    "prospectus": "https://corpwis.com/wp-content/uploads/2026/12/Prospectus_Govindah.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/",
-    "updated": "Dec 15th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
+    "updated": "Dec 16th 2026 07:37 PM",
+    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
   }
 }

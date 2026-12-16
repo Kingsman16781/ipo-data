@@ -1,0 +1,423 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 1629,
+  "name": "Neptune Holidays",
+  "companyName": "Neptune Holidays Ltd.",
+  "category": "SME",
+  "exchange": "BSE SME",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Tour, Travel Related Services",
+  "issue": {
+    "type": "Book Build Issue",
+    "priceLow": 68,
+    "priceHigh": 72,
+    "faceValue": 10,
+    "lot": 1600,
+    "sizeCr": 33.18,
+    "freshCr": 24.03,
+    "ofsCr": 6.5,
+    "totalShares": 4608000,
+    "marketCapCr": 120.18,
+    "peIssue": 93.51,
+    "pePostIssue": 6.16,
+    "eps": 0.77,
+    "epsPostIssue": 11.68
+  },
+  "lotTiers": {
+    "retailMin": {
+      "shares": 3200,
+      "lots": 2,
+      "amount": 230400
+    },
+    "retailMax": {
+      "shares": 3200,
+      "lots": 2,
+      "amount": 230400
+    },
+    "sHniMin": {
+      "shares": 4800,
+      "lots": 3,
+      "amount": 345600
+    },
+    "bHniMin": {
+      "shares": 14400,
+      "lots": 9,
+      "amount": 1036800
+    }
+  },
+  "reservation": {
+    "qib": 44800,
+    "nii": 1059200,
+    "sNii": 353600,
+    "bNii": 705600,
+    "retail": 3136000,
+    "marketMaker": 368000
+  },
+  "dates": {
+    "open": "2026-12-21",
+    "close": "2026-12-23",
+    "boa": "2026-12-24",
+    "refund": "2026-12-28",
+    "dematCredit": "2026-12-28",
+    "listing": "2026-12-29"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "estProfitPerLot": 0,
+    "updatedAt": "2026-12-16T18:53:00+05:30",
+    "trend": {
+      "direction": "Initial"
+    },
+    "history": [
+      {
+        "date": "2026-12-16",
+        "gmp": 0,
+        "gmpPct": 0,
+        "estListing": 72,
+        "estProfitPerLot": 0,
+        "updatedAt": "2026-12-16T19:33:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "Bigshare Services Pvt.Ltd.",
+    "code": "BIGSHARE",
+    "email": "ipo@bigshareonline.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Neptune Holidays IPO is a book-built issue of ₹33.18 crores. The issue is a combination of fresh issue of 37.06 lakh shares aggregating to ₹26.68 crores and offer for sale of 9.02 lakh shares aggregating to ₹6.50 crores."
+      },
+      {
+        "type": "p",
+        "text": "Neptune Holidays IPO opens for subscription on Dec 21, 2026 and closes on Dec 23, 2026. The allotment for the Neptune Holidays IPO is expected to be finalized on Dec 24, 2026. Neptune Holidays IPO will list on the BSE SME with a tentative listing date fixed as Dec 29, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Neptune Holidays IPO is set issue price band at ₹68 to ₹72 per share. The lot size for an application is 1,600 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,30,400 (3,200 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (4,800 shares), amounting to ₹3,45,600."
+      },
+      {
+        "type": "p",
+        "text": "Smart Horizon Capital Advisors Pvt.Ltd. is the book running lead manager and Bigshare Services Pvt.Ltd. is the registrar of the issue. The Market Maker of the company are Shreni Shares Ltd. , Torus Financial Markets Pvt.ltd."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Neptune Holidays IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated in February 2009, Neptune Holidays Limited is a B2B travel service provider specializing in customized solutions for corporate clients and travel agencies. The company offers value-added services like guides, travel insurance, passport and visa processing, activity tickets, and traditional guest welcoming arrangements. The company offers travel services to Bhutan, East and North-East India and Rajasthan."
+      },
+      {
+        "type": "p",
+        "text": "The company offers a comprehensive range of travel-related products and services such as"
+      },
+      {
+        "type": "li",
+        "text": "Hotel Bookings."
+      },
+      {
+        "type": "li",
+        "text": "Ticketing – Air and rail."
+      },
+      {
+        "type": "li",
+        "text": "Tour/Holiday Packages."
+      },
+      {
+        "type": "li",
+        "text": "MICE (Meetings, Incentives, Conferences, and Exhibitions) events and Wedding and"
+      },
+      {
+        "type": "li",
+        "text": "Cabs facility."
+      },
+      {
+        "type": "p",
+        "text": "The company provides domestic and international holiday packages for B2C clients. Through its subsidiary, it offers ticketing, MICE events, weddings, and additional services in India and abroad."
+      },
+      {
+        "type": "p",
+        "text": "The company has branch offices in Rajasthan, Himachal Pradesh, Sikkim, and Orissa, catering to businesses and providing seamless travel for clients, employees, and retail customers."
+      },
+      {
+        "type": "p",
+        "text": "The company specializes in various travel experiences, including Spiritual Tourism, Sports Tourism, Adventure Tourism, Jungle Safaris, Educational Tours, and Destination Marriages."
+      },
+      {
+        "type": "p",
+        "text": "As of June 30, 2026, the Company had 85 employees in total, including its subsidiary."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strength"
+      },
+      {
+        "type": "li",
+        "text": "Product Spectrum & Portfolio"
+      },
+      {
+        "type": "li",
+        "text": "Strong Promoters and Board of Directors supported by an experienced senior management team."
+      },
+      {
+        "type": "li",
+        "text": "Experienced and Skilled Execution Team."
+      },
+      {
+        "type": "li",
+        "text": "Scalable Business Models allowing addition of new lines of business, markets and travel products."
+      },
+      {
+        "type": "li",
+        "text": "Ensuring Satisfactory Customer Experience through Assisted Travel services."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Neptune Holidays Limited operates as a B2B travel solutions provider, offering customized travel management services primarily to corporate customers and travel agencies. Its service portfolio covers hotel reservations, air and rail ticketing, domestic and international holiday packages, tour arrangements, MICE (Meetings, Incentives, Conferences and Exhibitions) events, destination weddings, and cab services."
+      },
+      {
+        "type": "p",
+        "text": "In addition to its core travel offerings, the company provides various value-added services, including tour guides, travel insurance, passport and visa assistance, activity bookings, and traditional guest reception arrangements. Its travel operations cover destinations across Bhutan, East and North-East India, and Rajasthan."
+      },
+      {
+        "type": "p",
+        "text": "The company also caters to B2C customers through domestic and international holiday packages. Through its subsidiary, it extends its service offerings to ticketing, MICE events, weddings, and other travel-related arrangements across India and overseas."
+      },
+      {
+        "type": "p",
+        "text": "Neptune Holidays Limited maintains branch offices across Rajasthan, Himachal Pradesh, Sikkim, and Odisha, enabling it to serve corporate clients and provide travel solutions for employees, businesses, and individual travellers. Its specialised travel offerings include spiritual tourism, sports tourism, adventure tours, jungle safaris, educational trips, and destination weddings."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Diversified portfolio of travel products and services catering to varied customer requirements."
+      },
+      {
+        "type": "li",
+        "text": "Promoters and Board of Directors supported by an experienced senior management team."
+      },
+      {
+        "type": "li",
+        "text": "Skilled and experienced workforce for efficient execution of travel services."
+      },
+      {
+        "type": "li",
+        "text": "Scalable business model with opportunities to expand into new markets, service segments, and travel products."
+      },
+      {
+        "type": "li",
+        "text": "Focus on customer satisfaction through personalised and assisted travel management services."
+      }
+    ],
+    "promoters": "Dinesh Kumar Bhatter, Chandra Prakash Bhatter, Santoshi Bhatter, Novelty Merchants Pvt.Ltd., Neptune Leisure & Holidays Pvt.Ltd., Neptune Aviations Pvt.Ltd., Chandresh Investment Consultants LLP",
+    "promoterHoldingPre": 100,
+    "promoterHoldingPost": 71.55,
+    "address": "3rd Floor, 113/F, Matheshwartola Road, Kolkata, West Bengal",
+    "phone": "+91 9163664451",
+    "email": "cs@neptuneholidays.com",
+    "website": "https://www.neptuneholidays.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-06-30",
+      "roe": 15.52,
+      "roce": 9.69,
+      "debtEquity": 1.1,
+      "ronw": 14.4,
+      "patMargin": 8.83,
+      "ebitdaMargin": 12.8,
+      "priceToBook": 2.76,
+      "nav": 26.05
+    },
+    {
+      "asOf": "2026-03-31",
+      "roe": 3.46,
+      "roce": 8.29,
+      "debtEquity": 0.71,
+      "ronw": 3.35,
+      "patMargin": 0.82,
+      "ebitdaMargin": 4.03,
+      "priceToBook": 3.23,
+      "nav": 22.3
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          96.73,
+          68.09,
+          68.62,
+          63.76
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          57.88,
+          121.21,
+          129.7,
+          110.36
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          4.87,
+          1.01,
+          6.87,
+          8.88
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          7.06,
+          4.75,
+          11.39,
+          12.74
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          33.83,
+          28.96,
+          26.98,
+          20.84
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          20.84,
+          15.97,
+          14.37,
+          20.47
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          37.32,
+          20.52,
+          19.48,
+          18.84
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Repayment/prepayment of all or certain of the borrowings availed of by the Company",
+      "amountCr": 6.56
+    },
+    {
+      "text": "Investment in the wholly-owned Subsidiary, Neptune Tours & Travels Private Limited, in the form of debt or equity for repayment/prepayment, as applicable in part or full, of certain outstanding borrowings availed by Neptune Tours & Travels Private Limited",
+      "amountCr": 13.3
+    },
+    {
+      "text": "General Corporate Purpose"
+    },
+    {
+      "text": "Total",
+      "amountCr": 19.86
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "P/BV Ratio",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Neptune Holidays",
+        "0.76",
+        "0.76",
+        "22.30",
+        "",
+        "3.35",
+        "",
+        ""
+      ],
+      [
+        "Easy Trip Planners",
+        "-0.11",
+        "-0.11",
+        "2.20",
+        "-53.09",
+        "-5.94",
+        "2.50",
+        ""
+      ],
+      [
+        "Le Travenues Technology",
+        "1.75",
+        "1.75",
+        "46.71",
+        "98.20",
+        "3.49",
+        "3.72",
+        ""
+      ],
+      [
+        "Thomas Cook (India)",
+        "4.70",
+        "4.70",
+        "54.13",
+        "29.05",
+        "8.66",
+        "2.52",
+        ""
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://neptuneholidays.com/investor-reports/NHL%20DRHP_31.03.2026.pdf",
+    "rhp": "https://neptuneholidays.com/investor-reports/RHP_Neptune_15.12.2026%20(1).pdf"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/",
+    "updated": "Dec 16th 2026 07:33 PM",
+    "gmpUpdatedAt": "2026-12-16T18:53:00+05:30"
+  }
+}

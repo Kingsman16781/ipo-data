@@ -66,16 +66,16 @@
     "high": 11,
     "estListing": 82,
     "estProfitPerLot": 1600,
-    "updatedAt": "2026-12-15T23:37:00+05:30",
+    "updatedAt": "2026-12-16T09:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 7,
       "last": 1,
       "change": -6,
       "range": 10,
-      "upPct": 16.67,
-      "downPct": 16.67,
-      "sessions": 7
+      "upPct": 14.29,
+      "downPct": 14.29,
+      "sessions": 8
     },
     "history": [
       {
@@ -143,6 +143,15 @@
         "estProfitPerLot": 1600,
         "sauda": "1200",
         "updatedAt": "2026-12-15T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-16",
+        "gmp": 1,
+        "gmpPct": 1.23,
+        "estListing": 82,
+        "estProfitPerLot": 1600,
+        "sauda": "1200",
+        "updatedAt": "2026-12-16T09:37:00+05:30"
       }
     ]
   },
@@ -219,7 +228,7 @@
       },
       {
         "type": "p",
-        "text": "Sobo Films Holdings IPO bidding started from Dec 9, 2026 and ended on Dec 11, 2026. The allotment for Sobo Films Holdings IPO was finalized on Dec 14, 2026. Sobo Films Holdings IPO will list on the BSE SME with a tentative listing date fixed as Dec 16, 2026."
+        "text": "Sobo Films Holdings IPO bidding started from Dec 9, 2026 and ended on Dec 11, 2026. The allotment for Sobo Films Holdings IPO was finalized on Dec 14, 2026. The shares got listed on the BSE SME on Dec 16, 2026."
       },
       {
         "type": "p",
@@ -537,11 +546,11 @@
   },
   "documents": {
     "drhp": "https://www.bsesme.com/download/364960/SME_IPO%20InPrinciple/DP_SHFL_20250930175629.pdf",
-    "prospectus": "https://sobofilms.com/wp-content/uploads/2026/12/Prospectus.pdf"
+    "prospectus": "https://www.bsesme.com/download/364960/SME_IPO%20Open/1_SOBO_Prospectus_20261205174316.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
-    "updated": "Dec 15th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
+    "updated": "Dec 16th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-16T09:37:00+05:30"
   }
 }

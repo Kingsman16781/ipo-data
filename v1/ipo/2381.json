@@ -15,10 +15,10 @@
     "priceHigh": 127,
     "faceValue": 10,
     "lot": 118,
-    "sizeCr": 1329.26,
-    "freshCr": 424.69,
+    "sizeCr": 1329.36,
+    "freshCr": 424.79,
     "ofsCr": 904.57,
-    "totalShares": 104690222,
+    "totalShares": 104697909,
     "marketCapCr": 6968.69,
     "peIssue": -43.94,
     "pePostIssue": -46.86,
@@ -53,12 +53,12 @@
     }
   },
   "reservation": {
-    "qib": 31301913,
+    "qib": 31307679,
     "anchor": 46961517,
-    "nii": 15652686,
-    "sNii": 5217562,
-    "bNii": 10435124,
-    "retail": 10435124,
+    "nii": 15653838,
+    "sNii": 5217946,
+    "bNii": 10435892,
+    "retail": 10435892,
     "employee": 338983
   },
   "dates": {
@@ -73,22 +73,22 @@
     "anchorLockInRest": "2027-03-16"
   },
   "gmp": {
-    "current": 57,
-    "pct": 44.88,
+    "current": 48,
+    "pct": 37.8,
     "low": 25.5,
     "high": 65,
-    "estListing": 184,
-    "estProfitPerLot": 6726,
-    "updatedAt": "2026-12-15T23:37:00+05:30",
+    "estListing": 175,
+    "estProfitPerLot": 5664,
+    "updatedAt": "2026-12-16T19:02:00+05:30",
     "trend": {
       "direction": "Upward",
       "first": 25,
-      "last": 57,
-      "change": 32,
+      "last": 48,
+      "change": 23,
       "range": 40,
-      "upPct": 85.71,
-      "downPct": 14.29,
-      "sessions": 8
+      "upPct": 75,
+      "downPct": 25,
+      "sessions": 9
     },
     "history": [
       {
@@ -165,6 +165,15 @@
         "sauda": "5100",
         "sub": 132.64,
         "updatedAt": "2026-12-15T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-16",
+        "gmp": 48,
+        "gmpPct": 37.8,
+        "estListing": 175,
+        "estProfitPerLot": 5664,
+        "sauda": "4300",
+        "updatedAt": "2026-12-16T19:37:00+05:30"
       }
     ]
   },
@@ -284,11 +293,11 @@
     "summary": [
       {
         "type": "p",
-        "text": "Atomberg Technologies IPO is a book-built issue of ₹1,329.26 crores. The issue is a combination of fresh issue of 3.35 crore shares aggregating to ₹424.69 crores and offer for sale of 7.12 crore shares aggregating to ₹904.57 crores."
+        "text": "Atomberg Technologies IPO is a book-built issue of ₹1,329.36 crores. The issue is a combination of fresh issue of 3.35 crore shares aggregating to ₹424.79 crores and offer for sale of 7.12 crore shares aggregating to ₹904.57 crores."
       },
       {
         "type": "p",
-        "text": "Atomberg Technologies IPO bidding opened for subscription on Dec 11, 2026 and will close on Dec 15, 2026. The allotment for the Atomberg Technologies IPO is expected to be finalized on Dec 16, 2026. Atomberg Technologies IPO will list on NSE and BSE with a tentative listing date fixed as Dec 18, 2026."
+        "text": "Atomberg Technologies IPO bidding started from Dec 11, 2026 and ended on Dec 15, 2026. The allotment for Atomberg Technologies IPO was finalized on Dec 16, 2026. Atomberg Technologies IPO will list on NSE and BSE with a tentative listing date fixed as Dec 18, 2026."
       },
       {
         "type": "p",
@@ -527,21 +536,27 @@
       "amountCr": 100
     },
     {
-      "text": "General corporate purposes"
+      "text": "General corporate purposes",
+      "amountCr": 76.83
+    },
+    {
+      "text": "Issue Expenses",
+      "amountCr": 87.68
     },
     {
       "text": "Total",
-      "amountCr": 320
+      "amountCr": 484.51
     }
   ],
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_21082026022516_2DRHP.pdf",
     "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html",
+    "prospectus": "https://www.chittorgarh.net/reports/ipo_notes/atomberg-technologies-prospectus.pdf",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/atomberg-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
-    "updated": "Dec 15th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
+    "updated": "Dec 16th 2026 07:37 PM",
+    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
   }
 }

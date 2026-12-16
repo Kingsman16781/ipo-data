@@ -13,6 +13,7 @@
     "type": "Book Build Issue",
     "priceLow": 101,
     "priceHigh": 106,
+    "finalPrice": 106,
     "faceValue": 10,
     "lot": 1200,
     "sizeCr": 55.08,
@@ -73,7 +74,7 @@
     "high": 2,
     "estListing": 106.5,
     "estProfitPerLot": 600,
-    "updatedAt": "2026-12-15T23:37:00+05:30",
+    "updatedAt": "2026-12-16T09:37:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 2,
@@ -81,8 +82,8 @@
       "change": -2,
       "range": 2,
       "upPct": 0,
-      "downPct": 16.67,
-      "sessions": 7
+      "downPct": 14.29,
+      "sessions": 8
     },
     "history": [
       {
@@ -150,6 +151,15 @@
         "estProfitPerLot": 600,
         "sauda": "500",
         "updatedAt": "2026-12-15T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-16",
+        "gmp": 0.5,
+        "gmpPct": 0.47,
+        "estListing": 106.5,
+        "estProfitPerLot": 600,
+        "sauda": "500",
+        "updatedAt": "2026-12-16T09:37:00+05:30"
       }
     ]
   },
@@ -246,12 +256,15 @@
     }
   },
   "listing": {
+    "price": 105.9,
+    "gainPct": -0.09,
     "nseSymbol": "ACOL",
     "isin": "INE1V0J01013"
   },
   "registrar": {
     "name": "Integrated Registry Management Services Pvt.Ltd.",
     "code": "INTEGRATED",
+    "allotmentUrl": "https://www.integratedregistry.in/RegistrarsToSTA.aspx?OD=1",
     "email": "giri@integratedindia.in"
   },
   "company": {
@@ -262,11 +275,11 @@
       },
       {
         "type": "p",
-        "text": "Aditya Creative Ornaments IPO bidding started from Dec 9, 2026 and ended on Dec 11, 2026. The allotment for Aditya Creative Ornaments IPO was finalized on Dec 14, 2026. Aditya Creative Ornaments IPO will list on the NSE SME with a tentative listing date fixed as Dec 16, 2026."
+        "text": "Aditya Creative Ornaments IPO bidding started from Dec 9, 2026 and ended on Dec 11, 2026. The allotment for Aditya Creative Ornaments IPO was finalized on Dec 14, 2026. The shares got listed on the NSE SME on Dec 16, 2026."
       },
       {
         "type": "p",
-        "text": "Aditya Creative Ornaments IPO is set issue price band at ₹101 to ₹106 per share. The lot size for an application is 1,200 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,54,400 (2,400 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (3,600 shares), amounting to ₹3,81,600."
+        "text": "Aditya Creative Ornaments IPO is set final issue price at ₹106 per share. The lot size for an application is 1,200 shares. The minimum amount of investment required by an individual investor (retail) is ₹2,54,400 (2,400 shares) (based on upper price). The minimum lot size for investment in HNI is 3 lots (3,600 shares), amounting to ₹3,81,600."
       },
       {
         "type": "p",
@@ -621,7 +634,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/",
-    "updated": "Dec 15th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
+    "updated": "Dec 16th 2026 09:37 AM",
+    "gmpUpdatedAt": "2026-12-16T09:37:00+05:30"
   }
 }

@@ -7,7 +7,7 @@
   "category": "MAINBOARD",
   "exchange": "Mainboard",
   "status": "open",
-  "rating": 3,
+  "rating": 2,
   "sector": "Paper & Paper Products",
   "issue": {
     "type": "Book Build Issue",
@@ -52,6 +52,14 @@
       "amount": 1003392
     }
   },
+  "reservation": {
+    "qib": 11805557,
+    "anchor": 17708332,
+    "nii": 8854167,
+    "sNii": 2951389,
+    "bNii": 5902778,
+    "retail": 20659722
+  },
   "dates": {
     "anchorBid": "2026-12-15",
     "open": "2026-12-16",
@@ -64,22 +72,22 @@
     "anchorLockInRest": "2027-03-21"
   },
   "gmp": {
-    "current": 10,
-    "pct": 13.89,
-    "low": 7,
+    "current": 6,
+    "pct": 8.33,
+    "low": 6,
     "high": 10,
-    "estListing": 82,
-    "estProfitPerLot": 2080,
-    "updatedAt": "2026-12-15T23:37:00+05:30",
+    "estListing": 78,
+    "estProfitPerLot": 1248,
+    "updatedAt": "2026-12-16T19:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 10,
-      "last": 10,
-      "change": 0,
-      "range": 3,
-      "upPct": 50,
-      "downPct": 25,
-      "sessions": 5
+      "last": 6,
+      "change": -4,
+      "range": 4,
+      "upPct": 40,
+      "downPct": 40,
+      "sessions": 6
     },
     "history": [
       {
@@ -126,8 +134,99 @@
         "estProfitPerLot": 2080,
         "sauda": "1600",
         "updatedAt": "2026-12-15T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-16",
+        "gmp": 6,
+        "gmpPct": 8.33,
+        "estListing": 78,
+        "estProfitPerLot": 1248,
+        "sauda": "900",
+        "sub": 1.09,
+        "updatedAt": "2026-12-16T19:37:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 1.09,
+    "asOf": "2026-12-16T17:56:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 0.75,
+        "offered": 11805557,
+        "bid": 8894912,
+        "amountCr": 64.04
+      },
+      {
+        "key": "nii",
+        "times": 2.56,
+        "offered": 8854167,
+        "bid": 22654528,
+        "amountCr": 163.11
+      },
+      {
+        "key": "bNii",
+        "times": 3.37,
+        "offered": 5902778,
+        "bid": 19905392,
+        "amountCr": 143.32
+      },
+      {
+        "key": "sNii",
+        "times": 0.93,
+        "offered": 2951389,
+        "bid": 2749136,
+        "amountCr": 19.79
+      },
+      {
+        "key": "retail",
+        "times": 0.65,
+        "offered": 20659722,
+        "bid": 13497536,
+        "amountCr": 97.18
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-16",
+        "sub": 1.09,
+        "qib": 0.75,
+        "nii": 2.56,
+        "retail": 0.65
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 1113,
+          "reserved": 2027,
+          "times": 0.55
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 918,
+          "reserved": 1014,
+          "times": 0.91
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 55981,
+          "reserved": 99326,
+          "times": 0.56
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 58025,
+      "asOf": "2026-12-16T17:55:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "SILLVERTON"
   },
   "registrar": {
     "name": "Bigshare Services Pvt.Ltd.",
@@ -142,7 +241,7 @@
       },
       {
         "type": "p",
-        "text": "Sillverton Industries IPO opens for subscription on Dec 16, 2026 and closes on Dec 18, 2026. The allotment for the Sillverton Industries IPO is expected to be finalized on Dec 21, 2026. Sillverton Industries IPO will list on NSE and BSE with a tentative listing date fixed as Dec 23, 2026."
+        "text": "Sillverton Industries IPO bidding opened for subscription on Dec 16, 2026 and will close on Dec 18, 2026. The allotment for the Sillverton Industries IPO is expected to be finalized on Dec 21, 2026. Sillverton Industries IPO will list on NSE and BSE with a tentative listing date fixed as Dec 23, 2026."
       },
       {
         "type": "p",
@@ -536,12 +635,12 @@
   },
   "documents": {
     "drhp": "https://www.sebi.gov.in/filings/public-issues/jul-2025/sillverton-industries-limited_95023.html",
-    "rhp": "https://sillvertonindustries.com/assets/downloads/rhp/red-herring-prospectus.pdf",
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/sillverton-industries-limited-rhp_106247.html",
     "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/silverstone-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/",
-    "updated": "Dec 15th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
+    "updated": "Dec 16th 2026 07:37 PM",
+    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
   }
 }

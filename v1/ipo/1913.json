@@ -64,22 +64,22 @@
     "anchorLockInRest": "2027-03-22"
   },
   "gmp": {
-    "current": 24,
-    "pct": 2.93,
+    "current": 26,
+    "pct": 3.17,
     "low": 18,
-    "high": 24,
-    "estListing": 843,
-    "estProfitPerLot": 432,
-    "updatedAt": "2026-12-15T23:37:00+05:30",
+    "high": 26,
+    "estListing": 845,
+    "estProfitPerLot": 468,
+    "updatedAt": "2026-12-16T19:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 18,
-      "last": 24,
-      "change": 6,
-      "range": 6,
-      "upPct": 33.33,
+      "last": 26,
+      "change": 8,
+      "range": 8,
+      "upPct": 50,
       "downPct": 0,
-      "sessions": 4
+      "sessions": 5
     },
     "history": [
       {
@@ -117,6 +117,15 @@
         "estProfitPerLot": 432,
         "sauda": "300",
         "updatedAt": "2026-12-15T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-16",
+        "gmp": 26,
+        "gmpPct": 3.17,
+        "estListing": 845,
+        "estProfitPerLot": 468,
+        "sauda": "400",
+        "updatedAt": "2026-12-16T19:37:00+05:30"
       }
     ]
   },
@@ -413,11 +422,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_26092025061806_DRHP_APPL_Containers_Limited.pdf",
-    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html"
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/appl-containers-limited-rhp_106220.html",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/appl-containers-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/",
-    "updated": "Dec 15th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
+    "updated": "Dec 16th 2026 07:37 PM",
+    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
   }
 }

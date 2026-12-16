@@ -70,7 +70,7 @@
     "high": 5,
     "estListing": 158,
     "estProfitPerLot": 450,
-    "updatedAt": "2026-12-15T23:37:00+05:30",
+    "updatedAt": "2026-12-16T19:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 5,
@@ -79,7 +79,7 @@
       "range": 0,
       "upPct": 0,
       "downPct": 0,
-      "sessions": 2
+      "sessions": 3
     },
     "history": [
       {
@@ -99,6 +99,15 @@
         "estProfitPerLot": 450,
         "sauda": "300",
         "updatedAt": "2026-12-15T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-16",
+        "gmp": 5,
+        "gmpPct": 3.27,
+        "estListing": 158,
+        "estProfitPerLot": 450,
+        "sauda": "300",
+        "updatedAt": "2026-12-16T19:37:00+05:30"
       }
     ]
   },
@@ -442,11 +451,12 @@
   },
   "documents": {
     "drhp": "https://nsearchives.nseindia.com/corporate/Registration_22062026193337_UjinPharmaLtdDRHP.zip",
-    "rhp": "https://www.smccapitals.com/uploads/compliancedocuments/7c299ef241434c41-uijnpharmarhp.pdf"
+    "rhp": "https://www.smccapitals.com/uploads/compliancedocuments/7c299ef241434c41-uijnpharmarhp.pdf",
+    "anchorList": "https://www.chittorgarh.net/reports/anchor-investor/ujin-pharma-anchor-book.pdf"
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/",
-    "updated": "Dec 15th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
+    "updated": "Dec 16th 2026 07:37 PM",
+    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
   }
 }

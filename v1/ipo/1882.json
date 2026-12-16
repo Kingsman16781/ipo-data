@@ -1,0 +1,400 @@
+{
+  "schema": 1,
+  "parser": 4,
+  "id": 1882,
+  "name": "Supreet Chemicals",
+  "companyName": "Supreet Chemicals Ltd.",
+  "category": "MAINBOARD",
+  "exchange": "Mainboard",
+  "status": "upcoming",
+  "rating": 1,
+  "sector": "Specialty Chemicals",
+  "issue": {
+    "type": "Book Build Issue",
+    "faceValue": 2,
+    "sizeCr": 400,
+    "freshCr": 400,
+    "eps": 8.26
+  },
+  "dates": {
+    "anchorBid": "2026-12-21",
+    "open": "2026-12-22",
+    "close": "2026-12-24",
+    "boa": "2026-12-28",
+    "refund": "2026-12-29",
+    "dematCredit": "2026-12-29",
+    "listing": "2026-12-30",
+    "anchorLockIn50": "2027-01-27",
+    "anchorLockInRest": "2027-03-28"
+  },
+  "gmp": {
+    "low": 0,
+    "high": 0,
+    "updatedAt": "2026-12-16T14:10:00+05:30",
+    "history": [
+      {
+        "date": "2026-12-16",
+        "gmp": 0,
+        "updatedAt": "2026-12-16T14:10:00+05:30"
+      }
+    ]
+  },
+  "registrar": {
+    "name": "MUFG Intime India Pvt.Ltd.",
+    "code": "MUFG_INTIME",
+    "email": "supreetchemicals.ipo@in.mpms.mufg.com"
+  },
+  "company": {
+    "summary": [
+      {
+        "type": "p",
+        "text": "Supreet Chemicals IPO is a book-built issue of ₹400.00 crores. The issue is entirely a fresh issue of ₹400.00 crore."
+      },
+      {
+        "type": "p",
+        "text": "Supreet Chemicals IPO opens for subscription on Dec 22, 2026 and closes on Dec 24, 2026. The allotment for the Supreet Chemicals IPO is expected to be finalized on Dec 28, 2026. Supreet Chemicals IPO will list on NSE and BSE with a tentative listing date fixed as Dec 30, 2026."
+      },
+      {
+        "type": "p",
+        "text": "Supreet Chemicals IPO is set issue price band at [.] to [.] per share."
+      },
+      {
+        "type": "p",
+        "text": "IIFL Capital Services Ltd. is the book running lead manager and MUFG Intime India Pvt.Ltd. is the registrar of the issue."
+      },
+      {
+        "type": "p",
+        "text": "Refer to Supreet Chemicals IPO RHP for detailed Information."
+      }
+    ],
+    "about": [
+      {
+        "type": "p",
+        "text": "Incorporated on July 7, 1992, Supreet Chemicals Limited is engaged in the manufacturing of specialty chemical intermediates. It specialises in handling complex chemistries and multi-step unit operations and processes, supplying chemical intermediates used across a range of industrial applications. The Company’s product portfolio is organised into three principal families: Aromatic Amines and Sulphonamides, Amino Phenols and Other Specialties. Its products cater to end-use industries including textiles, pharmaceuticals, performance chemicals, personal care, agro-chemicals, paints and pigments, food colours and electronic chemicals. The portfolio comprised 168 products as of June 30, 2026, compared with 114 products in Fiscal 2024. The Company’s product selection process focuses on specialised products involving complex chemistries and multiple processing stages, which are developed through in-house research and development, pilot-scale trials, validation and commercialisation. Its product portfolio includes specialty intermediates such as MCA, Sulphonamides, NAPSA and SAMBA."
+      },
+      {
+        "type": "p",
+        "text": "The Company operates three functionally integrated manufacturing facilities in Vapi, Gujarat, with an aggregate installed capacity of 6,962 metric tonnes per annum as of June 30, 2026. The facilities are supported by in-house research and development departments and are equipped to manufacture products involving complex chemical reactions and multi-step processes. The Company is undertaking a capacity expansion at an adjacent site, which is expected to increase its aggregate installed capacity to 12,985 metric tonnes per annum. Its manufacturing facilities are certified under ISO 9001:2015 and ISO 14001:2015 for quality and environmental management systems, respectively."
+      },
+      {
+        "type": "p",
+        "text": "The Company serves domestic and international customers across diversified end-use industries, with a customer base of 276 customers as of June 30, 2026, including 244 domestic customers and 32 customers across 14 countries. Its business also includes contract manufacturing, through which it manufactures products for customers while leveraging its production capabilities and supporting capacity utilisation. The Company is led by its Promoter and Chairman, Harjindersingh Jaswantsingh Sarna, and Promoter and Managing Director, Manjeetsingh Gurbirsingh Sarna, supported by an experienced management team and an in-house R&D team."
+      },
+      {
+        "type": "p",
+        "text": "As of September 30, 2026, the Company had 267 full-time employees and 132 contract labourers across production, research and development, quality assurance, maintenance, finance, administration and other functions."
+      },
+      {
+        "type": "h",
+        "text": "Competitive Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Expertise in Complex Chemistries and Multi-Step Processes."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Portfolio of Specialised Products."
+      },
+      {
+        "type": "li",
+        "text": "Presence Across Multiple End-Use Industries."
+      },
+      {
+        "type": "li",
+        "text": "Diversified Customer Base and Long-Standing Relationships."
+      },
+      {
+        "type": "li",
+        "text": "Domestic and International Market Presence."
+      },
+      {
+        "type": "li",
+        "text": "Integrated Manufacturing Infrastructure."
+      },
+      {
+        "type": "li",
+        "text": "Focus on Quality and Environmental Management."
+      }
+    ],
+    "business": [
+      {
+        "type": "p",
+        "text": "Supreet Chemicals is a specialty Chemical intermediates manufacturer . It specializes in complex chemistries multi-step unit operations and processes."
+      },
+      {
+        "type": "p",
+        "text": "Its products are categorized into several groups like (a) Aromatic Amines and Sulphonamides which include benzene derivative products; (b) Amino Phenols which include phenol derivative products; and (c) Other Specialties. In Fiscal 2025, it has total 135 products. Its products of upto 5 multi-step unit also increased to 74 in fiscal 2025 and products with 6 to 15 multi-step unit increased to 61 in fiscal 2025."
+      },
+      {
+        "type": "p",
+        "text": "Industries served : Its products cater to various industries like textiles, pharmaceuticals, performance chemicals, agro chemicals, and others. In Fiscal 2025, it has served 215 customers, 188 in India and 27 customers globally."
+      },
+      {
+        "type": "p",
+        "text": "Key customers: Colourtex Industries Pvt ltd , Acutaas Chemicals Ltd. (formerly Ami Organics), IPCA Laboratories Ltd, Sudarshan Chemicals Industries Ltd., Archroma International (I) Pvt. Ltd., BASF Advanced Chemicals Co. Ltd., Cropnosys (India) Pvt. Ltd., Star Oxalate Pvt. Ltd., Hangzhou Tianya Industry Co. Ltd., Hangzhou Junying Technology Co. Ltd., Nirchem Dyes & Chemicals Pvt. Ltd., Goodway Chemicals Pvt. Ltd., Shalini Organics Pvt. Ltd., KY Enterprises, India Pesticides Ltd., Baoyi Group Co. Ltd., Dynamic Industries Ltd., SB Global, and Anupam Rasayan India Ltd."
+      },
+      {
+        "type": "p",
+        "text": "Manufacturing : 3 Manufacturing facilities in Vapi, Gujarat with an aggregate installed capacity of 6,962 metric tonnes per annum. The company is planning to expand its manufacturing capacity to 12,985 MTPA."
+      },
+      {
+        "type": "h",
+        "text": "Strengths"
+      },
+      {
+        "type": "li",
+        "text": "Extensive portfolio of differentiated products"
+      },
+      {
+        "type": "li",
+        "text": "Expertise in handling complex chemistries and multi-step unit operations and processes"
+      },
+      {
+        "type": "li",
+        "text": "Diversified end-use industries mitigating sector-specific downturns"
+      },
+      {
+        "type": "li",
+        "text": "Diversified customer-base with long-standing customer relationships"
+      },
+      {
+        "type": "li",
+        "text": "Diversified domestic and global presence across geographies"
+      },
+      {
+        "type": "li",
+        "text": "Integrated manufacturing setup with a track-record of timely capacity additions"
+      },
+      {
+        "type": "li",
+        "text": "Experienced Promoters and professional management team"
+      }
+    ],
+    "promoters": "Harjindersingh Jaswant Singh Sarna, Narendrakaur H.Sarna, Manjeetsingh Gurbirsingh Sarna",
+    "promoterHoldingPre": 73.22,
+    "address": "Plot No. A1/5401 and 5402, Fourth Phase, G.I.D.C, Pardi, Vapi, Gujarat",
+    "phone": "26024 22624",
+    "email": "cs@supreetgroup.com",
+    "website": "https://www.supreetchemicals.com/"
+  },
+  "kpis": [
+    {
+      "asOf": "2026-03-31",
+      "roe": 21.91,
+      "roce": 19.63,
+      "debtEquity": 0.66,
+      "ronw": 21.91,
+      "patMargin": 13.99,
+      "ebitdaMargin": 22.61,
+      "nav": 46.31
+    },
+    {
+      "asOf": "2026-06-30",
+      "roe": 8.23,
+      "roce": 5.44,
+      "debtEquity": 0.45,
+      "ronw": 8.23,
+      "patMargin": 23.65,
+      "ebitdaMargin": 24.44,
+      "nav": 50.28
+    }
+  ],
+  "financials": {
+    "unit": "₹ Cr",
+    "periods": [
+      {
+        "label": "30 Jun 2026",
+        "date": "2026-06-30"
+      },
+      {
+        "label": "31 Mar 2026",
+        "date": "2026-03-31"
+      },
+      {
+        "label": "31 Mar 2025",
+        "date": "2025-03-31"
+      },
+      {
+        "label": "31 Mar 2024",
+        "date": "2024-03-31"
+      }
+    ],
+    "rows": [
+      {
+        "label": "Assets",
+        "values": [
+          556.68,
+          573.34,
+          519.15,
+          338.76
+        ]
+      },
+      {
+        "label": "Total Income",
+        "values": [
+          106.76,
+          416.3,
+          369.15,
+          243.27
+        ]
+      },
+      {
+        "label": "Profit After Tax",
+        "values": [
+          25.25,
+          58.22,
+          51.92,
+          25.59
+        ]
+      },
+      {
+        "label": "EBITDA",
+        "values": [
+          25.97,
+          92.08,
+          78.42,
+          40.33
+        ]
+      },
+      {
+        "label": "NET Worth",
+        "values": [
+          319.35,
+          294.19,
+          237.21,
+          186.48
+        ]
+      },
+      {
+        "label": "Reserves and Surplus",
+        "values": [
+          306.65,
+          281.48,
+          224.51,
+          173.78
+        ]
+      },
+      {
+        "label": "Total Borrowing",
+        "values": [
+          144.84,
+          193.35,
+          200.7,
+          80.89
+        ]
+      }
+    ]
+  },
+  "objects": [
+    {
+      "text": "Financing the capital expenditure requirements of Company towards Manufacturing Facility 4 (Proposed Greenfield Project)",
+      "amountCr": 272.5
+    },
+    {
+      "text": "Repayment or prepayment, in full or in part, of all or a portion of certain outstanding borrowings availed by Company",
+      "amountCr": 65
+    },
+    {
+      "text": "General Corporate Purposes"
+    },
+    {
+      "text": "Total",
+      "amountCr": 337.5
+    }
+  ],
+  "peers": {
+    "columns": [
+      "Company Name",
+      "EPS (Basic)",
+      "EPS (Diluted)",
+      "NAV (₹ per share)",
+      "P/E (x)",
+      "RoNW (%)",
+      "Financial statements"
+    ],
+    "rows": [
+      [
+        "Supreet Chemicals Ltd.",
+        "9.17",
+        "9.17",
+        "46.31",
+        "",
+        "21.91",
+        "Standalone"
+      ],
+      [
+        "Deepak Nitrite Ltd.",
+        "40.36",
+        "40.36",
+        "427.94",
+        "38.01",
+        "9.81",
+        "Consolidated"
+      ],
+      [
+        "Aarti Industries Ltd.",
+        "11.56",
+        "11.55",
+        "164.23",
+        "37.74",
+        "7.25",
+        "Consolidated"
+      ],
+      [
+        "Atul Ltd.",
+        "230.25",
+        "230.25",
+        "2,113.31",
+        "21.96",
+        "11.47",
+        "Consolidated"
+      ],
+      [
+        "Balaji Amines Ltd.",
+        "51.60",
+        "51.60",
+        "610.00",
+        "37.05",
+        "8.75",
+        "Consolidated"
+      ],
+      [
+        "Alkyl Amines Chemicals Ltd.",
+        "35.20",
+        "35.15",
+        "299.81",
+        "44.98",
+        "12.26",
+        "Consolidated"
+      ],
+      [
+        "Neogen Chemicals Ltd.",
+        "10.90",
+        "10.90",
+        "309.40",
+        "269.20",
+        "3.58",
+        "Consolidated"
+      ],
+      [
+        "Rossari Biotech Ltd.",
+        "26.95",
+        "26.93",
+        "240.75",
+        "15.22",
+        "11.85",
+        "Consolidated"
+      ]
+    ]
+  },
+  "documents": {
+    "drhp": "https://www.bseindia.com/corporates/download/381273/IPO%20Prior/SupreetChemicalsLimitedDRHP_20250905160106.pdf",
+    "rhp": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html"
+  },
+  "source": {
+    "url": "https://www.investorgain.com/gmp/supreet-chemicals-ipo/1882/",
+    "updated": "Dec 16th 2026 02:10 PM",
+    "gmpUpdatedAt": "2026-12-16T14:10:00+05:30"
+  }
+}

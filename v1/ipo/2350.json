@@ -15,9 +15,9 @@
     "priceHigh": 75,
     "faceValue": 10,
     "lot": 1600,
-    "sizeCr": 18.74,
-    "freshCr": 17.84,
-    "totalShares": 2499200,
+    "sizeCr": 18.8,
+    "freshCr": 17.86,
+    "totalShares": 2507200,
     "marketCapCr": 71.32,
     "peIssue": 7.46,
     "pePostIssue": 7.68,
@@ -47,13 +47,13 @@
     }
   },
   "reservation": {
-    "qib": 473600,
+    "qib": 475200,
     "anchor": 710400,
     "nii": 360000,
     "sNii": 120000,
     "bNii": 240000,
     "retail": 835200,
-    "marketMaker": 120000
+    "marketMaker": 126400
   },
   "dates": {
     "anchorBid": "2026-12-17",
@@ -70,18 +70,18 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-15T23:35:00+05:30",
+    "updatedAt": "2026-12-16T18:59:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 75,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-15T23:35:00+05:30"
+        "updatedAt": "2026-12-16T19:33:00+05:30"
       }
     ]
   },
@@ -94,7 +94,7 @@
     "summary": [
       {
         "type": "p",
-        "text": "Apar Advertisers IPO is a book-built issue of ₹18.74 crores. The issue is entirely a fresh issue of 24.99 lakh shares of ₹18.74 crore."
+        "text": "Apar Advertisers IPO is a book-built issue of ₹18.80 crores. The issue is entirely a fresh issue of 25.07 lakh shares of ₹18.80 crore."
       },
       {
         "type": "p",
@@ -207,7 +207,7 @@
     ],
     "promoters": "Vinod Basant Pandey, Amit Chandrakant Sheth, Tejen Bharat Botadra",
     "promoterHoldingPre": 100,
-    "promoterHoldingPost": 73.72,
+    "promoterHoldingPost": 73.66,
     "address": "Gala No 310 Samruddhi Commercial Complex, Plot No. D Chincholi Bunder Rd Extension, Opp. Serenity Height Ivory,  Malad west, Mumbai, Maharashtra",
     "phone": "993 025 2003",
     "email": "info@aparadvertisers.com",
@@ -343,7 +343,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/apar-advertisers-ipo/2350/",
-    "updated": "Dec 15th 2026 11:35 PM",
-    "gmpUpdatedAt": "2026-12-15T23:35:00+05:30"
+    "updated": "Dec 16th 2026 07:33 PM",
+    "gmpUpdatedAt": "2026-12-16T18:59:00+05:30"
   }
 }

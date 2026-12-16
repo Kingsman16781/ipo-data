@@ -67,18 +67,18 @@
     "low": 0,
     "high": 0,
     "estProfitPerLot": 0,
-    "updatedAt": "2026-12-15T23:30:00+05:30",
+    "updatedAt": "2026-12-16T18:55:00+05:30",
     "trend": {
       "direction": "Initial"
     },
     "history": [
       {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "gmp": 0,
         "gmpPct": 0,
         "estListing": 268,
         "estProfitPerLot": 0,
-        "updatedAt": "2026-12-15T23:30:00+05:30"
+        "updatedAt": "2026-12-16T19:32:00+05:30"
       }
     ]
   },
@@ -388,7 +388,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/",
-    "updated": "Dec 15th 2026 11:30 PM",
-    "gmpUpdatedAt": "2026-12-15T23:30:00+05:30"
+    "updated": "Dec 16th 2026 07:32 PM",
+    "gmpUpdatedAt": "2026-12-16T18:55:00+05:30"
   }
 }

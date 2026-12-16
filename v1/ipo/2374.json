@@ -15,8 +15,8 @@
     "priceHigh": 110,
     "faceValue": 10,
     "lot": 136,
-    "sizeCr": 2116.21,
-    "freshCr": 1366.21,
+    "sizeCr": 2115,
+    "freshCr": 1365,
     "ofsCr": 750,
     "totalShares": 192382725,
     "marketCapCr": 10200.05,
@@ -52,6 +52,15 @@
       "amount": 1002320
     }
   },
+  "reservation": {
+    "qib": 38234546,
+    "anchor": 57351817,
+    "nii": 28675909,
+    "sNii": 9558636,
+    "bNii": 19117273,
+    "retail": 66910454,
+    "employee": 1210000
+  },
   "dates": {
     "anchorBid": "2026-12-15",
     "open": "2026-12-16",
@@ -64,22 +73,22 @@
     "anchorLockInRest": "2027-03-21"
   },
   "gmp": {
-    "current": 2,
-    "pct": 1.82,
-    "low": 2,
+    "current": 1,
+    "pct": 0.91,
+    "low": 1,
     "high": 9,
-    "estListing": 112,
-    "estProfitPerLot": 272,
-    "updatedAt": "2026-12-15T23:37:00+05:30",
+    "estListing": 111,
+    "estProfitPerLot": 136,
+    "updatedAt": "2026-12-16T19:02:00+05:30",
     "trend": {
       "direction": "Stable",
       "first": 6,
-      "last": 2,
-      "change": -4,
-      "range": 7,
-      "upPct": 25,
-      "downPct": 75,
-      "sessions": 5
+      "last": 1,
+      "change": -5,
+      "range": 8,
+      "upPct": 20,
+      "downPct": 80,
+      "sessions": 6
     },
     "history": [
       {
@@ -126,8 +135,111 @@
         "estProfitPerLot": 272,
         "sauda": "200",
         "updatedAt": "2026-12-15T23:37:00+05:30"
+      },
+      {
+        "date": "2026-12-16",
+        "gmp": 1,
+        "gmpPct": 0.91,
+        "estListing": 111,
+        "estProfitPerLot": 136,
+        "sauda": "100",
+        "sub": 0.4,
+        "updatedAt": "2026-12-16T19:37:00+05:30"
       }
     ]
+  },
+  "subscription": {
+    "total": 0.4,
+    "asOf": "2026-12-16T17:56:00+05:30",
+    "categories": [
+      {
+        "key": "qib",
+        "times": 1.13,
+        "offered": 38234546,
+        "bid": 43184488,
+        "amountCr": 475.03
+      },
+      {
+        "key": "nii",
+        "times": 0.05,
+        "offered": 28675909,
+        "bid": 1577056,
+        "amountCr": 17.35
+      },
+      {
+        "key": "bNii",
+        "times": 0.03,
+        "offered": 19117273,
+        "bid": 634712,
+        "amountCr": 6.98
+      },
+      {
+        "key": "sNii",
+        "times": 0.1,
+        "offered": 9558636,
+        "bid": 942344,
+        "amountCr": 10.37
+      },
+      {
+        "key": "retail",
+        "times": 0.12,
+        "offered": 66910454,
+        "bid": 8157688,
+        "amountCr": 89.73
+      },
+      {
+        "key": "employee",
+        "times": 0.4,
+        "offered": 1210000,
+        "bid": 480624,
+        "amountCr": 5.29
+      }
+    ],
+    "byDay": [
+      {
+        "date": "2026-12-16",
+        "sub": 0.4,
+        "qib": 1.13,
+        "nii": 0.05,
+        "retail": 0.12
+      }
+    ],
+    "applications": {
+      "rows": [
+        {
+          "key": "bNii",
+          "label": "BNIIs",
+          "applied": 41,
+          "reserved": 10041,
+          "times": 0.0
+        },
+        {
+          "key": "sNii",
+          "label": "SNIIs",
+          "applied": 382,
+          "reserved": 5020,
+          "times": 0.08
+        },
+        {
+          "key": "retail",
+          "label": "Retail",
+          "applied": 36647,
+          "reserved": 491989,
+          "times": 0.07
+        },
+        {
+          "key": "employee",
+          "label": "Employee",
+          "applied": 875
+        }
+      ],
+      "source": "ipoji.com",
+      "total": 37956,
+      "asOf": "2026-12-16T17:55:00+05:30"
+    }
+  },
+  "listing": {
+    "nseSymbol": "SVATANTRA"
   },
   "registrar": {
     "name": "MUFG Intime India Pvt.Ltd.",
@@ -138,15 +250,19 @@
     "summary": [
       {
         "type": "p",
-        "text": "Svatantra Microfin IPO is a book-built issue of ₹2,116.21 crores. The issue is a combination of fresh issue of 12.42 crore shares aggregating to ₹1,366.21 crores and offer for sale of 6.82 crore shares aggregating to ₹750.00 crores."
+        "text": "Svatantra Microfin IPO is a book-built issue of ₹2,115.00 crores. The issue is a combination of fresh issue of 12.42 crore shares aggregating to ₹1,365.00 crores and offer for sale of 6.82 crore shares aggregating to ₹750.00 crores."
       },
       {
         "type": "p",
-        "text": "Svatantra Microfin IPO opens for subscription on Dec 16, 2026 and closes on Dec 18, 2026. The allotment for the Svatantra Microfin IPO is expected to be finalized on Dec 21, 2026. Svatantra Microfin IPO will list on NSE and BSE with a tentative listing date fixed as Dec 23, 2026."
+        "text": "Svatantra Microfin IPO bidding opened for subscription on Dec 16, 2026 and will close on Dec 18, 2026. The allotment for the Svatantra Microfin IPO is expected to be finalized on Dec 21, 2026. Svatantra Microfin IPO will list on NSE and BSE with a tentative listing date fixed as Dec 23, 2026."
       },
       {
         "type": "p",
         "text": "Svatantra Microfin IPO is set issue price band at ₹104 to ₹110 per share. The lot size for an application is 136 shares. The minimum amount of investment required by an individual investor (retail) is ₹14,960 (136 shares) (based on upper price)."
+      },
+      {
+        "type": "p",
+        "text": "The issue includes a reservation of up to 12,10,000 shares for employees offered at a discount of ₹10.00 to the issue price."
       },
       {
         "type": "p",
@@ -431,7 +547,7 @@
   },
   "source": {
     "url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
-    "updated": "Dec 15th 2026 11:37 PM",
-    "gmpUpdatedAt": "2026-12-15T23:37:00+05:30"
+    "updated": "Dec 16th 2026 07:37 PM",
+    "gmpUpdatedAt": "2026-12-16T19:02:00+05:30"
   }
 }
